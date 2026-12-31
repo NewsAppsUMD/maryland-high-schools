@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "extractor": "individual_xc",
+    "model_id": "glm-5.2:cloud",
+    "source_pdf": "pdfs/FallRecordBook2025.pdf",
+    "source_pages": [
+      13
+    ],
+    "extracted_at": "2026-12-31T14:16:39Z",
+    "manual_correction": "rows for years also in the 2024 edition keep the reviewed 2024-edition values; 2025 rows and source corrections are from the 2025 edition"
+  },
+  "rows": []
+}

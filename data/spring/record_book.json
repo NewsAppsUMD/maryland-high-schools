@@ -3,7 +3,7 @@
     "source_pdf": "pdfs/Spring record book 2025.pdf",
     "season": "spring",
     "extraction_model": "glm-5.2:cloud",
-    "generated_at": "2026-08-24T17:37:40Z"
+    "generated_at": "2026-12-31T15:20:22Z"
   },
   "championship_results": [
     {
@@ -19961,7 +19961,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -19984,7 +19984,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20001,7 +20001,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20023,7 +20023,8 @@
         1979,
         1994,
         1996,
-        2005
+        2005,
+        2012
       ],
       "semifinalist_years": [
         1992
@@ -20034,7 +20035,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20059,7 +20060,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20076,7 +20077,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20094,7 +20095,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20116,7 +20117,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20148,7 +20149,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20168,7 +20169,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20185,7 +20186,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20208,7 +20209,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20239,7 +20240,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20272,7 +20273,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20292,7 +20293,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20315,7 +20316,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20336,7 +20337,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20367,7 +20368,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20379,7 +20380,8 @@
         1989,
         1998,
         1999,
-        2007
+        2007,
+        2011
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -20387,7 +20389,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20404,7 +20406,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20420,7 +20422,8 @@
         1992,
         1996,
         1998,
-        2003
+        2003,
+        2014
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -20428,7 +20431,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20453,7 +20456,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20477,7 +20480,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20507,7 +20510,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20526,7 +20529,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20556,7 +20559,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20573,7 +20576,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20590,7 +20593,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20610,7 +20613,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20633,7 +20636,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20658,7 +20661,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20675,7 +20678,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20692,7 +20695,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20716,7 +20719,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20735,7 +20738,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20752,7 +20755,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20774,7 +20777,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20793,7 +20796,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20815,7 +20818,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20833,7 +20836,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20861,7 +20864,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20885,7 +20888,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20908,7 +20911,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20922,7 +20925,8 @@
         1975,
         1979,
         1983,
-        1996
+        1996,
+        2003
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -20930,7 +20934,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20946,7 +20950,8 @@
         1993,
         2002,
         2003,
-        2019
+        2019,
+        2024
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -20954,7 +20959,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20971,7 +20976,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -20989,7 +20994,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21012,7 +21017,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21026,7 +21031,8 @@
         1985,
         1988,
         1996,
-        1999
+        1999,
+        2005
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -21034,7 +21040,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21052,7 +21058,8 @@
         1988,
         1991,
         1998,
-        2011
+        2011,
+        2014
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -21060,7 +21067,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21079,7 +21086,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21107,7 +21114,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21128,7 +21135,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21150,7 +21157,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21170,7 +21177,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21187,7 +21194,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21207,7 +21214,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21221,7 +21228,8 @@
         1989,
         1991,
         1998,
-        2004
+        2004,
+        2005
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -21229,7 +21237,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21243,7 +21251,8 @@
         2001,
         2014,
         2018,
-        2019
+        2019,
+        2025
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -21251,7 +21260,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21271,7 +21280,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21292,7 +21301,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21318,7 +21327,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21337,7 +21346,8 @@
         1979,
         2004,
         2014,
-        2019
+        2019,
+        2022
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -21345,7 +21355,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21362,7 +21372,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21384,7 +21394,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21402,7 +21412,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21419,7 +21429,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21440,7 +21450,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21459,7 +21469,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21492,7 +21502,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21509,7 +21519,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21530,7 +21540,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21550,7 +21560,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21574,7 +21584,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21589,7 +21599,8 @@
         1985,
         2001,
         2006,
-        2022
+        2022,
+        2023
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -21597,7 +21608,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21616,7 +21627,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21636,7 +21647,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21655,7 +21666,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21672,7 +21683,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21694,7 +21705,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21711,7 +21722,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21726,14 +21737,19 @@
         2007,
         2019
       ],
-      "semifinalist_years": [],
+      "semifinalist_years": [
+        1976,
+        1987,
+        1991,
+        2011
+      ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
       "source_pages": [
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21753,7 +21769,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21770,7 +21786,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21788,7 +21804,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21811,7 +21827,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21828,7 +21844,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21845,7 +21861,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21869,7 +21885,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21886,7 +21902,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21896,7 +21912,8 @@
         1981,
         1985,
         1987,
-        1988
+        1988,
+        2006
       ],
       "finalist_years": [
         1977,
@@ -21914,7 +21931,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21940,7 +21957,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21966,7 +21983,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -21992,7 +22009,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22007,7 +22024,8 @@
         1976,
         1978,
         1992,
-        2009
+        2009,
+        2019
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -22015,7 +22033,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22035,7 +22053,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22053,7 +22071,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22073,7 +22091,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22090,7 +22108,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22107,7 +22125,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22126,7 +22144,8 @@
         1978,
         1985,
         1990,
-        2000
+        2000,
+        2002
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -22134,7 +22153,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22156,7 +22175,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22178,7 +22197,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22203,7 +22222,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22221,7 +22240,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22246,7 +22265,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22260,7 +22279,8 @@
         1975,
         1982,
         1984,
-        1997
+        1997,
+        2002
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -22268,7 +22288,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22287,7 +22307,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22304,7 +22324,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22327,7 +22347,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22350,7 +22370,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22367,7 +22387,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22394,7 +22414,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22411,7 +22431,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22433,7 +22453,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22452,7 +22472,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22471,7 +22491,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22488,7 +22508,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22507,7 +22527,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22524,7 +22544,8 @@
         2003,
         2006,
         2007,
-        2010
+        2010,
+        2011
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -22532,7 +22553,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22552,7 +22573,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22572,7 +22593,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22590,7 +22611,8 @@
         1975,
         1993,
         2002,
-        2015
+        2015,
+        2024
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -22598,7 +22620,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22623,7 +22645,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22643,7 +22665,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22663,7 +22685,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22696,7 +22718,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22706,13 +22728,15 @@
         2001,
         2008,
         2010,
-        2011
+        2011,
+        2017
       ],
       "finalist_years": [
         2000,
         2012,
         2018,
-        2021
+        2021,
+        2025
       ],
       "semifinalist_years": [
         2009,
@@ -22724,7 +22748,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22741,7 +22765,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22756,7 +22780,8 @@
         2011,
         2015,
         2018,
-        2021
+        2021,
+        2022
       ],
       "semifinalist_years": [
         2002,
@@ -22769,7 +22794,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22798,7 +22823,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22819,7 +22844,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22838,7 +22863,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22863,7 +22888,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22886,7 +22911,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22907,7 +22932,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22925,7 +22950,8 @@
         1995,
         1997,
         2003,
-        2004
+        2004,
+        2005
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -22933,7 +22959,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22955,7 +22981,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -22984,7 +23010,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23005,7 +23031,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23035,7 +23061,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23053,7 +23079,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23076,7 +23102,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23099,7 +23125,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23116,7 +23142,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23131,7 +23157,8 @@
         1983,
         1988,
         1992,
-        1997
+        1997,
+        2000
       ],
       "semifinalist_years": [
         2009
@@ -23142,7 +23169,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23165,7 +23192,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23186,7 +23213,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23205,7 +23232,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23228,7 +23255,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23249,7 +23276,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23268,7 +23295,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23282,7 +23309,8 @@
         1981,
         1984,
         1993,
-        1999
+        1999,
+        2001
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -23290,7 +23318,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23307,7 +23335,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23335,7 +23363,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23354,7 +23382,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23373,7 +23401,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23394,7 +23422,7 @@
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23412,14 +23440,17 @@
         2019,
         2023
       ],
-      "semifinalist_years": [],
+      "semifinalist_years": [
+        1999,
+        2017
+      ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
       "source_pages": [
         8,
         9
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23446,7 +23477,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23463,7 +23494,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23488,7 +23519,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23507,7 +23538,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23528,7 +23559,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23546,7 +23577,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23566,7 +23597,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23593,7 +23624,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23615,7 +23646,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23633,7 +23664,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23651,7 +23682,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23685,7 +23716,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23703,7 +23734,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23736,7 +23767,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23758,7 +23789,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23779,7 +23810,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23796,7 +23827,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23816,7 +23847,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23835,7 +23866,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23865,7 +23896,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23894,7 +23925,8 @@
         1999,
         2000,
         2003,
-        2009
+        2009,
+        2021
       ],
       "runner_up_years": [],
       "quarterfinal_years": [
@@ -23906,7 +23938,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23925,7 +23957,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23949,7 +23981,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23966,7 +23998,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -23983,7 +24015,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24021,7 +24053,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24039,7 +24071,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24056,7 +24088,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24078,7 +24110,8 @@
         2001,
         2002,
         2003,
-        2004
+        2004,
+        2019
       ],
       "runner_up_years": [],
       "quarterfinal_years": [
@@ -24089,7 +24122,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24106,7 +24139,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24123,7 +24156,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24143,7 +24176,8 @@
         2000,
         2014,
         2015,
-        2021
+        2021,
+        2023
       ],
       "runner_up_years": [],
       "quarterfinal_years": [
@@ -24157,7 +24191,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24176,7 +24210,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24200,7 +24234,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24219,7 +24253,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24239,7 +24273,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24256,7 +24290,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24274,7 +24308,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24291,7 +24325,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24310,7 +24344,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24328,7 +24362,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24345,7 +24379,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24375,7 +24409,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24397,7 +24431,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24438,7 +24472,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24448,7 +24482,8 @@
         2014,
         2015,
         2016,
-        2023
+        2023,
+        2025
       ],
       "finalist_years": [],
       "semifinalist_years": [
@@ -24460,7 +24495,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24485,7 +24520,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24508,7 +24543,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24527,7 +24562,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24566,7 +24601,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24584,7 +24619,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24604,7 +24639,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24626,7 +24661,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24645,7 +24680,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24665,7 +24700,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24687,7 +24722,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24704,7 +24739,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24724,7 +24759,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24744,7 +24779,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24762,7 +24797,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24780,7 +24815,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24798,7 +24833,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24815,7 +24850,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24832,7 +24867,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24853,7 +24888,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24876,7 +24911,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24894,7 +24929,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24918,7 +24953,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24939,7 +24974,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24964,7 +24999,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -24998,7 +25033,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -25018,7 +25053,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -25036,7 +25071,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -25056,7 +25091,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -25074,7 +25109,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -25098,7 +25133,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -25126,7 +25161,8 @@
         1997,
         2006,
         2017,
-        2022
+        2022,
+        2025
       ],
       "semifinalist_years": [],
       "runner_up_years": [],
@@ -25135,7 +25171,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -25149,7 +25185,8 @@
         2014,
         2017,
         2021,
-        2022
+        2022,
+        2025
       ],
       "runner_up_years": [],
       "quarterfinal_years": [
@@ -25161,7 +25198,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -25178,7 +25215,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -25198,7 +25235,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -25223,7 +25260,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -25234,7 +25271,8 @@
         1990,
         2001,
         2002,
-        2004
+        2004,
+        2024
       ],
       "semifinalist_years": [
         1992,
@@ -25255,7 +25293,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -25276,7 +25314,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -25289,7 +25327,8 @@
         1996,
         1998,
         1999,
-        2008
+        2008,
+        2023
       ],
       "semifinalist_years": [
         1993,
@@ -25308,7 +25347,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -25334,7 +25373,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -25352,7 +25391,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -25382,7 +25421,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -25411,7 +25450,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -25435,7 +25474,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -25456,7 +25495,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -25493,7 +25532,7 @@
         14,
         15
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:21Z",
       "extraction_model": "regex"
     },
     {
@@ -25511,7 +25550,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -25528,7 +25567,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -25552,7 +25591,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -25574,7 +25613,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -25592,7 +25631,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -25614,7 +25653,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -25634,7 +25673,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -25655,7 +25694,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -25673,7 +25712,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -25691,7 +25730,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -25701,7 +25740,8 @@
         1992,
         1993,
         1996,
-        1997
+        1997,
+        2023
       ],
       "finalist_years": [
         2022,
@@ -25718,7 +25758,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -25738,7 +25778,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -25758,7 +25798,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -25786,7 +25826,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -25806,7 +25846,8 @@
         1992,
         1993,
         2001,
-        2008
+        2008,
+        2018
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -25814,7 +25855,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -25836,7 +25877,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -25855,7 +25896,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -25872,7 +25913,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -25904,7 +25945,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -25926,7 +25967,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -25948,7 +25989,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -25977,7 +26018,8 @@
         2004,
         2007,
         2011,
-        2014
+        2014,
+        2015
       ],
       "runner_up_years": [],
       "quarterfinal_years": [
@@ -25989,7 +26031,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26007,7 +26049,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26026,7 +26068,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26048,7 +26090,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26065,7 +26107,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26082,7 +26124,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26102,7 +26144,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26122,7 +26164,8 @@
         1993,
         1999,
         2007,
-        2022
+        2022,
+        2025
       ],
       "semifinalist_years": [
         1992,
@@ -26139,7 +26182,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26157,7 +26200,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26177,7 +26220,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26194,7 +26237,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26212,7 +26255,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26222,7 +26265,8 @@
         2007,
         2008,
         2011,
-        2019
+        2019,
+        2024
       ],
       "finalist_years": [
         1997,
@@ -26251,7 +26295,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26269,7 +26313,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26287,7 +26331,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26304,7 +26348,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26347,7 +26391,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26374,7 +26418,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26398,7 +26442,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26415,7 +26459,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26433,7 +26477,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26451,7 +26495,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26475,7 +26519,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26485,7 +26529,8 @@
         2014,
         2015,
         2022,
-        2023
+        2023,
+        2025
       ],
       "finalist_years": [
         2021
@@ -26504,7 +26549,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26522,7 +26567,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26539,7 +26584,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26556,7 +26601,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26574,7 +26619,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26592,7 +26637,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26608,7 +26653,8 @@
         2003,
         2004,
         2015,
-        2017
+        2017,
+        2025
       ],
       "runner_up_years": [],
       "quarterfinal_years": [
@@ -26621,7 +26667,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26636,7 +26682,8 @@
         2017,
         2022,
         2023,
-        2024
+        2024,
+        2025
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -26644,7 +26691,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26669,7 +26716,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26687,7 +26734,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26705,7 +26752,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26725,7 +26772,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26747,7 +26794,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26766,7 +26813,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26797,7 +26844,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26814,7 +26861,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26839,7 +26886,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26856,7 +26903,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26879,7 +26926,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26901,7 +26948,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26929,7 +26976,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26947,7 +26994,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26965,7 +27012,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -26984,7 +27031,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27005,7 +27052,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27024,7 +27071,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27042,7 +27089,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27068,7 +27115,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27086,7 +27133,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27110,7 +27157,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27134,7 +27181,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27157,7 +27204,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27169,7 +27216,11 @@
         2009
       ],
       "finalist_years": [],
-      "semifinalist_years": [],
+      "semifinalist_years": [
+        2002,
+        2005,
+        2016
+      ],
       "runner_up_years": [],
       "quarterfinal_years": [
         2023,
@@ -27180,7 +27231,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27203,7 +27254,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27221,7 +27272,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27244,7 +27295,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27262,7 +27313,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27284,7 +27335,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27303,7 +27354,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27338,7 +27389,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27363,7 +27414,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27381,7 +27432,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27406,7 +27457,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27432,7 +27483,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27465,7 +27516,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27490,7 +27541,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27508,7 +27559,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27545,7 +27596,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27575,7 +27626,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27598,7 +27649,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27627,7 +27678,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27645,7 +27696,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27664,7 +27715,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27679,7 +27730,8 @@
         2006,
         2008,
         2009,
-        2011
+        2011,
+        2014
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -27687,7 +27739,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27707,7 +27759,7 @@
         19,
         20
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27729,7 +27781,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27754,7 +27806,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27773,7 +27825,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27793,7 +27845,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27813,7 +27865,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27834,7 +27886,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27857,7 +27909,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27875,7 +27927,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27894,7 +27946,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27911,7 +27963,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27940,7 +27992,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27961,7 +28013,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -27983,7 +28035,8 @@
         2006,
         2010,
         2011,
-        2014
+        2014,
+        2019
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -27991,7 +28044,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28011,7 +28064,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28032,7 +28085,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28049,7 +28102,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28078,7 +28131,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28095,7 +28148,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28136,7 +28189,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28161,7 +28214,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28184,7 +28237,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28204,7 +28257,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28238,7 +28291,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28262,7 +28315,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28285,7 +28338,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28304,7 +28357,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28326,7 +28379,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28346,7 +28399,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28384,7 +28437,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28405,7 +28458,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28424,7 +28477,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28447,7 +28500,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28466,7 +28519,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28484,7 +28537,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28515,7 +28568,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28534,7 +28587,8 @@
         1997,
         2005,
         2006,
-        2014
+        2014,
+        2015
       ],
       "semifinalist_years": [
         1993,
@@ -28546,7 +28600,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28563,7 +28617,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28587,7 +28641,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28614,7 +28668,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28633,7 +28687,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28656,7 +28710,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28671,7 +28725,8 @@
         1981,
         1997,
         2000,
-        2007
+        2007,
+        2008
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -28679,7 +28734,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28701,7 +28756,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28721,7 +28776,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28745,7 +28800,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28767,7 +28822,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28784,7 +28839,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28801,7 +28856,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28820,7 +28875,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28838,7 +28893,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28858,7 +28913,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28880,7 +28935,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28908,7 +28963,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28929,7 +28984,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28946,7 +29001,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28963,7 +29018,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28980,7 +29035,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -28998,7 +29053,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29024,7 +29079,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29039,7 +29094,8 @@
         1995,
         1997,
         2003,
-        2018
+        2018,
+        2019
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -29047,7 +29103,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29064,7 +29120,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29087,7 +29143,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29105,7 +29161,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29125,7 +29181,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29144,7 +29200,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29162,7 +29218,8 @@
         2007,
         2008,
         2015,
-        2017
+        2017,
+        2019
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -29170,7 +29227,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29190,7 +29247,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29210,7 +29267,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29228,7 +29285,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29251,7 +29308,8 @@
         1994,
         2016,
         2017,
-        2023
+        2023,
+        2024
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -29259,7 +29317,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29269,7 +29327,8 @@
         1995,
         1996,
         1997,
-        1998
+        1998,
+        2009
       ],
       "finalist_years": [
         2008,
@@ -29287,7 +29346,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29304,7 +29363,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29326,7 +29385,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29343,7 +29402,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29355,14 +29414,22 @@
         1994,
         1995
       ],
-      "semifinalist_years": [],
+      "semifinalist_years": [
+        1981,
+        1987,
+        1988,
+        1991,
+        2004,
+        2005,
+        2014
+      ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
       "source_pages": [
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29380,7 +29447,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29409,7 +29476,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29445,7 +29512,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29467,7 +29534,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29484,7 +29551,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29498,7 +29565,8 @@
         1979,
         1988,
         1989,
-        1990
+        1990,
+        2007
       ],
       "semifinalist_years": [
         1987,
@@ -29515,7 +29583,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29532,7 +29600,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29546,7 +29614,8 @@
         1989,
         1990,
         1991,
-        1997
+        1997,
+        1999
       ],
       "finalist_years": [
         1987,
@@ -29568,7 +29637,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29601,7 +29670,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29625,7 +29694,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29642,7 +29711,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29662,7 +29731,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29683,7 +29752,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29703,7 +29772,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29722,7 +29791,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29741,7 +29810,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29763,7 +29832,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29780,7 +29849,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29801,7 +29870,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29819,7 +29888,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29836,7 +29905,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29867,7 +29936,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29883,7 +29952,8 @@
         1999,
         2004,
         2005,
-        2012
+        2012,
+        2013
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -29891,7 +29961,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29910,7 +29980,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29932,7 +30002,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29951,7 +30021,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29968,7 +30038,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -29987,7 +30057,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30008,7 +30078,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30036,7 +30106,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30067,7 +30137,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30085,7 +30155,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30097,14 +30167,18 @@
         1982,
         1983
       ],
-      "semifinalist_years": [],
+      "semifinalist_years": [
+        1978,
+        1981,
+        1984
+      ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
       "source_pages": [
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30142,7 +30216,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30164,7 +30238,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30184,7 +30258,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30210,7 +30284,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30236,7 +30310,8 @@
         1984,
         2007,
         2009,
-        2021
+        2021,
+        2023
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -30244,7 +30319,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30267,7 +30342,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30288,7 +30363,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30305,7 +30380,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30327,7 +30402,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30344,7 +30419,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30364,7 +30439,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30388,7 +30463,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30416,7 +30491,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30438,7 +30513,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30448,7 +30523,8 @@
         1980,
         1981,
         1983,
-        1988
+        1988,
+        1989
       ],
       "finalist_years": [],
       "semifinalist_years": [
@@ -30463,7 +30539,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30480,7 +30556,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30498,7 +30574,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30520,7 +30596,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30537,7 +30613,8 @@
         2001,
         2009,
         2018,
-        2022
+        2022,
+        2024
       ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -30545,7 +30622,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30565,7 +30642,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30587,7 +30664,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30605,7 +30682,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30630,7 +30707,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30649,7 +30726,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30666,7 +30743,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30686,7 +30763,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30703,7 +30780,7 @@
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30722,14 +30799,23 @@
         2010,
         2015
       ],
-      "semifinalist_years": [],
+      "semifinalist_years": [
+        1983,
+        1986,
+        1988,
+        1998,
+        2011,
+        2014,
+        2016,
+        2018
+      ],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
       "source_pages": [
         27,
         28
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30746,7 +30832,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30764,7 +30850,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30784,7 +30870,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30801,7 +30887,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30818,7 +30904,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30839,7 +30925,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30861,7 +30947,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30879,7 +30965,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30904,7 +30990,8 @@
         1989,
         1993,
         2001,
-        2014
+        2014,
+        2015
       ],
       "semifinalist_years": [],
       "runner_up_years": [],
@@ -30913,7 +31000,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30931,7 +31018,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30952,7 +31039,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30970,7 +31057,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -30988,7 +31075,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31005,7 +31092,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31034,7 +31121,8 @@
         1996,
         1998,
         1999,
-        2000
+        2000,
+        2002
       ],
       "semifinalist_years": [],
       "runner_up_years": [],
@@ -31043,7 +31131,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31061,7 +31149,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31080,7 +31168,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31102,7 +31190,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31120,7 +31208,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31140,7 +31228,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31163,7 +31251,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31180,7 +31268,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31200,7 +31288,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31218,7 +31306,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31237,7 +31325,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31258,7 +31346,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31275,7 +31363,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31298,7 +31386,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31316,7 +31404,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31345,7 +31433,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31363,7 +31451,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31384,7 +31472,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31401,7 +31489,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31418,7 +31506,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31440,7 +31528,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31456,7 +31544,8 @@
         2012,
         2016,
         2017,
-        2022
+        2022,
+        2025
       ],
       "semifinalist_years": [],
       "runner_up_years": [],
@@ -31465,7 +31554,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31490,7 +31579,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31508,7 +31597,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31527,7 +31616,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31551,7 +31640,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31575,7 +31664,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31594,7 +31683,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31627,7 +31716,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31646,7 +31735,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31664,7 +31753,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31675,7 +31764,8 @@
         1981,
         1988,
         1989,
-        1994
+        1994,
+        1996
       ],
       "finalist_years": [
         1991,
@@ -31689,7 +31779,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31713,7 +31803,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31732,7 +31822,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31749,7 +31839,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31773,7 +31863,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31790,7 +31880,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31815,7 +31905,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31837,7 +31927,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31855,7 +31945,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31872,7 +31962,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31891,7 +31981,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31911,7 +32001,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31931,7 +32021,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31948,7 +32038,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31965,7 +32055,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -31986,7 +32076,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32009,7 +32099,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32026,7 +32116,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32045,7 +32135,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32065,7 +32155,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32092,7 +32182,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32110,7 +32200,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32127,7 +32217,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32145,7 +32235,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32163,7 +32253,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32183,7 +32273,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32200,7 +32290,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32221,7 +32311,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32242,7 +32332,8 @@
         2003,
         2005,
         2007,
-        2008
+        2008,
+        2009
       ],
       "finalist_years": [
         1979,
@@ -32257,7 +32348,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32274,7 +32365,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32291,7 +32382,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32329,7 +32420,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32346,7 +32437,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32363,7 +32454,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32380,7 +32471,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32402,7 +32493,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32420,7 +32511,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32446,7 +32537,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32472,7 +32563,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32496,7 +32587,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32517,7 +32608,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32534,7 +32625,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32551,7 +32642,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32568,7 +32659,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32587,7 +32678,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32606,7 +32697,7 @@
         39,
         40
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32627,7 +32718,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32645,7 +32736,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32665,7 +32756,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32686,7 +32777,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32706,7 +32797,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32725,7 +32816,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32747,7 +32838,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32770,7 +32861,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32792,7 +32883,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32810,7 +32901,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32820,13 +32911,15 @@
         1955,
         1956,
         1960,
-        1961
+        1961,
+        1979
       ],
       "finalist_years": [
         1952,
         1953,
         1954,
-        1980
+        1980,
+        2008
       ],
       "semifinalist_years": [],
       "runner_up_years": [],
@@ -32835,7 +32928,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32860,7 +32953,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32882,7 +32975,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32899,7 +32992,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32921,7 +33014,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32942,7 +33035,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32959,7 +33052,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32976,7 +33069,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -32996,7 +33089,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33017,7 +33110,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33041,7 +33134,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33062,7 +33155,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33089,7 +33182,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33111,7 +33204,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33128,7 +33221,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33145,7 +33238,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33163,7 +33256,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33182,7 +33275,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33201,7 +33294,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33218,7 +33311,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33244,7 +33337,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33261,7 +33354,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33282,7 +33375,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33304,7 +33397,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33328,7 +33421,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33349,7 +33442,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33366,7 +33459,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33388,7 +33481,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33407,7 +33500,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33424,7 +33517,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33441,7 +33534,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33476,7 +33569,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33495,7 +33588,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33516,7 +33609,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33541,7 +33634,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33565,7 +33658,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33578,7 +33671,8 @@
         1973,
         1975,
         1977,
-        1985
+        1985,
+        2025
       ],
       "semifinalist_years": [],
       "runner_up_years": [],
@@ -33587,7 +33681,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33616,7 +33710,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33635,7 +33729,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33658,7 +33752,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33679,7 +33773,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33697,7 +33791,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33714,7 +33808,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33732,7 +33826,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33754,7 +33848,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33777,7 +33871,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33797,7 +33891,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33814,7 +33908,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33836,7 +33930,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33855,7 +33949,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33881,7 +33975,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33901,7 +33995,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33918,7 +34012,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33935,7 +34029,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33952,7 +34046,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33971,7 +34065,8 @@
         1971,
         1980,
         1981,
-        1983
+        1983,
+        1989
       ],
       "semifinalist_years": [],
       "runner_up_years": [],
@@ -33980,7 +34075,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -33999,7 +34094,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34017,7 +34112,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34039,7 +34134,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34056,7 +34151,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34076,7 +34171,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34093,7 +34188,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34110,7 +34205,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34130,7 +34225,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34149,7 +34244,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34167,7 +34262,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34189,7 +34284,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34209,7 +34304,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34231,7 +34326,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34252,7 +34347,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34262,7 +34357,8 @@
         1995,
         1996,
         1997,
-        2005
+        2005,
+        2025
       ],
       "finalist_years": [
         1993,
@@ -34275,7 +34371,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34290,7 +34386,8 @@
         1999,
         2000,
         2001,
-        2003
+        2003,
+        2004
       ],
       "finalist_years": [
         1966,
@@ -34309,7 +34406,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34332,7 +34429,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34351,7 +34448,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34370,7 +34467,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34388,7 +34485,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34405,7 +34502,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34425,7 +34522,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34442,7 +34539,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34463,7 +34560,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34485,7 +34582,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34495,7 +34592,8 @@
         2013,
         2016,
         2017,
-        2018
+        2018,
+        2019
       ],
       "finalist_years": [],
       "semifinalist_years": [],
@@ -34505,7 +34603,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34522,7 +34620,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34541,7 +34639,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34563,7 +34661,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34584,7 +34682,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34620,7 +34718,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34635,7 +34733,12 @@
         1991,
         2004
       ],
-      "finalist_years": [],
+      "finalist_years": [
+        1981,
+        1994,
+        2022,
+        2025
+      ],
       "semifinalist_years": [],
       "runner_up_years": [],
       "source_pdf": "pdfs/Spring record book 2025.pdf",
@@ -34643,7 +34746,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34668,7 +34771,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34686,7 +34789,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34703,7 +34806,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34720,7 +34823,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34737,7 +34840,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34755,7 +34858,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34774,7 +34877,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34791,7 +34894,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34809,7 +34912,26 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
+      "extraction_model": "regex"
+    },
+    {
+      "sport": "Boys Track and Field",
+      "school": "POOLESVILLE",
+      "champion_years": [
+        1967,
+        1968,
+        1969
+      ],
+      "finalist_years": [],
+      "semifinalist_years": [],
+      "runner_up_years": [],
+      "source_pdf": "pdfs/Spring record book 2025.pdf",
+      "source_pages": [
+        66,
+        67
+      ],
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34831,7 +34953,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34849,7 +34971,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34868,7 +34990,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34887,7 +35009,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34904,7 +35026,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34914,7 +35036,8 @@
         1990,
         1991,
         1994,
-        2005
+        2005,
+        2008
       ],
       "finalist_years": [
         1992,
@@ -34927,7 +35050,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34947,7 +35070,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34967,7 +35090,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -34984,7 +35107,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35003,7 +35126,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35030,7 +35153,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35051,7 +35174,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35070,7 +35193,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35087,7 +35210,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35104,7 +35227,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35121,7 +35244,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35142,7 +35265,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35159,7 +35282,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35181,7 +35304,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35201,7 +35324,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35226,7 +35349,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35245,7 +35368,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35262,7 +35385,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35279,7 +35402,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35296,7 +35419,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35316,7 +35439,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35339,7 +35462,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35356,7 +35479,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35380,7 +35503,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35397,7 +35520,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35414,7 +35537,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35442,7 +35565,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35459,7 +35582,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35476,7 +35599,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35495,7 +35618,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35508,7 +35631,8 @@
         1992,
         1996,
         2006,
-        2007
+        2007,
+        2014
       ],
       "semifinalist_years": [],
       "runner_up_years": [],
@@ -35517,7 +35641,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35538,7 +35662,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35559,7 +35683,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35576,7 +35700,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     },
     {
@@ -35593,7 +35717,7 @@
         66,
         67
       ],
-      "extracted_at": "2026-08-24T17:37:40Z",
+      "extracted_at": "2026-12-31T15:20:22Z",
       "extraction_model": "regex"
     }
   ],

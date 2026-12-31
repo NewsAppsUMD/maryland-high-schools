@@ -30,7 +30,7 @@ import verify_record_book as vrb
 from scripts.find_orphan_cache import expected_keys
 
 CACHE = p.CACHE_DIR
-PDFS = {"fall": "pdfs/FallRecordBook2024.pdf",
+PDFS = {"fall": "pdfs/FallRecordBook2025.pdf",
         "winter": "pdfs/Winter record book.pdf",
         "spring": "pdfs/Spring record book 2025.pdf"}
 BASELINE_DIR = "/tmp/winter_spring_baseline"

@@ -210,10 +210,11 @@ class TestBuildSchoolIndex:
     def test_report_counts_match_data(self, index):
         _, report = index
         assert report["seasons"] == ["fall", "winter", "spring"]
-        assert report["championship_rows"] == 3597
+        assert report["championship_rows"] == 3627
         # 2268 after the parse_school_records fixes (slash classifications,
-        # SF/QF-only schools, comma names, "SOUTHERN (G)"-style suffixes).
-        assert report["school_records_rows"] == 2268
+        # SF/QF-only schools, comma names, "SOUTHERN (G)"-style suffixes);
+        # +21 from the 2025 fall book and the wrapped-year/page-footer fixes.
+        assert report["school_records_rows"] == 2289
         assert report["schools"] > 200
 
     def test_unmatched_is_bucketed(self, index):
@@ -518,12 +519,14 @@ class TestFastFacts:
         # 45 individual champions: includes the "JHB" code rows.
         assert ff == ("James Hubert Blake has reached 10 state finals without "
                       "a title. It has produced 45 individual state champions and won "
-                      "3 sportsmanship awards.")
+                      "4 sportsmanship awards.")
 
     def test_no_history_at_all(self, index):
         r, _ = index
         ff = fast_facts_paragraph("Carver A&t", r.lookup("Carver A&t"))
-        assert ff == "Carver A&t has reached 1 state final without a title."
+        # Maren Blanks won the 2025 1A girls cross country title.
+        assert ff == ("Carver A&t has reached 1 state final without a title. "
+                      "It has produced 1 individual state champion.")
 
     def test_no_title_individual_only(self, index):
         r, _ = index

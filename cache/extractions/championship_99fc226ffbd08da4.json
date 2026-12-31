@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "extractor": "championship",
+    "model_id": "glm-5.2:cloud",
+    "source_pdf": "pdfs/FallRecordBook2025.pdf",
+    "source_pages": [
+      57
+    ],
+    "extracted_at": "2026-12-31T14:18:17Z",
+    "manual_correction": "finalist back-filled from authoritatively-sourced state-final recaps (see data/<season>/<sport>_finalists.json)"
+  },
+  "rows": [
+    {
+      "sport": "Girls Soccer",
+      "year": 2024,
+      "classification": "4A",
+      "champion_school": "Walt Whitman",
+      "champion_coach": "Greg Herbert",
+      "finalist_school": "Crofton",
+      "finalist_coach": null,
+      "score": "3-0",
+      "champion_undefeated": false,
+      "co_champion": false,
+      "notes": "finalist:recap-verified"
+    },
+    {
+      "sport": "Girls Soccer",
+      "year": 2024,
+      "classification": "3A",
+      "champion_school": "Severna Park",
+      "champion_coach": "Rick Stimpson",
+      "finalist_school": "Towson",
+      "finalist_coach": null,
+      "score": "4-0",
+      "champion_undefeated": false,
+      "co_champion": false,
+      "notes": "finalist:recap-verified"
+    },
+    {
+      "sport": "Girls Soccer",
+      "year": 2024,
+      "classification": "2A",
+      "champion_school": "Queen Anne's",
+      "champion_coach": "MIke Kern",
+      "finalist_school": "C. Milton Wright",
+      "finalist_coach": null,
+      "score": "2-0",
+      "champion_undefeated": false,
+      "co_champion": false,
+      "notes": "finalist:recap-verified"
+    },
+    {
+      "sport": "Girls Soccer",
+      "year": 2024,
+      "classification": "1A",
+      "champion_school": "Liberty",
+      "champion_coach": "Danielle Prietz",
+      "finalist_school": "Mardela",
+      "finalist_coach": null,
+      "score": "3-0",
+      "champion_undefeated": false,
+      "co_champion": false,
+      "notes": "finalist:recap-verified"
+    },
+    {
+      "sport": "Girls Soccer",
+      "year": 2025,
+      "classification": "4A",
+      "champion_school": "Perry Hall",
+      "champion_coach": "Matt Smoot",
+      "finalist_school": null,
+      "finalist_coach": null,
+      "score": "3-2 (OT)",
+      "champion_undefeated": false,
+      "co_champion": false,
+      "notes": null
+    },
+    {
+      "sport": "Girls Soccer",
+      "year": 2025,
+      "classification": "3A",
+      "champion_school": "Severna Park",
+      "champion_coach": "Rick Stimpson",
+      "finalist_school": null,
+      "finalist_coach": null,
+      "score": "4-3 (2OT)",
+      "champion_undefeated": false,
+      "co_champion": false,
+      "notes": null
+    },
+    {
+      "sport": "Girls Soccer",
+      "year": 2025,
+      "classification": "2A",
+      "champion_school": "Mt. Hebron",
+      "champion_coach": "Tim Deppen",
+      "finalist_school": null,
+      "finalist_coach": null,
+      "score": "1-0 (3-1 PKs)",
+      "champion_undefeated": false,
+      "co_champion": false,
+      "notes": null
+    },
+    {
+      "sport": "Girls Soccer",
+      "year": 2025,
+      "classification": "1A",
+      "champion_school": "South Carroll",
+      "champion_coach": "Andrew Isacco",
+      "finalist_school": null,
+      "finalist_coach": null,
+      "score": "3-0",
+      "champion_undefeated": false,
+      "co_champion": false,
+      "notes": null
+    }
+  ]
+}

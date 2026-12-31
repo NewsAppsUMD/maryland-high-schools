@@ -59,11 +59,11 @@ uv run llm keys set anthropic
 uv run parse_record_book.py [PDF_PATH] [OUTPUT_DIR]
 ```
 
-The season is auto-detected from the PDF filename. Defaults to `pdfs/FallRecordBook2024.pdf` → `data/fall/`.
+The season is auto-detected from the PDF filename. Defaults to `pdfs/FallRecordBook2025.pdf` → `data/fall/`.
 
 ```bash
 # Parse all three seasons
-uv run parse_record_book.py pdfs/FallRecordBook2024.pdf
+uv run parse_record_book.py pdfs/FallRecordBook2025.pdf
 uv run parse_record_book.py "pdfs/Winter record book.pdf"
 uv run parse_record_book.py "pdfs/Spring record book 2025.pdf"
 ```

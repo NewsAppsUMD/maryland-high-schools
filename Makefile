@@ -1,7 +1,7 @@
 # MPSSAA record book pipeline — single-maintainer teaching repo.
 # All targets run via `uv run` so the project venv is used automatically.
 
-FALL_PDF   := pdfs/FallRecordBook2024.pdf
+FALL_PDF   := pdfs/FallRecordBook2025.pdf
 WINTER_PDF := pdfs/Winter record book.pdf
 SPRING_PDF := pdfs/Spring record book 2025.pdf
 

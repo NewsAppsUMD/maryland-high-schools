@@ -50,7 +50,7 @@ from parse_record_book import (
 
 # ── Helpers to load real PDF pages ────────────────────────────────────────────
 
-FALL_PDF = "pdfs/FallRecordBook2024.pdf"
+FALL_PDF = "pdfs/FallRecordBook2025.pdf"
 WINTER_PDF = "pdfs/Winter record book.pdf"
 SPRING_PDF = "pdfs/Spring record book 2025.pdf"
 
@@ -314,8 +314,8 @@ class TestClassifiersFall:
         assert is_golf_results(fall_pages[52])
 
     def test_sportsmanship(self, fall_pages):
-        # Page 65 has soccer sportsmanship awards
-        assert is_sportsmanship(fall_pages[65])
+        # Page 66 has soccer sportsmanship awards
+        assert is_sportsmanship(fall_pages[66])
 
     def test_championship_prompt_distinguishes_tie_from_tiebreaker(self, fall_pages):
         # Boys XC 1968 A is a genuine tie (Winston Churchill & Central-PG both 98,
@@ -592,6 +592,46 @@ class TestParseSchoolRecords:
         assert len(records) == 1
         assert records[0]["semifinalist_years"] == [2001, 2002]
         assert records[0]["runner_up_years"] == [2003]
+
+    def test_lone_wrapped_year_is_not_a_page_number(self):
+        # A year list that wraps to a single year must keep it...
+        text = "BETHESDA-CHEVY CHASE\nFn: 2002, 2006, 2012,\n2025\nSf: 2001\n"
+        r = parse_school_records([text], "Girls Soccer")[0]
+        assert r["finalist_years"] == [2002, 2006, 2012, 2025]
+
+    def test_doubled_page_number_is_not_a_year(self):
+        # ...but pypdf renders page 20's number as "2020" after a finished list.
+        text = "ALLEGANY\nCh: 1997, 1998\n2020\nATHOLTON\nCh: 1987\n"
+        recs = parse_school_records([text], "Girls Cross Country")
+        assert recs[0]["champion_years"] == [1997, 1998]
+
+    def test_page_footer_does_not_leak_into_last_school(self):
+        footer = ("MPSSAA Girls Soccer Championships (Tournament History 1989-2025)\n"
+                  "Ch = Champion\nFn = Finalist\nSf = Semifinalist\n5757\n")
+        page1 = "PERRY HALL\nCh: 2018, 2019\nSf: 1998, 2006, 2011,\n2023, 2024\n" + footer
+        page2 = "PERRYVILLE\nFn: 2006, 2023\n"
+        recs = parse_school_records([page1, page2], "Girls Soccer")
+        assert recs[0]["champion_years"] == [2018, 2019]
+        assert recs[0]["semifinalist_years"] == [1998, 2006, 2011, 2023, 2024]
+
+    def test_footer_mid_school_keeps_entry_going_on_next_page(self):
+        page1 = ("Perryville (14, 22-14)\nSF: 2012 (1AE), 2025 (1AE)\n"
+                 "MPSSAA Football Championships (Tournament History 1974-2025)\n4343\n")
+        page2 = "QF: 1991 (1A), 1996 (1A)\n"
+        r = parse_school_records([page1, page2], "Football")[0]
+        assert r["semifinalist_years"] == [2012, 2025]
+        assert r["quarterfinal_years"] == [1991, 1996]
+
+    def test_golf_two_line_header_is_skipped(self):
+        text = "C. MILTON WRIGHT\nCh: 1999\nMPSSAA Golf Champions\nTournament History 1972-2025\n"
+        assert parse_school_records([text], "Golf")[0]["champion_years"] == [1999]
+
+    def test_source_punctuation_typos(self):
+        text = "ALLEGANY\nCh 1978, 2000\nFn; 1990\nSf: 1982, 1986. 1988, *2023\n"
+        r = parse_school_records([text], "Boys Soccer")[0]
+        assert r["champion_years"] == [1978, 2000]
+        assert r["finalist_years"] == [1990]
+        assert r["semifinalist_years"] == [1982, 1986, 1988, 2023]
 
     def test_no_records_yields_empty(self):
         text = "YEAR CLASS CHAMPION COACH FINALIST COACH\n2024 4A Churchill John Doe"
@@ -1288,7 +1328,7 @@ class TestFindSections:
         8 divider pages at the baseline indices, with content + an optional
         districts back-matter page at the end.
         """
-        texts = [""] * 78
+        texts = [""] * 80
         dividers = [
             (3, "Girls Cross Country", 2),
             (13, "Boys Cross Country", 1122),
@@ -1297,23 +1337,23 @@ class TestFindSections:
             (47, "Golf", 4466),
             (53, "Girls Soccer", 5522),
             (59, "Boys Soccer", 5588),
-            (66, "Volleyball", 6655),
+            (67, "Volleyball", 6666),
         ]
         for idx, sport, n in dividers:
             texts[idx] = _divider_text(sport, n)
         if with_back_matter:
-            texts[77] = "DISTRICTS OF THE STATE\nCounty map"
+            texts[79] = "DISTRICTS OF THE STATE\nCounty map"
         return texts
 
     def test_reproduces_fall_baseline(self):
         assert find_sections(self._fall_texts(), "fall") == FALL_SECTIONS
 
     def test_back_matter_excluded_from_last_section(self):
-        # Without the back-matter page, Volleyball extends to len(pages)=78.
+        # Without the back-matter page, Volleyball extends to len(pages)=80.
         sections = find_sections(self._fall_texts(with_back_matter=False), "fall")
-        assert sections["Volleyball"] == (66, 78)
-        # With it, Volleyball ends at idx 77 (matches the baseline).
-        assert find_sections(self._fall_texts(), "fall")["Volleyball"] == (66, 77)
+        assert sections["Volleyball"] == (67, 80)
+        # With it, Volleyball ends at idx 79 (matches the baseline).
+        assert find_sections(self._fall_texts(), "fall")["Volleyball"] == (67, 79)
 
     def test_normalizes_ampersand_to_and(self):
         # Spring baseline uses 'Girls Track and Field'; PDF title uses '&'.

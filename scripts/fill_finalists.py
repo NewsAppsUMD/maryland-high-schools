@@ -61,7 +61,7 @@ import build_site                        # noqa: E402
 from verify_record_book import _iter_years  # noqa: E402
 
 CACHE = p.CACHE_DIR
-PDFS = {"fall": "pdfs/FallRecordBook2024.pdf",
+PDFS = {"fall": "pdfs/FallRecordBook2025.pdf",
         "winter": "pdfs/Winter record book.pdf",
         "spring": "pdfs/Spring record book 2025.pdf"}
 

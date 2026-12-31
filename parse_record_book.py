@@ -7,7 +7,7 @@ Usage:
                                [--routes] [--refresh] [--offline]
 
 Defaults:
-    PDF_PATH   = pdfs/FallRecordBook2024.pdf
+    PDF_PATH   = pdfs/FallRecordBook2025.pdf
     OUTPUT_DIR = data/<season>   (auto-detected from the PDF filename)
 
 Extraction runs against GLM-5.2 served by a local Ollama daemon (the
@@ -270,8 +270,8 @@ FALL_SECTIONS: dict[str, tuple[int, int]] = {
     "Football":            (35, 47),
     "Golf":                (47, 53),
     "Girls Soccer":        (53, 59),
-    "Boys Soccer":         (59, 66),
-    "Volleyball":          (66, 77),
+    "Boys Soccer":         (59, 67),
+    "Volleyball":          (67, 79),
 }
 
 WINTER_SECTIONS: dict[str, tuple[int, int]] = {
@@ -710,6 +710,22 @@ def dedup(rows: list[dict], key_fields: tuple[str, ...], table_name: str = "") -
 # ── School records (regex) ────────────────────────────────────────────────────
 
 
+# Page furniture pypdf emits after the last school on each school-records page:
+# the title ("MPSSAA Golf Champions" / "Tournament History 1972-2025"), the code
+# legend ("Ch = Champion") and incomplete-results footnotes ("years 1975-81.").
+# Left in, it either voids the last school's final year list or donates the
+# title's years to that school.
+SCHOOL_FURNITURE_RE = re.compile(
+    r"^(?:MPSSAA\b|Tournament History\b|(?:Ch|Fn|Sf|Qf)\s*=|\* |(?:for )?years \d)")
+
+
+def _clean_school_line(line: str) -> str:
+    """Repair punctuation typos in a school-records line so its years parse."""
+    line = re.sub(r"^(Ch|Fn|Sf|Qf)(?:;\s*|\s+)(?=\d{4})", r"\1: ", line)  # "Ch 1978", "Fn; 1990"
+    line = re.sub(r"(\d{4})\.(?=\s*\d{4})", r"\1,", line)                 # "1986. 1988"
+    return re.sub(r"[*`](?=\d{4})", "", line)                              # "*2023", "`2025"
+
+
 def parse_school_records(pages_text: list[str], sport: str) -> list[dict]:
     """
     Extract Ch/Fn/Sf/RU years from school record pages using line-by-line parsing.
@@ -775,9 +791,17 @@ def parse_school_records(pages_text: list[str], sport: str) -> list[dict]:
         line = raw_line.strip()
         if not line:
             continue
-        # Skip standalone page numbers
-        if re.match(r"^\d+$", line):
+        if SCHOOL_FURNITURE_RE.match(line):
             continue
+        line = _clean_school_line(line)
+        # Skip standalone page numbers — but keep a year list that wrapped to a
+        # single year ("Fn: 2002, 2006, 2012," / "2025"). The trailing comma is
+        # what tells them apart: page 20's number is extracted doubled, "2020".
+        if re.match(r"^\d+$", line):
+            wrapped_year = (re.match(r"^(?:19|20)\d{2}$", line)
+                            and current_block and current_block[-1].endswith(","))
+            if not wrapped_year:
+                continue
         if school_re.match(line) and len(line) >= 3:
             if current_school and current_block:
                 rec = flush(current_school, current_block, current_closed)
@@ -1222,8 +1246,8 @@ def parse_args(argv=None) -> argparse.Namespace:
     p = argparse.ArgumentParser(
         description="Parse MPSSAA record book PDFs into structured CSV/JSON.",
     )
-    p.add_argument("pdf", nargs="?", default="pdfs/FallRecordBook2024.pdf",
-                   help="PDF path (default: pdfs/FallRecordBook2024.pdf)")
+    p.add_argument("pdf", nargs="?", default="pdfs/FallRecordBook2025.pdf",
+                   help="PDF path (default: pdfs/FallRecordBook2025.pdf)")
     p.add_argument("--out", default=None,
                    help="output directory (default: data/<season>)")
     p.add_argument("--season", default=None,
