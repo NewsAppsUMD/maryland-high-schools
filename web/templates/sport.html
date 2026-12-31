@@ -14,6 +14,9 @@
       {{ sport.counts.sportsmanship }} sportsmanship awards{% endif %}.
       Every row cites its source PDF page.
     </p>
+    {% if scores %}
+    <p><a class="btn btn-ghost" href="{{ root }}scores/{{ scores.slug }}/index.html">{{ scores.school_year }} scores</a></p>
+    {% endif %}
   </header>
 
   {% if sport.leaders %}

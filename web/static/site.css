@@ -28,7 +28,7 @@ a:hover { text-decoration: underline; }
 .site-header { border-bottom: 1px solid var(--line); background: var(--tint); }
 .site-header .wrap { display: flex; align-items: center; gap: 20px; padding-top: 10px; padding-bottom: 10px; flex-wrap: wrap; }
 .brand { font-weight: 700; font-size: 1.05rem; color: var(--ink); }
-.site-header nav { display: flex; gap: 16px; margin-left: auto; }
+.site-header nav { display: flex; flex-wrap: wrap; gap: 16px; margin-left: auto; }
 .site-header nav a { color: var(--ink); }
 .site-footer { border-top: 1px solid var(--line); margin-top: 40px; padding: 20px 0; color: var(--muted); font-size: .9rem; }
 .site-footer p { margin: .3em 0; }
@@ -74,11 +74,15 @@ a.plain:hover { color: var(--link); }
 
 /* sport pages */
 .season-heading { margin-top: 28px; text-transform: capitalize; }
-.sport-page details { margin: 10px 0; border: 1px solid var(--line); border-radius: 4px; padding: 8px 12px; }
-.sport-page summary { cursor: pointer; font-weight: 600; }
-.sport-page details table { margin-top: 10px; }
+.sport-page details, .score-section details { margin: 10px 0; border: 1px solid var(--line); border-radius: 4px; padding: 8px 12px; }
+.sport-page summary, .score-section summary { cursor: pointer; font-weight: 600; }
+.sport-page details table, .score-section details table { margin-top: 10px; }
 .year-lists th { width: 120px; color: var(--muted); font-weight: 600; }
 .json-link { margin-top: 32px; font-size: .9rem; color: var(--muted); }
+
+/* scores */
+.nowrap { white-space: nowrap; }
+.table-scroll { overflow-x: auto; }
 
 /* timeline SVG */
 .timeline { display: block; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; margin: 8px 0 4px; }

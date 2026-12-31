@@ -13,6 +13,8 @@
       <nav>
         <a href="{{ root }}schools/index.html">Schools</a>
         <a href="{{ root }}sports/index.html">Sports</a>
+        {% if has_scores %}<a href="{{ root }}scores/index.html">Scores</a>{% endif %}
+
         <a href="{{ root }}pegs/index.html">Story pegs</a>
         <a href="{{ root }}embed/index.html">Embeds</a>
       </nav>
@@ -24,7 +26,9 @@
   <footer class="site-footer">
     <div class="wrap">
       <p>Data from the <a href="https://mpssaa.org/">MPSSAA</a> seasonal record books
-        (fall 2024, winter, spring 2025). Every row links back to its source PDF page.
+        (fall 2025, winter, spring 2025). Every record-book row cites its source PDF page.
+        Current-season scores are from the MPSSAA's
+        <a href="https://www.mpssaa.org/live-scores/">Schedules &amp; Live Results</a>.
         Automated extraction; report errors <a href="mailto:dpwillis@umd.edu">here</a>.</p>
       <p>Built by <a href="https://merrill.umd.edu/directory/derek-willis">Derek Willis at the University of Maryland</a>, with support from the <a href="https://scripps.com/fund/about/the-fund/">Scripps Howard Foundation</a>.</p>
     </div>

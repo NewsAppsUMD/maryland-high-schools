@@ -124,7 +124,8 @@ Results are deduplicated by natural key before writing.
 [Schedules & Live Results](https://www.mpssaa.org/live-scores/) page to
 `data/scores/<school year>/<sport>.csv` (add `--sport football` for one sport).
 Rerun it to refresh. The site shows only each sport's latest season, so run it
-before a new season replaces the old one. The web site does not use these files yet.
+before a new season replaces the old one. The site's Scores pages and the scores on
+each school page are built from these files.
 
 Scores are as schools reported them. Some games have no score, `winner` is the
 source's statement and occasionally contradicts the score, and `mismatch` is the

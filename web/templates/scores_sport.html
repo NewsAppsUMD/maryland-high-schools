@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}{{ sport.name }} scores, {{ sport.school_year }} &mdash; Maryland HS Sports Record Book{% endblock %}
+{% macro team(g, side) -%}
+  {%- set name = g[side ~ "_team"] -%}
+  {%- set slug = g[side ~ "_slug"] -%}
+  {%- if g.outcome == side %}<strong>{% endif -%}
+  {%- if slug %}<a href="{{ root }}schools/{{ slug }}/index.html">{{ name }}</a>{% else %}{{ name }}{% endif -%}
+  {%- if g.outcome == side %}</strong>{% endif -%}
+{%- endmacro %}
+{% macro games_table(games, postseason) %}
+<div class="table-scroll">
+<table class="results score-table">
+  <thead><tr><th>Date</th>{% if postseason %}<th>Round</th><th>Class</th>{% endif %}<th>Home</th><th class="num">Score</th><th>Away</th></tr></thead>
+  <tbody>
+  {% for g in games %}
+    <tr>
+      <td class="nowrap">{{ g.date_label }}</td>
+      {% if postseason %}<td>{{ g.round }}</td><td>{{ g.classification }}</td>{% endif %}
+      <td>{{ team(g, "home") }}</td>
+      <td class="num nowrap">{% if g.has_score %}{{ g.home_score }}&ndash;{{ g.away_score }}{% elif not g.note %}<span class="muted">no score</span>{% endif %}
+        {%- if g.note %} <span class="tag">{{ g.note }}</span>{% endif %}
+        {%- if g.outcome == "conflict" %} <span class="tag">winner unclear</span>{% endif %}</td>
+      <td>{{ team(g, "away") }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% endmacro %}
+{% block content %}
+<h1>{{ sport.name }} scores <span class="closed-tag">{{ sport.school_year }}</span></h1>
+<p class="muted">{{ "{:,}".format(sport.games|length) }} games, {{ "{:,}".format(sport.scored) }} with
+  scores, as schools reported them to the
+  <a href="https://www.mpssaa.org/live-scores/?s_sport={{ sport.slug }}">MPSSAA</a>{% if sport.updated %}
+  (source last updated {{ sport.updated }}){% endif %}. The winner is in bold. A few games may be listed
+  twice; &ldquo;winner unclear&rdquo; means the listed winner doesn't match the score.</p>
+<p><a class="btn btn-ghost" href="{{ root }}scores/{{ sport.slug }}.csv">Download CSV</a>
+  {% if sport.sport_page %}&nbsp; <a class="btn btn-ghost" href="{{ root }}sports/{{ sport.sport_page }}/index.html">Championship history</a>{% endif %}</p>
+<div class="search">
+  <input id="score-search" type="search" placeholder="Filter by school…" autocomplete="off" aria-label="Filter games by school">
+</div>
+{% set post = sport.games | selectattr("stage", "equalto", "postseason") | list %}
+{% set regular = sport.games | selectattr("stage", "equalto", "regular") | list %}
+{% if post %}
+<section class="score-section">
+  <h2>Postseason</h2>
+  {{ games_table(post | reverse, true) }}
+</section>
+{% endif %}
+{% if regular %}
+<section class="score-section">
+  <h2>Regular season</h2>
+  {{ games_table(regular | reverse, false) }}
+</section>
+{% endif %}
+<p class="muted" id="no-scores" hidden>No games match that school.</p>
+{% endblock %}

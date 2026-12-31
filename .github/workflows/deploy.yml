@@ -17,6 +17,7 @@ on:
       - "data/**"
       - "web/**"
       - "build_site.py"
+      - "site_scores.py"
       - "test_build_site.py"
       - "pyproject.toml"
       - "uv.lock"

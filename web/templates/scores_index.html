@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Scores &mdash; Maryland HS Sports Record Book{% endblock %}
+{% block content %}
+<h1>Scores</h1>
+<p class="muted">Game results for each sport's latest season, as schools reported them to
+  the <a href="https://www.mpssaa.org/live-scores/">MPSSAA</a>. For win-loss records, see the
+  <a href="https://www.mpssaa.org/standings/">MPSSAA standings</a>.</p>
+
+{% for season in ["fall", "winter", "spring"] %}
+{% set season_sports = sports | selectattr("season", "equalto", season) | list %}
+{% if season_sports %}
+<h2 class="season-heading">{{ season }}</h2>
+<table class="school-index">
+  <thead>
+    <tr><th>Sport</th><th>School year</th><th class="num">Games</th><th class="num">With scores</th><th>Latest game</th></tr>
+  </thead>
+  <tbody>
+  {% for s in season_sports %}
+    <tr>
+      <td><a href="{{ root }}scores/{{ s.slug }}/index.html">{{ s.name }}</a></td>
+      <td>{{ s.school_year }}</td>
+      <td class="num">{{ "{:,}".format(s.games|length) }}</td>
+      <td class="num">{{ "{:,}".format(s.scored) }}</td>
+      <td>{{ s.last_date }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endif %}
+{% endfor %}
+{% endblock %}

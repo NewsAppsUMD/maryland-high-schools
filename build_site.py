@@ -25,6 +25,8 @@ from collections import defaultdict
 from dataclasses import dataclass, field
 from pathlib import Path
 
+import site_scores
+
 # ── Paths ────────────────────────────────────────────────────────────────────
 ROOT = Path(__file__).resolve().parent
 DATA_DIR = ROOT / "data"
@@ -1275,7 +1277,7 @@ def compute_pegs(registry: SchoolRegistry) -> dict:
 
 
 # ── Rendering ────────────────────────────────────────────────────────────────
-def _jinja_env() -> "jinja2.Environment":
+def _jinja_env(has_scores: bool = False) -> "jinja2.Environment":
     import jinja2
     env = jinja2.Environment(
         loader=jinja2.FileSystemLoader(str(WEB_DIR / "templates")),
@@ -1283,13 +1285,20 @@ def _jinja_env() -> "jinja2.Environment":
         trim_blocks=True, lstrip_blocks=True,
     )
     env.filters["cite"] = cite_str
+    env.globals["has_scores"] = has_scores  # shows the Scores links
     return env
 
 
 def build_site(registry: SchoolRegistry, report: dict, out_dir: Path,
-               books: dict[str, dict]) -> dict:
-    """Render the full static site to ``out_dir``. Returns page counts."""
-    env = _jinja_env()
+               books: dict[str, dict], scores: dict[str, dict] | None = None) -> dict:
+    """Render the full static site to ``out_dir``. Returns page counts.
+
+    ``scores`` is the output of ``site_scores.load_scores``; without it the site
+    is built with no score pages or links.
+    """
+    scores = scores or {}
+    school_scores = site_scores.link_schools(scores, registry)
+    env = _jinja_env(bool(scores))
     root = _relative_root()  # path prefix from a page back to site root
     schools = sorted(registry.by_key.values(), key=lambda s: s.display_name.lower())
 
@@ -1338,34 +1347,38 @@ def build_site(registry: SchoolRegistry, report: dict, out_dir: Path,
         page_dir.mkdir(parents=True, exist_ok=True)
         ctx = school_page_data(school)
         (page_dir / "index.html").write_text(
-            school_tmpl.render(root="../../", **ctx), encoding="utf-8")
+            school_tmpl.render(root="../../", scores=school_scores.get(school.slug), **ctx), encoding="utf-8")
         (schools_dir / f"{school.slug}.json").write_text(
             json.dumps(school_json(school), indent=2), encoding="utf-8")
 
     # Sport pages.
-    sport_pages, sport_json_files = build_sports(books, registry, out_dir)
+    sport_pages, sport_json_files = build_sports(books, registry, out_dir, scores)
+
+    # Current-season scores.
+    score_pages = build_scores(scores, out_dir)
 
     # Story pegs.
-    peg_pages = build_pegs(registry, out_dir, root)
+    peg_pages = build_pegs(registry, out_dir, root, bool(scores))
 
     # Embeddable widgets + builder.
-    embed_pages = build_embeds(registry, out_dir, root)
+    embed_pages = build_embeds(registry, out_dir, root, bool(scores))
 
     return {
         "schools": len(schools),
-        "pages": len(schools) + 2 + sport_pages + peg_pages + embed_pages,
+        "pages": len(schools) + 2 + sport_pages + score_pages + peg_pages + embed_pages,
         # per-school + schools index + per-sport + sports index + 5 peg JSON
         "json_files": len(schools) + 1 + sport_json_files + 5,
     }
 
 
 def build_sports(books: dict[str, dict], registry: SchoolRegistry,
-                 out_dir: Path) -> tuple[int, int]:
+                 out_dir: Path, scores: dict[str, dict] | None = None) -> tuple[int, int]:
     """Render /sports/ index + one page/JSON per sport.
 
     Returns (pages_rendered, json_files_written).
     """
-    env = _jinja_env()
+    env = _jinja_env(bool(scores))
+    by_sport_page = {s["sport_page"]: s for s in (scores or {}).values()}
     sport_index = build_sport_index(books, registry)
     summary = sports_summary(sport_index)
 
@@ -1382,15 +1395,36 @@ def build_sports(books: dict[str, dict], registry: SchoolRegistry,
         page_dir = sports_dir / e["slug"]
         page_dir.mkdir(parents=True, exist_ok=True)
         (page_dir / "index.html").write_text(
-            tmpl.render(root="../../", sport=e), encoding="utf-8")
+            tmpl.render(root="../../", sport=e, scores=by_sport_page.get(e["slug"])), encoding="utf-8")
         (sports_dir / f"{e['slug']}.json").write_text(
             json.dumps(sport_json(e), indent=2), encoding="utf-8")
     return len(sport_index) + 1, len(sport_index) + 1
 
 
-def build_pegs(registry: SchoolRegistry, out_dir: Path, root: str) -> int:
+def build_scores(scores: dict[str, dict], out_dir: Path) -> int:
+    """Render /scores/ index + one page and CSV per sport. Returns pages rendered."""
+    if not scores:
+        return 0
+    env = _jinja_env(True)
+    scores_dir = out_dir / "scores"
+    scores_dir.mkdir(parents=True, exist_ok=True)
+    (scores_dir / "index.html").write_text(
+        env.get_template("scores_index.html").render(root="../", sports=list(scores.values())),
+        encoding="utf-8")
+    tmpl = env.get_template("scores_sport.html")
+    for slug, entry in scores.items():
+        page_dir = scores_dir / slug
+        page_dir.mkdir(parents=True, exist_ok=True)
+        (page_dir / "index.html").write_text(
+            tmpl.render(root="../../", sport=entry), encoding="utf-8")
+        shutil.copyfile(entry["csv_path"], scores_dir / f"{slug}.csv")
+    return len(scores) + 1
+
+
+def build_pegs(registry: SchoolRegistry, out_dir: Path, root: str,
+               has_scores: bool = False) -> int:
     """Render the story-peg pages + JSON. Returns number of pages rendered."""
-    env = _jinja_env()
+    env = _jinja_env(has_scores)
     pegs = compute_pegs(registry)
     pegs_dir = out_dir / "pegs"
     pegs_dir.mkdir(parents=True, exist_ok=True)
@@ -1424,14 +1458,15 @@ def build_pegs(registry: SchoolRegistry, out_dir: Path, root: str) -> int:
     return len(pages) + 1  # 5 peg pages + index
 
 
-def build_embeds(registry: SchoolRegistry, out_dir: Path, root: str) -> int:
+def build_embeds(registry: SchoolRegistry, out_dir: Path, root: str,
+                 has_scores: bool = False) -> int:
     """Render self-contained iframe embed pages + the builder page.
 
     Each embed inlines its data at build time (no external requests), so it
     works inside any CMS that allows iframes. ``?theme=light|dark`` is read
     by a tiny inline script in each embed.
     """
-    env = _jinja_env()
+    env = _jinja_env(has_scores)
     embed_dir = out_dir / "embed"
     embed_dir.mkdir(parents=True, exist_ok=True)
     schools = sorted(registry.by_key.values(), key=lambda s: s.display_name.lower())
@@ -1583,7 +1618,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     args.out.mkdir(parents=True, exist_ok=True)
-    counts = build_site(registry, report, args.out, books)
+    counts = build_site(registry, report, args.out, books, site_scores.load_scores())
     # Top-level schools-index.json (the search dataset) + build report.
     (args.out / "schools-index.json").write_text(
         json.dumps(schools_index_json(registry), indent=2), encoding="utf-8")

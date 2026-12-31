@@ -23,6 +23,35 @@
     {{ timeline_svg|safe }}
   </section>
 
+  {% if scores %}
+  <section class="score-section">
+    <h2>Current-season scores</h2>
+    <p class="muted">As reported to the <a href="https://www.mpssaa.org/live-scores/">MPSSAA</a>,
+      {{ school.name }}'s score first. A few games may be listed twice.</p>
+    {% for s in scores %}
+    <details>
+      <summary>{{ s.name }}, {{ s.school_year }} <span class="muted">({{ s.games|length }})</span></summary>
+      <table class="results">
+        <thead><tr><th>Date</th><th>Opponent</th><th>Result</th></tr></thead>
+        <tbody>
+        {% for g in s.games %}
+          <tr>
+            <td class="nowrap">{{ g.date_label }}</td>
+            <td>{% if g.opponent_slug %}<a href="{{ root }}schools/{{ g.opponent_slug }}/index.html">{{ g.opponent }}</a>{% else %}{{ g.opponent }}{% endif %}
+              {%- if g.round %} <span class="tag">{{ g.round }}</span>{% endif %}</td>
+            <td>{{ g.letter }} {{ g.score }}{% if not g.score and not g.note %}<span class="muted">{{ "(no score)" if g.letter else "no score" }}</span>{% endif %}
+              {%- if g.note %} <span class="tag">{{ g.note }}</span>{% endif %}
+              {%- if g.conflict %} <span class="tag">winner unclear</span>{% endif %}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+      <p><a href="{{ root }}scores/{{ s.slug }}/index.html">All {{ s.name }} scores</a></p>
+    </details>
+    {% endfor %}
+  </section>
+  {% endif %}
+
   {% for g in sports %}
   <section class="sport-section">
     <h2><a class="plain" href="{{ root }}sports/{{ g.sport_slug }}/index.html">{{ g.sport }}</a></h2>

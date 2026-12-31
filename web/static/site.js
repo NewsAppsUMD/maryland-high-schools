@@ -25,6 +25,31 @@
   if (county) county.addEventListener('change', filter);
 })();
 
+// Score page filter: hide games (and emptied sections) that don't match a school.
+(function () {
+  var input = document.getElementById('score-search');
+  if (!input) return;
+  var sections = document.querySelectorAll('.score-section');
+  var none = document.getElementById('no-scores');
+  input.addEventListener('input', function () {
+    var q = input.value.trim().toLowerCase();
+    var total = 0;
+    sections.forEach(function (section) {
+      var shown = 0;
+      section.querySelectorAll('tbody tr').forEach(function (tr) {
+        var n = tr.cells.length;
+        var teams = (tr.cells[n - 3].textContent + '\n' + tr.cells[n - 1].textContent).toLowerCase();
+        var hit = !q || teams.indexOf(q) !== -1;
+        tr.style.display = hit ? '' : 'none';
+        if (hit) shown++;
+      });
+      section.hidden = shown === 0;
+      total += shown;
+    });
+    none.hidden = total !== 0;
+  });
+})();
+
 // Copy-to-clipboard for fast-facts paragraphs.
 (function () {
   document.querySelectorAll('.copy-btn').forEach(function (btn) {
