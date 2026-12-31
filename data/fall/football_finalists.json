@@ -109,6 +109,12 @@
     {"year": "2024", "classification": "3A",    "champion": "Arundel",              "score": "35-7",  "finalist": "Linganore",              "source": "https://www.capitalgazette.com/2024/12/07/arundel-football-dominates-linganore-35-7-to-win-1st-state-title-since-1975/"},
     {"year": "2024", "classification": "2A",    "champion": "Stephen Decatur",      "score": "13-12", "finalist": "Huntingtown",            "source": "https://www.si.com/high-school/maryland/stephen-decatur-stages-another-rally-tops-huntingtown-in-mpssaa-2a-state-championship-game-01jehx0bz8f4"},
     {"year": "2024", "classification": "2A/1A", "champion": "Patuxent",              "score": "8-6",   "finalist": "Paul Laurence Dunbar",   "source": "https://www.si.com/high-school/maryland/patuxent-denies-dunbar-at-17th-maryland-football-state-championship-01jefb6ds3p2"},
-    {"year": "2024", "classification": "1A",    "champion": "Fort Hill",            "score": "35-0",  "finalist": "Northern-Garrett",       "source": "https://www.times-news.com/sports/local_sports/fort-hill-downs-northern-35-0-for-record-tying-4th-straight-state-championship/article_eb3f4282-b4ba-11ef-aeb7-efae5b72f205.html"}
+    {"year": "2024", "classification": "1A",    "champion": "Fort Hill",            "score": "35-0",  "finalist": "Northern-Garrett",       "source": "https://www.times-news.com/sports/local_sports/fort-hill-downs-northern-35-0-for-record-tying-4th-straight-state-championship/article_eb3f4282-b4ba-11ef-aeb7-efae5b72f205.html"},
+    {"year": "2025", "classification": "1A", "champion": "Patuxent", "score": "35-28", "finalist": "Fort Hill", "source": "https://www.mpssaa.org/2025-football-state-championships-results/"},
+    {"year": "2025", "classification": "2A", "champion": "Huntingtown", "score": "24-21", "finalist": "Northern-Cal", "source": "https://www.mpssaa.org/2025-football-state-championships-results/"},
+    {"year": "2025", "classification": "2A/1A", "champion": "Paul Laurence Dunbar", "score": "50-26", "finalist": "Henry E. Lackey", "source": "https://www.mpssaa.org/2025-football-state-championships-results/"},
+    {"year": "2025", "classification": "3A", "champion": "Linganore", "score": "56-17", "finalist": "Oakdale", "source": "https://www.mpssaa.org/2025-football-state-championships-results/"},
+    {"year": "2025", "classification": "4A", "champion": "Quince Orchard", "score": "26-21", "finalist": "Dr. Henry A. Wise, Jr.", "source": "https://www.mpssaa.org/2025-football-state-championships-results/"},
+    {"year": "2025", "classification": "4A/3A", "champion": "Mergenthaler Vo-Tech", "score": "40-20", "finalist": "Sherwood", "source": "https://www.mpssaa.org/2025-football-state-championships-results/"}
   ]
 }

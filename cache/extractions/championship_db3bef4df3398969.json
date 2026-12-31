@@ -2721,12 +2721,12 @@
       "classification": "4A",
       "champion_school": "Quince Orchard",
       "champion_coach": "John Kelley",
-      "finalist_school": null,
+      "finalist_school": "Dr. Henry A. Wise, Jr.",
       "finalist_coach": null,
       "score": "26-21",
       "champion_undefeated": true,
       "co_champion": false,
-      "notes": null
+      "notes": "finalist:recap-verified"
     },
     {
       "sport": "Football",
@@ -2734,12 +2734,12 @@
       "classification": "4A/3A",
       "champion_school": "Mergenthaler Vo-Tech",
       "champion_coach": "Patrick Nixon",
-      "finalist_school": null,
+      "finalist_school": "Sherwood",
       "finalist_coach": null,
       "score": "40-20",
       "champion_undefeated": false,
       "co_champion": false,
-      "notes": null
+      "notes": "finalist:recap-verified"
     },
     {
       "sport": "Football",
@@ -2747,12 +2747,12 @@
       "classification": "3A",
       "champion_school": "Linganore",
       "champion_coach": "Rick Conner",
-      "finalist_school": null,
+      "finalist_school": "Oakdale",
       "finalist_coach": null,
       "score": "56-17",
       "champion_undefeated": true,
       "co_champion": false,
-      "notes": null
+      "notes": "finalist:recap-verified"
     },
     {
       "sport": "Football",
@@ -2760,12 +2760,12 @@
       "classification": "2A",
       "champion_school": "Huntingtown",
       "champion_coach": "Paul Friel",
-      "finalist_school": null,
+      "finalist_school": "Northern-Cal",
       "finalist_coach": null,
       "score": "24-21",
       "champion_undefeated": false,
       "co_champion": false,
-      "notes": null
+      "notes": "finalist:recap-verified"
     },
     {
       "sport": "Football",
@@ -2773,12 +2773,12 @@
       "classification": "2A/1A",
       "champion_school": "Paul Laurence Dunbar",
       "champion_coach": "Courtney Bridget, Jr.",
-      "finalist_school": null,
+      "finalist_school": "Henry E. Lackey",
       "finalist_coach": null,
       "score": "50-26",
       "champion_undefeated": false,
       "co_champion": false,
-      "notes": null
+      "notes": "finalist:recap-verified"
     },
     {
       "sport": "Football",
@@ -2786,12 +2786,12 @@
       "classification": "1A",
       "champion_school": "Patuxent",
       "champion_coach": "Steve Crounse",
-      "finalist_school": null,
+      "finalist_school": "Fort Hill",
       "finalist_coach": null,
       "score": "35-28",
       "champion_undefeated": false,
       "co_champion": false,
-      "notes": null
+      "notes": "finalist:recap-verified"
     }
   ]
 }

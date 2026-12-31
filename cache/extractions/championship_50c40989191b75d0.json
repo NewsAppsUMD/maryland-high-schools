@@ -2059,12 +2059,12 @@
       "classification": "4A",
       "champion_school": "Broadneck",
       "champion_coach": "Tracey Regalbuto",
-      "finalist_school": null,
+      "finalist_school": "Urbana",
       "finalist_coach": null,
       "score": "3-0",
       "champion_undefeated": false,
       "co_champion": false,
-      "notes": null
+      "notes": "finalist:recap-verified"
     },
     {
       "sport": "Volleyball",
@@ -2072,12 +2072,12 @@
       "classification": "3A",
       "champion_school": "Howard",
       "champion_coach": "Grant Scott",
-      "finalist_school": null,
+      "finalist_school": "North Hagerstown",
       "finalist_coach": null,
       "score": "3-1",
       "champion_undefeated": false,
       "co_champion": false,
-      "notes": null
+      "notes": "finalist:recap-verified"
     },
     {
       "sport": "Volleyball",
@@ -2085,12 +2085,12 @@
       "classification": "2A",
       "champion_school": "Glenelg",
       "champion_coach": "Nick Sharp",
-      "finalist_school": null,
+      "finalist_school": "Williamsport",
       "finalist_coach": null,
       "score": "3-2",
       "champion_undefeated": false,
       "co_champion": false,
-      "notes": null
+      "notes": "finalist:recap-verified"
     },
     {
       "sport": "Volleyball",
@@ -2098,12 +2098,12 @@
       "classification": "1A",
       "champion_school": "Clear Spring",
       "champion_coach": "Jessica Custer",
-      "finalist_school": null,
+      "finalist_school": "Patterson Mill",
       "finalist_coach": null,
       "score": "3-2",
       "champion_undefeated": false,
       "co_champion": false,
-      "notes": null
+      "notes": "finalist:recap-verified"
     }
   ]
 }

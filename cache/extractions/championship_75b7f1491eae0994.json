@@ -744,12 +744,12 @@
       "classification": "4A",
       "champion_school": "Leonardtown",
       "champion_coach": "Chris Mitchell",
-      "finalist_school": null,
+      "finalist_school": "Severna Park",
       "finalist_coach": null,
       "score": "3-1",
       "champion_undefeated": false,
       "co_champion": false,
-      "notes": null
+      "notes": "finalist:recap-verified"
     },
     {
       "sport": "Field Hockey",
@@ -757,12 +757,12 @@
       "classification": "3A",
       "champion_school": "Linganore",
       "champion_coach": "McKenzie McCaull",
-      "finalist_school": null,
+      "finalist_school": "Westminster",
       "finalist_coach": null,
       "score": "4-3 (OT)",
       "champion_undefeated": false,
       "co_champion": false,
-      "notes": null
+      "notes": "finalist:recap-verified"
     },
     {
       "sport": "Field Hockey",
@@ -770,12 +770,12 @@
       "classification": "2A",
       "champion_school": "Glenelg",
       "champion_coach": "Martie Dyer",
-      "finalist_school": null,
+      "finalist_school": "Manchester Valley",
       "finalist_coach": null,
       "score": "2-1 (OT)",
       "champion_undefeated": false,
       "co_champion": false,
-      "notes": null
+      "notes": "finalist:recap-verified"
     },
     {
       "sport": "Field Hockey",
@@ -783,12 +783,12 @@
       "classification": "1A",
       "champion_school": "Liberty",
       "champion_coach": "Brenda Strohmer",
-      "finalist_school": null,
+      "finalist_school": "Fallston",
       "finalist_coach": null,
       "score": "6-1",
       "champion_undefeated": false,
       "co_champion": false,
-      "notes": null
+      "notes": "finalist:recap-verified"
     }
   ]
 }

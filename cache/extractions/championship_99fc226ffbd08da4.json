@@ -68,12 +68,12 @@
       "classification": "4A",
       "champion_school": "Perry Hall",
       "champion_coach": "Matt Smoot",
-      "finalist_school": null,
+      "finalist_school": "Bethesda-Chevy Chase",
       "finalist_coach": null,
       "score": "3-2 (OT)",
       "champion_undefeated": false,
       "co_champion": false,
-      "notes": null
+      "notes": "finalist:recap-verified"
     },
     {
       "sport": "Girls Soccer",
@@ -81,12 +81,12 @@
       "classification": "3A",
       "champion_school": "Severna Park",
       "champion_coach": "Rick Stimpson",
-      "finalist_school": null,
+      "finalist_school": "Oakdale",
       "finalist_coach": null,
       "score": "4-3 (2OT)",
       "champion_undefeated": false,
       "co_champion": false,
-      "notes": null
+      "notes": "finalist:recap-verified"
     },
     {
       "sport": "Girls Soccer",
@@ -94,12 +94,12 @@
       "classification": "2A",
       "champion_school": "Mt. Hebron",
       "champion_coach": "Tim Deppen",
-      "finalist_school": null,
+      "finalist_school": "Century",
       "finalist_coach": null,
       "score": "1-0 (3-1 PKs)",
       "champion_undefeated": false,
       "co_champion": false,
-      "notes": null
+      "notes": "finalist:recap-verified"
     },
     {
       "sport": "Girls Soccer",
@@ -107,12 +107,12 @@
       "classification": "1A",
       "champion_school": "South Carroll",
       "champion_coach": "Andrew Isacco",
-      "finalist_school": null,
+      "finalist_school": "Harford Technical",
       "finalist_coach": null,
       "score": "3-0",
       "champion_undefeated": false,
       "co_champion": false,
-      "notes": null
+      "notes": "finalist:recap-verified"
     }
   ]
 }

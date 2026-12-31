@@ -796,12 +796,12 @@
       "classification": "4A",
       "champion_school": "Leonardtown",
       "champion_coach": "Luke Kokolios",
-      "finalist_school": null,
+      "finalist_school": "Walt Whitman",
       "finalist_coach": null,
       "score": "1-0",
       "champion_undefeated": false,
       "co_champion": false,
-      "notes": null
+      "notes": "finalist:recap-verified"
     },
     {
       "sport": "Boys Soccer",
@@ -809,12 +809,12 @@
       "classification": "3A",
       "champion_school": "Stephen Decatur",
       "champion_coach": "Jamie Greenwood",
-      "finalist_school": null,
+      "finalist_school": "Centennial",
       "finalist_coach": null,
       "score": "4-1",
       "champion_undefeated": false,
       "co_champion": false,
-      "notes": null
+      "notes": "finalist:recap-verified"
     },
     {
       "sport": "Boys Soccer",
@@ -822,12 +822,12 @@
       "classification": "2A",
       "champion_school": "Glenelg",
       "champion_coach": "Joe Osborne",
-      "finalist_school": null,
+      "finalist_school": "Fallston",
       "finalist_coach": null,
       "score": "4-0",
       "champion_undefeated": false,
       "co_champion": false,
-      "notes": null
+      "notes": "finalist:recap-verified"
     },
     {
       "sport": "Boys Soccer",
@@ -835,12 +835,12 @@
       "classification": "1A",
       "champion_school": "Liberty",
       "champion_coach": "Donnie Kwedar",
-      "finalist_school": null,
+      "finalist_school": "Brunswick",
       "finalist_coach": null,
       "score": "2-1",
       "champion_undefeated": false,
       "co_champion": false,
-      "notes": null
+      "notes": "finalist:recap-verified"
     }
   ]
 }
