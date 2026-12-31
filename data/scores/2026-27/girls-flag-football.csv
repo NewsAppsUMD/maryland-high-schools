@@ -1,0 +1,725 @@
+sport,school_year,stage,game_date,home_team,away_team,home_score,away_score,winner,status,result_note,classification,region,round,week,home_seed,away_seed,game_site,mismatch,source_row,modified_at
+girls-flag-football,2026-27,postseason,,Eleanor Roosevelt,Northwestern,24,20,Eleanor Roosevelt,completed,,4A-3A East I,East I,Region QF,,3,6,Eleanor Roosevelt,,93,2026-10-22T00:24:34Z
+girls-flag-football,2026-27,regular,2026-09-04,Carver A&T,Pikesville,0,52,Pikesville,completed,,2A_1A,North I,,,,,,,121,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-04,Middletown,Urbana,6,40,Urbana,completed,,2A_1A,West II,,,,,,,91,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-04,Smithsburg,Oakdale,20,12,Smithsburg,completed,,2A_1A,West I,,,,,,,31,2026-10-16T15:59:03Z
+girls-flag-football,2026-27,regular,2026-09-04,Sparrows Point,Dundalk,0,20,Dundalk,completed,,2A_1A,North II,,,,,,,211,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-05,Brunswick,Catoctin,20,26,Catoctin,completed,,2A_1A,West II,,,,,,,62,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-05,Brunswick,Frederick,0,33,Frederick,completed,,2A_1A,West II,,,,,,,61,2026-10-18T19:20:08Z
+girls-flag-football,2026-27,regular,2026-09-05,Calvert,Leonardtown,27,0,Calvert,completed,,2A_1A,South II,,,,,,,346,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-05,Catoctin,Gov. Thomas Johnson,0,35,Gov. Thomas Johnson,completed,,2A_1A,West II,,,,,,,76,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-05,Chesapeake-B,Perry Hall,6,20,Perry Hall,completed,,2A_1A,North II,,,,,,,196,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-05,Clarksburg,Walt Whitman,35,6,Clarksburg,completed,,4A_3A,West II,,,,,,,61,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-05,Clear Spring,Williamsport,19,8,Clear Spring,completed,,2A_1A,West I,,,,,,,16,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-05,Eastern Tech,Overlea,42,2,Eastern Tech,completed,,3A_2A,North II,,,,,,,256,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-05,Frederick,Gov. Thomas Johnson,28,12,Frederick,completed,,4A_3A,West I,,,,,,,10,2026-10-18T19:19:44Z
+girls-flag-football,2026-27,regular,2026-09-05,Henry E. Lackey,St. Charles,12,6,Henry E. Lackey,completed,,2A_1A,South II,,,,,,,376,2026-10-16T16:35:49Z
+girls-flag-football,2026-27,regular,2026-09-05,Huntingtown,Great Mills,34,7,Huntingtown,completed,,3A_2A,South II,,,,,,,421,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-05,La Plata,Thomas Stone,48,0,La Plata,completed,,2A_1A,South II,,,,,,,391,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-05,Loch Raven,Franklin,0,13,Franklin,completed,,2A_1A,North I,,,,,,,151,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-05,McDonough,North Point,12,20,North Point,completed,,2A_1A,South II,,,,,,,406,2026-12-07T18:38:20Z
+girls-flag-football,2026-27,regular,2026-09-05,North Hagerstown,South Hagerstown,20,6,North Hagerstown,completed,,3A_2A,West I,,,,,,,61,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-05,Northern-C,Chopticon,35,0,Northern-C,completed,,3A_2A,South II,,,,,,,436,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-05,Patapsco,Kenwood,0,59,Kenwood,completed,,3A_2A,North II,,,,,,,286,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-05,Patuxent,Westlake,12,22,Westlake,completed,,2A_1A,South II,,,,,,,361,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-05,Poolesville,Gaithersburg,33,0,Poolesville,completed,,3A_2A,West II,,,,,,true,106,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-05,Randallstown,New Town,39,18,Randallstown,completed,,2A_1A,North I,,,,,,,181,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-05,Rockville,Springbrook,6,7,Springbrook,completed,,3A_2A,West II,,,,,,,121,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-05,Seneca Valley,James Hubert Blake,0,15,James Hubert Blake,completed,,4A_3A,West II,,,,,,,121,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-05,Walkersville,Tuscarora,18,0,Walkersville,completed,,2A_1A,West II,,,,,,,106,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-05,Walter Johnson,John F. Kennedy,26,0,Walter Johnson,completed,,4A_3A,South I,,,,,,,376,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-08,Albert Einstein,Walter Johnson,,,Walter Johnson,completed,,4A_3A,South I,,,,,,true,316,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-08,Bowie,Suitland,13,14,Suitland,completed,,4A_3A,East I,,,,,,,496,2026-10-20T13:07:17Z
+girls-flag-football,2026-27,regular,2026-09-08,CMIT - North,Bladensburg,12,18,Bladensburg,completed,,2A_1A,East I,,,,,,true,481,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-08,CMIT - South,Potomac,28,12,CMIT - South,completed,,2A_1A,East II,,,,,,true,511,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-08,Calvert,Patuxent,,,Calvert,completed,,2A_1A,South II,,,,,,true,347,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-08,Chesapeake-B,Sparrows Point,6,12,Sparrows Point,completed,,2A_1A,North II,,,,,,,197,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-08,Eastern Tech,Perry Hall,20,12,Eastern Tech,completed,,3A_2A,North II,,,,,,,257,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-08,Fairmont Heights,Gwynn Park,14,20,Gwynn Park,completed,,3A_2A,South I,,,,,,,346,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-08,Hammond,Centennial,20,24,Centennial,completed,,2A_1A,East I,,,,,,,436,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-08,Howard,Mount Hebron,,,Howard,completed,,3A_2A,East I,,,,,,true,541,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-08,International HS at Largo,Oxon Hill,0,42,Oxon Hill,completed,,2A_1A,East II,,,,,,true,556,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-08,La Plata,Huntingtown,8,18,Huntingtown,completed,,2A_1A,South II,,,,,,,392,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-08,Lansdowne,New Town,0,20,New Town,completed,,3A_2A,North I,,,,,,,196,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-08,Loch Raven,Parkville,0,26,Parkville,completed,,2A_1A,North I,,,,,,,152,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-08,Long Reach,Patterson,38,30,Long Reach,completed,,2A_1A,East I,,,,,,,451,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-08,Montgomery Blair,Paint Branch,6,0,Montgomery Blair,completed,,4A_3A,South II,,,,,,,406,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-08,Northwestern,Dr. Henry A. Wise,7,74,Dr. Henry A. Wise,completed,,4A_3A,East I,,,,,,,556,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-08,Oakdale,Gov. Thomas Johnson,26,32,Gov. Thomas Johnson,completed,,3A_2A,West I,,,,,,,17,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-08,Richard Montgomery,John F. Kennedy,36,6,Richard Montgomery,completed,,4A_3A,South I,,,,,,,346,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-08,Surrattsville,Crossland,0,34,Crossland,completed,,2A_1A,East II,,,,,,,571,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-08,Towson,Dulaney,6,18,Dulaney,completed,,3A_2A,North I,,,,,,,241,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-08,Western Tech,Milford Mill Academy,6,26,Milford Mill Academy,completed,,2A_1A,North II,,,,,,,227,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-08,Westlake,North Point,7,32,North Point,completed,,2A_1A,South II,,,,,,true,422,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-09,Atholton,Centennial,29,8,Atholton,completed,,3A_2A,East I,,,,,,,511,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-09,Baltimore Polytechnic,Digital Harbor,44,0,Baltimore Polytechnic,completed,,3A_2A,North II,,,,,,,301,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-09,Boonsboro,Middletown,47,6,Boonsboro,completed,,2A_1A,West I,,,,,,,1,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-09,Bowie,Bladensburg,,,Bladensburg,completed,,4A_3A,East I,,,,,,true,497,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-09,Brunswick,Tuscarora,8,0,Brunswick,completed,,2A_1A,West II,,,,,,,63,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-09,CMIT - South,Gwynn Park,7,6,CMIT - South,completed,,2A_1A,East II,,,,,,,515,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-09,Carver A&T,Towson,16,14,Carver A&T,completed,,2A_1A,North I,,,,,,true,122,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-09,Catoctin,Frederick,7,47,Frederick,completed,,2A_1A,West II,,,,,,,78,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-09,Catonsville,Woodlawn,35,0,Catonsville,completed,,3A_2A,North I,,,,,,,166,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-09,Centennial,Glenelg,12,32,Glenelg,completed,,3A_2A,East II,,,,,,,587,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-09,Clarksburg,Winston Churchill,40,0,Clarksburg,completed,,4A_3A,West II,,,,,,,62,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-09,Clear Spring,South Hagerstown,36,0,Clear Spring,completed,,2A_1A,West I,,,,,,true,17,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-09,Guilford Park,Marriotts Ridge,,,Marriotts Ridge,completed,,3A_2A,East I,,,,,,true,527,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-09,Guilford Park,River Hill,,,River Hill,completed,,3A_2A,East I,,,,,,true,526,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-09,High Point,Eleanor Roosevelt,,,Eleanor Roosevelt,completed,,4A_3A,North II,,,,,,true,286,2026-10-19T12:25:42Z
+girls-flag-football,2026-27,regular,2026-09-09,Huntingtown,Leonardtown,22,0,Huntingtown,completed,,3A_2A,South II,,,,,,,423,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-09,Laurel,Duval,7,0,Laurel,completed,,4A_3A,North II,,,,,,,301,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-09,Linganore,Seneca Valley,43,0,Linganore,completed,,3A_2A,West I,,,,,,,1,2026-10-16T15:31:21Z
+girls-flag-football,2026-27,regular,2026-09-09,Long Reach,Reservoir,32,0,Long Reach,completed,,2A_1A,East I,,,,,,,452,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-09,Long Reach,Wilde Lake,27,0,Long Reach,completed,,2A_1A,East I,,,,,,,453,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-09,Northwood,Bethesda-CC,14,7,Northwood,completed,,3A_2A,West II,,,,,,,91,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-09,Oakland Mills,Marriotts Ridge,19,26,Marriotts Ridge,completed,,3A_2A,East I,,,,,,,556,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-09,Oakland Mills,River Hill,,,Oakland Mills,completed,,3A_2A,East I,,,,,,true,557,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-09,Overlea,Patapsco,26,0,Overlea,completed,,3A_2A,North II,,,,,,,272,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-09,Parkdale,Charles H. Flowers,6,0,Parkdale,completed,,4A_3A,East I,,,,,,,571,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-09,Pikesville,Franklin,44,6,Pikesville,completed,,2A_1A,North I,,,,,,true,167,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-09,Poolesville,Quince Orchard,20,12,Poolesville,completed,,3A_2A,West II,,,,,,,107,2026-10-20T01:45:14Z
+girls-flag-football,2026-27,regular,2026-09-09,Reservoir,Glenelg,,,Glenelg,completed,,3A_2A,East I,,,,,,true,572,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-09,Rockville,Thomas S. Wootton,20,0,Rockville,completed,,3A_2A,West II,,,,,,,122,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-09,Sherwood,Wheaton,15,0,Sherwood,completed,,3A_2A,West II,,,,,,,136,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-09,Smithsburg,Williamsport,50,12,Smithsburg,completed,,2A_1A,West I,,,,,,,32,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-09,St. Charles,Thomas Stone,55,0,St. Charles,completed,,3A_2A,South II,,,,,,,452,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-09,Watkins Mill,Gaithersburg,30,0,Watkins Mill,completed,,3A_2A,West II,,,,,,,151,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-09,Wilde Lake,Howard,7,37,Howard,completed,,2A_1A,East I,,,,,,,466,2026-10-16T22:08:00Z
+girls-flag-football,2026-27,regular,2026-09-10,Bethesda-CC,Montgomery Blair,,,Montgomery Blair,completed,,4A_3A,South I,,,,,,true,332,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-10,Dundalk,Kenwood,8,7,Dundalk,completed,,4A_3A,North I,,,,,,,167,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-10,Frederick Douglass-PG,Friendly,36,6,Frederick Douglass-PG,completed,,2A_1A,East II,,,,,,,526,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-10,National Academy Foundation (NAF),Carver Vocational-Technical,20,13,National Academy Foundation (NAF),completed,,2A_1A,North II,,,,,,true,256,2026-10-20T14:48:45Z
+girls-flag-football,2026-27,regular,2026-09-10,Northwest,John F. Kennedy,27,0,Northwest,completed,,4A_3A,West II,,,,,,,91,2026-10-16T16:56:22Z
+girls-flag-football,2026-27,regular,2026-09-10,Patterson,Mergenthaler,13,7,Patterson,completed,,3A_2A,North II,,,,,,true,317,2026-10-16T16:23:34Z
+girls-flag-football,2026-27,regular,2026-09-10,Paul Laurence Dunbar,Edmondson-Westside,6,2,Paul Laurence Dunbar,completed,,2A_1A,North II,,,,,,,271,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-11,Damascus,Col. Zadok Magruder,,,Damascus,completed,,3A_2A,West I,,,,,,true,46,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-11,Gaithersburg,Springbrook,0,22,Springbrook,completed,,4A_3A,West II,,,,,,,78,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-11,Northwood,Watkins Mill,0,27,Watkins Mill,completed,,3A_2A,West II,,,,,,,92,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-11,Oakdale,Frederick,13,37,Frederick,completed,,3A_2A,West I,,,,,,true,18,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-11,Rockville,Wheaton,30,6,Rockville,completed,,3A_2A,West II,,,,,,,123,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-11,Walkersville,Linganore,6,41,Linganore,completed,,2A_1A,West II,,,,,,,107,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-11,Walt Whitman,Paint Branch,33,12,Walt Whitman,completed,,4A_3A,South I,,,,,,,362,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-11,Winston Churchill,James Hubert Blake,14,28,James Hubert Blake,completed,,4A_3A,South I,,,,,,,392,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-14,Calvert,McDonough,13,12,Calvert,completed,,2A_1A,South II,,,,,,true,348,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-14,Catonsville,New Town,18,0,Catonsville,completed,,3A_2A,North I,,,,,,,167,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-14,Centennial,Mount Hebron,19,13,Centennial,completed,,3A_2A,East II,,,,,,,589,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-14,Clear Spring,Middletown,45,0,Clear Spring,completed,,2A_1A,West I,,,,,,,18,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-14,Col. Zadok Magruder,Gaithersburg,15,0,Col. Zadok Magruder,completed,,3A_2A,West II,,,,,,true,77,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-14,Dulaney,Parkville,8,13,Parkville,completed,,4A_3A,North I,,,,,,,152,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-14,Edmondson-Westside,Forest Park,,,Forest Park,completed,,2A_1A,South I,,,,,,true,317,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-14,Glenelg,River Hill,,,River Hill,completed,,3A_2A,East II,,,,,,true,603,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-14,Green Street Academy,Patterson,2,38,Patterson,completed,,2A_1A,North II,,,,,,,243,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-14,Hammond,Guilford Park,0,18,Guilford Park,completed,,2A_1A,East I,,,,,,,437,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-14,Henry E. Lackey,Leonardtown,39,8,Henry E. Lackey,completed,,2A_1A,South II,,,,,,,377,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-14,Howard,Reservoir,,,Howard,completed,,3A_2A,East I,,,,,,true,543,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-14,Huntingtown,North Point,12,19,North Point,completed,,3A_2A,South II,,,,,,,424,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-14,James Hubert Blake,Springbrook,14,7,James Hubert Blake,completed,,4A_3A,South II,,,,,,,423,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-14,La Plata,Great Mills,33,0,La Plata,completed,,2A_1A,South II,,,,,,true,393,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-14,Linganore,Tuscarora,,,Linganore,completed,,3A_2A,West I,,,,,,true,3,2026-10-16T15:59:24Z
+girls-flag-football,2026-27,regular,2026-09-14,Mergenthaler,Western-B,1,0,Mergenthaler,completed,,4A_3A,North II,,,,,,,257,2026-10-19T19:12:37Z
+girls-flag-football,2026-27,regular,2026-09-14,Milford Mill Academy,Woodlawn,32,12,Milford Mill Academy,completed,,3A_2A,North I,,,,,,,213,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-14,Montgomery Blair,Wheaton,0,18,Wheaton,completed,,4A_3A,South II,,,,,,,408,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-14,National Academy Foundation (NAF),Digital Harbor,3,0,National Academy Foundation (NAF),completed,,2A_1A,North II,,,,,,,257,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-14,North Hagerstown,Urbana,0,42,Urbana,completed,,3A_2A,West I,,,,,,,62,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-14,Northern-C,St. Charles,6,0,Northern-C,completed,,3A_2A,South II,,,,,,,437,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-14,Northwest,Quince Orchard,12,14,Quince Orchard,completed,,4A_3A,West II,,,,,,,92,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-14,Overlea,Perry Hall,6,9,Perry Hall,completed,,3A_2A,North II,,,,,,,273,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-14,Patuxent,Thomas Stone,48,0,Patuxent,completed,,2A_1A,South II,,,,,,true,362,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-14,Paul Laurence Dunbar,ACCE,56,0,Paul Laurence Dunbar,completed,,2A_1A,North II,,,,,,,272,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-14,Sherwood,Paint Branch,25,7,Sherwood,completed,,3A_2A,West II,,,,,,,137,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-14,Sparrows Point,Eastern Tech,0,24,Eastern Tech,completed,,2A_1A,North II,,,,,,,213,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-14,Westlake,Chopticon,12,0,Westlake,completed,,2A_1A,South II,,,,,,,423,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-14,Wilde Lake,Atholton,12,19,Atholton,completed,,2A_1A,East I,,,,,,,468,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-15,Albert Einstein,John F. Kennedy,12,7,Albert Einstein,completed,,4A_3A,South I,,,,,,,317,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-15,Baltimore Polytechnic,Mergenthaler,24,6,Baltimore Polytechnic,completed,,3A_2A,North II,,,,,,,302,2026-10-19T12:54:16Z
+girls-flag-football,2026-27,regular,2026-09-15,Bladensburg,Suitland,7,0,Bladensburg,completed,,4A_3A,East I,,,,,,,513,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-15,Bowie,Northwestern,19,13,Bowie,completed,,4A_3A,East I,,,,,,,498,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-15,CMIT - North,Potomac,42,6,CMIT - North,completed,,2A_1A,East I,,,,,,true,482,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-15,CMIT - South,Oxon Hill,12,9,CMIT - South,completed,,2A_1A,East II,,,,,,,512,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-15,Clarksburg,Quince Orchard,39,12,Clarksburg,completed,,4A_3A,West II,,,,,,,63,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-15,Duval,Eleanor Roosevelt,0,21,Eleanor Roosevelt,completed,,4A_3A,East I,,,,,,,527,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-15,Frederick Douglass-PG,Fairmont Heights,7,14,Fairmont Heights,completed,,2A_1A,East II,,,,,,,527,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-15,Friendly,Surrattsville,7,12,Surrattsville,completed,,2A_1A,East II,,,,,,true,542,2026-10-19T13:38:10Z
+girls-flag-football,2026-27,regular,2026-09-15,High Point,Dr. Henry A. Wise,,,Dr. Henry A. Wise,completed,,4A_3A,North II,,,,,,true,287,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-15,International HS at Largo,Crossland,0,70,Crossland,completed,,2A_1A,East II,,,,,,,557,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-15,Lansdowne,Woodlawn,0,6,Woodlawn,completed,,3A_2A,North I,,,,,,,197,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-15,Laurel,Charles H. Flowers,18,6,Laurel,completed,,4A_3A,North II,,,,,,,302,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-15,Northwood,Rockville,0,19,Rockville,completed,,3A_2A,West II,,,,,,,100,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-15,Paul Laurence Dunbar,Carver Vocational-Technical,38,0,Paul Laurence Dunbar,completed,,2A_1A,North II,,,,,,,273,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-15,Thomas S. Wootton,Richard Montgomery,12,13,Richard Montgomery,completed,,4A_3A,West II,,,,,,,137,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-15,Walt Whitman,Winston Churchill,,,Walt Whitman,completed,,4A_3A,South I,,,,,,true,363,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-16,Atholton,Marriotts Ridge,0,54,Marriotts Ridge,completed,,3A_2A,East I,,,,,,,513,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-16,Boonsboro,Brunswick,,,Boonsboro,completed,,2A_1A,West I,,,,,,true,3,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-16,Calvert,North Point,14,20,North Point,completed,,2A_1A,South II,,,,,,,349,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-16,Carver A&T,Hereford,7,12,Hereford,completed,,2A_1A,North I,,,,,,,123,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-16,Clear Spring,Smithsburg,,,Smithsburg,completed,,2A_1A,West I,,,,,,true,19,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-16,Damascus,Seneca Valley,40,0,Damascus,completed,,3A_2A,West I,,,,,,,47,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-16,Franklin,Towson,,,Towson,completed,,3A_2A,North I,,,,,,true,183,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-16,Frederick,South Hagerstown,,,Frederick,completed,,4A_3A,West I,,,,,,true,3,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-16,Green Street Academy,Western-B,1,0,Green Street Academy,completed,,2A_1A,North II,,,,,,,242,2026-10-19T19:01:32Z
+girls-flag-football,2026-27,regular,2026-09-16,Hammond,Glenelg,6,34,Glenelg,completed,,2A_1A,East I,,,,,,true,438,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-16,Huntingtown,Northern-C,6,13,Northern-C,completed,,3A_2A,South II,,,,,,,425,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-16,James Hubert Blake,Paint Branch,6,0,James Hubert Blake,completed,,4A_3A,South II,,,,,,,424,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-16,La Plata,McDonough,20,7,La Plata,completed,,2A_1A,South II,,,,,,,394,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-16,Largo,Parkdale,18,0,Largo,completed,,3A_2A,South I,,,,,,,376,2026-10-19T13:12:48Z
+girls-flag-football,2026-27,regular,2026-09-16,Laurel,Northwestern,19,6,Laurel,completed,,4A_3A,North II,,,,,,,303,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-16,Loch Raven,Pikesville,,,Pikesville,completed,,2A_1A,North I,,,,,,true,153,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-16,Long Reach,Centennial,54,7,Long Reach,completed,,2A_1A,East I,,,,,,,454,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-16,Middletown,Oakdale,12,30,Oakdale,completed,,2A_1A,West II,,,,,,,94,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-16,North Hagerstown,Gov. Thomas Johnson,0,28,Gov. Thomas Johnson,completed,,3A_2A,West I,,,,,,,63,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-16,Oakland Mills,Mount Hebron,38,13,Oakland Mills,completed,,3A_2A,East I,,,,,,,558,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-16,Poolesville,Northwest,28,0,Poolesville,completed,,3A_2A,West II,,,,,,,108,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-16,Walkersville,Urbana,6,33,Urbana,completed,,2A_1A,West II,,,,,,,108,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-16,Williamsport,Catoctin,21,20,Williamsport,completed,,2A_1A,West I,,,,,,,48,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-17,ACCE,Forest Park,6,62,Forest Park,completed,,2A_1A,South I,,,,,,,286,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-17,Albert Einstein,Montgomery Blair,29,12,Albert Einstein,completed,,4A_3A,South I,,,,,,,318,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-17,Bowie,Dr. Henry A. Wise,,,Dr. Henry A. Wise,completed,,4A_3A,East I,,,,,,true,499,2026-10-16T17:57:57Z
+girls-flag-football,2026-27,regular,2026-09-17,CMIT - North,Fairmont Heights,0,13,Fairmont Heights,completed,,2A_1A,East I,,,,,,,483,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-17,Central,CMIT - South,6,16,CMIT - South,completed,,2A_1A,East II,,,,,,,503,2026-10-19T13:30:55Z
+girls-flag-football,2026-27,regular,2026-09-17,Henry E. Lackey,Chopticon,35,0,Henry E. Lackey,completed,,2A_1A,South II,,,,,,true,378,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-17,Largo,Potomac,,,Largo,completed,,3A_2A,South I,,,,,,true,384,2026-10-19T13:13:34Z
+girls-flag-football,2026-27,regular,2026-09-17,Northwood,Springbrook,0,6,Springbrook,completed,,3A_2A,West II,,,,,,,93,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-17,Richard Montgomery,Walt Whitman,0,36,Walt Whitman,completed,,4A_3A,South I,,,,,,,348,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-17,Thomas S. Wootton,Walter Johnson,,,Walter Johnson,completed,,4A_3A,West II,,,,,,true,138,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-17,Watkins Mill,Bethesda-CC,33,0,Watkins Mill,completed,,3A_2A,West II,,,,,,,153,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-17,Westlake,Charles H. Flowers,18,6,Westlake,completed,,2A_1A,South II,,,,,,,424,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-18,Atholton,Reservoir,0,6,Reservoir,completed,,3A_2A,East I,,,,,,,514,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-18,Bladensburg,Charles H. Flowers,20,0,Bladensburg,completed,,4A_3A,East I,,,,,,,514,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-18,Chesapeake-B,Kenwood,0,14,Kenwood,completed,,2A_1A,North II,,,,,,,198,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-18,Damascus,Poolesville,,,Poolesville,completed,,3A_2A,West I,,,,,,true,48,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-18,Frederick Douglass-PG,Surrattsville,32,6,Frederick Douglass-PG,completed,,2A_1A,East II,,,,,,,528,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-18,Oxon Hill,Duval,13,0,Oxon Hill,completed,,3A_2A,South I,,,,,,,393,2026-10-19T13:16:19Z
+girls-flag-football,2026-27,regular,2026-09-18,Patapsco,Dundalk,0,48,Dundalk,completed,,3A_2A,North II,,,,,,,288,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-19,Brunswick,Linganore,0,44,Linganore,completed,,2A_1A,West II,,,,,,true,65,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-19,High Point,Parkdale,,,Parkdale,completed,,4A_3A,North II,,,,,,true,296,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-19,Linganore,Gov. Thomas Johnson,27,0,Linganore,completed,,3A_2A,West I,,,,,,,4,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-19,Oakdale,Urbana,6,37,Urbana,completed,,3A_2A,West I,,,,,,,21,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-19,Randallstown,Lansdowne,14,0,Randallstown,completed,,2A_1A,North I,,,,,,,183,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-19,St. Charles,Leonardtown,26,16,St. Charles,completed,,3A_2A,South II,,,,,,,454,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-19,Watkins Mill,Clarksburg,0,47,Clarksburg,completed,,3A_2A,West II,,,,,,true,154,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-21,Frederick Douglass-PG,International HS at Largo,,,Frederick Douglass-PG,completed,,2A_1A,East II,,,,,,true,530,2026-10-19T13:33:12Z
+girls-flag-football,2026-27,regular,2026-09-22,CMIT - South,Crossland,43,0,CMIT - South,completed,,2A_1A,East II,,,,,,true,514,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-22,Calvert,Henry E. Lackey,20,31,Henry E. Lackey,completed,,2A_1A,South II,,,,,,,350,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-22,Carver Vocational-Technical,Baltimore Polytechnic,0,44,Baltimore Polytechnic,completed,,2A_1A,South I,,,,,,,304,2026-10-20T14:51:40Z
+girls-flag-football,2026-27,regular,2026-09-22,Duval,Dr. Henry A. Wise,,,Dr. Henry A. Wise,completed,,4A_3A,East I,,,,,,true,528,2026-10-19T12:30:30Z
+girls-flag-football,2026-27,regular,2026-09-22,Eastern Tech,Kenwood,34,6,Eastern Tech,completed,,3A_2A,North II,,,,,,,259,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-22,Eleanor Roosevelt,Charles H. Flowers,20,13,Eleanor Roosevelt,completed,,4A_3A,East I,,,,,,,543,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-22,Forest Park,Western-B,24,0,Forest Park,completed,,2A_1A,South I,,,,,,,333,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-22,Frederick Douglass-PG,Gwynn Park,0,18,Gwynn Park,completed,,2A_1A,East II,,,,,,,529,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-22,Friendly,International HS at Largo,36,0,Friendly,completed,,2A_1A,East II,,,,,,,543,2026-10-19T13:38:10Z
+girls-flag-football,2026-27,regular,2026-09-22,Gaithersburg,James Hubert Blake,0,33,James Hubert Blake,completed,,4A_3A,West II,,,,,,,80,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-22,Green Street Academy,Edmondson-Westside,0,13,Edmondson-Westside,completed,,2A_1A,North II,,,,,,,244,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-22,Guilford Park,River Hill,6,19,River Hill,completed,,3A_2A,East I,,,,,,,529,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-22,Hammond,Oakland Mills,6,46,Oakland Mills,completed,,2A_1A,East I,,,,,,true,439,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-22,High Point,Bowie,,,High Point,completed,,4A_3A,North II,,,,,,true,288,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-22,Howard,Marriotts Ridge,0,19,Marriotts Ridge,completed,,3A_2A,East I,,,,,,,544,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-22,La Plata,Leonardtown,34,0,La Plata,completed,,2A_1A,South II,,,,,,,395,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-22,Long Reach,Mount Hebron,40,0,Long Reach,completed,,2A_1A,East I,,,,,,,455,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-22,McDonough,Huntingtown,26,12,McDonough,completed,,2A_1A,South II,,,,,,,409,2026-12-07T18:38:20Z
+girls-flag-football,2026-27,regular,2026-09-22,Northern-C,North Point,19,20,North Point,completed,,3A_2A,South II,,,,,,,439,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-22,Northwestern,Suitland,,,Suitland,completed,,4A_3A,East I,,,,,,true,559,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-22,Oxon Hill,Potomac,28,8,Oxon Hill,completed,,3A_2A,South I,,,,,,,394,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-22,Paul Laurence Dunbar,Digital Harbor,20,6,Paul Laurence Dunbar,completed,,2A_1A,North II,,,,,,,274,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-22,Richard Montgomery,Wheaton,14,0,Richard Montgomery,completed,,4A_3A,South I,,,,,,,349,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-22,Surrattsville,Fairmont Heights,6,40,Fairmont Heights,completed,,2A_1A,East II,,,,,,,573,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-22,Thomas Stone,Chopticon,0,26,Chopticon,completed,,3A_2A,South II,,,,,,,468,2026-10-20T13:03:16Z
+girls-flag-football,2026-27,regular,2026-09-22,Westlake,Great Mills,6,26,Great Mills,completed,,2A_1A,South II,,,,,,,425,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-22,Wilde Lake,Glenelg,12,39,Glenelg,completed,,2A_1A,East I,,,,,,,469,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-23,Bladensburg,Parkdale,7,6,Bladensburg,completed,,4A_3A,East I,,,,,,,515,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-23,Boonsboro,Smithsburg,22,20,Boonsboro,completed,,2A_1A,West I,,,,,,,4,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-23,Brunswick,Urbana,0,44,Urbana,completed,,2A_1A,West II,,,,,,,66,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-23,CMIT - North,Largo,7,18,Largo,completed,,2A_1A,East I,,,,,,,484,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-23,Catoctin,Tuscarora,19,33,Tuscarora,completed,,2A_1A,West II,,,,,,,80,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-23,Central,Laurel,0,25,Laurel,completed,,2A_1A,East II,,,,,,true,496,2026-10-19T13:30:55Z
+girls-flag-football,2026-27,regular,2026-09-23,Clear Spring,Oakdale,7,49,Oakdale,completed,,2A_1A,West I,,,,,,,20,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-23,Damascus,Watkins Mill,28,0,Damascus,completed,,3A_2A,West I,,,,,,,49,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-23,Hereford,Franklin,22,0,Hereford,completed,,2A_1A,North I,,,,,,,138,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-23,Linganore,Digital Harbor,37,0,Linganore,completed,,3A_2A,West I,,,,,,,6,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-23,Middletown,Frederick,12,28,Frederick,completed,,2A_1A,West II,,,,,,,95,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-23,Milford Mill Academy,New Town,,,Milford Mill Academy,completed,,3A_2A,North I,,,,,,true,214,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-23,National Academy Foundation (NAF),CITY NEIGHBORS,25,13,National Academy Foundation (NAF),completed,,2A_1A,North II,,,,,,,258,2026-10-20T14:42:34Z
+girls-flag-football,2026-27,regular,2026-09-23,Paint Branch,Springbrook,6,0,Paint Branch,completed,,4A_3A,South II,,,,,,,455,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-23,Patapsco,Perry Hall,0,62,Perry Hall,completed,,3A_2A,North II,,,,,,,289,2026-10-19T12:15:13Z
+girls-flag-football,2026-27,regular,2026-09-23,Pikesville,Parkville,24,7,Pikesville,completed,,2A_1A,North I,,,,,,,169,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-23,Poolesville,Seneca Valley,25,0,Poolesville,completed,,3A_2A,West II,,,,,,,110,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-23,Rockville,Albert Einstein,27,13,Rockville,completed,,3A_2A,West II,,,,,,,125,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-23,Sparrows Point,Overlea,12,6,Sparrows Point,completed,,2A_1A,North II,,,,,,,214,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-23,Thomas S. Wootton,Bethesda-CC,6,14,Bethesda-CC,completed,,4A_3A,West II,,,,,,,139,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-23,Williamsport,Walkersville,31,13,Williamsport,completed,,2A_1A,West I,,,,,,,49,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-24,CMIT - North,Surrattsville,47,0,CMIT - North,completed,,2A_1A,East I,,,,,,,485,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-24,Central,Potomac,25,12,Central,completed,,2A_1A,East II,,,,,,,504,2026-10-19T13:30:55Z
+girls-flag-football,2026-27,regular,2026-09-24,Crossland,Charles H. Flowers,0,6,Charles H. Flowers,completed,,3A_2A,South I,,,,,,,339,2026-10-19T13:05:42Z
+girls-flag-football,2026-27,regular,2026-09-24,Dr. Henry A. Wise,Suitland,26,0,Dr. Henry A. Wise,completed,,4A_3A,East II,,,,,,,626,2026-10-19T12:34:11Z
+girls-flag-football,2026-27,regular,2026-09-24,Green Street Academy,Lake Clifton,32,0,Green Street Academy,completed,,2A_1A,North II,,,,,,,245,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-24,Guilford Park,Centennial,45,6,Guilford Park,completed,,3A_2A,East I,,,,,,,530,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-24,Gwynn Park,Bowie,12,0,Gwynn Park,completed,,3A_2A,South I,,,,,,,363,2026-10-19T13:05:42Z
+girls-flag-football,2026-27,regular,2026-09-24,Henry E. Lackey,Great Mills,25,0,Henry E. Lackey,completed,,2A_1A,South II,,,,,,,380,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-24,High Point,Laurel,,,Laurel,completed,,4A_3A,North II,,,,,,true,289,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-24,La Plata,Chopticon,41,0,La Plata,completed,,2A_1A,South II,,,,,,,396,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-24,McDonough,Thomas Stone,52,6,McDonough,completed,,2A_1A,South II,,,,,,,410,2026-12-07T18:38:20Z
+girls-flag-football,2026-27,regular,2026-09-24,Northwood,John F. Kennedy,7,13,John F. Kennedy,completed,,3A_2A,West II,,,,,,,94,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-24,Paul Laurence Dunbar,Baltimore Polytechnic,6,44,Baltimore Polytechnic,completed,,2A_1A,North II,,,,,,true,275,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-24,Quince Orchard,Walter Johnson,14,18,Walter Johnson,completed,,4A_3A,West II,,,,,,,110,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-24,Randallstown,Western Tech,68,0,Randallstown,completed,,2A_1A,North I,,,,,,,184,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-24,Richard Montgomery,Montgomery Blair,13,12,Richard Montgomery,completed,,4A_3A,South I,,,,,,,350,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-24,Sherwood,Gaithersburg,44,0,Sherwood,completed,,3A_2A,West II,,,,,,true,138,2026-10-16T20:43:22Z
+girls-flag-football,2026-27,regular,2026-09-24,St. Charles,North Point,0,21,North Point,completed,,3A_2A,South II,,,,,,,456,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-25,Chesapeake-B,Dundalk,0,25,Dundalk,completed,,2A_1A,North II,,,,,,,199,2026-10-16T16:26:22Z
+girls-flag-football,2026-27,regular,2026-09-25,Clarksburg,Northwest,46,6,Clarksburg,completed,,4A_3A,West II,,,,,,,65,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-25,Eleanor Roosevelt,Northwestern,36,0,Eleanor Roosevelt,completed,,4A_3A,East I,,,,,,,552,2026-10-19T12:45:39Z
+girls-flag-football,2026-27,regular,2026-09-25,Loch Raven,Towson,18,6,Loch Raven,completed,,2A_1A,North I,,,,,,,154,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-25,Tuscarora,Urbana,0,47,Urbana,completed,,3A_2A,West I,,,,,,,35,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-26,Catonsville,Lansdowne,18,6,Catonsville,completed,,3A_2A,North I,,,,,,,168,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-26,Duval,Parkdale,18,19,Parkdale,completed,,4A_3A,East I,,,,,,,536,2026-10-19T12:39:56Z
+girls-flag-football,2026-27,regular,2026-09-26,Northwood,Wheaton,18,0,Northwood,completed,,3A_2A,West II,,,,,,,95,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-26,Thomas S. Wootton,Winston Churchill,0,19,Winston Churchill,completed,,4A_3A,West II,,,,,,,140,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-26,Walkersville,North Hagerstown,16,0,Walkersville,completed,,2A_1A,West II,,,,,,,110,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-26,Walt Whitman,Walter Johnson,0,6,Walter Johnson,completed,,4A_3A,South I,,,,,,,365,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-26,Williamsport,Oakdale,0,39,Oakdale,completed,,2A_1A,West I,,,,,,,50,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-28,ACCE,Western-B,1,0,ACCE,completed,,2A_1A,South I,,,,,,,289,2026-10-19T19:15:19Z
+girls-flag-football,2026-27,regular,2026-09-28,Albert Einstein,Winston Churchill,26,19,Albert Einstein,completed,,4A_3A,South I,,,,,,,320,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-28,Atholton,Mount Hebron,,,Atholton,completed,,3A_2A,East I,,,,,,true,515,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-28,Boonsboro,North Hagerstown,30,0,Boonsboro,completed,,2A_1A,West I,,,,,,true,5,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-28,Calvert,La Plata,,,Calvert,completed,,2A_1A,South II,,,,,,true,351,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-28,Carver Vocational-Technical,Patterson,0,34,Patterson,completed,,2A_1A,South I,,,,,,,305,2026-10-20T14:51:40Z
+girls-flag-football,2026-27,regular,2026-09-28,Clear Spring,Catoctin,30,27,Clear Spring,completed,,2A_1A,West I,,,,,,,21,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-28,Damascus,Northwest,32,0,Damascus,completed,,3A_2A,West I,,,,,,,50,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-28,Digital Harbor,Mergenthaler,6,30,Mergenthaler,completed,,4A_3A,North II,,,,,,,245,2026-10-26T14:00:07Z
+girls-flag-football,2026-27,regular,2026-09-28,Franklin,Dulaney,0,38,Dulaney,completed,,3A_2A,North I,,,,,,,185,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-28,Gaithersburg,Seneca Valley,0,8,Seneca Valley,completed,,4A_3A,West II,,,,,,,82,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-28,Glenelg,Marriotts Ridge,32,13,Glenelg,completed,,3A_2A,East II,,,,,,,606,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-28,Green Street Academy,Forest Park,0,26,Forest Park,completed,,2A_1A,North II,,,,,,,246,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-28,Guilford Park,Reservoir,,,Guilford Park,completed,,3A_2A,East I,,,,,,true,531,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-28,Hammond,Howard,8,34,Howard,completed,,2A_1A,East I,,,,,,,440,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-28,Henry E. Lackey,Huntingtown,9,17,Huntingtown,completed,,2A_1A,South II,,,,,,true,381,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-28,Hereford,Loch Raven,14,19,Loch Raven,completed,,2A_1A,North I,,,,,,,139,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-28,John F. Kennedy,Wheaton,12,26,Wheaton,completed,,4A_3A,South II,,,,,,,441,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-28,Lansdowne,Milford Mill Academy,0,33,Milford Mill Academy,completed,,3A_2A,North I,,,,,,,200,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-28,Linganore,Urbana,20,21,Urbana,completed,,3A_2A,West I,,,,,,,7,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-28,Long Reach,River Hill,14,0,Long Reach,completed,,2A_1A,East I,,,,,,,456,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-28,McDonough,Northern-C,13,21,Northern-C,completed,,2A_1A,South II,,,,,,,411,2026-12-07T18:38:20Z
+girls-flag-football,2026-27,regular,2026-09-28,Milford Mill Academy,Lansdowne,33,0,Milford Mill Academy,completed,,3A_2A,North I,,,,,,,215,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-28,National Academy Foundation (NAF),Baltimore Polytechnic,0,67,Baltimore Polytechnic,completed,,2A_1A,North II,,,,,,,259,2026-10-20T14:42:34Z
+girls-flag-football,2026-27,regular,2026-09-28,Patuxent,North Point,12,27,North Point,completed,,2A_1A,South II,,,,,,,364,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-28,Poolesville,Watkins Mill,,,Poolesville,completed,,3A_2A,West II,,,,,,true,111,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-28,Rockville,Richard Montgomery,0,6,Richard Montgomery,completed,,3A_2A,West II,,,,,,,126,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-28,Sherwood,Springbrook,19,18,Sherwood,completed,,3A_2A,West II,,,,,,,139,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-28,St. Charles,Chopticon,37,6,St. Charles,completed,,3A_2A,South II,,,,,,true,457,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-28,Thomas Stone,Great Mills,,,Great Mills,completed,,3A_2A,South II,,,,,,true,470,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-28,Western Tech,Woodlawn,19,18,Western Tech,completed,,2A_1A,North II,,,,,,,230,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-28,Westlake,Leonardtown,6,0,Westlake,completed,,2A_1A,South II,,,,,,,426,2026-10-16T15:51:30Z
+girls-flag-football,2026-27,regular,2026-09-28,Wilde Lake,Oakland Mills,0,42,Oakland Mills,completed,,2A_1A,East I,,,,,,,470,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-29,Bethesda-CC,Walter Johnson,,,Walter Johnson,completed,,4A_3A,South I,,,,,,true,335,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-29,Bladensburg,Northwestern,37,6,Bladensburg,completed,,4A_3A,East I,,,,,,,516,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-29,Bowie,Duval,,,Duval,completed,,4A_3A,East I,,,,,,true,502,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-29,CMIT - North,Oxon Hill,0,25,Oxon Hill,completed,,2A_1A,East I,,,,,,,486,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-29,CMIT - South,Friendly,,,,scheduled,Cancelled,2A_1A,East II,,,,,,,516,2026-10-20T12:55:43Z
+girls-flag-football,2026-27,regular,2026-09-29,Central,Largo,0,24,Largo,completed,,2A_1A,East II,,,,,,,497,2026-10-19T13:30:55Z
+girls-flag-football,2026-27,regular,2026-09-29,Charles H. Flowers,Dr. Henry A. Wise,0,6,Dr. Henry A. Wise,completed,,4A_3A,East II,,,,,,,607,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-29,Chesapeake-B,Patapsco,13,7,Chesapeake-B,completed,,2A_1A,North II,,,,,,,200,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-29,Clarksburg,Seneca Valley,43,0,Clarksburg,completed,,4A_3A,West II,,,,,,,66,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-29,Col. Zadok Magruder,James Hubert Blake,0,45,James Hubert Blake,completed,,3A_2A,West II,,,,,,,78,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-29,Eastern Tech,Dundalk,12,19,Dundalk,completed,,3A_2A,North II,,,,,,,260,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-29,Frederick Douglass-PG,Largo,6,27,Largo,completed,,2A_1A,East II,,,,,,,531,2026-10-16T16:28:35Z
+girls-flag-football,2026-27,regular,2026-09-29,Gwynn Park,Eleanor Roosevelt,12,6,Gwynn Park,completed,,3A_2A,South I,,,,,,true,364,2026-10-19T13:05:42Z
+girls-flag-football,2026-27,regular,2026-09-29,High Point,Suitland,,,High Point,completed,,4A_3A,North II,,,,,,true,290,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-29,International HS at Largo,Fairmont Heights,7,52,Fairmont Heights,completed,,2A_1A,East II,,,,,,,560,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-29,Laurel,Parkdale,13,14,Parkdale,completed,,4A_3A,North II,,,,,,,306,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-29,Middletown,Tuscarora,33,20,Middletown,completed,,2A_1A,West II,,,,,,,96,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-29,Overlea,Kenwood,6,13,Kenwood,completed,,3A_2A,North II,,,,,,,275,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-30,Carver A&T,Parkville,0,18,Parkville,completed,,2A_1A,North I,,,,,,,125,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-30,Centennial,River Hill,31,6,Centennial,completed,,3A_2A,East II,,,,,,,592,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-30,Damascus,Sherwood,7,12,Sherwood,completed,,3A_2A,West I,,,,,,,51,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-30,Duval,Suitland,12,0,Duval,completed,,4A_3A,East I,,,,,,,530,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-30,Friendly,Potomac,8,26,Potomac,completed,,2A_1A,East II,,,,,,true,547,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-30,Hammond,Atholton,6,32,Atholton,completed,,2A_1A,East I,,,,,,true,441,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-30,Hereford,Dulaney,8,12,Dulaney,completed,,2A_1A,North I,,,,,,,140,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-30,Montgomery Blair,John F. Kennedy,13,6,Montgomery Blair,completed,,4A_3A,South II,,,,,,,411,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-30,National Academy Foundation (NAF),Lake Clifton,32,0,National Academy Foundation (NAF),completed,,2A_1A,North II,,,,,,,260,2026-10-20T14:42:34Z
+girls-flag-football,2026-27,regular,2026-09-30,Northwood,Richard Montgomery,6,25,Richard Montgomery,completed,,3A_2A,West II,,,,,,true,97,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-30,Paint Branch,Wheaton,,,Paint Branch,completed,,4A_3A,South II,,,,,,true,456,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-30,Pikesville,Towson,42,0,Pikesville,completed,,2A_1A,North I,,,,,,,170,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-09-30,Poolesville,Albert Einstein,33,13,Poolesville,completed,,3A_2A,West II,,,,,,,112,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-09-30,Quince Orchard,Thomas S. Wootton,30,0,Quince Orchard,completed,,4A_3A,West II,,,,,,,111,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-09-30,Smithsburg,Linganore,12,37,Linganore,completed,,2A_1A,West I,,,,,,true,35,2026-10-16T15:59:27Z
+girls-flag-football,2026-27,regular,2026-09-30,Walkersville,Gov. Thomas Johnson,6,13,Gov. Thomas Johnson,completed,,2A_1A,West II,,,,,,true,111,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-01,ACCE,Mergenthaler,0,42,Mergenthaler,completed,,2A_1A,South I,,,,,,,288,2026-10-16T16:26:22Z
+girls-flag-football,2026-27,regular,2026-10-01,Bethesda-CC,Walt Whitman,0,39,Walt Whitman,completed,,4A_3A,South I,,,,,,,336,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-01,Boonsboro,Williamsport,46,13,Boonsboro,completed,,2A_1A,West I,,,,,,,6,2026-10-16T15:58:08Z
+girls-flag-football,2026-27,regular,2026-10-01,CMIT - North,Central,,,CMIT - North,completed,,2A_1A,East I,,,,,,true,487,2026-10-19T13:30:55Z
+girls-flag-football,2026-27,regular,2026-10-01,CMIT - South,Fairmont Heights,12,13,Fairmont Heights,completed,,2A_1A,East II,,,,,,,517,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-01,Chopticon,Leonardtown,0,29,Leonardtown,completed,,3A_2A,South II,,,,,,,486,2026-10-19T19:25:06Z
+girls-flag-football,2026-27,regular,2026-10-01,Col. Zadok Magruder,Paint Branch,0,33,Paint Branch,completed,,3A_2A,West II,,,,,,true,79,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-01,Crossland,Oxon Hill,13,18,Oxon Hill,completed,,3A_2A,South I,,,,,,,334,2026-10-19T13:05:42Z
+girls-flag-football,2026-27,regular,2026-10-01,Eleanor Roosevelt,Parkdale,,,Parkdale,completed,,4A_3A,East I,,,,,,true,545,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-01,Gov. Thomas Johnson,South Hagerstown,44,18,Gov. Thomas Johnson,completed,,4A_3A,West I,,,,,,,21,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-01,Green Street Academy,MD - City Neighbors,47,0,Green Street Academy,completed,,2A_1A,North II,,,,,,,241,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-01,Gwynn Park,Largo,6,0,Gwynn Park,completed,,3A_2A,South I,,,,,,,365,2026-10-19T13:05:42Z
+girls-flag-football,2026-27,regular,2026-10-01,High Point,Northwestern,,,High Point,completed,,4A_3A,North II,,,,,,true,291,2026-10-19T12:25:57Z
+girls-flag-football,2026-27,regular,2026-10-01,Laurel,Bladensburg,7,0,Laurel,completed,,4A_3A,North II,,,,,,,307,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-01,Oakdale,Tuscarora,42,6,Oakdale,completed,,3A_2A,West I,,,,,,,20,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-01,Patuxent,Great Mills,6,2,Patuxent,completed,,2A_1A,South II,,,,,,,365,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-01,Paul Laurence Dunbar,Forest Park,7,6,Paul Laurence Dunbar,completed,,2A_1A,North II,,,,,,,276,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-01,Walter Johnson,Winston Churchill,20,18,Walter Johnson,completed,,4A_3A,South I,,,,,,,382,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-01,Watkins Mill,Northwest,7,6,Watkins Mill,completed,,3A_2A,West II,,,,,,,157,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-02,Bowie,Charles H. Flowers,0,18,Charles H. Flowers,completed,,4A_3A,East I,,,,,,,503,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-02,Frederick Douglass-PG,Dr. Henry A. Wise,0,28,Dr. Henry A. Wise,completed,,2A_1A,East II,,,,,,true,532,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-02,Middletown,Walkersville,19,12,Middletown,completed,,2A_1A,West II,,,,,,,97,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-02,Randallstown,Catonsville,27,0,Randallstown,completed,,2A_1A,North I,,,,,,true,185,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-02,Sparrows Point,Perry Hall,6,25,Perry Hall,completed,,2A_1A,North II,,,,,,,215,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-05,Albert Einstein,Wheaton,33,2,Albert Einstein,completed,,4A_3A,South I,,,,,,,322,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-05,Atholton,Guilford Park,7,27,Guilford Park,completed,,3A_2A,East I,,,,,,,517,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-05,Baltimore Polytechnic,Patterson,20,0,Baltimore Polytechnic,completed,,3A_2A,North II,,,,,,,306,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-05,Bethesda-CC,Winston Churchill,6,12,Winston Churchill,completed,,4A_3A,South I,,,,,,,337,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-05,Calvert,Chopticon,32,0,Calvert,completed,,2A_1A,South II,,,,,,,352,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-05,Carver Vocational-Technical,Edmondson-Westside,0,21,Edmondson-Westside,completed,,2A_1A,South I,,,,,,,306,2026-10-20T14:51:40Z
+girls-flag-football,2026-27,regular,2026-10-05,Clear Spring,Smithsburg,0,20,Smithsburg,completed,,2A_1A,West I,,,,,,,22,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-05,Digital Harbor,Western-B,0,1,Western-B,completed,,4A_3A,North II,,,,,,true,246,2026-10-26T14:00:07Z
+girls-flag-football,2026-27,regular,2026-10-05,Great Mills,Leonardtown,6,12,Leonardtown,completed,,3A_2A,South II,,,,,,,502,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-05,Green Street Academy,ACCE,,,Green Street Academy,completed,,2A_1A,North II,,,,,,true,247,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-05,Hammond,River Hill,0,50,River Hill,completed,,2A_1A,East I,,,,,,,442,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-05,Henry E. Lackey,McDonough,18,19,McDonough,completed,,2A_1A,South II,,,,,,,382,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-05,Kenwood,Perry Hall,12,30,Perry Hall,completed,,4A_3A,North I,,,,,,,186,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-05,La Plata,North Point,13,14,North Point,completed,,2A_1A,South II,,,,,,,398,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-05,Linganore,Frederick,35,8,Linganore,completed,,3A_2A,West I,,,,,,,9,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-05,Long Reach,Howard,7,12,Howard,completed,,2A_1A,East I,,,,,,true,457,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-05,National Academy Foundation (NAF),Paul Laurence Dunbar,0,40,Paul Laurence Dunbar,completed,,2A_1A,North II,,,,,,,261,2026-10-20T14:42:34Z
+girls-flag-football,2026-27,regular,2026-10-05,Northern-C,Thomas Stone,54,0,Northern-C,completed,,3A_2A,South II,,,,,,,441,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-05,Northwest,Seneca Valley,15,7,Northwest,completed,,4A_3A,West II,,,,,,,97,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-05,Oakdale,South Hagerstown,48,0,Oakdale,completed,,3A_2A,West I,,,,,,,24,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-05,Oakland Mills,Glenelg,19,26,Glenelg,completed,,3A_2A,East I,,,,,,,561,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-05,Overlea,Dundalk,0,29,Dundalk,completed,,3A_2A,North II,,,,,,,276,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-05,Patuxent,Huntingtown,0,39,Huntingtown,completed,,2A_1A,South II,,,,,,,366,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-05,Poolesville,Clarksburg,15,33,Clarksburg,completed,,3A_2A,West II,,,,,,,113,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-05,Reservoir,Marriotts Ridge,0,45,Marriotts Ridge,completed,,3A_2A,East I,,,,,,,576,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-05,Sherwood,James Hubert Blake,13,21,James Hubert Blake,completed,,3A_2A,West II,,,,,,true,141,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-05,Thomas S. Wootton,Walt Whitman,0,47,Walt Whitman,completed,,4A_3A,West II,,,,,,,142,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-05,Towson,Parkville,14,12,Towson,completed,,3A_2A,North I,,,,,,,246,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-05,Tuscarora,North Hagerstown,13,6,Tuscarora,completed,,3A_2A,West I,,,,,,,38,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-05,Watkins Mill,Springbrook,19,6,Watkins Mill,completed,,3A_2A,West II,,,,,,,158,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-05,Westlake,St. Charles,0,12,St. Charles,completed,,2A_1A,South II,,,,,,,427,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-05,Wilde Lake,Mount Hebron,24,6,Wilde Lake,completed,,2A_1A,East I,,,,,,,471,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-06,CMIT - North,Crossland,28,7,CMIT - North,completed,,2A_1A,East I,,,,,,,488,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-06,Carver A&T,Dulaney,6,22,Dulaney,completed,,2A_1A,North I,,,,,,true,124,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-06,Carver Vocational-Technical,Digital Harbor,3,0,Carver Vocational-Technical,completed,,2A_1A,South I,,,,,,,307,2026-10-20T14:51:40Z
+girls-flag-football,2026-27,regular,2026-10-06,Central,Gwynn Park,0,12,Gwynn Park,completed,,2A_1A,East II,,,,,,true,499,2026-10-19T13:30:55Z
+girls-flag-football,2026-27,regular,2026-10-06,Col. Zadok Magruder,Richard Montgomery,2,18,Richard Montgomery,completed,,3A_2A,West II,,,,,,,80,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-06,Damascus,Walter Johnson,21,7,Damascus,completed,,3A_2A,West I,,,,,,,52,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-06,Duval,Northwestern,20,27,Northwestern,completed,,4A_3A,East I,,,,,,,531,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-06,Edmondson-Westside,Lake Clifton,50,0,Edmondson-Westside,completed,,2A_1A,South I,,,,,,,321,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-06,Fairmont Heights,Potomac,20,6,Fairmont Heights,completed,,3A_2A,South I,,,,,,true,352,2026-10-19T13:05:42Z
+girls-flag-football,2026-27,regular,2026-10-06,Forest Park,Mergenthaler,47,20,Forest Park,completed,,2A_1A,South I,,,,,,true,336,2026-10-16T16:26:22Z
+girls-flag-football,2026-27,regular,2026-10-06,Frederick Douglass-PG,Largo,6,27,Largo,completed,,2A_1A,East II,,,,,,,533,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-06,Friendly,Oxon Hill,6,39,Oxon Hill,completed,,2A_1A,East II,,,,,,true,548,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-06,High Point,Bladensburg,,,Bladensburg,completed,,4A_3A,North II,,,,,,true,292,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-06,John F. Kennedy,Paint Branch,0,47,Paint Branch,completed,,4A_3A,South II,,,,,,,443,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-06,Laurel,Eleanor Roosevelt,0,6,Eleanor Roosevelt,completed,,4A_3A,North II,,,,,,,308,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-06,Northwood,Gaithersburg,19,0,Northwood,completed,,3A_2A,West II,,,,,,,96,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-06,Parkdale,Dr. Henry A. Wise,6,12,Dr. Henry A. Wise,completed,,4A_3A,East I,,,,,,,578,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-06,Quince Orchard,Winston Churchill,26,0,Quince Orchard,completed,,4A_3A,West II,,,,,,,109,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-06,Rockville,Montgomery Blair,0,31,Rockville,completed,,3A_2A,West II,,,,,,true,127,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-06,Surrattsville,Bowie,0,24,Bowie,completed,,2A_1A,East II,,,,,,true,574,2026-10-19T13:06:08Z
+girls-flag-football,2026-27,regular,2026-10-07,Albert Einstein,Bethesda-CC,6,14,Bethesda-CC,completed,,4A_3A,South I,,,,,,,323,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-07,Baltimore Polytechnic,Marriotts Ridge,24,0,Baltimore Polytechnic,completed,,3A_2A,North II,,,,,,,307,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-07,Boonsboro,South Hagerstown,48,6,Boonsboro,completed,,2A_1A,West I,,,,,,,7,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-07,Brunswick,Middletown,6,44,Middletown,completed,,2A_1A,West II,,,,,,,67,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-07,CMIT - North,Gwynn Park,0,18,Gwynn Park,completed,,2A_1A,East I,,,,,,,489,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-07,Charles H. Flowers,Suitland,14,6,Charles H. Flowers,completed,,4A_3A,East II,,,,,,,609,2026-10-20T01:54:43Z
+girls-flag-football,2026-27,regular,2026-10-07,Clear Spring,Walkersville,26,6,Clear Spring,completed,,2A_1A,West I,,,,,,,23,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-07,Col. Zadok Magruder,Springbrook,6,21,Springbrook,completed,,3A_2A,West II,,,,,,true,81,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-07,Gov. Thomas Johnson,Urbana,7,25,Urbana,completed,,4A_3A,West I,,,,,,,23,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-07,Hereford,Pikesville,0,34,Pikesville,completed,,2A_1A,North I,,,,,,,141,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-07,High Point,Duval,,,Duval,completed,,4A_3A,North II,,,,,,true,293,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-07,James Hubert Blake,Wheaton,0,6,Wheaton,completed,,4A_3A,South II,,,,,,,428,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-07,Patuxent,St. Charles,6,52,St. Charles,completed,,2A_1A,South II,,,,,,,363,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-07,Randallstown,Woodlawn,18,0,Randallstown,completed,,2A_1A,North I,,,,,,,186,2026-10-19T12:17:24Z
+girls-flag-football,2026-27,regular,2026-10-07,Sherwood,Thomas S. Wootton,47,0,Sherwood,completed,,3A_2A,West II,,,,,,true,142,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-07,Sparrows Point,Patapsco,31,0,Sparrows Point,completed,,2A_1A,North II,,,,,,,216,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-07,Tuscarora,Frederick,0,27,Frederick,completed,,3A_2A,West I,,,,,,,39,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-07,Watkins Mill,Seneca Valley,30,6,Watkins Mill,completed,,3A_2A,West II,,,,,,,159,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-07,Williamsport,North Hagerstown,28,19,Williamsport,completed,,2A_1A,West I,,,,,,,52,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-08,Bladensburg,Eleanor Roosevelt,14,13,Bladensburg,completed,,4A_3A,East I,,,,,,,519,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-08,Bowie,Parkdale,0,12,Parkdale,completed,,4A_3A,East I,,,,,,,505,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-08,Central,Frederick Douglass-PG,6,12,Frederick Douglass-PG,completed,,2A_1A,East II,,,,,,,500,2026-10-19T13:30:55Z
+girls-flag-football,2026-27,regular,2026-10-08,Chesapeake-B,Eastern Tech,0,20,Eastern Tech,completed,,2A_1A,North II,,,,,,,201,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-08,Col. Zadok Magruder,Sherwood,6,38,Sherwood,completed,,3A_2A,West II,,,,,,,82,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-08,Damascus,Clarksburg,33,13,Damascus,completed,,3A_2A,West I,,,,,,true,53,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-08,Edmondson-Westside,Mergenthaler,8,14,Mergenthaler,completed,,2A_1A,South I,,,,,,true,322,2026-10-16T16:26:22Z
+girls-flag-football,2026-27,regular,2026-10-08,Forest Park,Patterson,18,6,Forest Park,completed,,2A_1A,South I,,,,,,,337,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-08,Friendly,Crossland,6,7,Crossland,completed,,2A_1A,East II,,,,,,,549,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-08,Gaithersburg,Northwest,,,Northwest,completed,,4A_3A,West II,,,,,,true,84,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-08,Green Street Academy,Baltimore Polytechnic,7,25,Baltimore Polytechnic,completed,,2A_1A,North II,,,,,,,248,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-08,Henry E. Lackey,Westlake,40,18,Henry E. Lackey,completed,,2A_1A,South II,,,,,,,383,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-08,International HS at Largo,Suitland,0,40,Suitland,completed,,2A_1A,East II,,,,,,,561,2026-10-19T13:06:08Z
+girls-flag-football,2026-27,regular,2026-10-08,Laurel,Dr. Henry A. Wise,12,6,Laurel,completed,,4A_3A,North II,,,,,,,309,2026-10-19T12:27:49Z
+girls-flag-football,2026-27,regular,2026-10-08,National Academy Foundation (NAF),ACCE,22,12,National Academy Foundation (NAF),completed,,2A_1A,North II,,,,,,true,262,2026-10-20T14:42:34Z
+girls-flag-football,2026-27,regular,2026-10-08,North Point,Leonardtown,40,25,North Point,completed,,4A_3A,East II,,,,,,,594,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-08,Northern-C,Great Mills,45,0,Northern-C,completed,,3A_2A,South II,,,,,,,442,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-08,Paul Laurence Dunbar,Western-B,13,18,Western-B,completed,,2A_1A,North II,,,,,,,278,2026-10-20T13:43:41Z
+girls-flag-football,2026-27,regular,2026-10-08,Quince Orchard,Walt Whitman,7,27,Walt Whitman,completed,,4A_3A,West II,,,,,,,112,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-08,Surrattsville,Largo,0,39,Largo,completed,,2A_1A,East II,,,,,,,575,2026-10-19T13:06:08Z
+girls-flag-football,2026-27,regular,2026-10-08,Western Tech,New Town,0,26,New Town,completed,,2A_1A,North II,,,,,,true,231,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-09,Carver A&T,Franklin,12,2,Carver A&T,completed,,2A_1A,North I,,,,,,,126,2026-10-19T12:50:56Z
+girls-flag-football,2026-27,regular,2026-10-09,Catoctin,Walkersville,14,25,Walkersville,completed,,2A_1A,West II,,,,,,,82,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-09,Fairmont Heights,Oxon Hill,0,6,Oxon Hill,completed,,3A_2A,South I,,,,,,,353,2026-10-19T13:05:42Z
+girls-flag-football,2026-27,regular,2026-10-09,Loch Raven,Dulaney,19,14,Loch Raven,completed,,2A_1A,North I,,,,,,,156,2026-10-16T16:18:57Z
+girls-flag-football,2026-27,regular,2026-10-09,Northwestern,Charles H. Flowers,6,22,Charles H. Flowers,completed,,4A_3A,East I,,,,,,,564,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-10,Boonsboro,Urbana,0,20,Urbana,completed,,2A_1A,West I,,,,,,,2,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-12,ACCE,Digital Harbor,3,0,ACCE,completed,,2A_1A,South I,,,,,,,292,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-12,Boonsboro,Clear Spring,35,0,Boonsboro,completed,,2A_1A,West I,,,,,,,8,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-12,Calvert,Great Mills,32,7,Calvert,completed,,2A_1A,South II,,,,,,,353,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-12,Carver A&T,Loch Raven,,,Loch Raven,completed,,2A_1A,North I,,,,,,true,127,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-12,Carver Vocational-Technical,Forest Park,0,34,Forest Park,completed,,2A_1A,South I,,,,,,,308,2026-10-20T14:51:40Z
+girls-flag-football,2026-27,regular,2026-10-12,Col. Zadok Magruder,Walter Johnson,6,38,Walter Johnson,completed,,3A_2A,West II,,,,,,true,83,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-12,Damascus,James Hubert Blake,26,20,Damascus,completed,,3A_2A,West I,,,,,,,54,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-12,Eastern Tech,Patapsco,58,0,Eastern Tech,completed,,3A_2A,North II,,,,,,,262,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-12,Edmondson-Westside,Baltimore Polytechnic,0,44,Baltimore Polytechnic,completed,,2A_1A,South I,,,,,,true,323,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-12,Franklin,Parkville,0,19,Parkville,completed,,3A_2A,North I,,,,,,,187,2026-10-19T12:14:23Z
+girls-flag-football,2026-27,regular,2026-10-12,Guilford Park,Oakland Mills,19,31,Oakland Mills,completed,,3A_2A,East I,,,,,,,533,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-12,Hammond,Reservoir,8,31,Reservoir,completed,,2A_1A,East I,,,,,,,443,2026-10-20T13:34:37Z
+girls-flag-football,2026-27,regular,2026-10-12,Henry E. Lackey,North Point,0,21,North Point,completed,,2A_1A,South II,,,,,,,384,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-12,Hereford,Towson,12,36,Towson,completed,,2A_1A,North I,,,,,,,142,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-12,Howard,Glenelg,20,26,Glenelg,completed,,3A_2A,East I,,,,,,,547,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-12,Huntingtown,Chopticon,28,0,Huntingtown,completed,,3A_2A,South II,,,,,,,429,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-12,La Plata,St. Charles,6,0,La Plata,completed,,2A_1A,South II,,,,,,,399,2026-10-16T16:35:49Z
+girls-flag-football,2026-27,regular,2026-10-12,Linganore,Oakdale,27,26,Linganore,completed,,3A_2A,West I,,,,,,,10,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-12,Long Reach,Atholton,14,6,Long Reach,completed,,2A_1A,East I,,,,,,,458,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-12,Marriotts Ridge,Mount Hebron,,,Marriotts Ridge,completed,,3A_2A,East II,,,,,,true,623,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-12,McDonough,Leonardtown,51,19,McDonough,completed,,2A_1A,South II,,,,,,true,414,2026-12-07T18:38:20Z
+girls-flag-football,2026-27,regular,2026-10-12,National Academy Foundation (NAF),Mergenthaler,0,54,Mergenthaler,completed,,2A_1A,North II,,,,,,true,263,2026-10-20T14:42:34Z
+girls-flag-football,2026-27,regular,2026-10-12,New Town,Woodlawn,25,0,New Town,completed,,3A_2A,North I,,,,,,,232,2026-10-17T12:30:20Z
+girls-flag-football,2026-27,regular,2026-10-12,North Hagerstown,South Hagerstown,21,20,North Hagerstown,completed,,3A_2A,West I,,,,,,,68,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-12,Patuxent,Northern-C,0,47,Northern-C,completed,,2A_1A,South II,,,,,,true,367,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-12,Pikesville,Dulaney,26,20,Pikesville,completed,,2A_1A,North I,,,,,,,172,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-12,Smithsburg,Walkersville,43,0,Smithsburg,completed,,2A_1A,West I,,,,,,,37,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-12,Thomas S. Wootton,Springbrook,13,19,Springbrook,completed,,4A_3A,West II,,,,,,,144,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-12,Westlake,Thomas Stone,2,0,Westlake,completed,,2A_1A,South II,,,,,,,429,2026-10-16T16:35:49Z
+girls-flag-football,2026-27,regular,2026-10-12,Wilde Lake,River Hill,0,18,River Hill,completed,,2A_1A,East I,,,,,,,472,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-12,Williamsport,Brunswick,12,26,Brunswick,completed,,2A_1A,West I,,,,,,,53,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-13,Bladensburg,Duval,6,0,Bladensburg,completed,,4A_3A,East I,,,,,,,520,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-13,CMIT - North,Friendly,19,0,CMIT - North,completed,,2A_1A,East I,,,,,,,490,2026-10-19T13:30:55Z
+girls-flag-football,2026-27,regular,2026-10-13,CMIT - South,Northwestern,13,12,CMIT - South,completed,,2A_1A,East II,,,,,,,518,2026-10-19T13:33:12Z
+girls-flag-football,2026-27,regular,2026-10-13,Catonsville,Milford Mill Academy,0,6,Milford Mill Academy,completed,,3A_2A,North I,,,,,,,170,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-13,Clarksburg,Wheaton,36,0,Clarksburg,completed,,4A_3A,West II,,,,,,,69,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-13,Crossland,Fairmont Heights,7,0,Crossland,completed,,3A_2A,South I,,,,,,,337,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-13,Eleanor Roosevelt,Dr. Henry A. Wise,6,19,Dr. Henry A. Wise,completed,,4A_3A,East I,,,,,,,548,2026-10-17T13:19:52Z
+girls-flag-football,2026-27,regular,2026-10-13,Frederick Douglass-PG,Gwynn Park,0,14,Gwynn Park,completed,,2A_1A,East II,,,,,,,535,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-13,Gaithersburg,Paint Branch,,,Paint Branch,completed,,4A_3A,West II,,,,,,true,85,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-13,International HS at Largo,Largo,0,64,Largo,completed,,2A_1A,East II,,,,,,true,562,2026-10-19T13:06:08Z
+girls-flag-football,2026-27,regular,2026-10-13,Laurel,Bowie,12,6,Laurel,completed,,4A_3A,North II,,,,,,,310,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-13,Northwood,Montgomery Blair,24,0,Northwood,completed,,3A_2A,West II,,,,,,,98,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-13,Parkdale,Suitland,6,0,Parkdale,completed,,4A_3A,East I,,,,,,,580,2026-10-19T12:36:03Z
+girls-flag-football,2026-27,regular,2026-10-13,Poolesville,Walt Whitman,24,26,Walt Whitman,completed,,3A_2A,West II,,,,,,,114,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-13,Watkins Mill,Winston Churchill,19,7,Watkins Mill,completed,,3A_2A,West II,,,,,,,160,2026-10-16T15:51:26Z
+girls-flag-football,2026-27,regular,2026-10-14,Atholton,Glenelg,,,Glenelg,completed,,3A_2A,East I,,,,,,true,520,2026-10-16T16:18:32Z
+girls-flag-football,2026-27,regular,2026-10-14,Atholton,Oakland Mills,,,Oakland Mills,completed,,3A_2A,East I,,,,,,true,519,2026-10-16T16:18:32Z
+girls-flag-football,2026-27,regular,2026-10-14,Bethesda-CC,Richard Montgomery,13,12,Bethesda-CC,completed,,4A_3A,South I,,,,,,,339,2026-10-20T13:03:36Z
+girls-flag-football,2026-27,regular,2026-10-14,Boonsboro,Frederick,27,49,Frederick,completed,,2A_1A,West I,,,,,,,9,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-14,Brunswick,South Hagerstown,39,0,Brunswick,completed,,2A_1A,West II,,,,,,,69,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-14,Calvert,Huntingtown,13,12,Calvert,completed,,2A_1A,South II,,,,,,,354,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-14,Central,Surrattsville,24,0,Central,completed,,2A_1A,East II,,,,,,,501,2026-10-19T13:31:18Z
+girls-flag-football,2026-27,regular,2026-10-14,Clear Spring,North Hagerstown,12,13,North Hagerstown,completed,,2A_1A,West I,,,,,,,26,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-14,Col. Zadok Magruder,Rockville,13,32,Rockville,completed,,3A_2A,West II,,,,,,,84,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-14,Crossland,Potomac,2,0,Crossland,completed,,3A_2A,South I,,,,,,,338,2026-10-19T13:05:42Z
+girls-flag-football,2026-27,regular,2026-10-14,Damascus,Thomas S. Wootton,41,0,Damascus,completed,,3A_2A,West I,,,,,,,55,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-14,Dundalk,Perry Hall,12,7,Dundalk,completed,,4A_3A,North I,,,,,,,172,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-14,Frederick Douglass-PG,St. Charles,0,21,St. Charles,completed,,2A_1A,East II,,,,,,true,536,2026-10-19T00:44:22Z
+girls-flag-football,2026-27,regular,2026-10-14,Friendly,Fairmont Heights,18,29,Fairmont Heights,completed,,2A_1A,East II,,,,,,true,551,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-14,Green Street Academy,Carver Vocational-Technical,12,0,Green Street Academy,completed,,2A_1A,North II,,,,,,,250,2026-10-16T16:26:22Z
+girls-flag-football,2026-27,regular,2026-10-14,Guilford Park,Howard,,,Guilford Park,completed,,3A_2A,East I,,,,,,true,534,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-14,Hammond,Marriotts Ridge,0,39,Marriotts Ridge,completed,,2A_1A,East I,,,,,,,445,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-14,Hammond,Wilde Lake,7,31,Wilde Lake,completed,,2A_1A,East I,,,,,,,444,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-14,High Point,Charles H. Flowers,0,8,Charles H. Flowers,completed,,4A_3A,North II,,,,,,,294,2026-10-20T01:54:11Z
+girls-flag-football,2026-27,regular,2026-10-14,Howard,Oakland Mills,27,20,Howard,completed,,3A_2A,East I,,,,,,,549,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-14,John F. Kennedy,Springbrook,0,31,Springbrook,completed,,4A_3A,South II,,,,,,,444,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-14,Largo,Oxon Hill,0,6,Oxon Hill,completed,,3A_2A,South I,,,,,,,385,2026-10-19T13:16:19Z
+girls-flag-football,2026-27,regular,2026-10-14,Long Reach,Glenelg,6,13,Glenelg,completed,,2A_1A,East I,,,,,,true,460,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-14,Long Reach,Guilford Park,28,6,Long Reach,completed,,2A_1A,East I,,,,,,true,461,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-14,Marriotts Ridge,River Hill,,,Marriotts Ridge,completed,,3A_2A,East II,,,,,,true,624,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-14,Middletown,Linganore,19,28,Linganore,completed,,2A_1A,West II,,,,,,,99,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-14,Montgomery Blair,James Hubert Blake,0,32,James Hubert Blake,completed,,4A_3A,South II,,,,,,,414,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-14,Mount Hebron,River Hill,,,River Hill,completed,,3A_2A,East II,,,,,,true,638,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-14,Northwood,Albert Einstein,0,18,Albert Einstein,completed,,3A_2A,West II,,,,,,,99,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-14,Reservoir,Mount Hebron,0,6,Mount Hebron,completed,,3A_2A,East I,,,,,,,577,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-14,Sherwood,Northwest,45,0,Sherwood,completed,,3A_2A,West II,,,,,,,144,2026-10-16T16:54:01Z
+girls-flag-football,2026-27,regular,2026-10-14,Smithsburg,Catoctin,47,7,Smithsburg,completed,,2A_1A,West I,,,,,,,38,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-14,Sparrows Point,Kenwood,13,12,Sparrows Point,completed,,2A_1A,North II,,,,,,,217,2026-10-16T17:53:20Z
+girls-flag-football,2026-27,regular,2026-10-14,Tuscarora,Gov. Thomas Johnson,20,7,Tuscarora,completed,,3A_2A,West I,,,,,,,40,2026-10-16T15:51:25Z
+girls-flag-football,2026-27,regular,2026-10-14,Walkersville,Oakdale,0,34,Oakdale,completed,,2A_1A,West II,,,,,,,116,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-14,Wilde Lake,Reservoir,7,12,Reservoir,completed,,2A_1A,East I,,,,,,,474,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-15,CMIT - South,Largo,0,6,Largo,completed,,2A_1A,East II,,,,,,true,519,2026-10-19T13:33:12Z
+girls-flag-football,2026-27,regular,2026-10-15,Central,International HS at Largo,45,0,Central,completed,,2A_1A,East II,,,,,,,502,2026-10-19T13:30:55Z
+girls-flag-football,2026-27,regular,2026-10-15,Clarksburg,Paint Branch,,,Clarksburg,completed,,4A_3A,West II,,,,,,true,70,2026-10-16T16:18:45Z
+girls-flag-football,2026-27,regular,2026-10-15,Edmondson-Westside,Patterson,0,31,Patterson,completed,,2A_1A,South I,,,,,,,324,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-15,Eleanor Roosevelt,North Point,6,26,North Point,completed,,4A_3A,East I,,,,,,,549,2026-10-17T13:19:52Z
+girls-flag-football,2026-27,regular,2026-10-15,Forest Park,Baltimore Polytechnic,6,19,Baltimore Polytechnic,completed,,2A_1A,South I,,,,,,,339,2026-10-17T13:29:41Z
+girls-flag-football,2026-27,regular,2026-10-15,Laurel,Suitland,0,18,Laurel,completed,,4A_3A,North II,,,,,,true,311,2026-10-18T11:30:03Z
+girls-flag-football,2026-27,regular,2026-10-15,National Academy Foundation (NAF),Western-B,1,0,National Academy Foundation (NAF),completed,,2A_1A,North II,,,,,,,264,2026-10-20T14:42:34Z
+girls-flag-football,2026-27,regular,2026-10-15,Paul Laurence Dunbar,Mergenthaler,0,18,Mergenthaler,completed,,2A_1A,North II,,,,,,,281,2026-10-16T16:29:15Z
+girls-flag-football,2026-27,regular,2026-10-15,Quince Orchard,Seneca Valley,19,0,Quince Orchard,completed,,4A_3A,West II,,,,,,,113,2026-10-19T12:50:29Z
+girls-flag-football,2026-27,regular,2026-10-15,Randallstown,Milford Mill Academy,13,12,Randallstown,completed,,2A_1A,North I,,,,,,,187,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-15,Western Tech,Lansdowne,0,14,Lansdowne,completed,,2A_1A,North II,,,,,,,232,2026-10-16T15:21:55Z
+girls-flag-football,2026-27,regular,2026-10-15,Westlake,Chopticon,13,0,Westlake,completed,,2A_1A,South II,,,,,,,431,2026-10-19T11:38:25Z
+girls-flag-football,2026-27,regular,2026-10-16,Baltimore Polytechnic,Centennial,84,0,Baltimore Polytechnic,completed,,3A_2A,North II,,,,,,,311,2026-10-19T13:19:35Z
+girls-flag-football,2026-27,regular,2026-10-16,Bladensburg,Dr. Henry A. Wise,0,13,Dr. Henry A. Wise,completed,,4A_3A,East I,,,,,,,521,2026-10-19T12:30:18Z
+girls-flag-football,2026-27,regular,2026-10-16,Patterson,Western-B,1,0,Patterson,completed,,3A_2A,North II,,,,,,,324,2026-10-19T19:21:08Z
+girls-flag-football,2026-27,regular,2026-10-16,Potomac,High Point,6,27,High Point,completed,,3A_2A,South I,,,,,,true,415,2026-10-20T13:03:16Z
+girls-flag-football,2026-27,regular,2026-10-16,Smithsburg,South Hagerstown,52,0,Smithsburg,completed,,2A_1A,West I,,,,,,,40,2026-10-19T12:06:44Z
+girls-flag-football,2026-27,regular,2026-10-17,Atholton,Howard,19,39,Howard,completed,,3A_2A,East I,,,,,,,521,2026-10-19T13:18:31Z
+girls-flag-football,2026-27,regular,2026-10-17,CMIT - North,Frederick Douglass-PG,13,0,CMIT - North,completed,,2A_1A,East I,,,,,,,491,2026-10-17T21:11:41Z
+girls-flag-football,2026-27,regular,2026-10-17,Duval,Charles H. Flowers,6,12,Charles H. Flowers,completed,,4A_3A,East I,,,,,,,534,2026-10-19T12:38:21Z
+girls-flag-football,2026-27,regular,2026-10-17,Frederick,Urbana,12,38,Urbana,completed,,4A_3A,West I,,,,,,,8,2026-10-17T17:51:05Z
+girls-flag-football,2026-27,regular,2026-10-17,Northern-C,Leonardtown,33,6,Northern-C,completed,,3A_2A,South II,,,,,,,444,2026-10-19T12:46:02Z
+girls-flag-football,2026-27,regular,2026-10-17,Northwestern,Parkdale,18,20,Parkdale,completed,,4A_3A,East I,,,,,,,566,2026-10-17T19:12:13Z
+girls-flag-football,2026-27,regular,2026-10-17,Paul Laurence Dunbar,Patterson,0,6,Patterson,completed,,2A_1A,North II,,,,,,,279,2026-10-18T17:13:40Z
+girls-flag-football,2026-27,regular,2026-10-17,Surrattsville,Gwynn Park,0,2,Gwynn Park,completed,,2A_1A,East II,,,,,,,579,2026-10-19T13:13:13Z
+girls-flag-football,2026-27,regular,2026-10-19,Albert Einstein,Richard Montgomery,14,27,Richard Montgomery,completed,,4A_3A,South I,,,,,,,325,2026-10-20T12:18:26Z
+girls-flag-football,2026-27,regular,2026-10-19,Bowie,Eleanor Roosevelt,0,30,Eleanor Roosevelt,completed,,4A_3A,East I,,,,,,,507,2026-10-20T12:58:17Z
+girls-flag-football,2026-27,regular,2026-10-19,Brunswick,Walkersville,7,6,Brunswick,completed,,2A_1A,West II,,,,,,,70,2026-10-20T00:32:08Z
+girls-flag-football,2026-27,regular,2026-10-19,CMIT - South,Surrattsville,2,0,CMIT - South,completed,,2A_1A,East II,,,,,,,522,2026-10-20T12:55:43Z
+girls-flag-football,2026-27,regular,2026-10-19,Calvert,Northern-C,0,25,Northern-C,completed,,2A_1A,South II,,,,,,,355,2026-10-20T11:07:02Z
+girls-flag-football,2026-27,regular,2026-10-19,Catoctin,Middletown,6,47,Middletown,completed,,2A_1A,West II,,,,,,,84,2026-10-20T12:48:55Z
+girls-flag-football,2026-27,regular,2026-10-19,Chesapeake-B,Overlea,12,27,Overlea,completed,,2A_1A,North II,,,,,,true,202,2026-10-20T12:58:08Z
+girls-flag-football,2026-27,regular,2026-10-19,Chopticon,Great Mills,0,18,Great Mills,completed,,3A_2A,South II,,,,,,,489,2026-10-19T23:33:29Z
+girls-flag-football,2026-27,regular,2026-10-19,Col. Zadok Magruder,Quince Orchard,7,28,Quince Orchard,completed,,3A_2A,West II,,,,,,true,85,2026-10-20T11:05:29Z
+girls-flag-football,2026-27,regular,2026-10-19,Guilford Park,Glenelg,18,26,Glenelg,completed,,3A_2A,East I,,,,,,,536,2026-10-19T22:29:55Z
+girls-flag-football,2026-27,regular,2026-10-19,Hammond,Mount Hebron,6,37,Mount Hebron,completed,,2A_1A,East I,,,,,,,446,2026-10-20T12:44:07Z
+girls-flag-football,2026-27,regular,2026-10-19,Henry E. Lackey,La Plata,7,13,La Plata,completed,,2A_1A,South II,,,,,,,385,2026-10-19T23:56:08Z
+girls-flag-football,2026-27,regular,2026-10-19,Hereford,Parkville,8,27,Parkville,completed,,2A_1A,North I,,,,,,,136,2026-10-19T23:44:14Z
+girls-flag-football,2026-27,regular,2026-10-19,Huntingtown,St. Charles,19,6,Huntingtown,completed,,3A_2A,South II,,,,,,,431,2026-10-19T22:33:08Z
+girls-flag-football,2026-27,regular,2026-10-19,Long Reach,Oakland Mills,18,12,Long Reach,completed,,2A_1A,East I,,,,,,,459,2026-10-20T12:50:12Z
+girls-flag-football,2026-27,regular,2026-10-19,McDonough,Westlake,14,6,McDonough,completed,,2A_1A,South II,,,,,,,412,2026-12-07T18:38:20Z
+girls-flag-football,2026-27,regular,2026-10-19,Northwest,Walt Whitman,18,34,Walt Whitman,completed,,4A_3A,West II,,,,,,,100,2026-10-20T11:54:53Z
+girls-flag-football,2026-27,regular,2026-10-19,Oxon Hill,Laurel,0,12,Laurel,completed,,3A_2A,South I,,,,,,,400,2026-10-20T02:21:11Z
+girls-flag-football,2026-27,regular,2026-10-19,Patuxent,Leonardtown,0,13,Leonardtown,completed,,2A_1A,South II,,,,,,,368,2026-10-20T10:21:32Z
+girls-flag-football,2026-27,regular,2026-10-19,Paul Laurence Dunbar,Lake Clifton,51,0,Paul Laurence Dunbar,completed,,2A_1A,North II,,,,,,,280,2026-10-19T22:11:57Z
+girls-flag-football,2026-27,regular,2026-10-19,Poolesville,Winston Churchill,20,6,Poolesville,completed,,3A_2A,West II,,,,,,,115,2026-10-20T13:04:24Z
+girls-flag-football,2026-27,regular,2026-10-19,Reservoir,River Hill,6,32,River Hill,completed,,3A_2A,East I,,,,,,,579,2026-10-20T12:42:59Z
+girls-flag-football,2026-27,regular,2026-10-19,Rockville,John F. Kennedy,37,12,Rockville,completed,,3A_2A,West II,,,,,,,129,2026-10-22T15:48:53Z
+girls-flag-football,2026-27,regular,2026-10-19,Sherwood,Gov. Thomas Johnson,25,35,Gov. Thomas Johnson,completed,,3A_2A,West II,,,,,,true,145,2026-10-20T01:24:41Z
+girls-flag-football,2026-27,regular,2026-10-19,Smithsburg,North Hagerstown,47,7,Smithsburg,completed,,2A_1A,West I,,,,,,,39,2026-10-19T23:45:32Z
+girls-flag-football,2026-27,regular,2026-10-19,Thomas Stone,North Point,0,2,North Point,completed,,3A_2A,South II,,,,,,,473,2026-10-19T12:46:02Z
+girls-flag-football,2026-27,regular,2026-10-19,Walter Johnson,Montgomery Blair,33,0,Walter Johnson,completed,,4A_3A,South I,,,,,,,385,2026-10-20T12:08:45Z
+girls-flag-football,2026-27,regular,2026-10-19,Western Tech,Catonsville,13,27,Catonsville,completed,,2A_1A,North II,,,,,,,226,2026-10-20T12:57:28Z
+girls-flag-football,2026-27,regular,2026-10-19,Wilde Lake,Marriotts Ridge,0,55,Marriotts Ridge,completed,,2A_1A,East I,,,,,,,475,2026-10-20T12:50:49Z
+girls-flag-football,2026-27,regular,2026-10-19,Williamsport,South Hagerstown,41,18,Williamsport,completed,,2A_1A,West I,,,,,,,54,2026-10-20T01:58:18Z
+girls-flag-football,2026-27,postseason,2026-10-21,Atholton,Reservoir,6,12,Reservoir,completed,,3A-2A East I,East I,Region QF,,4,5,Atholton,,174,2026-10-21T22:36:32Z
+girls-flag-football,2026-27,postseason,2026-10-21,Central,International HS at Largo,50,0,Central,completed,,2A-1A East II,East II,Region QF,,3,6,Central,,263,2026-10-21T21:48:06Z
+girls-flag-football,2026-27,postseason,2026-10-21,Dulaney,Kenwood,12,18,Kenwood,completed,,4A-3A North I,North I,Region QF,,4,5,"Seminary Park, 1414 Burton Ave, Timonium, MD 21093",,54,2026-10-21T21:38:42Z
+girls-flag-football,2026-27,postseason,2026-10-21,Fairmont Heights,Crossland,12,0,Fairmont Heights,completed,,3A-2A South I,South I,Region QF,,4,5,Fairmont Heights,,154,2026-10-22T14:51:56Z
+girls-flag-football,2026-27,postseason,2026-10-21,Friendly,Surrattsville,32,0,Friendly,completed,,2A-1A East II,East II,Region QF,,4,5,Friendly,,264,2026-10-21T22:45:47Z
+girls-flag-football,2026-27,postseason,2026-10-21,Great Mills,Chopticon,44,0,Great Mills,completed,,3A-2A South II,South II,Region QF,,4,5,Great Mills,,164,2026-10-22T14:51:56Z
+girls-flag-football,2026-27,postseason,2026-10-21,Green Street Academy,Western Tech,33,0,Green Street Academy,completed,,2A-1A North II,North II,Region QF,,4,5,Green Street Academy,,224,2026-10-21T21:53:49Z
+girls-flag-football,2026-27,postseason,2026-10-21,Hereford,Carver A&T,25,12,Hereford,completed,,2A-1A North I,North I,Region QF,,4,5,Carver Center,,214,2026-10-22T14:51:56Z
+girls-flag-football,2026-27,postseason,2026-10-21,McDonough,Westlake,21,19,McDonough,completed,,2A-1A South II,South II,Region QF,,4,5,McDonough,,244,2026-12-07T18:38:22Z
+girls-flag-football,2026-27,postseason,2026-10-21,New Town,Franklin,43,6,New Town,completed,,3A-2A North I,North I,Region QF,,4,5,New Town,,134,2026-10-22T14:51:56Z
+girls-flag-football,2026-27,postseason,2026-10-21,Northwest,Thomas S. Wootton,13,12,Northwest,completed,,4A-3A West II,West II,Region QF,,3,6,Seneca Valley,,43,2026-10-22T00:54:21Z
+girls-flag-football,2026-27,postseason,2026-10-21,Oxon Hill,Potomac,26,0,Oxon Hill,completed,,3A-2A South I,South I,Region QF,,3,6,Oxon Hill,,153,2026-10-22T14:51:56Z
+girls-flag-football,2026-27,postseason,2026-10-21,Paint Branch,John F. Kennedy,60,0,Paint Branch,completed,,4A-3A South II,South II,Region QF,,3,6,Paint Branch,,83,2026-10-22T03:43:09Z
+girls-flag-football,2026-27,postseason,2026-10-21,Perry Hall,Woodlawn,36,0,Perry Hall,completed,,4A-3A North I,North I,Region QF,,3,6,Honeygo Regional Park,,53,2026-10-21T22:25:17Z
+girls-flag-football,2026-27,postseason,2026-10-21,Rockville,Col. Zadok Magruder,20,6,Rockville,completed,,3A-2A West II,West II,Region QF,,3,6,Rockville,,123,2026-10-21T23:53:14Z
+girls-flag-football,2026-27,postseason,2026-10-21,Seneca Valley,Gaithersburg,13,0,Seneca Valley,completed,,4A-3A West II,West II,Region QF,,4,5,Seneca Valley,,44,2026-10-21T22:56:52Z
+girls-flag-football,2026-27,postseason,2026-10-21,Sparrows Point,Chesapeake-B,14,18,Chesapeake-B,completed,,2A-1A North II,North II,Region QF,,3,6,Sparrows Point,,223,2026-10-22T14:51:56Z
+girls-flag-football,2026-27,postseason,2026-10-21,Towson,Lansdowne,33,12,Towson,completed,,3A-2A North I,North I,Region QF,,3,6,Towson,,133,2026-10-21T22:28:50Z
+girls-flag-football,2026-27,postseason,2026-10-21,Tuscarora,North Hagerstown,31,0,Tuscarora,completed,,3A-2A West I,West I,Region QF,,4,5,Tuscarora,,114,2026-10-22T14:51:56Z
+girls-flag-football,2026-27,postseason,2026-10-21,Watkins Mill,Northwood,6,7,Northwood,completed,,3A-2A West II,West II,Region QF,,4,5,Watkins Mill,,124,2026-10-21T23:28:24Z
+girls-flag-football,2026-27,postseason,2026-10-21,Wheaton,Montgomery Blair,6,13,Montgomery Blair,completed,,4A-3A South II,South II,Region QF,,4,5,Wheaton,,84,2026-10-22T02:13:19Z
+girls-flag-football,2026-27,postseason,2026-10-22,Albert Einstein,Bethesda-CC,33,25,Albert Einstein,completed,,4A-3A South I,South I,Region QF,,4,5,Albert Einstein,,74,2026-10-21T23:36:59Z
+girls-flag-football,2026-27,postseason,2026-10-22,Boonsboro,Clear Spring,30,0,Boonsboro,completed,,2A-1A West I,West I,Region SF,,2,3,Boonsboro,,197,2026-10-23T00:21:59Z
+girls-flag-football,2026-27,postseason,2026-10-22,Brunswick,Walkersville,0,20,Walkersville,completed,,2A-1A West II,West II,Region SF,,2,3,Brunswick,,207,2026-10-22T23:50:55Z
+girls-flag-football,2026-27,postseason,2026-10-22,CMIT - North,Wilde Lake,38,6,CMIT - North,completed,,2A-1A East I,East I,Region SF,,2,3,Laurel HS,,257,2026-10-22T22:18:19Z
+girls-flag-football,2026-27,postseason,2026-10-22,Calvert,McDonough,28,26,Calvert,completed,,2A-1A South II,South II,Region SF,,1,4,Calvert,,246,2026-12-07T18:38:22Z
+girls-flag-football,2026-27,postseason,2026-10-22,Henry E. Lackey,Patuxent,25,0,Henry E. Lackey,completed,,2A-1A South II,South II,Region QF,,3,6,Henry E. Lackey,,243,2026-10-23T00:08:40Z
+girls-flag-football,2026-27,postseason,2026-10-22,Long Reach,Hammond,31,0,Long Reach,completed,,2A-1A East I,East I,Region SF,,1,4,Long Reach,,256,2026-10-22T23:17:31Z
+girls-flag-football,2026-27,postseason,2026-10-22,Oakland Mills,Guilford Park,31,18,Oakland Mills,completed,,3A-2A East I,East I,Region SF,,2,3,Oakland Mills,,177,2026-10-23T00:56:32Z
+girls-flag-football,2026-27,postseason,2026-10-22,Paul Laurence Dunbar,Chesapeake-B,34,0,Paul Laurence Dunbar,completed,,2A-1A North II,North II,Region SF,,2,6,Paul Laurence Dunbar,,227,2026-10-26T03:07:55Z
+girls-flag-football,2026-27,postseason,2026-10-22,Richard Montgomery,Winston Churchill,19,6,Richard Montgomery,completed,,4A-3A South I,South I,Region QF,,3,6,Richard Montgomery,,73,2026-10-23T03:47:50Z
+girls-flag-football,2026-27,postseason,2026-10-22,Urbana,South Hagerstown,43,0,Urbana,completed,,4A-3A West I,West I,Region SF,,1,4,Urbana,,36,2026-10-23T15:22:24Z
+girls-flag-football,2026-27,postseason,2026-10-23,Bladensburg,Duval,7,8,Duval,completed,,4A-3A East I,East I,Region SF,,1,4,Bladensburg,,96,2026-10-23T23:01:57Z
+girls-flag-football,2026-27,postseason,2026-10-23,Centennial,Mount Hebron,25,58,Mount Hebron,completed,,3A-2A East II,East II,Region QF,,4,5,Centennial,,184,2026-10-22T00:11:22Z
+girls-flag-football,2026-27,postseason,2026-10-23,Dundalk,Kenwood,6,12,Kenwood,completed,,4A-3A North I,North I,Region SF,,1,5,Dundalk,,56,2026-10-23T21:54:56Z
+girls-flag-football,2026-27,postseason,2026-10-23,Duval,Bowie,12,7,Duval,completed,,4A-3A East I,East I,Region QF,,4,5,Duval,,94,2026-10-21T22:19:23Z
+girls-flag-football,2026-27,postseason,2026-10-23,Eastern Tech,Patterson,8,12,Patterson,completed,,3A-2A North II,North II,Region SF,,2,3,CCBC Essex Stadium,,147,2026-10-24T00:29:23Z
+girls-flag-football,2026-27,postseason,2026-10-23,Edmondson-Westside,Carver Vocational-Technical,20,0,Edmondson-Westside,completed,,2A-1A South I,South I,Region SF,,2,3,Edmondson-Westside,,237,2026-10-26T17:20:55Z
+girls-flag-football,2026-27,postseason,2026-10-23,Glenelg,Mount Hebron,34,6,Glenelg,completed,,3A-2A East II,East II,Region SF,,1,5,Glenelg,,186,2026-10-26T13:34:36Z
+girls-flag-football,2026-27,postseason,2026-10-23,Huntingtown,St. Charles,13,6,Huntingtown,completed,,3A-2A South II,South II,Region SF,,2,3,Huntingtown,,167,2026-10-24T00:41:27Z
+girls-flag-football,2026-27,postseason,2026-10-23,La Plata,Henry E. Lackey,14,20,Henry E. Lackey,completed,,2A-1A South II,South II,Region SF,,2,3,La Plata,,247,2026-10-23T22:32:07Z
+girls-flag-football,2026-27,postseason,2026-10-23,Mergenthaler,High Point,58,0,Mergenthaler,completed,,4A-3A North II,North II,Region SF,,2,3,Mergenthaler,,67,2026-10-27T00:37:51Z
+girls-flag-football,2026-27,postseason,2026-10-23,Middletown,Catoctin,52,7,Middletown,completed,,2A-1A West II,West II,Region SF,,1,4,Middletown,,206,2026-10-23T21:42:20Z
+girls-flag-football,2026-27,postseason,2026-10-23,National Academy Foundation (NAF),Green Street Academy,6,20,Green Street Academy,completed,,2A-1A North II,North II,Region SF,,1,4,National Academy Foundation (NAF),,226,2026-10-23T19:05:59Z
+girls-flag-football,2026-27,postseason,2026-10-23,North Point,Leonardtown,49,6,North Point,completed,,4A-3A East II,East II,Region SF,,1,5,North Point,,106,2026-10-24T01:08:34Z
+girls-flag-football,2026-27,postseason,2026-10-23,Northern-C,Great Mills,41,12,Northern-C,completed,,3A-2A South II,South II,Region SF,,1,4,Northern-C,,166,2026-10-23T23:32:06Z
+girls-flag-football,2026-27,postseason,2026-10-23,Randallstown,Loch Raven,32,8,Randallstown,completed,,2A-1A North I,North I,Region SF,,2,3,Randallstown,,217,2026-10-23T21:49:49Z
+girls-flag-football,2026-27,postseason,2026-10-23,Suitland,Leonardtown,0,20,Leonardtown,completed,,4A-3A East II,East II,Region QF,,4,5,Suitland,,104,2026-10-22T00:28:20Z
+girls-flag-football,2026-27,postseason,2026-10-24,Baltimore Polytechnic,Overlea,46,2,Baltimore Polytechnic,completed,,3A-2A North II,North II,Region SF,,1,4,Baltimore Polytechnic,,146,2026-10-24T18:11:10Z
+girls-flag-football,2026-27,postseason,2026-10-24,Catonsville,Towson,0,10,Towson,completed,,3A-2A North I,North I,Region SF,,2,3,Catonsville,,137,2026-10-24T16:07:04Z
+girls-flag-football,2026-27,postseason,2026-10-24,Damascus,Oakdale,6,14,Oakdale,completed,,3A-2A West I,West I,Region SF,,2,3,Damascus,,117,2026-10-24T22:08:29Z
+girls-flag-football,2026-27,postseason,2026-10-24,Dr. Henry A. Wise,Charles H. Flowers,13,0,Dr. Henry A. Wise,completed,,4A-3A East II,East II,Region SF,,2,3,Dr. Henry A. Wise,,107,2026-10-24T16:19:01Z
+girls-flag-football,2026-27,postseason,2026-10-24,Frederick,Gov. Thomas Johnson,12,0,Frederick,completed,,4A-3A West I,West I,Region SF,,2,3,Frederick,,37,2026-10-24T21:28:58Z
+girls-flag-football,2026-27,postseason,2026-10-24,Howard,Reservoir,36,12,Howard,completed,,3A-2A East I,East I,Region SF,,1,5,Howard,,176,2026-10-24T21:55:39Z
+girls-flag-football,2026-27,postseason,2026-10-24,James Hubert Blake,Montgomery Blair,13,0,James Hubert Blake,completed,,4A-3A South II,South II,Region SF,,1,5,James Hubert Blake,,86,2026-10-24T23:28:48Z
+girls-flag-football,2026-27,postseason,2026-10-24,Laurel,Western-B,6,26,Western-B,completed,,4A-3A North II,North II,Region SF,,1,4,Laurel,,66,2026-10-24T16:48:25Z
+girls-flag-football,2026-27,postseason,2026-10-24,Linganore,Tuscarora,40,0,Linganore,completed,,3A-2A West I,West I,Region SF,,1,4,Linganore,,116,2026-10-24T15:32:04Z
+girls-flag-football,2026-27,postseason,2026-10-24,Milford Mill Academy,New Town,12,0,Milford Mill Academy,completed,,3A-2A North I,North I,Region SF,,1,4,Milford Mill Academy,,136,2026-10-24T15:51:32Z
+girls-flag-football,2026-27,postseason,2026-10-24,Parkville,Perry Hall,0,19,Perry Hall,completed,,4A-3A North I,North I,Region SF,,2,3,Parkville,,57,2026-10-24T22:39:22Z
+girls-flag-football,2026-27,postseason,2026-10-24,Pikesville,Hereford,38,0,Pikesville,completed,,2A-1A North I,North I,Region SF,,1,4,Pikesville,,216,2026-10-24T18:04:32Z
+girls-flag-football,2026-27,postseason,2026-10-24,Poolesville,Rockville,31,6,Poolesville,completed,,3A-2A West II,West II,Region SF,,2,3,Poolesville,,127,2026-10-24T21:37:10Z
+girls-flag-football,2026-27,postseason,2026-10-24,Sherwood,Northwood,28,12,Sherwood,completed,,3A-2A West II,West II,Region SF,,1,5,Sherwood,,126,2026-10-25T22:13:54Z
+girls-flag-football,2026-27,postseason,2026-10-24,Smithsburg,Williamsport,44,0,Smithsburg,completed,,2A-1A West I,West I,Region SF,,1,4,Smithsburg,,196,2026-10-24T17:11:29Z
+girls-flag-football,2026-27,postseason,2026-10-24,Walt Whitman,Richard Montgomery,49,0,Walt Whitman,completed,,4A-3A South I,South I,Region SF,,2,3,Walt Whitman,,77,2026-10-25T14:17:36Z
+girls-flag-football,2026-27,postseason,2026-10-24,Walter Johnson,Albert Einstein,33,14,Walter Johnson,completed,,4A-3A South I,South I,Region SF,,1,4,Walter Johnson,,76,2026-10-26T13:00:53Z
+girls-flag-football,2026-27,postseason,2026-10-24,Western-B,Digital Harbor,31,6,Western-B,completed,,4A-3A North II,North II,Region QF,,4,5,Western-B,,64,2026-10-26T14:00:05Z
+girls-flag-football,2026-27,postseason,2026-10-26,CMIT - South,Friendly,26,6,CMIT - South,completed,,2A-1A East II,East II,Region SF,,1,4,CMIT - South,,266,2026-10-27T00:20:40Z
+girls-flag-football,2026-27,postseason,2026-10-26,Clarksburg,Seneca Valley,41,0,Clarksburg,completed,,4A-3A West II,West II,Region SF,,1,4,Clarksburg,,46,2026-10-27T00:08:14Z
+girls-flag-football,2026-27,postseason,2026-10-26,Frederick Douglass-PG,Central,6,12,Central,completed,,2A-1A East II,East II,Region SF,,2,3,Frederick Douglass-PG,,267,2026-10-26T23:32:28Z
+girls-flag-football,2026-27,postseason,2026-10-26,Gwynn Park,Fairmont Heights,20,13,Gwynn Park,completed,,3A-2A South I,South I,Region SF,,1,4,Gwynn Park,,156,2026-10-27T01:41:37Z
+girls-flag-football,2026-27,postseason,2026-10-26,Largo,Oxon Hill,9,20,Oxon Hill,completed,,3A-2A South I,South I,Region SF,,2,3,Largo,,157,2026-10-27T03:24:38Z
+girls-flag-football,2026-27,postseason,2026-10-26,Marriotts Ridge,River Hill,20,13,Marriotts Ridge,completed,,3A-2A East II,East II,Region SF,,2,3,Marriotts Ridge,,187,2026-10-26T22:51:41Z
+girls-flag-football,2026-27,postseason,2026-10-26,Parkdale,Eleanor Roosevelt,13,7,Parkdale,completed,,4A-3A East I,East I,Region SF,,2,3,Parkdale,,97,2026-10-26T23:02:36Z
+girls-flag-football,2026-27,postseason,2026-10-26,Quince Orchard,Northwest,40,7,Quince Orchard,completed,,4A-3A West II,West II,Region SF,,2,3,Quince Orchard,,47,2026-10-27T00:20:35Z
+girls-flag-football,2026-27,postseason,2026-10-26,Springbrook,Paint Branch,12,28,Paint Branch,completed,,4A-3A South II,South II,Region SF,,2,3,Springbrook,,87,2026-10-26T23:30:31Z
+girls-flag-football,2026-27,postseason,2026-10-27,Baltimore Polytechnic,Patterson,27,14,Baltimore Polytechnic,completed,,3A-2A North II,North II,Region Finals,,1,3,,,149,2026-10-28T00:46:45Z
+girls-flag-football,2026-27,postseason,2026-10-27,Calvert,Henry E. Lackey,40,18,Calvert,completed,,2A-1A South II,South II,Region Finals,,1,3,Calvert,,249,2026-10-27T22:46:11Z
+girls-flag-football,2026-27,postseason,2026-10-27,James Hubert Blake,Paint Branch,26,25,James Hubert Blake,completed,,4A-3A South II,South II,Region Finals,,1,3,James Hubert Blake,,89,2026-10-27T23:44:31Z
+girls-flag-football,2026-27,postseason,2026-10-27,Linganore,Oakdale,20,14,Linganore,completed,,3A-2A West I,West I,Region Finals,,1,3,Linganore,,119,2026-10-28T00:34:57Z
+girls-flag-football,2026-27,postseason,2026-10-27,Long Reach,CMIT - North,7,0,Long Reach,completed,,2A-1A East I,East I,Region Finals,,1,2,Long Reach,,259,2026-10-27T22:35:11Z
+girls-flag-football,2026-27,postseason,2026-10-27,Middletown,Walkersville,35,7,Middletown,completed,,2A-1A West II,West II,Region Finals,,1,3,Middletown,,209,2026-10-27T23:44:15Z
+girls-flag-football,2026-27,postseason,2026-10-27,Milford Mill Academy,Towson,6,0,Milford Mill Academy,completed,,3A-2A North I,North I,Region Finals,,1,3,Milford Mill,,139,2026-10-27T23:17:29Z
+girls-flag-football,2026-27,postseason,2026-10-27,Northern-C,Huntingtown,7,0,Northern-C,completed,,3A-2A South II,South II,Region Finals,,1,2,Northern High,,169,2026-10-27T23:06:46Z
+girls-flag-football,2026-27,postseason,2026-10-27,Paul Laurence Dunbar,Green Street Academy,36,6,Dunbar,completed,,2A-1A North II,North II,Region Finals,,2,4,Paul Laurence Dunbar,,229,2026-10-27T21:16:00Z
+girls-flag-football,2026-27,postseason,2026-10-27,Perry Hall,Kenwood,14,0,Perry Hall,completed,,4A-3A North I,North I,Region Finals,,3,5,Perry Hall HS,,59,2026-10-27T23:27:39Z
+girls-flag-football,2026-27,postseason,2026-10-27,Pikesville,Randallstown,38,0,Pikesville,completed,,2A-1A North I,North I,Region Finals,,1,2,Pikesville,,219,2026-10-27T21:23:05Z
+girls-flag-football,2026-27,postseason,2026-10-27,Urbana,Frederick,34,12,Urbana,completed,,4A-3A West I,West I,Region Finals,,1,2,Urbana High School,,39,2026-10-27T23:39:56Z
+girls-flag-football,2026-27,postseason,2026-10-27,Walter Johnson,Walt Whitman,0,26,Walt Whitman,completed,,4A-3A South I,South I,Region Finals,,1,2,Walter Johnson,,79,2026-10-27T22:53:51Z
+girls-flag-football,2026-27,postseason,2026-10-28,CMIT - South,Central,40,6,CMIT - South,completed,,2A-1A East II,East II,Region Finals,,1,3,Douglass HS,,269,2026-10-28T23:59:55Z
+girls-flag-football,2026-27,postseason,2026-10-28,Clarksburg,Quince Orchard,46,12,Clarksburg,completed,,4A-3A West II,West II,Region Finals,,1,2,Clarksburg HS,,49,2026-10-28T22:34:00Z
+girls-flag-football,2026-27,postseason,2026-10-28,Forest Park,Edmondson-Westside,34,0,Forest Park,completed,,2A-1A South I,South I,Region Finals,,1,2,Forest Park,,239,2026-10-28T20:36:40Z
+girls-flag-football,2026-27,postseason,2026-10-28,Glenelg,Marriotts Ridge,25,6,Glenelg,completed,,3A-2A East II,East II,Region Finals,,1,2,,,189,2026-10-29T00:21:08Z
+girls-flag-football,2026-27,postseason,2026-10-28,Gwynn Park,Oxon Hill,7,30,Oxon Hill,completed,,3A-2A South I,South I,Region Finals,,1,3,Gwynn Park HS,,159,2026-10-29T00:23:52Z
+girls-flag-football,2026-27,postseason,2026-10-28,Mergenthaler,Western-B,14,34,Western-B,completed,,4A-3A North II,North II,Region Finals,,2,4,,,69,2026-10-29T12:35:49Z
+girls-flag-football,2026-27,postseason,2026-10-28,North Point,Dr. Henry A. Wise,27,6,North Point,completed,,4A-3A East II,East II,Region Finals,,1,2,North Point,,109,2026-10-29T01:42:22Z
+girls-flag-football,2026-27,postseason,2026-10-28,Parkdale,Duval,18,7,Parkdale,completed,,4A-3A East I,East I,Region Finals,,2,4,Parkdale,,99,2026-10-28T22:23:16Z
+girls-flag-football,2026-27,postseason,2026-10-28,Sherwood,Poolesville,28,0,Sherwood,completed,,3A-2A West II,West II,Region Finals,,1,2,Sherwood HS,,129,2026-10-28T23:09:59Z
+girls-flag-football,2026-27,postseason,2026-10-28,Smithsburg,Boonsboro,14,7,Smithsburg,completed,,2A-1A West I,West I,Region Finals,,1,2,Smithsburg High School,,199,2026-10-29T00:26:29Z
+girls-flag-football,2026-27,postseason,2026-10-29,Howard,Oakland Mills,7,13,Oakland Mills,completed,,3A-2A East I,East I,Region Finals,,1,2,Howard,,179,2026-10-29T22:54:35Z
+girls-flag-football,2026-27,postseason,2026-11-03,Urbana,Western-B,13,7,Urbana,completed,,4A-3A,,State QF,,1,8,Urbana High School,,1,2026-11-04T19:33:54Z
+girls-flag-football,2026-27,postseason,2026-11-04,Baltimore Polytechnic,Oakland Mills,18,14,Baltimore Polytechnic,completed,,3A-2A,,State QF,,1,8,Poly,,11,2026-11-05T01:35:48Z
+girls-flag-football,2026-27,postseason,2026-11-04,CMIT - South,Forest Park,13,14,Forest Park,completed,,2A-1A,,State QF,,4,5,Frederick Douglass HS,,24,2026-11-05T02:49:14Z
+girls-flag-football,2026-27,postseason,2026-11-04,Clarksburg,Parkdale,53,6,Clarksburg,completed,,4A-3A,,State QF,,3,6,Clarksburg HS,,3,2026-11-05T00:57:51Z
+girls-flag-football,2026-27,postseason,2026-11-04,Glenelg,Oxon Hill,12,7,Glenelg,completed,,3A-2A,,State QF,,3,6,Glenelg HS,,13,2026-11-05T02:56:14Z
+girls-flag-football,2026-27,postseason,2026-11-04,James Hubert Blake,Walt Whitman,13,48,Walt Whitman,completed,,4A-3A,,State QF,,4,5,James Hubert Blake,,4,2026-11-04T23:30:56Z
+girls-flag-football,2026-27,postseason,2026-11-04,Linganore,Sherwood,38,13,Linganore,completed,,3A-2A,,State QF,,2,7,Linganore HS,,12,2026-11-05T01:00:48Z
+girls-flag-football,2026-27,postseason,2026-11-04,Long Reach,Paul Laurence Dunbar,13,20,Paul Laurence Dunbar,completed,,2A-1A,,State QF,,2,7,Long Reach,,22,2026-11-05T00:04:55Z
+girls-flag-football,2026-27,postseason,2026-11-04,North Point,Perry Hall,43,0,North Point,completed,,4A-3A,,State QF,,2,7,North Point,,2,2026-11-04T23:50:11Z
+girls-flag-football,2026-27,postseason,2026-11-04,Northern-C,Milford Mill Academy,39,0,Northern-C,completed,,3A-2A,,State QF,,4,5,Northern High School,,14,2026-11-05T00:22:35Z
+girls-flag-football,2026-27,postseason,2026-11-04,Pikesville,Middletown,30,56,Middletown,completed,,2A-1A,,State QF,,1,8,Pikesville,,21,2026-11-04T23:14:27Z
+girls-flag-football,2026-27,postseason,2026-11-04,Smithsburg,Calvert,16,20,Calvert,completed,,2A-1A,,State QF,,3,6,Smithsburg High School,,23,2026-11-05T13:44:36Z
+girls-flag-football,2026-27,postseason,2026-11-10,Calvert,Paul Laurence Dunbar,27,0,Calvert,completed,,2A-1A,,State SF,,6,7,Calvert,,27,2026-11-11T01:50:09Z
+girls-flag-football,2026-27,postseason,2026-11-10,Forest Park,Middletown,12,56,Middletown,completed,,2A-1A,,State SF,,5,8,Under Armour - Port Covington,,26,2026-11-11T12:10:18Z
+girls-flag-football,2026-27,postseason,2026-11-10,North Point,Clarksburg,26,32,Clarksburg,completed,,4A-3A,,State SF,,2,3,North Point,,7,2026-11-11T02:04:48Z
+girls-flag-football,2026-27,postseason,2026-11-10,Urbana,Walt Whitman,20,19,Urbana,completed,,4A-3A,,State SF,,1,5,Urbana High School,,6,2026-11-11T02:26:24Z
+girls-flag-football,2026-27,postseason,2026-11-11,Baltimore Polytechnic,Northern-C,14,41,Northern-C,completed,,3A-2A,,State SF,,1,4,Poly,,16,2026-11-11T23:36:08Z
+girls-flag-football,2026-27,postseason,2026-11-11,Linganore,Glenelg,46,6,Linganore,completed,,3A-2A,,State SF,,2,3,Linganore,,17,2026-11-12T00:30:25Z
+girls-flag-football,2026-27,postseason,2026-11-17,Calvert,Middletown,34,20,Calvert,completed,,2A-1A,,State Finals,,6,8,M&T Bank Stadium,,29,2026-11-17T23:16:06Z
+girls-flag-football,2026-27,postseason,2026-11-17,Linganore,Northern-C,13,27,Northern-C,completed,,3A-2A,,State Finals,,2,4,M&T Bank Stadium,,19,2026-11-18T01:11:28Z
+girls-flag-football,2026-27,postseason,2026-11-17,Urbana,Clarksburg,14,6,Urbana,completed,,4A-3A,,State Finals,,1,3,M&T Bank Stadium,,9,2026-11-18T03:50:34Z

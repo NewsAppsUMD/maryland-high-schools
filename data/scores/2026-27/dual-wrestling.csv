@@ -1,0 +1,433 @@
+sport,school_year,stage,game_date,home_team,away_team,home_score,away_score,winner,status,result_note,classification,region,round,week,home_seed,away_seed,game_site,mismatch,source_row,modified_at
+dual-wrestling,2026-27,regular,,Chesapeake-AA,Northeast-AA,67,3,Chesapeake-AA,completed,,3A,South,,,,,,,349,2026-12-17T15:45:56Z
+dual-wrestling,2026-27,regular,2026-11-09,Charles H. Flowers,Surrattsville,70,5,Charles H. Flowers,completed,,4A,East,,,,,,,572,2026-12-18T03:08:02Z
+dual-wrestling,2026-27,regular,2026-11-16,Harford Tech,Havre de Grace,,,,scheduled,,1A,South,,,,,,,393,2026-11-18T15:36:10Z
+dual-wrestling,2026-27,regular,2026-11-22,Harford Tech,North East-C,,,,scheduled,,1A,South,,,,,,,394,2026-11-18T15:36:10Z
+dual-wrestling,2026-27,regular,2026-12-04,ACCE,Baltimore City College,29,54,Baltimore City College,completed,,1A,North,,,,,,true,271,2026-12-21T15:44:20Z
+dual-wrestling,2026-27,regular,2026-12-04,Edmondson-Westside,Paul Laurence Dunbar,54,24,Edmondson-Westside,completed,,1A,North,,,,,,true,286,2026-12-08T20:26:56Z
+dual-wrestling,2026-27,regular,2026-12-04,Forest Park,Howard,62,18,Forest Park,completed,,2A,North,,,,,,,256,2026-12-05T01:51:51Z
+dual-wrestling,2026-27,regular,2026-12-04,Francis Scott Key,Williamsport,31,45,Williamsport,completed,,1A,West,,,,,,,46,2026-12-07T14:52:25Z
+dual-wrestling,2026-27,regular,2026-12-04,Lake Clifton,Benjamin Franklin,,,,scheduled,Cancelled,1A,North,,,,,,,316,2026-12-05T13:52:47Z
+dual-wrestling,2026-27,regular,2026-12-04,Largo,Bowie,17,54,,completed,,3A,East,,,,,,,571,2026-12-27T17:47:06Z
+dual-wrestling,2026-27,regular,2026-12-04,Mountain Ridge,Francis Scott Key,28,54,Francis Scott Key,completed,,1A,West,,,,,,,31,2026-12-05T02:17:53Z
+dual-wrestling,2026-27,regular,2026-12-04,Mountain Ridge,Williamsport,31,45,Williamsport,completed,,1A,West,,,,,,true,32,2026-12-05T02:17:53Z
+dual-wrestling,2026-27,regular,2026-12-04,Reginald Lewis,Mergenthaler,,,,scheduled,,1A,North,,,,,,,331,2026-11-16T21:47:51Z
+dual-wrestling,2026-27,regular,2026-12-04,Reginald Lewis,National Academy Foundation (NAF),30,36,National Academy Foundation (NAF),completed,,1A,North,,,,,,,332,2026-12-05T01:49:19Z
+dual-wrestling,2026-27,regular,2026-12-05,Allegany,Clear Spring,66,12,Allegany,completed,,1A,West,,,,,,,1,2026-12-05T20:37:06Z
+dual-wrestling,2026-27,regular,2026-12-05,Bethesda-CC,Paint Branch,42,36,Bethesda-CC,completed,,4A,South,,,,,,true,347,2026-12-05T20:22:15Z
+dual-wrestling,2026-27,regular,2026-12-05,Boonsboro,Century,42,35,Boonsboro,completed,,1A,West,,,,,,,151,2026-12-07T11:38:26Z
+dual-wrestling,2026-27,regular,2026-12-05,Col. Zadok Magruder,Seneca Valley,76,6,Col. Zadok Magruder,completed,,3A,South,,,,,,,481,2026-12-07T13:52:39Z
+dual-wrestling,2026-27,regular,2026-12-05,Gaithersburg,Richard Montgomery,24,59,Richard Montgomery,completed,,4A,West,,,,,,true,46,2026-12-05T18:14:16Z
+dual-wrestling,2026-27,regular,2026-12-05,Huntingtown,St. Charles,66,12,Huntingtown,completed,,2A,East,,,,,,,556,2026-12-05T15:39:42Z
+dual-wrestling,2026-27,regular,2026-12-05,Sherwood,Clarksburg,39,36,Sherwood,completed,,3A,South,,,,,,,496,2026-12-07T02:16:57Z
+dual-wrestling,2026-27,regular,2026-12-05,Smithsburg,Westminster,17,66,Westminster,completed,,1A,West,,,,,,true,166,2026-12-07T15:51:06Z
+dual-wrestling,2026-27,regular,2026-12-05,Southern-G,Boonsboro,0,83,Boonsboro,completed,,1A,West,,,,,,,137,2026-12-05T18:22:09Z
+dual-wrestling,2026-27,regular,2026-12-05,Southern-G,Century,24,60,Century,completed,,1A,West,,,,,,,136,2026-12-05T18:22:09Z
+dual-wrestling,2026-27,regular,2026-12-05,Watkins Mill,Northwest,12,64,Northwest,completed,,3A,West,,,,,,,136,2026-12-05T16:42:55Z
+dual-wrestling,2026-27,regular,2026-12-07,Bohemia Manor,Joppatowne,30,42,Joppatowne,completed,,1A,East,,,,,,,499,2026-12-07T23:19:52Z
+dual-wrestling,2026-27,regular,2026-12-07,Brunswick,Frederick,54,18,Brunswick,completed,,1A,West,,,,,,true,91,2026-12-08T00:31:02Z
+dual-wrestling,2026-27,regular,2026-12-07,Francis Scott Key,South Carroll,18,60,South Carroll,completed,,1A,West,,,,,,,48,2026-12-08T11:08:13Z
+dual-wrestling,2026-27,regular,2026-12-07,Gov. Thomas Johnson,Urbana,40,29,Gov. Thomas Johnson,completed,,4A,West,,,,,,,1,2026-12-08T01:47:44Z
+dual-wrestling,2026-27,regular,2026-12-07,International HS at Langley Park,International HS at Largo,36,18,International HS at Langley Park,completed,,1A,South,,,,,,,451,2026-12-10T04:11:46Z
+dual-wrestling,2026-27,regular,2026-12-07,Joppatowne,Bohemia Manor,42,30,Joppatowne,completed,,1A,South,,,,,,,421,2026-12-08T11:39:37Z
+dual-wrestling,2026-27,regular,2026-12-07,Manchester Valley,Owings Mills,78,0,Manchester Valley,completed,,2A,West,,,,,,,16,2026-12-11T17:21:47Z
+dual-wrestling,2026-27,regular,2026-12-07,Middletown,Walkersville,69,11,Middletown,completed,,2A,West,,,,,,,46,2026-12-08T12:58:05Z
+dual-wrestling,2026-27,regular,2026-12-07,Rising Sun,Edgewood,48,33,Rising Sun,completed,,1A,East,,,,,,,541,2026-12-08T14:08:41Z
+dual-wrestling,2026-27,regular,2026-12-07,Southern-G,WV - East Hardy,30,31,WV - East Hardy,completed,,1A,West,,,,,,,138,2026-12-08T00:31:15Z
+dual-wrestling,2026-27,regular,2026-12-08,Atholton,Marriotts Ridge,46,24,Atholton,completed,,3A,South,,,,,,,391,2026-12-14T18:28:42Z
+dual-wrestling,2026-27,regular,2026-12-08,Boonsboro,MD - St. James,67,11,Boonsboro,completed,,1A,West,,,,,,,153,2026-12-09T15:19:33Z
+dual-wrestling,2026-27,regular,2026-12-08,Calvert,Chopticon,28,52,Chopticon,completed,,2A,East,,,,,,,541,2026-12-09T13:13:52Z
+dual-wrestling,2026-27,regular,2026-12-08,Carver A&T,Overlea,37,36,Carver A&T,completed,,1A,North,,,,,,,182,2026-12-09T18:09:12Z
+dual-wrestling,2026-27,regular,2026-12-08,Carver A&T,Towson,5,75,Towson,completed,,1A,North,,,,,,,181,2026-12-09T18:09:12Z
+dual-wrestling,2026-27,regular,2026-12-08,Catonsville,Milford Mill Academy,48,21,Catonsville,completed,,3A,North,,,,,,true,166,2026-12-09T15:34:16Z
+dual-wrestling,2026-27,regular,2026-12-08,Catonsville,New Town,72,12,Catonsville,completed,,3A,North,,,,,,,167,2026-12-09T15:34:16Z
+dual-wrestling,2026-27,regular,2026-12-08,Chesapeake-AA,Meade,67,12,Chesapeake-AA,completed,,3A,South,,,,,,,347,2026-12-17T15:45:56Z
+dual-wrestling,2026-27,regular,2026-12-08,Chesapeake-AA,North County,65,14,Chesapeake-AA,completed,,3A,South,,,,,,true,346,2026-12-17T15:45:56Z
+dual-wrestling,2026-27,regular,2026-12-08,Chesapeake-B,Parkville,30,42,Parkville,completed,,2A,North,,,,,,,167,2026-12-09T00:24:20Z
+dual-wrestling,2026-27,regular,2026-12-08,Eastern Tech,Dundalk,46,34,Eastern Tech,completed,,2A,North,,,,,,true,182,2026-12-09T01:49:49Z
+dual-wrestling,2026-27,regular,2026-12-08,Eastern Tech,Patapsco,66,10,Eastern Tech,completed,,2A,North,,,,,,,181,2026-12-09T01:49:49Z
+dual-wrestling,2026-27,regular,2026-12-08,Franklin,Dulaney,12,69,Dulaney,completed,,3A,North,,,,,,,181,2026-12-14T16:30:19Z
+dual-wrestling,2026-27,regular,2026-12-08,Glenelg,Long Reach,65,16,Glenelg,completed,,2A,West,,,,,,,76,2026-12-08T23:19:58Z
+dual-wrestling,2026-27,regular,2026-12-08,Glenelg,River Hill,69,9,Glenelg,completed,,2A,West,,,,,,,88,2026-12-08T23:19:58Z
+dual-wrestling,2026-27,regular,2026-12-08,Great Mills,North Point,48,31,Great Mills,completed,,3A,East,,,,,,,631,2026-12-09T12:54:22Z
+dual-wrestling,2026-27,regular,2026-12-08,Hammond,Guilford Park,42,36,Hammond,completed,,2A,South,,,,,,,391,2026-12-08T23:48:58Z
+dual-wrestling,2026-27,regular,2026-12-08,Hammond,Wilde Lake,50,9,Hammond,completed,,2A,South,,,,,,true,392,2026-12-08T23:48:58Z
+dual-wrestling,2026-27,regular,2026-12-08,Henry E. Lackey,Great Mills,39,36,Henry E. Lackey,completed,,1A,South,,,,,,,361,2026-12-09T02:04:54Z
+dual-wrestling,2026-27,regular,2026-12-08,Henry E. Lackey,North Point,64,18,Henry E. Lackey,completed,,1A,South,,,,,,,362,2026-12-09T02:04:54Z
+dual-wrestling,2026-27,regular,2026-12-08,Hereford,Dulaney,45,33,Hereford,completed,,2A,North,,,,,,,196,2026-12-09T17:29:57Z
+dual-wrestling,2026-27,regular,2026-12-08,Hereford,Franklin,77,6,Hereford,completed,,2A,North,,,,,,,197,2026-12-09T17:29:57Z
+dual-wrestling,2026-27,regular,2026-12-08,Howard,Oakland Mills,47,34,Howard,completed,,2A,South,,,,,,,407,2026-12-09T11:18:37Z
+dual-wrestling,2026-27,regular,2026-12-08,Howard,Reservoir,35,36,Reservoir,completed,,2A,South,,,,,,,408,2026-12-09T11:18:37Z
+dual-wrestling,2026-27,regular,2026-12-08,Huntingtown,McDonough,68,6,Huntingtown,completed,,2A,East,,,,,,,557,2026-12-08T23:07:06Z
+dual-wrestling,2026-27,regular,2026-12-08,Kenwood,Perry Hall,24,60,Perry Hall,completed,,4A,North,,,,,,,196,2026-12-09T12:58:52Z
+dual-wrestling,2026-27,regular,2026-12-08,Lansdowne,Woodlawn,26,54,Woodlawn,completed,,2A,North,,,,,,true,212,2026-12-09T16:21:43Z
+dual-wrestling,2026-27,regular,2026-12-08,Loch Raven,Kenwood,27,51,Kenwood,completed,,1A,North,,,,,,,196,2026-12-09T11:52:49Z
+dual-wrestling,2026-27,regular,2026-12-08,Loch Raven,Perry Hall,24,69,Perry Hall,completed,,1A,North,,,,,,true,197,2026-12-08T23:24:34Z
+dual-wrestling,2026-27,regular,2026-12-08,Milford Mill Academy,New Town,66,18,Milford Mill Academy,completed,,3A,North,,,,,,,196,2026-12-16T15:23:47Z
+dual-wrestling,2026-27,regular,2026-12-08,Mount Hebron,Atholton,23,54,Atholton,completed,,2A,West,,,,,,true,122,2026-12-09T14:46:51Z
+dual-wrestling,2026-27,regular,2026-12-08,Mount Hebron,Marriotts Ridge,29,52,Marriotts Ridge,completed,,2A,West,,,,,,,121,2026-12-09T14:46:51Z
+dual-wrestling,2026-27,regular,2026-12-08,North County,Meade,44,29,North County,completed,,4A,North,,,,,,,301,2026-12-16T17:18:32Z
+dual-wrestling,2026-27,regular,2026-12-08,Northeast-AA,Crofton,21,53,Crofton,completed,,2A,East,,,,,,true,511,2026-12-09T15:52:32Z
+dual-wrestling,2026-27,regular,2026-12-08,Northeast-AA,Southern-AA,14,59,Southern-AA,completed,,2A,East,,,,,,true,512,2026-12-09T15:52:32Z
+dual-wrestling,2026-27,regular,2026-12-08,Oakland Mills,Reservoir,36,48,Reservoir,completed,,3A,South,,,,,,,451,2026-12-09T16:53:22Z
+dual-wrestling,2026-27,regular,2026-12-08,Old Mill,Glen Burnie,54,27,Old Mill,completed,,3A,South,,,,,,,362,2026-12-09T00:56:31Z
+dual-wrestling,2026-27,regular,2026-12-08,Old Mill,Severn Run,43,42,Old Mill,completed,,3A,South,,,,,,true,361,2026-12-09T00:56:31Z
+dual-wrestling,2026-27,regular,2026-12-08,Overlea,Towson,12,72,Towson,completed,,3A,North,,,,,,,233,2026-12-10T15:47:52Z
+dual-wrestling,2026-27,regular,2026-12-08,Owings Mills,Pikesville,48,15,Owings Mills,completed,,1A,North,,,,,,true,212,2026-12-09T00:34:24Z
+dual-wrestling,2026-27,regular,2026-12-08,Owings Mills,Randallstown,27,42,Randallstown,completed,,1A,North,,,,,,,213,2026-12-09T00:34:24Z
+dual-wrestling,2026-27,regular,2026-12-08,Patapsco,Dundalk,24,59,Dundalk,completed,,3A,North,,,,,,,242,2026-12-09T12:28:00Z
+dual-wrestling,2026-27,regular,2026-12-08,Patterson Mill,Aberdeen,54,18,Patterson Mill,completed,,1A,South,,,,,,,436,2026-12-09T13:33:16Z
+dual-wrestling,2026-27,regular,2026-12-08,Patuxent,La Plata,47,26,Patuxent,completed,,1A,South,,,,,,,346,2026-12-09T03:21:19Z
+dual-wrestling,2026-27,regular,2026-12-08,Pikesville,Randallstown,22,42,Randallstown,completed,,1A,North,,,,,,,226,2026-12-09T14:27:35Z
+dual-wrestling,2026-27,regular,2026-12-08,River Hill,Long Reach,30,48,Long Reach,completed,,2A,West,,,,,,,91,2026-12-10T11:04:01Z
+dual-wrestling,2026-27,regular,2026-12-08,Severn Run,Glen Burnie,54,30,Severn Run,completed,,3A,South,,,,,,true,383,2026-12-14T19:22:02Z
+dual-wrestling,2026-27,regular,2026-12-08,Severna Park,Broadneck,50,26,Severna Park,completed,,3A,East,,,,,,,526,2026-12-09T01:36:33Z
+dual-wrestling,2026-27,regular,2026-12-08,Severna Park,South River,27,43,South River,completed,,3A,East,,,,,,true,527,2026-12-09T01:36:33Z
+dual-wrestling,2026-27,regular,2026-12-08,Snow Hill,VA-Arcadia,60,10,Snow Hill,completed,,1A,East,,,,,,,646,2026-12-09T10:30:37Z
+dual-wrestling,2026-27,regular,2026-12-08,Snow Hill,VA-North Hampton,48,22,Snow Hill,completed,,1A,East,,,,,,,647,2026-12-09T10:30:37Z
+dual-wrestling,2026-27,regular,2026-12-08,South River,Broadneck,67,8,South River,completed,,3A,East,,,,,,,541,2026-12-09T00:37:03Z
+dual-wrestling,2026-27,regular,2026-12-08,Southern-AA,Crofton,44,31,Southern-AA,completed,,2A,East,,,,,,true,527,2026-12-09T12:42:46Z
+dual-wrestling,2026-27,regular,2026-12-08,Sparrows Point,Chesapeake-B,62,17,Sparrows Point,completed,,2A,North,,,,,,,227,2026-12-16T16:16:45Z
+dual-wrestling,2026-27,regular,2026-12-08,Sparrows Point,Parkville,63,15,Sparrows Point,completed,,2A,North,,,,,,true,226,2026-12-16T16:16:45Z
+dual-wrestling,2026-27,regular,2026-12-08,St. Charles,Leonardtown,6,78,Leonardtown,completed,,3A,East,,,,,,,557,2026-12-09T20:03:31Z
+dual-wrestling,2026-27,regular,2026-12-08,Thomas Stone,Leonardtown,6,78,Leonardtown,completed,,2A,South,,,,,,,361,2026-12-09T14:17:39Z
+dual-wrestling,2026-27,regular,2026-12-08,Thomas Stone,St. Charles,18,48,St. Charles,completed,,2A,South,,,,,,true,362,2026-12-09T14:17:39Z
+dual-wrestling,2026-27,regular,2026-12-08,Western Tech,Lansdowne,48,39,Western Tech,completed,,1A,North,,,,,,true,257,2026-12-09T23:51:26Z
+dual-wrestling,2026-27,regular,2026-12-08,Western Tech,Woodlawn,36,40,Woodlawn,completed,,1A,North,,,,,,,256,2026-12-09T23:51:26Z
+dual-wrestling,2026-27,regular,2026-12-08,Westlake,Northern-C,6,64,Northern-C,completed,,2A,South,,,,,,,376,2026-12-09T00:40:02Z
+dual-wrestling,2026-27,regular,2026-12-08,Wilde Lake,Guilford Park,32,36,Guilford Park,completed,,2A,South,,,,,,,422,2026-12-11T18:49:45Z
+dual-wrestling,2026-27,regular,2026-12-09,Arundel,DE- Smyrna,33,48,DE- Smyrna,completed,,3A,East,,,,,,,511,2026-12-10T22:44:59Z
+dual-wrestling,2026-27,regular,2026-12-09,Atholton,Montgomery Blair,44,34,Atholton,completed,,3A,South,,,,,,,393,2026-12-14T18:28:42Z
+dual-wrestling,2026-27,regular,2026-12-09,Baltimore City College,National Academy Foundation (NAF),84,0,Baltimore City College,completed,,3A,North,,,,,,,272,2026-12-09T22:24:57Z
+dual-wrestling,2026-27,regular,2026-12-09,Baltimore Polytechnic,Kenwood,41,36,Baltimore Polytechnic,completed,,3A,North,,,,,,true,286,2026-12-17T16:28:24Z
+dual-wrestling,2026-27,regular,2026-12-09,Bel Air,C. Milton Wright,27,54,C. Milton Wright,completed,,2A,North,,,,,,,286,2026-12-10T14:07:55Z
+dual-wrestling,2026-27,regular,2026-12-09,Bethesda-CC,Springbrook,28,44,Bethesda-CC,completed,,4A,South,,,,,,true,348,2026-12-10T02:21:35Z
+dual-wrestling,2026-27,regular,2026-12-09,Bohemia Manor,North East-C,24,54,North East-C,completed,,1A,East,,,,,,,497,2026-12-10T13:38:08Z
+dual-wrestling,2026-27,regular,2026-12-09,Bowie,Bladensburg,54,27,Bowie,completed,,4A,East,,,,,,,558,2026-12-09T23:39:38Z
+dual-wrestling,2026-27,regular,2026-12-09,Cambridge-South Dorchester,Queen Anne's,29,54,Queen Anne's,completed,,1A,East,,,,,,,571,2026-12-10T23:06:01Z
+dual-wrestling,2026-27,regular,2026-12-09,Catoctin,Smithsburg,47,27,Catoctin,completed,,1A,West,,,,,,,106,2026-12-10T00:30:29Z
+dual-wrestling,2026-27,regular,2026-12-09,Century,Winters Mill,54,21,Century,completed,,2A,West,,,,,,,3,2026-12-10T01:04:32Z
+dual-wrestling,2026-27,regular,2026-12-09,Clarksburg,Quince Orchard,48,33,Clarksburg,completed,,4A,West,,,,,,,32,2026-12-10T01:20:55Z
+dual-wrestling,2026-27,regular,2026-12-09,Col. Zadok Magruder,Richard Montgomery,56,19,Col. Zadok Magruder,completed,,3A,South,,,,,,true,482,2026-12-10T20:03:35Z
+dual-wrestling,2026-27,regular,2026-12-09,Colonel Richardson,Stephen Decatur,14,59,Stephen Decatur,completed,,1A,East,,,,,,,556,2026-12-10T00:06:30Z
+dual-wrestling,2026-27,regular,2026-12-09,Damascus,Rockville,72,9,Damascus,completed,,3A,West,,,,,,,76,2026-12-10T14:20:20Z
+dual-wrestling,2026-27,regular,2026-12-09,Easton,James M. Bennett,51,30,Easton,completed,,2A,East,,,,,,,631,2026-12-10T03:39:39Z
+dual-wrestling,2026-27,regular,2026-12-09,Edmondson-Westside,ACCE,,,,scheduled,,1A,North,,,,,,,287,2026-11-30T13:39:06Z
+dual-wrestling,2026-27,regular,2026-12-09,Elkton,Perryville,12,65,Perryville,completed,,1A,East,,,,,,,511,2026-12-14T12:18:32Z
+dual-wrestling,2026-27,regular,2026-12-09,Fairmont Heights,Parkdale,18,66,,completed,,2A,South,,,,,,,451,2026-12-15T23:51:55Z
+dual-wrestling,2026-27,regular,2026-12-09,Fallston,Joppatowne,48,31,Fallston,completed,,1A,South,,,,,,,376,2026-12-10T12:52:52Z
+dual-wrestling,2026-27,regular,2026-12-09,Forest Park,Mergenthaler,78,6,Forest Park,completed,,2A,North,,,,,,,257,2026-12-09T22:10:18Z
+dual-wrestling,2026-27,regular,2026-12-09,Frederick Douglass-B,Reginald Lewis,30,24,Frederick Douglass-B,completed,,1A,North,,,,,,,301,2026-12-11T14:09:02Z
+dual-wrestling,2026-27,regular,2026-12-09,Frederick Douglass-PG,Central,,,,scheduled,Cancelled,2A,South,,,,,,,466,2026-12-20T14:43:34Z
+dual-wrestling,2026-27,regular,2026-12-09,Friendly,Oxon Hill,0,77,Oxon Hill,completed,,2A,South,,,,,,,481,2026-12-10T13:11:52Z
+dual-wrestling,2026-27,regular,2026-12-09,Gaithersburg,Albert Einstein,42,43,Albert Einstein,completed,,4A,West,,,,,,,47,2026-12-09T23:55:06Z
+dual-wrestling,2026-27,regular,2026-12-09,Gwynn Park,Dr. Henry A. Wise,0,66,Dr. Henry A. Wise,completed,,2A,South,,,,,,true,496,2026-12-11T04:10:19Z
+dual-wrestling,2026-27,regular,2026-12-09,Harford Tech,North Harford,65,14,,completed,,1A,South,,,,,,,391,2026-11-18T15:36:10Z
+dual-wrestling,2026-27,regular,2026-12-09,Havre de Grace,Edgewood,48,36,Havre de Grace,completed,,1A,South,,,,,,,406,2026-12-10T12:35:40Z
+dual-wrestling,2026-27,regular,2026-12-09,High Point,Eleanor Roosevelt,6,50,,completed,,4A,South,,,,,,,468,2026-12-16T18:10:25Z
+dual-wrestling,2026-27,regular,2026-12-09,International HS at Langley Park,Duval,18,60,Duval,completed,,1A,South,,,,,,,452,2026-12-09T23:56:19Z
+dual-wrestling,2026-27,regular,2026-12-09,International HS at Largo,Crossland,18,24,Crossland,completed,,1A,South,,,,,,,467,2026-12-10T08:20:29Z
+dual-wrestling,2026-27,regular,2026-12-09,Kent County,North Caroline,15,66,North Caroline,completed,,1A,East,,,,,,,601,2026-12-10T16:42:34Z
+dual-wrestling,2026-27,regular,2026-12-09,Kent Island,Wicomico,68,12,Kent Island,completed,,2A,East,,,,,,,601,2026-12-22T16:39:50Z
+dual-wrestling,2026-27,regular,2026-12-09,Lake Clifton,Dunbar,36,34,Lake Clifton,completed,,1A,North,,,,,,,317,2026-12-10T18:51:30Z
+dual-wrestling,2026-27,regular,2026-12-09,Largo,Northwestern,46,6,,completed,,3A,East,,,,,,,572,2026-12-27T17:47:06Z
+dual-wrestling,2026-27,regular,2026-12-09,Liberty,Centennial,61,6,Liberty,completed,,1A,West,,,,,,,61,2026-12-10T00:47:51Z
+dual-wrestling,2026-27,regular,2026-12-09,McDonough,Huntingtown,6,68,Huntingtown,completed,,2A,South,,,,,,,346,2026-12-17T13:25:09Z
+dual-wrestling,2026-27,regular,2026-12-09,Middletown,North Hagerstown,70,10,Middletown,completed,,2A,West,,,,,,,48,2026-12-10T21:00:53Z
+dual-wrestling,2026-27,regular,2026-12-09,Middletown,Williamsport,72,6,Middletown,completed,,2A,West,,,,,,,47,2026-12-10T21:00:53Z
+dual-wrestling,2026-27,regular,2026-12-09,North Dorchester,St. Michael's,36,42,St. Michael's,completed,,1A,East,,,,,,,586,2026-12-09T23:41:18Z
+dual-wrestling,2026-27,regular,2026-12-09,Northwood,Laurel,34,46,Laurel,completed,,3A,West,,,,,,,91,2026-12-10T17:56:06Z
+dual-wrestling,2026-27,regular,2026-12-09,Paint Branch,Wheaton,40,34,Paint Branch,completed,,4A,South,,,,,,,408,2026-12-11T14:22:16Z
+dual-wrestling,2026-27,regular,2026-12-09,Paul Laurence Dunbar,Lake Clifton,30,34,Lake Clifton,completed,,2A,North,,,,,,,272,2026-12-10T13:53:56Z
+dual-wrestling,2026-27,regular,2026-12-09,Poolesville,Northwest,72,6,Poolesville,completed,,2A,West,,,,,,,136,2026-12-10T02:02:47Z
+dual-wrestling,2026-27,regular,2026-12-09,Potomac,Suitland,0,66,Suitland,completed,,3A,East,,,,,,,601,2026-12-15T20:13:12Z
+dual-wrestling,2026-27,regular,2026-12-09,Reginald Lewis,Patterson,24,6,Reginald Lewis,completed,,1A,North,,,,,,true,333,2026-12-09T23:11:04Z
+dual-wrestling,2026-27,regular,2026-12-09,Rising Sun,Bel Air,48,30,Rising Sun,completed,,1A,East,,,,,,true,543,2026-12-11T12:44:42Z
+dual-wrestling,2026-27,regular,2026-12-09,Rising Sun,C. Milton Wright,30,54,C. Milton Wright,completed,,1A,East,,,,,,,542,2026-12-11T12:44:42Z
+dual-wrestling,2026-27,regular,2026-12-09,Seneca Valley,John F. Kennedy,10,64,John F. Kennedy,completed,,4A,West,,,,,,,77,2026-12-10T02:09:36Z
+dual-wrestling,2026-27,regular,2026-12-09,South Carroll,DC-Private,50,21,South Carroll,completed,,1A,West,,,,,,,77,2026-12-10T13:17:26Z
+dual-wrestling,2026-27,regular,2026-12-09,Surrattsville,Charles H. Flowers,5,70,Charles H. Flowers,completed,,1A,South,,,,,,,481,2026-12-10T00:37:44Z
+dual-wrestling,2026-27,regular,2026-12-09,Thomas S. Wootton,Sherwood,6,74,Sherwood,completed,,3A,West,,,,,,,121,2026-12-10T16:36:07Z
+dual-wrestling,2026-27,regular,2026-12-09,Walt Whitman,MD- Landon,31,38,MD- Landon,completed,,4A,West,,,,,,,136,2026-12-11T15:51:03Z
+dual-wrestling,2026-27,regular,2026-12-09,Walter Johnson,Winston Churchill,17,63,Winston Churchill,completed,,4A,West,,,,,,,106,2026-12-12T17:39:29Z
+dual-wrestling,2026-27,regular,2026-12-09,Westminster,Gov. Thomas Johnson,56,20,Westminster,completed,,3A,West,,,,,,,2,2026-12-10T01:28:50Z
+dual-wrestling,2026-27,regular,2026-12-09,Williamsport,North Hagerstown,33,39,North Hagerstown,completed,,2A,West,,,,,,,154,2026-12-10T13:51:08Z
+dual-wrestling,2026-27,regular,2026-12-10,Centennial,Reservoir,15,59,,completed,,3A,South,,,,,,,407,2026-12-14T18:07:05Z
+dual-wrestling,2026-27,regular,2026-12-10,Glen Burnie,Severna Park,21,57,Severna Park,completed,,4A,North,,,,,,,273,2026-12-15T02:46:26Z
+dual-wrestling,2026-27,regular,2026-12-10,Harford Tech,Perry Hall,49,30,,completed,,1A,South,,,,,,,392,2026-11-18T15:36:10Z
+dual-wrestling,2026-27,regular,2026-12-10,Long Reach,Marriotts Ridge,27,54,Marriotts Ridge,completed,,2A,West,,,,,,,108,2026-12-11T00:05:53Z
+dual-wrestling,2026-27,regular,2026-12-10,McDonough,North Point,41,39,McDonough,completed,,2A,South,,,,,,,347,2026-12-17T13:25:09Z
+dual-wrestling,2026-27,regular,2026-12-10,Northern-C,Leonardtown,37,38,Leonardtown,completed,,2A,East,,,,,,,572,2026-12-11T11:53:11Z
+dual-wrestling,2026-27,regular,2026-12-10,Owings Mills,Manchester Valley,0,82,Manchester Valley,completed,,1A,North,,,,,,,211,2026-12-11T00:28:35Z
+dual-wrestling,2026-27,regular,2026-12-10,Parkside,North County,56,23,Parkside,completed,,2A,East,,,,,,true,646,2026-12-11T15:03:26Z
+dual-wrestling,2026-27,regular,2026-12-10,Parkville,Woodlawn,36,41,Woodlawn,completed,,4A,North,,,,,,,213,2026-12-11T13:21:36Z
+dual-wrestling,2026-27,regular,2026-12-10,Perryville,North East-C,49,30,Perryville,completed,,1A,East,,,,,,,539,2026-12-14T12:47:55Z
+dual-wrestling,2026-27,regular,2026-12-10,River Hill,Hammond,36,48,Hammond,completed,,2A,West,,,,,,,93,2026-12-11T15:14:42Z
+dual-wrestling,2026-27,regular,2026-12-11,Baltimore City College,Oxon Hill,33,45,Baltimore City College,completed,,3A,North,,,,,,true,273,2026-12-12T00:42:02Z
+dual-wrestling,2026-27,regular,2026-12-11,Baltimore Polytechnic,Boys Latin,24,50,Boys Latin,completed,,3A,North,,,,,,,287,2026-12-17T16:28:24Z
+dual-wrestling,2026-27,regular,2026-12-11,Colonel Richardson,James M. Bennett,48,36,Colonel Richardson,completed,,1A,East,,,,,,,557,2026-12-11T21:52:03Z
+dual-wrestling,2026-27,regular,2026-12-11,Loch Raven,Fallston,16,66,Fallston,completed,,1A,North,,,,,,,198,2026-12-11T23:49:29Z
+dual-wrestling,2026-27,regular,2026-12-11,New Town,Milford Mill Academy,25,67,Milford Mill Academy,completed,,3A,North,,,,,,,212,2026-12-13T01:12:44Z
+dual-wrestling,2026-27,regular,2026-12-11,Oakdale,Tuscarora,41,29,Oakdale,completed,,3A,West,,,,,,,47,2026-12-12T00:39:18Z
+dual-wrestling,2026-27,regular,2026-12-11,Patterson,Mergenthaler,30,30,,completed,,3A,North,,,,,,,301,2026-12-12T22:06:47Z
+dual-wrestling,2026-27,regular,2026-12-11,Reginald Lewis,Mergenthaler tri,,,,scheduled,,1A,North,,,,,,,340,2026-12-23T13:40:59Z
+dual-wrestling,2026-27,regular,2026-12-12,Brunswick,Middletown,15,60,Middletown,completed,,1A,West,,,,,,,93,2026-12-14T15:26:57Z
+dual-wrestling,2026-27,regular,2026-12-12,Damascus,Watkins Mill,65,14,Damascus,completed,,3A,West,,,,,,,78,2026-12-12T19:04:30Z
+dual-wrestling,2026-27,regular,2026-12-12,Fort Hill,Williamsport,22,60,Williamsport,completed,,1A,West,,,,,,,17,2026-12-12T21:26:31Z
+dual-wrestling,2026-27,regular,2026-12-12,North East-C,Newark (DE),36,34,North East-C,completed,,2A,North,,,,,,,244,2026-12-16T13:30:39Z
+dual-wrestling,2026-27,regular,2026-12-12,North East-C,Tatnall (DE),39,35,North East-C,completed,,2A,North,,,,,,,243,2026-12-16T13:30:39Z
+dual-wrestling,2026-27,regular,2026-12-12,Northwest,Springbrook,34,46,,completed,,4A,West,,,,,,,93,2026-11-24T23:03:28Z
+dual-wrestling,2026-27,regular,2026-12-12,Northwood,Walter Johnson,8,76,Walter Johnson,completed,,3A,West,,,,,,true,92,2026-12-15T13:42:43Z
+dual-wrestling,2026-27,regular,2026-12-12,Poolesville,Damascus,37,37,Damascus,completed,,2A,West,,,,,,true,137,2026-12-12T18:32:29Z
+dual-wrestling,2026-27,regular,2026-12-12,Poolesville,Watkins Mill,76,5,Poolesville,completed,,2A,West,,,,,,,138,2026-12-12T18:32:29Z
+dual-wrestling,2026-27,regular,2026-12-12,Quince Orchard,Winston Churchill,12,63,Winston Churchill,completed,,4A,West,,,,,,,63,2026-12-13T14:51:01Z
+dual-wrestling,2026-27,regular,2026-12-12,Sherwood,Bethesda-CC,60,8,Sherwood,completed,,3A,South,,,,,,,502,2026-12-12T17:13:42Z
+dual-wrestling,2026-27,regular,2026-12-12,Thomas S. Wootton,Quince Orchard,21,59,Quince Orchard,completed,,3A,West,,,,,,,123,2026-12-14T20:31:47Z
+dual-wrestling,2026-27,regular,2026-12-12,Thomas S. Wootton,Winston Churchill,9,65,Winston Churchill,completed,,3A,West,,,,,,,122,2026-12-14T20:31:47Z
+dual-wrestling,2026-27,regular,2026-12-14,Aberdeen,Edgewood,24,60,Edgewood,completed,,3A,North,,,,,,,317,2026-12-15T01:53:56Z
+dual-wrestling,2026-27,regular,2026-12-14,Allegany,Northern-G,29,52,Northern-G,completed,,1A,West,,,,,,,2,2026-12-15T12:21:39Z
+dual-wrestling,2026-27,regular,2026-12-14,Baltimore City College,Mergenthaler,72,12,Baltimore City College,completed,,3A,North,,,,,,,274,2026-12-14T22:40:14Z
+dual-wrestling,2026-27,regular,2026-12-14,Baltimore City College,Reginald Lewis,63,18,Baltimore City College,completed,,3A,North,,,,,,,275,2026-12-14T22:40:14Z
+dual-wrestling,2026-27,regular,2026-12-14,Catoctin,Walkersville,39,35,Catoctin,completed,,1A,West,,,,,,,107,2026-12-14T23:56:05Z
+dual-wrestling,2026-27,regular,2026-12-14,Centennial,Gov. Thomas Johnson,,,,scheduled,,3A,South,,,,,,,408,2026-12-14T18:07:05Z
+dual-wrestling,2026-27,regular,2026-12-14,Francis Scott Key,Winters Mill,26,54,Winters Mill,completed,,1A,West,,,,,,,49,2026-12-15T11:19:50Z
+dual-wrestling,2026-27,regular,2026-12-14,Havre de Grace,Rising Sun,30,49,Rising Sun,completed,,1A,South,,,,,,true,407,2026-12-16T14:54:40Z
+dual-wrestling,2026-27,regular,2026-12-14,James M. Bennett,Stephen Decatur,6,77,Stephen Decatur,completed,,3A,East,,,,,,,648,2026-12-15T00:07:51Z
+dual-wrestling,2026-27,regular,2026-12-14,Mergenthaler,"Reginald Lewis, city",,,,scheduled,,4A,North,,,,,,,256,2026-12-18T22:34:27Z
+dual-wrestling,2026-27,regular,2026-12-14,Northeast-AA,Meade,36,44,Meade,completed,,2A,East,,,,,,,513,2026-12-17T13:01:51Z
+dual-wrestling,2026-27,regular,2026-12-14,Smithsburg,Clear Spring,72,6,Smithsburg,completed,,1A,West,,,,,,,168,2026-12-15T16:14:57Z
+dual-wrestling,2026-27,regular,2026-12-14,Tuscarora,Centennial,66,18,Tuscarora,completed,,3A,West,,,,,,,62,2026-12-15T12:54:01Z
+dual-wrestling,2026-27,regular,2026-12-14,Urbana,South Hagerstown,53,30,Urbana,completed,,4A,West,,,,,,true,17,2026-12-15T03:01:33Z
+dual-wrestling,2026-27,regular,2026-12-15,Albert Einstein,John F. Kennedy,21,57,John F. Kennedy,completed,,4A,South,,,,,,,333,2026-12-16T13:34:48Z
+dual-wrestling,2026-27,regular,2026-12-15,Allegany,WV - Frankfort,33,46,WV - Frankfort,completed,,1A,West,,,,,,,3,2026-12-16T12:07:17Z
+dual-wrestling,2026-27,regular,2026-12-15,Allegany,WV - Hampshire,59,12,Allegany,completed,,1A,West,,,,,,,4,2026-12-16T12:07:17Z
+dual-wrestling,2026-27,regular,2026-12-15,Annapolis,Meade,57,18,Annapolis,completed,,4A,East,,,,,,,512,2026-12-16T01:35:17Z
+dual-wrestling,2026-27,regular,2026-12-15,Arundel,Crofton,48,30,Arundel,completed,,3A,East,,,,,,,512,2026-12-16T21:40:27Z
+dual-wrestling,2026-27,regular,2026-12-15,Arundel,North County,71,12,Arundel,completed,,3A,East,,,,,,true,513,2026-12-16T21:40:27Z
+dual-wrestling,2026-27,regular,2026-12-15,Atholton,Guilford Park,49,28,Atholton,completed,,3A,South,,,,,,true,394,2026-12-17T16:46:25Z
+dual-wrestling,2026-27,regular,2026-12-15,Calvert,Huntingtown,17,59,Huntingtown,completed,,2A,East,,,,,,,542,2026-12-22T16:33:29Z
+dual-wrestling,2026-27,regular,2026-12-15,Calvert,Northern-C,15,65,Northern-C,completed,,2A,East,,,,,,,543,2026-12-22T16:33:29Z
+dual-wrestling,2026-27,regular,2026-12-15,Carver A&T,Chesapeake-B,36,46,Chesapeake-B,completed,,1A,North,,,,,,true,183,2026-12-16T16:26:26Z
+dual-wrestling,2026-27,regular,2026-12-15,Catonsville,Franklin,48,33,Catonsville,completed,,3A,North,,,,,,,168,2026-12-16T01:25:12Z
+dual-wrestling,2026-27,regular,2026-12-15,Centennial,Oakland Mills,30,53,,completed,,3A,South,,,,,,,410,2026-12-14T18:07:05Z
+dual-wrestling,2026-27,regular,2026-12-15,Chesapeake-AA,Glen Burnie,65,19,Chesapeake-AA,completed,,3A,South,,,,,,,348,2026-12-17T15:45:56Z
+dual-wrestling,2026-27,regular,2026-12-15,Chopticon,Westlake,53,28,Chopticon,completed,,3A,East,,,,,,,617,2026-12-17T14:10:49Z
+dual-wrestling,2026-27,regular,2026-12-15,Damascus,Northwood,83,0,Damascus,completed,,3A,West,,,,,,,79,2026-12-16T14:44:59Z
+dual-wrestling,2026-27,regular,2026-12-15,Eastern Tech,Towson,24,46,Towson,completed,,2A,North,,,,,,,183,2026-12-15T23:18:50Z
+dual-wrestling,2026-27,regular,2026-12-15,Frederick,Linganore,14,59,Linganore,completed,,3A,West,,,,,,,17,2026-12-16T09:01:01Z
+dual-wrestling,2026-27,regular,2026-12-15,Gaithersburg,Paint Branch,38,42,Paint Branch,completed,,4A,West,,,,,,true,48,2026-12-16T11:26:14Z
+dual-wrestling,2026-27,regular,2026-12-15,Hammond,Marriotts Ridge,32,47,Marriotts Ridge,completed,,2A,South,,,,,,,395,2026-12-16T16:08:56Z
+dual-wrestling,2026-27,regular,2026-12-15,Hammond,Reservoir,41,37,Hammond,completed,,2A,South,,,,,,,394,2026-12-16T16:08:56Z
+dual-wrestling,2026-27,regular,2026-12-15,Henry E. Lackey,St. Charles,72,12,Henry E. Lackey,completed,,1A,South,,,,,,,364,2026-12-15T23:25:24Z
+dual-wrestling,2026-27,regular,2026-12-15,Hereford,Woodlawn,84,0,Hereford,completed,,2A,North,,,,,,,198,2026-12-16T16:04:46Z
+dual-wrestling,2026-27,regular,2026-12-15,Howard,Atholton,12,64,Atholton,completed,,2A,South,,,,,,true,409,2026-12-17T11:32:34Z
+dual-wrestling,2026-27,regular,2026-12-15,Howard,Guilford Park,41,42,Guilford Park,completed,,2A,South,,,,,,,410,2026-12-17T11:32:34Z
+dual-wrestling,2026-27,regular,2026-12-15,Huntingtown,Northern-C,35,36,Northern-C,completed,,2A,East,,,,,,,559,2026-12-16T11:10:29Z
+dual-wrestling,2026-27,regular,2026-12-15,James Hubert Blake,Montgomery Blair,37,42,Montgomery Blair,completed,,4A,South,,,,,,,362,2026-12-16T01:54:46Z
+dual-wrestling,2026-27,regular,2026-12-15,Kent Island,Easton,64,17,Kent Island,completed,,2A,East,,,,,,true,602,2026-12-22T16:39:50Z
+dual-wrestling,2026-27,regular,2026-12-15,La Plata,Thomas Stone,67,6,La Plata,completed,,2A,South,,,,,,,332,2026-12-16T14:47:23Z
+dual-wrestling,2026-27,regular,2026-12-15,Loch Raven,Dundalk,23,60,Dundalk,completed,,1A,North,,,,,,,199,2026-12-16T00:19:52Z
+dual-wrestling,2026-27,regular,2026-12-15,Long Reach,Mount Hebron,36,46,Mount Hebron,completed,,2A,West,,,,,,,109,2026-12-16T00:13:55Z
+dual-wrestling,2026-27,regular,2026-12-15,Marriotts Ridge,Reservoir,27,41,,completed,,3A,South,,,,,,,440,2026-12-23T15:19:17Z
+dual-wrestling,2026-27,regular,2026-12-15,McDonough,Great Mills,24,49,Great Mills,completed,,2A,South,,,,,,,348,2026-12-16T00:32:13Z
+dual-wrestling,2026-27,regular,2026-12-15,Mount Hebron,Wilde Lake,66,18,Mount Hebron,completed,,2A,West,,,,,,,124,2026-12-16T15:51:18Z
+dual-wrestling,2026-27,regular,2026-12-15,New Town,Dulaney,72,12,Dulaney,completed,,3A,North,,,,,,true,213,2026-12-16T15:05:36Z
+dual-wrestling,2026-27,regular,2026-12-15,North County,Crofton,24,56,Crofton,completed,,4A,North,,,,,,,304,2026-12-16T17:18:32Z
+dual-wrestling,2026-27,regular,2026-12-15,North Point,Leonardtown,6,74,Leonardtown,completed,,4A,East,,,,,,,545,2026-12-16T16:06:30Z
+dual-wrestling,2026-27,regular,2026-12-15,Northeast-AA,Chesapeake-AA,3,67,Chesapeake-AA,completed,,2A,East,,,,,,,514,2026-12-17T13:01:51Z
+dual-wrestling,2026-27,regular,2026-12-15,Northeast-AA,Glen Burnie,48,24,Northeast-AA,completed,,2A,East,,,,,,true,515,2026-12-17T13:01:51Z
+dual-wrestling,2026-27,regular,2026-12-15,Oakdale,Clarksburg,57,21,Oakdale,completed,,3A,West,,,,,,true,48,2026-12-16T15:54:05Z
+dual-wrestling,2026-27,regular,2026-12-15,Old Mill,Severna Park,32,42,Severna Park,completed,,3A,South,,,,,,true,363,2026-12-16T13:36:58Z
+dual-wrestling,2026-27,regular,2026-12-15,Overlea,Parkville,12,70,Parkville,completed,,3A,North,,,,,,,226,2026-12-16T13:44:02Z
+dual-wrestling,2026-27,regular,2026-12-15,Owings Mills,Lansdowne,48,23,Owings Mills,completed,,1A,North,,,,,,,214,2026-12-15T23:36:24Z
+dual-wrestling,2026-27,regular,2026-12-15,Patapsco,Kenwood,12,65,Kenwood,completed,,3A,North,,,,,,true,243,2026-12-15T23:33:27Z
+dual-wrestling,2026-27,regular,2026-12-15,Patuxent,Chopticon,56,16,Patuxent,completed,,1A,South,,,,,,,347,2026-12-16T13:43:51Z
+dual-wrestling,2026-27,regular,2026-12-15,Perryville,North East-C,24,53,,completed,,1A,East,,,,,,,527,2026-12-03T13:43:01Z
+dual-wrestling,2026-27,regular,2026-12-15,Pikesville,Western Tech,35,39,Western Tech,completed,,1A,North,,,,,,,228,2026-12-16T11:17:16Z
+dual-wrestling,2026-27,regular,2026-12-15,Randallstown,Milford Mill Academy,50,30,Milford Mill Academy,completed,,1A,North,,,,,,true,243,2026-12-18T14:44:33Z
+dual-wrestling,2026-27,regular,2026-12-15,Richard Montgomery,Springbrook,21,47,Springbrook,completed,,4A,South,,,,,,,425,2026-12-16T11:11:01Z
+dual-wrestling,2026-27,regular,2026-12-15,River Hill,Centennial,54,30,River Hill,completed,,2A,West,,,,,,,95,2026-12-16T17:41:25Z
+dual-wrestling,2026-27,regular,2026-12-15,River Hill,Oakland Mills,24,58,Oakland Mills,completed,,2A,West,,,,,,,94,2026-12-16T17:41:25Z
+dual-wrestling,2026-27,regular,2026-12-15,Rockville,Watkins Mill,54,30,Rockville,completed,,3A,West,,,,,,true,107,2026-12-16T14:09:23Z
+dual-wrestling,2026-27,regular,2026-12-15,Severn Run,Annapolis,32,49,Annapolis,completed,,3A,South,,,,,,true,386,2026-12-16T14:14:53Z
+dual-wrestling,2026-27,regular,2026-12-15,Severn Run,Meade,66,20,Severn Run,completed,,3A,South,,,,,,,385,2026-12-16T14:14:53Z
+dual-wrestling,2026-27,regular,2026-12-15,Sherwood,Quince Orchard,59,18,Sherwood,completed,,3A,South,,,,,,,498,2026-12-16T14:17:42Z
+dual-wrestling,2026-27,regular,2026-12-15,Southern-AA,Old Mill,47,31,Southern-AA,completed,,2A,East,,,,,,,528,2026-12-16T21:38:41Z
+dual-wrestling,2026-27,regular,2026-12-15,Southern-AA,Severna Park,46,22,Southern-AA,completed,,2A,East,,,,,,true,529,2026-12-16T21:38:41Z
+dual-wrestling,2026-27,regular,2026-12-15,Sparrows Point,Perry Hall,57,21,Sparrows Point,completed,,2A,North,,,,,,,228,2026-12-16T16:16:45Z
+dual-wrestling,2026-27,regular,2026-12-15,Thomas S. Wootton,Walter Johnson,30,53,Walter Johnson,completed,,3A,West,,,,,,,124,2026-12-16T17:03:31Z
+dual-wrestling,2026-27,regular,2026-12-15,Wilde Lake,Long Reach,18,66,Long Reach,completed,,2A,South,,,,,,,424,2026-12-18T16:47:22Z
+dual-wrestling,2026-27,regular,2026-12-15,Winston Churchill,Walt Whitman,33,37,Walt Whitman,completed,,4A,West,,,,,,,124,2026-12-16T16:33:51Z
+dual-wrestling,2026-27,regular,2026-12-16,ACCE,Patterson,48,24,ACCE,completed,,1A,North,,,,,,,273,2026-12-22T14:03:35Z
+dual-wrestling,2026-27,regular,2026-12-16,Baltimore City College,Lake Clifton,72,12,Baltimore City College,completed,,3A,North,,,,,,,276,2026-12-16T22:18:55Z
+dual-wrestling,2026-27,regular,2026-12-16,Bel Air,Aberdeen,49,26,Bel Air,completed,,2A,North,,,,,,,288,2026-12-17T00:31:36Z
+dual-wrestling,2026-27,regular,2026-12-16,Bohemia Manor,Edgewood,21,57,Edgewood,completed,,1A,East,,,,,,,498,2026-12-17T15:45:39Z
+dual-wrestling,2026-27,regular,2026-12-16,Boonsboro,Williamsport,63,15,Boonsboro,completed,,1A,West,,,,,,true,154,2026-12-17T02:09:21Z
+dual-wrestling,2026-27,regular,2026-12-16,Bowie,Dr. Henry A. Wise,28,45,Dr. Henry A. Wise,completed,,4A,East,,,,,,,559,2026-12-17T00:57:20Z
+dual-wrestling,2026-27,regular,2026-12-16,Brunswick,Oakdale,36,38,Oakdale,completed,,1A,West,,,,,,,92,2026-12-17T15:21:13Z
+dual-wrestling,2026-27,regular,2026-12-16,Colonel Richardson,Mardela,66,12,Colonel Richardson,completed,,1A,East,,,,,,,558,2026-12-16T21:27:54Z
+dual-wrestling,2026-27,regular,2026-12-16,Crossland,Oxon Hill,18,66,Oxon Hill,completed,,2A,South,,,,,,true,437,2026-12-23T14:36:19Z
+dual-wrestling,2026-27,regular,2026-12-16,Edmondson-Westside,Forest Park,6,54,Forest Park,completed,,1A,North,,,,,,true,288,2026-12-18T11:40:56Z
+dual-wrestling,2026-27,regular,2026-12-16,Elkton,Rising Sun,0,72,Rising Sun,completed,,1A,East,,,,,,,512,2026-12-16T22:39:05Z
+dual-wrestling,2026-27,regular,2026-12-16,Fairmont Heights,Eleanor Roosevelt,,,,scheduled,,2A,South,,,,,,,452,2026-12-15T23:51:55Z
+dual-wrestling,2026-27,regular,2026-12-16,Fallston,Patterson Mill,48,34,Fallston,completed,,1A,South,,,,,,true,378,2026-12-17T13:04:18Z
+dual-wrestling,2026-27,regular,2026-12-16,Francis Scott Key,Catoctin,47,27,Francis Scott Key,completed,,1A,West,,,,,,,50,2026-12-17T12:13:14Z
+dual-wrestling,2026-27,regular,2026-12-16,Frederick Douglass-B,Patterson,36,24,Frederick Douglass-B,completed,,1A,North,,,,,,,302,2026-12-18T14:43:06Z
+dual-wrestling,2026-27,regular,2026-12-16,Frederick Douglass-PG,Friendly,54,6,Frederick Douglass-PG,completed,,2A,South,,,,,,,467,2026-12-16T23:29:00Z
+dual-wrestling,2026-27,regular,2026-12-16,Gwynn Park,Suitland,12,72,Suitland,completed,,2A,South,,,,,,,497,2026-12-17T19:10:49Z
+dual-wrestling,2026-27,regular,2026-12-16,Havre de Grace,Harford Tech,24,60,Harford Tech,completed,,1A,South,,,,,,,408,2026-12-17T13:14:24Z
+dual-wrestling,2026-27,regular,2026-12-16,International HS at Langley Park,Northwestern,24,18,International HS at Langley Park,completed,,1A,South,,,,,,,460,2026-12-17T13:18:27Z
+dual-wrestling,2026-27,regular,2026-12-16,International HS at Largo,Parkdale,6,60,Parkdale,completed,,1A,South,,,,,,,468,2026-12-17T11:17:13Z
+dual-wrestling,2026-27,regular,2026-12-16,Joppatowne,Bohemia Manor,46,36,Joppatowne,completed,,1A,South,,,,,,,424,2026-12-18T11:18:20Z
+dual-wrestling,2026-27,regular,2026-12-16,Joppatowne,Edgewood,46,36,Joppatowne,completed,,1A,South,,,,,,true,423,2026-12-18T11:18:20Z
+dual-wrestling,2026-27,regular,2026-12-16,Kent County,Easton,21,59,Easton,completed,,1A,East,,,,,,,602,2026-12-17T15:08:53Z
+dual-wrestling,2026-27,regular,2026-12-16,Lake Clifton,City,18,55,City,completed,,1A,North,,,,,,,318,2026-12-17T14:19:12Z
+dual-wrestling,2026-27,regular,2026-12-16,Largo,Duval,42,30,,completed,,3A,East,,,,,,,573,2026-12-27T17:47:06Z
+dual-wrestling,2026-27,regular,2026-12-16,Laurel,Bladensburg,18,52,Laurel,completed,,4A,South,,,,,,true,483,2026-12-16T23:23:00Z
+dual-wrestling,2026-27,regular,2026-12-16,Liberty,Middletown,22,53,Middletown,completed,,1A,West,,,,,,,63,2026-12-18T16:35:33Z
+dual-wrestling,2026-27,regular,2026-12-16,Liberty,Urbana,48,20,Liberty,completed,,1A,West,,,,,,,62,2026-12-18T16:35:33Z
+dual-wrestling,2026-27,regular,2026-12-16,Linganore,South Hagerstown,70,11,Linganore,completed,,3A,West,,,,,,,32,2026-12-17T01:53:50Z
+dual-wrestling,2026-27,regular,2026-12-16,Manchester Valley,Westminster,43,27,Manchester Valley,completed,,2A,West,,,,,,,17,2026-12-17T12:54:06Z
+dual-wrestling,2026-27,regular,2026-12-16,Mergenthaler,National Academy Foundation (NAF),,,,scheduled,,4A,North,,,,,,,259,2026-12-18T22:34:27Z
+dual-wrestling,2026-27,regular,2026-12-16,Middletown,Urbana,62,9,Middletown,completed,,2A,West,,,,,,,50,2026-12-17T13:03:52Z
+dual-wrestling,2026-27,regular,2026-12-16,Mountain Ridge,WV-Keyser,18,51,WV-Keyser,completed,,1A,West,,,,,,,34,2026-12-17T02:24:57Z
+dual-wrestling,2026-27,regular,2026-12-16,Mountain Ridge,WV-Petersburg,49,24,Mountain Ridge,completed,,1A,West,,,,,,,35,2026-12-17T02:24:57Z
+dual-wrestling,2026-27,regular,2026-12-16,North Caroline,James M. Bennett,78,6,North Caroline,completed,,2A,East,,,,,,,587,2026-12-17T06:16:32Z
+dual-wrestling,2026-27,regular,2026-12-16,North Dorchester,Wicomico,43,33,North Dorchester,completed,,1A,East,,,,,,,587,2026-12-17T12:05:08Z
+dual-wrestling,2026-27,regular,2026-12-16,North Hagerstown,Seneca Valley,57,19,North Hagerstown,completed,,3A,West,,,,,,,153,2026-12-17T02:19:52Z
+dual-wrestling,2026-27,regular,2026-12-16,Northern-G,WV-Keyser,33,48,WV-Keyser,completed,,1A,West,,,,,,,124,2026-12-17T13:16:45Z
+dual-wrestling,2026-27,regular,2026-12-16,Northern-G,WV-Petersburg,57,24,Northern-G,completed,,1A,West,,,,,,,125,2026-12-17T13:16:45Z
+dual-wrestling,2026-27,regular,2026-12-16,Potomac,Charles H. Flowers,,,,scheduled,Postponed,3A,East,,,,,,,602,2026-12-16T15:32:36Z
+dual-wrestling,2026-27,regular,2026-12-16,Queen Anne's,Parkside,17,62,Parkside,completed,,2A,East,,,,,,,617,2026-12-17T12:19:15Z
+dual-wrestling,2026-27,regular,2026-12-16,Snow Hill,Stephen Decatur,0,75,Stephen Decatur,completed,,1A,East,,,,,,,648,2026-12-17T13:11:23Z
+dual-wrestling,2026-27,regular,2026-12-16,South Carroll,MD-Private,64,15,South Carroll,completed,,1A,West,,,,,,,78,2026-12-16T22:24:21Z
+dual-wrestling,2026-27,regular,2026-12-16,South River,Leonardtown,46,20,South River,completed,,3A,East,,,,,,,543,2026-12-17T00:29:49Z
+dual-wrestling,2026-27,regular,2026-12-16,Surrattsville,High Point,24,30,High Point,completed,,1A,South,,,,,,,482,2026-12-17T01:19:30Z
+dual-wrestling,2026-27,regular,2026-12-16,Tuscarora,Gov. Thomas Johnson,46,36,Tuscarora,completed,,3A,West,,,,,,,63,2026-12-17T00:47:43Z
+dual-wrestling,2026-27,regular,2026-12-16,Walkersville,Linganore,15,63,Linganore,completed,,2A,West,,,,,,,63,2026-12-17T15:33:00Z
+dual-wrestling,2026-27,regular,2026-12-16,Walkersville,South Hagerstown,39,35,Walkersville,completed,,2A,West,,,,,,,64,2026-12-17T15:33:00Z
+dual-wrestling,2026-27,regular,2026-12-17,Albert Einstein,Richard Montgomery,17,60,Richard Montgomery,completed,,4A,South,,,,,,,334,2026-12-18T17:26:16Z
+dual-wrestling,2026-27,regular,2026-12-17,Bel Air,Perry Hall,44,36,Bel Air,completed,,2A,North,,,,,,,289,2026-12-18T13:29:15Z
+dual-wrestling,2026-27,regular,2026-12-17,Centennial,Howard,,,,scheduled,,3A,South,,,,,,,411,2026-12-14T18:07:05Z
+dual-wrestling,2026-27,regular,2026-12-17,Chesapeake-AA,Crofton,62,12,Chesapeake-AA,completed,,3A,South,,,,,,true,350,2026-12-18T13:00:45Z
+dual-wrestling,2026-27,regular,2026-12-17,Chesapeake-B,Severn Run,11,69,Severn Run,completed,,2A,North,,,,,,true,168,2026-12-18T00:54:30Z
+dual-wrestling,2026-27,regular,2026-12-17,Chesapeake-B,Severn Run,11,69,Severn Run,completed,,2A,North,,,,,,,169,2026-12-22T14:29:55Z
+dual-wrestling,2026-27,regular,2026-12-17,Eastern Tech,Oakland Mills,39,41,Oakland Mills,completed,,2A,North,,,,,,,184,2026-12-17T23:16:02Z
+dual-wrestling,2026-27,regular,2026-12-17,Franklin,Towson,23,56,Towson,completed,,3A,North,,,,,,,184,2026-12-18T16:45:43Z
+dual-wrestling,2026-27,regular,2026-12-17,Gaithersburg,Walter Johnson,16,66,Walter Johnson,completed,,4A,West,,,,,,true,49,2026-12-18T12:59:12Z
+dual-wrestling,2026-27,regular,2026-12-17,Henry E. Lackey,Huntingtown,29,52,Huntingtown,completed,,1A,South,,,,,,,365,2026-12-18T00:06:10Z
+dual-wrestling,2026-27,regular,2026-12-17,Hereford,Sparrows Point,50,27,Hereford,completed,,2A,North,,,,,,,199,2026-12-18T00:08:50Z
+dual-wrestling,2026-27,regular,2026-12-17,James Hubert Blake,Paint Branch,57,23,James Hubert Blake,completed,,4A,South,,,,,,,363,2026-12-18T00:17:35Z
+dual-wrestling,2026-27,regular,2026-12-17,La Plata,Great Mills,43,36,La Plata,completed,,2A,South,,,,,,,333,2026-12-18T14:58:10Z
+dual-wrestling,2026-27,regular,2026-12-17,Lansdowne,Parkville,5,78,Parkville,completed,,2A,North,,,,,,,214,2026-12-17T23:46:29Z
+dual-wrestling,2026-27,regular,2026-12-17,Loch Raven,Dulaney,10,65,Dulaney,completed,,1A,North,,,,,,,200,2026-12-17T23:45:58Z
+dual-wrestling,2026-27,regular,2026-12-17,McDonough,Westlake,48,36,McDonough,completed,,2A,South,,,,,,,349,2026-12-17T23:55:00Z
+dual-wrestling,2026-27,regular,2026-12-17,Milford Mill Academy,Baltimore Polytechnic,60,24,Milford Mill Academy,completed,,3A,North,,,,,,,199,2026-12-23T11:16:17Z
+dual-wrestling,2026-27,regular,2026-12-17,Northwood,Col. Zadok Magruder,6,72,Col. Zadok Magruder,completed,,3A,West,,,,,,true,94,2026-12-18T13:08:32Z
+dual-wrestling,2026-27,regular,2026-12-17,Old Mill,Annapolis,28,48,Annapolis,completed,,3A,South,,,,,,,365,2026-12-19T02:01:34Z
+dual-wrestling,2026-27,regular,2026-12-17,Poolesville,Clarksburg,42,30,Poolesville,completed,,2A,West,,,,,,,139,2026-12-18T11:56:52Z
+dual-wrestling,2026-27,regular,2026-12-17,River Hill,Wilde Lake,62,15,River Hill,completed,,2A,West,,,,,,,96,2026-12-18T14:34:35Z
+dual-wrestling,2026-27,regular,2026-12-17,Rockville,Winston Churchill,22,60,Winston Churchill,completed,,3A,West,,,,,,,108,2026-12-18T00:50:38Z
+dual-wrestling,2026-27,regular,2026-12-17,Watkins Mill,John F. Kennedy,29,42,John F. Kennedy,completed,,3A,West,,,,,,true,140,2026-12-18T00:00:24Z
+dual-wrestling,2026-27,regular,2026-12-17,Western Tech,Patapsco,48,30,Western Tech,completed,,1A,North,,,,,,,259,2026-12-17T23:35:20Z
+dual-wrestling,2026-27,regular,2026-12-17,Winters Mill,Dundalk,60,17,Winters Mill,completed,,2A,West,,,,,,,33,2026-12-18T02:03:13Z
+dual-wrestling,2026-27,regular,2026-12-18,Charles H. Flowers,Dr. Henry A. Wise,18,62,Dr. Henry A. Wise,completed,,4A,East,,,,,,,574,2026-12-20T01:23:56Z
+dual-wrestling,2026-27,regular,2026-12-18,Edmondson-Westside,National Academy Foundation (NAF),65,12,Edmondson-Westside,completed,,1A,North,,,,,,,289,2026-12-19T03:39:28Z
+dual-wrestling,2026-27,regular,2026-12-18,Elkton,C. Milton Wright,0,84,C. Milton Wright,completed,,1A,East,,,,,,true,514,2026-12-19T02:09:00Z
+dual-wrestling,2026-27,regular,2026-12-18,Fairmont Heights,Friendly,,,,scheduled,,2A,South,,,,,,,453,2026-12-16T15:14:39Z
+dual-wrestling,2026-27,regular,2026-12-18,Fallston,C. Milton Wright,36,42,C. Milton Wright,completed,,1A,South,,,,,,,379,2026-12-19T14:03:24Z
+dual-wrestling,2026-27,regular,2026-12-18,Fallston,Elkton,78,6,Fallston,completed,,1A,South,,,,,,,380,2026-12-19T14:03:24Z
+dual-wrestling,2026-27,regular,2026-12-18,Gwynn Park,Bladensburg,9,72,Bladensburg,completed,,2A,South,,,,,,,498,2026-12-23T17:43:33Z
+dual-wrestling,2026-27,regular,2026-12-18,International HS at Langley Park,Fairmont Heights,6,48,Fairmont Heights,completed,,1A,South,,,,,,,453,2026-12-19T13:14:51Z
+dual-wrestling,2026-27,regular,2026-12-18,International HS at Langley Park,Friendly,18,24,Friendly,completed,,1A,South,,,,,,,454,2026-12-19T13:14:51Z
+dual-wrestling,2026-27,regular,2026-12-18,Kent County,Mardela,54,24,Kent County,completed,,1A,East,,,,,,,603,2026-12-20T21:12:10Z
+dual-wrestling,2026-27,regular,2026-12-18,North Caroline,Lake Forest-DE,44,29,North Caroline,completed,,2A,East,,,,,,,588,2026-12-28T13:57:32Z
+dual-wrestling,2026-27,regular,2026-12-18,North Dorchester,Kent County,51,27,North Dorchester,completed,,1A,East,,,,,,true,588,2026-12-19T00:35:16Z
+dual-wrestling,2026-27,regular,2026-12-18,North Dorchester,Mardela,81,0,North Dorchester,completed,,1A,East,,,,,,,589,2026-12-19T00:35:16Z
+dual-wrestling,2026-27,regular,2026-12-18,Patterson Mill,Century,11,71,Century,completed,,1A,South,,,,,,,438,2026-12-19T16:09:33Z
+dual-wrestling,2026-27,regular,2026-12-18,Paul Laurence Dunbar,Mergenthaler,42,27,Paul Laurence Dunbar,completed,,2A,North,,,,,,,273,2026-12-18T21:45:23Z
+dual-wrestling,2026-27,regular,2026-12-18,Potomac,Parkdale,,,,scheduled,Postponed,3A,East,,,,,,,603,2026-12-18T17:12:51Z
+dual-wrestling,2026-27,regular,2026-12-18,Reginald Lewis,Forest Park,0,84,,completed,,1A,North,,,,,,,335,2026-12-23T13:40:59Z
+dual-wrestling,2026-27,regular,2026-12-18,Southern-AA,Arundel,36,35,Southern-AA,completed,,2A,East,,,,,,,530,2026-12-19T00:53:54Z
+dual-wrestling,2026-27,regular,2026-12-19,Bladensburg,Gwynn Park,,,,scheduled,,4A,East,,,,,,,604,2026-11-30T20:18:42Z
+dual-wrestling,2026-27,regular,2026-12-19,Crossland,Central,,,,scheduled,Cancelled,2A,South,,,,,,,438,2026-12-20T12:41:55Z
+dual-wrestling,2026-27,regular,2026-12-19,Eleanor Roosevelt,Suitland,,,,scheduled,,4A,East,,,,,,,634,2026-12-02T17:09:29Z
+dual-wrestling,2026-27,regular,2026-12-19,Frederick Douglass-PG,Laurel,15,57,Laurel,completed,,2A,South,,,,,,,468,2026-12-19T17:21:04Z
+dual-wrestling,2026-27,regular,2026-12-19,Friendly,International HS at Langley Park,,,,scheduled,,2A,South,,,,,,,483,2026-12-04T18:58:42Z
+dual-wrestling,2026-27,regular,2026-12-19,Glenelg,Atholton,53,25,Glenelg,completed,,2A,West,,,,,,true,77,2026-12-21T14:17:46Z
+dual-wrestling,2026-27,regular,2026-12-19,International HS at Largo,High Point,,,,scheduled,,1A,South,,,,,,,469,2026-11-30T19:23:29Z
+dual-wrestling,2026-27,regular,2026-12-19,Oakdale,Col. Zadok Magruder,53,7,Oakdale,completed,,3A,West,,,,,,,50,2026-12-21T12:15:13Z
+dual-wrestling,2026-27,regular,2026-12-19,Oxon Hill,Duval,59,16,Oxon Hill,completed,,3A,East,,,,,,,589,2026-12-23T12:06:15Z
+dual-wrestling,2026-27,regular,2026-12-19,Poolesville,Col. Zadok Magruder,53,20,Poolesville,completed,,2A,West,,,,,,true,140,2026-12-19T20:25:44Z
+dual-wrestling,2026-27,regular,2026-12-19,Poolesville,Oakdale,27,45,Oakdale,completed,,2A,West,,,,,,,141,2026-12-19T20:25:44Z
+dual-wrestling,2026-27,regular,2026-12-21,ACCE,Reginald Lewis,60,12,ACCE,completed,,1A,North,,,,,,,272,2026-12-22T14:03:35Z
+dual-wrestling,2026-27,regular,2026-12-21,ACCE,Reginald Lewis,48,24,ACCE,completed,,1A,North,,,,,,,274,2026-12-21T15:43:19Z
+dual-wrestling,2026-27,regular,2026-12-21,Allegany,PA - Meyersdale,54,24,Allegany,completed,,1A,West,,,,,,,5,2026-12-22T00:50:24Z
+dual-wrestling,2026-27,regular,2026-12-21,C. Milton Wright,North Harford,71,21,C. Milton Wright,completed,,2A,North,,,,,,true,305,2026-12-21T23:38:44Z
+dual-wrestling,2026-27,regular,2026-12-21,Carver A&T,Owings Mills,37,41,Owings Mills,completed,,1A,North,,,,,,,184,2026-12-22T13:37:23Z
+dual-wrestling,2026-27,regular,2026-12-21,Catonsville,North County,44,31,Catonsville,completed,,3A,North,,,,,,,169,2026-12-22T13:17:20Z
+dual-wrestling,2026-27,regular,2026-12-21,Century,Howard,59,23,Century,completed,,2A,West,,,,,,,5,2026-12-22T11:36:47Z
+dual-wrestling,2026-27,regular,2026-12-21,Elkton,Kent County,6,66,Kent County,completed,,1A,East,,,,,,,524,2026-12-22T13:04:43Z
+dual-wrestling,2026-27,regular,2026-12-21,Francis Scott Key,Eastern Tech,33,45,Eastern Tech,completed,,1A,West,,,,,,,51,2026-12-24T13:14:06Z
+dual-wrestling,2026-27,regular,2026-12-21,Glen Burnie,Broadneck,28,49,Broadneck,completed,,4A,North,,,,,,true,276,2026-12-29T14:04:47Z
+dual-wrestling,2026-27,regular,2026-12-21,Havre de Grace,Patterson Mill,39,36,Havre de Grace,completed,,1A,South,,,,,,,410,2026-12-22T00:36:25Z
+dual-wrestling,2026-27,regular,2026-12-21,Havre de Grace,Perryville,44,30,Havre de Grace,completed,,1A,South,,,,,,,409,2026-12-22T00:36:25Z
+dual-wrestling,2026-27,regular,2026-12-21,Huntingtown,Chesapeake-AA,40,28,Huntingtown,completed,,2A,East,,,,,,,561,2026-12-22T10:55:04Z
+dual-wrestling,2026-27,regular,2026-12-21,Northern-G,WV-Berkeley Springs,60,23,Northern-G,completed,,1A,West,,,,,,,126,2026-12-22T03:22:35Z
+dual-wrestling,2026-27,regular,2026-12-21,Patterson Mill,Perryville,,,,scheduled,,1A,South,,,,,,,440,2026-11-17T17:08:57Z
+dual-wrestling,2026-27,regular,2026-12-21,Paul Laurence Dunbar,Baltimore City College,24,54,Baltimore City College,completed,,2A,North,,,,,,true,274,2026-12-22T13:41:12Z
+dual-wrestling,2026-27,regular,2026-12-21,South River,Dematha,37,34,South River,completed,,3A,East,,,,,,,544,2026-12-22T00:13:26Z
+dual-wrestling,2026-27,regular,2026-12-21,Southern-G,WV - Berkeley Springs,30,39,WV - Berkeley Springs,completed,,1A,West,,,,,,,139,2026-12-22T01:34:53Z
+dual-wrestling,2026-27,regular,2026-12-21,Western Tech,Edmondson-Westside,40,42,Edmondson-Westside,completed,,1A,North,,,,,,,260,2026-12-22T14:34:36Z
+dual-wrestling,2026-27,regular,2026-12-21,Westminster,Frederick,54,15,Westminster,completed,,3A,West,,,,,,true,4,2026-12-22T00:23:21Z
+dual-wrestling,2026-27,regular,2026-12-22,Annapolis,Broadneck,62,12,Annapolis,completed,,4A,East,,,,,,,516,2026-12-23T00:07:55Z
+dual-wrestling,2026-27,regular,2026-12-22,Annapolis,St. Mary's Private,78,6,Annapolis,completed,,4A,East,,,,,,,515,2026-12-23T00:07:55Z
+dual-wrestling,2026-27,regular,2026-12-22,Arundel,Meade,53,24,Arundel,completed,,3A,East,,,,,,,516,2026-12-23T02:50:47Z
+dual-wrestling,2026-27,regular,2026-12-22,Arundel,Severna Park,45,29,Arundel,completed,,3A,East,,,,,,,515,2026-12-23T02:50:47Z
+dual-wrestling,2026-27,regular,2026-12-22,Broadneck,Private - St. Mary's - Annapolis,65,6,Broadneck,completed,,4A,East,,,,,,,530,2026-12-23T13:22:23Z
+dual-wrestling,2026-27,regular,2026-12-22,Carver A&T,Dundalk,24,54,Dundalk,completed,,1A,North,,,,,,,185,2026-12-23T13:08:25Z
+dual-wrestling,2026-27,regular,2026-12-22,Carver A&T,Sparrows Point,16,66,Sparrows Point,completed,,1A,North,,,,,,,186,2026-12-23T13:08:25Z
+dual-wrestling,2026-27,regular,2026-12-22,Catoctin,Winters Mill,36,47,Winters Mill,completed,,1A,West,,,,,,,109,2026-12-23T11:14:02Z
+dual-wrestling,2026-27,regular,2026-12-22,Catonsville,Woodlawn,60,24,Catonsville,completed,,3A,North,,,,,,true,171,2026-12-23T01:10:12Z
+dual-wrestling,2026-27,regular,2026-12-22,Chesapeake-B,Towson,24,60,Towson,completed,,2A,North,,,,,,,171,2026-12-23T21:17:56Z
+dual-wrestling,2026-27,regular,2026-12-22,Eastern Tech,Kenwood,62,18,Eastern Tech,completed,,2A,North,,,,,,,186,2026-12-23T02:02:51Z
+dual-wrestling,2026-27,regular,2026-12-22,Eastern Tech,Parkville,66,16,Eastern Tech,completed,,2A,North,,,,,,,187,2026-12-23T02:02:51Z
+dual-wrestling,2026-27,regular,2026-12-22,Easton,Wicomico,33,39,Wicomico,completed,,2A,East,,,,,,true,635,2026-12-24T02:08:43Z
+dual-wrestling,2026-27,regular,2026-12-22,Fort Hill,Mountain Ridge,45,34,Fort Hill,completed,,1A,West,,,,,,,18,2026-12-23T01:21:57Z
+dual-wrestling,2026-27,regular,2026-12-22,Glenelg,Sherwood,51,17,Glenelg,completed,,2A,West,,,,,,,78,2026-12-23T14:42:37Z
+dual-wrestling,2026-27,regular,2026-12-22,Hereford,New Town,84,0,Hereford,completed,,2A,North,,,,,,,201,2026-12-23T00:44:31Z
+dual-wrestling,2026-27,regular,2026-12-22,Howard,Centennial,57,24,Howard,completed,,2A,South,,,,,,,411,2026-12-23T11:13:57Z
+dual-wrestling,2026-27,regular,2026-12-22,Kenwood,Parkville,44,42,Kenwood,completed,,4A,North,,,,,,true,201,2026-12-23T11:06:31Z
+dual-wrestling,2026-27,regular,2026-12-22,Lansdowne,Dulaney,0,84,Dulaney,completed,,2A,North,,,,,,,216,2026-12-23T00:20:07Z
+dual-wrestling,2026-27,regular,2026-12-22,Lansdowne,Milford Mill Academy,0,83,Milford Mill Academy,completed,,2A,North,,,,,,,215,2026-12-23T00:20:07Z
+dual-wrestling,2026-27,regular,2026-12-22,Linganore,South River,21,49,South River,completed,,3A,West,,,,,,,34,2026-12-23T14:42:46Z
+dual-wrestling,2026-27,regular,2026-12-22,Loch Raven,Chesapeake-B,24,54,Chesapeake-B,completed,,1A,North,,,,,,,201,2026-12-23T00:39:02Z
+dual-wrestling,2026-27,regular,2026-12-22,Loch Raven,Towson,12,63,Towson,completed,,1A,North,,,,,,,202,2026-12-23T00:39:02Z
+dual-wrestling,2026-27,regular,2026-12-22,Manchester Valley,Bel Air,66,6,Manchester Valley,completed,,2A,West,,,,,,,18,2026-12-23T20:50:36Z
+dual-wrestling,2026-27,regular,2026-12-22,Middletown,Reservoir,63,14,Middletown,completed,,2A,West,,,,,,,52,2026-12-23T02:33:58Z
+dual-wrestling,2026-27,regular,2026-12-22,Milford Mill Academy,Dulaney,27,54,Dulaney,completed,,3A,North,,,,,,,201,2026-12-23T11:16:17Z
+dual-wrestling,2026-27,regular,2026-12-22,Montgomery Blair,Wheaton,66,16,Montgomery Blair,completed,,4A,South,,,,,,,394,2026-12-23T18:04:05Z
+dual-wrestling,2026-27,regular,2026-12-22,North East-C,Harford Tech,9,69,Harford Tech,completed,,2A,North,,,,,,,246,2026-12-23T13:09:54Z
+dual-wrestling,2026-27,regular,2026-12-22,Northern-C,Southern High School,47,24,Northern-C,completed,,2A,East,,,,,,,575,2026-12-23T11:47:20Z
+dual-wrestling,2026-27,regular,2026-12-22,Oakdale,North Hagerstown,63,15,Oakdale,completed,,3A,West,,,,,,true,51,2026-12-23T12:20:24Z
+dual-wrestling,2026-27,regular,2026-12-22,Overlea,Patapsco,35,45,Patapsco,completed,,3A,North,,,,,,,235,2026-12-23T15:46:21Z
+dual-wrestling,2026-27,regular,2026-12-22,Overlea,Perry Hall,30,55,Perry Hall,completed,,3A,North,,,,,,true,234,2026-12-23T15:46:21Z
+dual-wrestling,2026-27,regular,2026-12-22,Owings Mills,Hereford,20,58,Hereford,completed,,1A,North,,,,,,,217,2026-12-23T00:30:56Z
+dual-wrestling,2026-27,regular,2026-12-22,Owings Mills,New Town,60,12,Owings Mills,completed,,1A,North,,,,,,true,216,2026-12-23T00:30:56Z
+dual-wrestling,2026-27,regular,2026-12-22,Patapsco,Perry Hall,21,53,Perry Hall,completed,,3A,North,,,,,,true,246,2026-12-23T00:43:16Z
+dual-wrestling,2026-27,regular,2026-12-22,Pikesville,Catonsville,12,65,Catonsville,completed,,1A,North,,,,,,,229,2026-12-29T10:43:48Z
+dual-wrestling,2026-27,regular,2026-12-22,Pikesville,Woodlawn,24,60,Woodlawn,completed,,1A,North,,,,,,,230,2026-12-29T10:43:48Z
+dual-wrestling,2026-27,regular,2026-12-22,Queen Anne's,Easton,56,26,Queen Anne's,completed,,2A,East,,,,,,true,618,2026-12-23T13:06:37Z
+dual-wrestling,2026-27,regular,2026-12-22,Queen Anne's,Wicomico,64,18,Queen Anne's,completed,,2A,East,,,,,,,619,2026-12-23T13:06:37Z
+dual-wrestling,2026-27,regular,2026-12-22,Randallstown,Franklin,21,57,Franklin,completed,,1A,North,,,,,,,245,2026-12-23T14:17:02Z
+dual-wrestling,2026-27,regular,2026-12-22,Randallstown,Western Tech,33,39,Western Tech,completed,,1A,North,,,,,,true,244,2026-12-23T14:17:02Z
+dual-wrestling,2026-27,regular,2026-12-22,Rising Sun,Aberdeen,59,21,Rising Sun,completed,,1A,East,,,,,,,546,2026-12-23T14:42:00Z
+dual-wrestling,2026-27,regular,2026-12-22,Southern-AA,Northern-C,24,47,Northern-C,completed,,2A,East,,,,,,,531,2026-12-22T23:29:58Z
+dual-wrestling,2026-27,regular,2026-12-22,Sparrows Point,Dundalk,64,12,Sparrows Point,completed,,2A,North,,,,,,true,230,2026-12-23T16:45:28Z
+dual-wrestling,2026-27,regular,2026-12-22,Walt Whitman,Albert Einstein,66,17,Walt Whitman,completed,,4A,West,,,,,,,138,2026-12-23T12:53:07Z
+dual-wrestling,2026-27,regular,2026-12-22,Western Tech,Franklin,15,64,Franklin,completed,,1A,North,,,,,,,261,2026-12-23T13:32:12Z
+dual-wrestling,2026-27,regular,2026-12-22,Winters Mill,Mount Hebron,64,18,Winters Mill,completed,,2A,West,,,,,,true,35,2026-12-22T23:38:21Z
+dual-wrestling,2026-27,regular,2026-12-23,Century,Glenelg,32,41,Glenelg,completed,,2A,West,,,,,,,6,2026-12-23T23:23:15Z
+dual-wrestling,2026-27,regular,2026-12-23,Francis Scott Key,Laplata,31,46,Laplata,completed,,1A,West,,,,,,,52,2026-12-24T13:14:06Z
+dual-wrestling,2026-27,regular,2026-12-23,Liberty,Mount Hebron,47,36,Liberty,completed,,1A,West,,,,,,,64,2026-12-24T20:22:03Z
+dual-wrestling,2026-27,regular,2026-12-30,Fort Hill,Mountain Ridge,27,53,Mountain Ridge,completed,,1A,West,,,,,,true,16,2026-12-31T14:08:44Z

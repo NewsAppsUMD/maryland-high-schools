@@ -1,0 +1,1028 @@
+sport,school_year,stage,game_date,home_team,away_team,home_score,away_score,winner,status,result_note,classification,region,round,week,home_seed,away_seed,game_site,mismatch,source_row,modified_at
+girls-lacrosse,2025-26,regular,2026-03-20,Bohemia Manor,North Harford,0,17,North Harford,completed,,1A,East II,,,,,,,391,2026-03-20T20:46:39Z
+girls-lacrosse,2025-26,regular,2026-03-20,Calvert,McDonough,18,2,Calvert,completed,,2A,South II,,,,,,,326,2026-04-16T14:36:36Z
+girls-lacrosse,2025-26,regular,2026-03-20,Catoctin,Private- St. John's Catholic Prep,4,17,Private- St. John's Catholic Prep,completed,,1A,West I,,,,,,,14,2026-03-20T23:24:24Z
+girls-lacrosse,2025-26,regular,2026-03-20,Col. Zadok Magruder,Rockville,11,9,Col. Zadok Magruder,completed,,3A,West II,,,,,,,79,2026-03-23T14:46:18Z
+girls-lacrosse,2025-26,regular,2026-03-20,Damascus,Quince Orchard,5,10,Quince Orchard,completed,,2A,West I,,,,,,,40,2026-03-21T00:20:41Z
+girls-lacrosse,2025-26,regular,2026-03-20,Easton,Parkside,21,2,Easton,completed,,2A,East II,,,,,,,443,2026-03-27T11:38:43Z
+girls-lacrosse,2025-26,regular,2026-03-20,Francis Scott Key,Walkersville,12,4,Francis Scott Key,completed,,1A,West II,,,,,,,79,2026-03-21T10:19:23Z
+girls-lacrosse,2025-26,regular,2026-03-20,Harford Tech,Elkton,23,3,Harford Tech,completed,,1A,East I,,,,,,,365,2026-04-07T15:51:15Z
+girls-lacrosse,2025-26,regular,2026-03-20,Henry E. Lackey,Leonardtown,0,22,Leonardtown,completed,,1A,South II,,,,,,,313,2026-03-20T22:34:36Z
+girls-lacrosse,2025-26,regular,2026-03-20,Huntingtown,La Plata,22,11,Huntingtown,completed,,2A,South II,,,,,,true,339,2026-03-20T23:48:25Z
+girls-lacrosse,2025-26,regular,2026-03-20,John F. Kennedy,Paint Branch,9,2,John F. Kennedy,completed,,3A,West II,,,,,,,66,2026-03-27T20:23:44Z
+girls-lacrosse,2025-26,regular,2026-03-20,Liberty,Oakdale,9,11,Oakdale,completed,,1A,West II,,,,,,,92,2026-03-21T15:36:02Z
+girls-lacrosse,2025-26,regular,2026-03-20,North East-C,Kent County,4,8,Kent County,completed,,1A,East I,,,,,,,326,2026-04-29T15:04:17Z
+girls-lacrosse,2025-26,regular,2026-03-20,Northwest,Montgomery Blair,16,14,Northwest,completed,,4A,West I,,,,,,,40,2026-03-23T18:00:52Z
+girls-lacrosse,2025-26,regular,2026-03-20,Patterson Mill,Rising Sun,15,8,Patterson Mill,completed,,1A,North I,,,,,,true,170,2026-04-02T16:52:55Z
+girls-lacrosse,2025-26,regular,2026-03-20,Patuxent,Chopticon,4,17,Chopticon,completed,,1A,South II,,,,,,,300,2026-03-21T01:15:59Z
+girls-lacrosse,2025-26,regular,2026-03-20,Perryville,Havre de Grace,4,17,Havre de Grace,completed,,1A,East I,,,,,,true,339,2026-03-23T14:03:55Z
+girls-lacrosse,2025-26,regular,2026-03-20,Poolesville,Bethesda-CC,2,6,Bethesda-CC,completed,,2A,West I,,,,,,,53,2026-03-21T13:41:03Z
+girls-lacrosse,2025-26,regular,2026-03-20,Seneca Valley,Albert Einstein,3,15,Albert Einstein,completed,,4A,West I,,,,,,,53,2026-03-21T00:34:06Z
+girls-lacrosse,2025-26,regular,2026-03-20,South Carroll,Linganore,9,3,South Carroll,completed,,1A,West II,,,,,,,105,2026-03-25T12:12:05Z
+girls-lacrosse,2025-26,regular,2026-03-20,Sparrows Point,Eastern Tech,4,13,Eastern Tech,completed,,1A,North I,,,,,,,131,2026-03-26T13:53:22Z
+girls-lacrosse,2025-26,regular,2026-03-20,Tuscarora,Gov. Thomas Johnson,1,17,Gov. Thomas Johnson,completed,,3A,West I,,,,,,true,40,2026-03-20T23:24:37Z
+girls-lacrosse,2025-26,regular,2026-03-20,Walt Whitman,Richard Montgomery,23,2,Walt Whitman,completed,,4A,West II,,,,,,,105,2026-03-21T12:34:18Z
+girls-lacrosse,2025-26,regular,2026-03-20,Westlake,Great Mills,0,15,Great Mills,completed,,2A,South II,,,,,,,378,2026-03-20T22:44:11Z
+girls-lacrosse,2025-26,regular,2026-03-21,CMIT - North,Bowie,11,4,CMIT - North,completed,,1A,South I,,,,,,,287,2026-03-21T16:30:35Z
+girls-lacrosse,2025-26,regular,2026-03-21,Catonsville,South River,12,14,South River,completed,,3A,North II,,,,,,,209,2026-03-21T17:31:50Z
+girls-lacrosse,2025-26,regular,2026-03-21,Clarksburg,Winston Churchill,3,18,Winston Churchill,completed,,4A,West I,,,,,,,27,2026-03-22T03:22:54Z
+girls-lacrosse,2025-26,regular,2026-03-21,Dr. Henry A. Wise,Suitland,4,5,Suitland,completed,,4A,South II,,,,,,,378,2026-03-21T17:40:40Z
+girls-lacrosse,2025-26,regular,2026-03-21,Dulaney,Private-Mercy,6,7,Private-Mercy,completed,,3A,North II,,,,,,,222,2026-03-24T11:02:18Z
+girls-lacrosse,2025-26,regular,2026-03-21,Eleanor Roosevelt,Charles H. Flowers,13,6,Eleanor Roosevelt,completed,,4A,South II,,,,,,,352,2026-03-25T23:20:47Z
+girls-lacrosse,2025-26,regular,2026-03-21,Fairmont Heights,Duval,2,12,Duval,completed,,2A,South I,,,,,,,300,2026-04-16T14:24:18Z
+girls-lacrosse,2025-26,regular,2026-03-21,Guilford Park,MD - Private - Calverton School,5,4,Guilford Park,completed,,3A,South I,,,,,,,287,2026-03-21T17:58:15Z
+girls-lacrosse,2025-26,regular,2026-03-21,Hammond,Centennial,0,21,Centennial,completed,,1A,South I,,,,,,,274,2026-04-29T15:04:17Z
+girls-lacrosse,2025-26,regular,2026-03-21,James Hubert Blake,Wheaton,0,10,Wheaton,completed,,4A,North II,,,,,,,222,2026-03-21T18:54:22Z
+girls-lacrosse,2025-26,regular,2026-03-21,Kent Island,Annapolis,15,5,Kent Island,completed,,2A,East I,,,,,,,404,2026-04-17T13:15:08Z
+girls-lacrosse,2025-26,regular,2026-03-21,Lansdowne,Patapsco,7,9,Patapsco,completed,,2A,North I,,,,,,,157,2026-03-21T20:45:03Z
+girls-lacrosse,2025-26,regular,2026-03-21,Marriotts Ridge,Private- Our Lady of Good Counsel,9,13,Private- Our Lady of Good Counsel,completed,,3A,South I,,,,,,,300,2026-03-31T13:43:23Z
+girls-lacrosse,2025-26,regular,2026-03-21,Mount Hebron,Long Reach,19,2,Mount Hebron,completed,,2A,West I,,,,,,,27,2026-03-22T13:23:00Z
+girls-lacrosse,2025-26,regular,2026-03-21,Northwood,Springbrook,2,9,Springbrook,completed,,3A,West II,,,,,,,92,2026-03-25T12:20:57Z
+girls-lacrosse,2025-26,regular,2026-03-21,Oakland Mills,Reservoir,3,19,Reservoir,completed,,2A,West II,,,,,,,105,2026-10-02T12:25:16Z
+girls-lacrosse,2025-26,regular,2026-03-21,Oxon Hill,Northwestern,10,8,Oxon Hill,completed,,3A,South II,,,,,,,352,2026-03-21T14:35:14Z
+girls-lacrosse,2025-26,regular,2026-03-21,River Hill,Atholton,20,1,River Hill,completed,,2A,West II,,,,,,,118,2026-03-22T10:28:34Z
+girls-lacrosse,2025-26,regular,2026-03-21,Severna Park,Urbana,14,8,Severna Park,completed,,3A,East II,,,,,,,482,2026-03-27T14:17:35Z
+girls-lacrosse,2025-26,regular,2026-03-21,Sherwood,Walter Johnson,15,3,Sherwood,completed,,3A,South I,,,,,,,326,2026-03-21T19:12:29Z
+girls-lacrosse,2025-26,regular,2026-03-21,Southern-AA,North County,18,7,Southern-AA,completed,,1A,South I,,,,,,,248,2026-04-29T15:05:34Z
+girls-lacrosse,2025-26,regular,2026-03-21,Watkins Mill,Gaithersburg,10,3,Watkins Mill,completed,,3A,West II,,,,,,,118,2026-03-21T16:49:14Z
+girls-lacrosse,2025-26,regular,2026-03-23,Albert Einstein,James Hubert Blake,15,2,Albert Einstein,completed,,4A,North II,,,,,,,210,2026-03-24T11:33:09Z
+girls-lacrosse,2025-26,regular,2026-03-23,Atholton,Guilford Park,3,6,Guilford Park,completed,,3A,South I,,,,,,,275,2026-03-24T23:09:11Z
+girls-lacrosse,2025-26,regular,2026-03-23,Baltimore City College,Private- Park,5,14,Private- Park,completed,,3A,East I,,,,,,,430,2026-03-24T14:26:14Z
+girls-lacrosse,2025-26,regular,2026-03-23,Bel Air,Private-Concordia Prep,7,10,Private-Concordia Prep,completed,,2A,North II,,,,,,,209,2026-03-24T16:52:33Z
+girls-lacrosse,2025-26,regular,2026-03-23,Bethesda-CC,Montgomery Blair,11,4,Bethesda-CC,completed,,4A,West II,,,,,,,67,2026-03-24T00:14:23Z
+girls-lacrosse,2025-26,regular,2026-03-23,C. Milton Wright,Towson,13,12,C. Milton Wright,completed,,2A,North II,,,,,,,222,2026-03-25T11:12:12Z
+girls-lacrosse,2025-26,regular,2026-03-23,CMIT - North,Bladensburg,8,7,CMIT - North,completed,,1A,South I,,,,,,,288,2026-03-24T00:06:59Z
+girls-lacrosse,2025-26,regular,2026-03-23,Chopticon,Leonardtown,2,17,Leonardtown,completed,,3A,South II,,,,,,,366,2026-03-24T10:45:58Z
+girls-lacrosse,2025-26,regular,2026-03-23,Dr. Henry A. Wise,Bowie,8,9,Bowie,completed,,4A,North I,,,,,,,379,2026-04-28T13:28:05Z
+girls-lacrosse,2025-26,regular,2026-03-23,Eastern Tech,Perry Hall,10,11,Perry Hall,completed,,2A,North II,,,,,,,249,2026-03-23T21:32:00Z
+girls-lacrosse,2025-26,regular,2026-03-23,Eleanor Roosevelt,Suitland,13,2,Eleanor Roosevelt,completed,,4A,South II,,,,,,true,353,2026-03-25T23:20:47Z
+girls-lacrosse,2025-26,regular,2026-03-23,Frederick Douglass-PG,Laurel,6,3,Frederick Douglass-PG,completed,,2A,South I,,,,,,,287,2026-03-23T21:24:59Z
+girls-lacrosse,2025-26,regular,2026-03-23,Gwynn Park,Parkdale,3,13,Parkdale,completed,,2A,South I,,,,,,true,314,2026-03-24T15:55:03Z
+girls-lacrosse,2025-26,regular,2026-03-23,Huntingtown,Kent Island,6,14,Kent Island,completed,,2A,South II,,,,,,,340,2026-03-24T01:45:58Z
+girls-lacrosse,2025-26,regular,2026-03-23,John F. Kennedy,Col. Zadok Magruder,3,19,Col. Zadok Magruder,completed,,3A,West II,,,,,,true,67,2026-03-24T00:00:25Z
+girls-lacrosse,2025-26,regular,2026-03-23,Kent County,Private - The Tome School,14,6,Kent County,completed,,1A,East II,,,,,,,444,2026-09-09T11:23:44Z
+girls-lacrosse,2025-26,regular,2026-03-23,La Plata,Great Mills,14,3,La Plata,completed,,2A,South II,,,,,,,353,2026-03-24T14:35:02Z
+girls-lacrosse,2025-26,regular,2026-03-23,Liberty,Urbana,3,16,Urbana,completed,,1A,West II,,,,,,,93,2026-04-10T18:55:21Z
+girls-lacrosse,2025-26,regular,2026-03-23,Manchester Valley,Catonsville,21,3,Manchester Valley,completed,,2A,North I,,,,,,true,183,2026-03-24T01:05:55Z
+girls-lacrosse,2025-26,regular,2026-03-23,Northwest,Walt Whitman,8,18,Walt Whitman,completed,,4A,West I,,,,,,,41,2026-04-08T13:12:08Z
+girls-lacrosse,2025-26,regular,2026-03-23,Northwestern,Charles H. Flowers,0,12,Charles H. Flowers,completed,,4A,South I,,,,,,,314,2026-03-23T21:19:13Z
+girls-lacrosse,2025-26,regular,2026-03-23,Oxon Hill,Duval,7,6,Oxon Hill,completed,,3A,South II,,,,,,,353,2026-03-23T21:48:28Z
+girls-lacrosse,2025-26,regular,2026-03-23,Poolesville,Paint Branch,16,1,Poolesville,completed,,2A,West I,,,,,,,54,2026-03-24T10:48:49Z
+girls-lacrosse,2025-26,regular,2026-03-23,Rockville,Thomas S. Wootton,4,13,Thomas S. Wootton,completed,,3A,West II,,,,,,,106,2026-03-26T14:28:13Z
+girls-lacrosse,2025-26,regular,2026-03-23,Seneca Valley,Quince Orchard,1,17,Quince Orchard,completed,,4A,West I,,,,,,,54,2026-03-24T00:06:24Z
+girls-lacrosse,2025-26,regular,2026-03-23,Severn Run,Private - Annapolis Area Christian,17,3,Severn Run,completed,,3A,East I,,,,,,,417,2026-03-24T12:43:22Z
+girls-lacrosse,2025-26,regular,2026-03-23,Smithsburg,Frederick,4,5,Frederick,completed,,1A,West I,,,,,,,53,2026-03-24T13:33:38Z
+girls-lacrosse,2025-26,regular,2026-03-23,Sparrows Point,Franklin,12,16,Franklin,completed,,1A,North I,,,,,,,132,2026-03-26T13:53:22Z
+girls-lacrosse,2025-26,regular,2026-03-23,Westlake,North Point,1,20,North Point,completed,,2A,South II,,,,,,,379,2026-03-24T11:20:51Z
+girls-lacrosse,2025-26,regular,2026-03-24,ACCE,Baltimore City College,1,21,Baltimore City College,completed,,1A,North II,,,,,,,222,2026-04-17T15:10:16Z
+girls-lacrosse,2025-26,regular,2026-03-24,Baltimore Polytechnic,Western-B,19,1,Baltimore Polytechnic,completed,,3A,East I,,,,,,,443,2026-03-26T14:06:23Z
+girls-lacrosse,2025-26,regular,2026-03-24,Bohemia Manor,Elkton,4,9,Elkton,completed,,1A,East II,,,,,,,392,2026-03-24T20:48:45Z
+girls-lacrosse,2025-26,regular,2026-03-24,Boonsboro,North Hagerstown,6,10,North Hagerstown,completed,,1A,West I,,,,,,,40,2026-03-25T15:04:50Z
+girls-lacrosse,2025-26,regular,2026-03-24,Brunswick,Francis Scott Key,0,15,Francis Scott Key,completed,,1A,West I,,,,,,,1,2026-03-25T13:32:32Z
+girls-lacrosse,2025-26,regular,2026-03-24,Catoctin,Gov. Thomas Johnson,8,16,Gov. Thomas Johnson,completed,,1A,West I,,,,,,,15,2026-03-25T01:04:51Z
+girls-lacrosse,2025-26,regular,2026-03-24,Century,Walkersville,19,4,Century,completed,,1A,West II,,,,,,,66,2026-03-27T20:22:19Z
+girls-lacrosse,2025-26,regular,2026-03-24,Clarksburg,Walter Johnson,2,15,Walter Johnson,completed,,4A,West I,,,,,,true,28,2026-03-25T01:09:57Z
+girls-lacrosse,2025-26,regular,2026-03-24,Eastern Tech,Patapsco,18,2,Eastern Tech,completed,,2A,North II,,,,,,,250,2026-03-24T22:46:38Z
+girls-lacrosse,2025-26,regular,2026-03-24,Fallston,Dulaney,7,9,Dulaney,completed,,1A,North I,,,,,,,144,2026-03-25T11:19:39Z
+girls-lacrosse,2025-26,regular,2026-03-24,Gaithersburg,Wheaton,2,13,Wheaton,completed,,4A,West II,,,,,,,80,2026-03-25T00:32:33Z
+girls-lacrosse,2025-26,regular,2026-03-24,Glenelg,Severna Park,8,9,Severna Park,completed,,2A,West I,,,,,,,14,2026-03-24T23:49:54Z
+girls-lacrosse,2025-26,regular,2026-03-24,Guilford Park,Meade,14,2,Guilford Park,completed,,3A,South I,,,,,,,289,2026-03-24T23:36:45Z
+girls-lacrosse,2025-26,regular,2026-03-24,Hammond,Old Mill,11,3,Hammond,completed,,1A,South I,,,,,,,275,2026-03-24T23:44:57Z
+girls-lacrosse,2025-26,regular,2026-03-24,Harford Tech,Edgewood,19,4,Harford Tech,completed,,1A,East I,,,,,,,366,2026-04-07T15:51:15Z
+girls-lacrosse,2025-26,regular,2026-03-24,Havre de Grace,North Harford,8,11,North Harford,completed,,1A,East I,,,,,,,379,2026-03-25T12:22:27Z
+girls-lacrosse,2025-26,regular,2026-03-24,Hereford,Westminster,7,9,Westminster,completed,,2A,North I,,,,,,,144,2026-03-25T02:36:43Z
+girls-lacrosse,2025-26,regular,2026-03-24,Howard,Crofton,13,12,Howard,completed,,2A,West II,,,,,,true,79,2026-03-25T10:24:44Z
+girls-lacrosse,2025-26,regular,2026-03-24,Liberty,Linganore,4,13,Linganore,completed,,1A,West II,,,,,,,94,2026-04-10T18:55:21Z
+girls-lacrosse,2025-26,regular,2026-03-24,Loch Raven,Overlea,13,0,Loch Raven,completed,,1A,North I,,,,,,,118,2026-07-13T12:34:03Z
+girls-lacrosse,2025-26,regular,2026-03-24,Long Reach,Arundel,7,12,Arundel,completed,,2A,West II,,,,,,,93,2026-04-06T12:51:53Z
+girls-lacrosse,2025-26,regular,2026-03-24,Marriotts Ridge,Broadneck,7,8,Broadneck,completed,,3A,South I,,,,,,,301,2026-03-31T13:43:23Z
+girls-lacrosse,2025-26,regular,2026-03-24,Middletown,South Carroll,7,8,South Carroll,completed,,1A,West I,,,,,,true,27,2026-03-25T14:00:12Z
+girls-lacrosse,2025-26,regular,2026-03-24,Mount Hebron,Chesapeake-AA,13,7,Mount Hebron,completed,,2A,West I,,,,,,true,28,2026-03-24T23:51:45Z
+girls-lacrosse,2025-26,regular,2026-03-24,North Caroline,Easton,9,6,North Caroline,completed,,2A,East II,,,,,,,430,2026-03-25T12:25:28Z
+girls-lacrosse,2025-26,regular,2026-03-24,North East-C,Perryville,7,9,Perryville,completed,,1A,East I,,,,,,,327,2026-03-31T12:20:21Z
+girls-lacrosse,2025-26,regular,2026-03-24,Northeast-AA,Atholton,7,2,Northeast-AA,completed,,2A,East I,,,,,,,391,2026-08-10T17:31:02Z
+girls-lacrosse,2025-26,regular,2026-03-24,Northern-C,South River,1,21,South River,completed,,2A,South I,,,,,,,274,2026-03-25T00:40:26Z
+girls-lacrosse,2025-26,regular,2026-03-24,Northwood,Watkins Mill,9,3,Northwood,completed,,3A,West II,,,,,,,93,2026-03-26T11:45:12Z
+girls-lacrosse,2025-26,regular,2026-03-24,Oakland Mills,Severn Run,4,21,Severn Run,completed,,2A,West II,,,,,,,106,2026-10-02T12:25:16Z
+girls-lacrosse,2025-26,regular,2026-03-24,Parkside,MD - Private - Worcester Prep,11,10,Parkside,completed,,2A,East II,,,,,,,457,2026-03-24T22:09:17Z
+girls-lacrosse,2025-26,regular,2026-03-24,Parkville,Kenwood,4,16,Kenwood,completed,,3A,North I,,,,,,,157,2026-07-13T12:34:04Z
+girls-lacrosse,2025-26,regular,2026-03-24,Patterson Mill,Aberdeen,20,6,Patterson Mill,completed,,1A,North I,,,,,,,171,2026-04-02T16:52:55Z
+girls-lacrosse,2025-26,regular,2026-03-24,Reservoir,North County,10,2,Reservoir,completed,,3A,South I,,,,,,,314,2026-03-24T23:33:52Z
+girls-lacrosse,2025-26,regular,2026-03-24,Richard Montgomery,Springbrook,16,2,Richard Montgomery,completed,,4A,North II,,,,,,,236,2026-03-25T03:05:27Z
+girls-lacrosse,2025-26,regular,2026-03-24,Rising Sun,C. Milton Wright,4,17,C. Milton Wright,completed,,1A,East I,,,,,,true,353,2026-03-25T12:19:01Z
+girls-lacrosse,2025-26,regular,2026-03-24,River Hill,Annapolis,11,7,River Hill,completed,,2A,West II,,,,,,,119,2026-03-25T10:19:46Z
+girls-lacrosse,2025-26,regular,2026-03-24,Southern-AA,Centennial,0,16,Centennial,completed,,1A,South I,,,,,,,249,2026-03-24T23:48:35Z
+girls-lacrosse,2025-26,regular,2026-03-24,Sparrows Point,Dundalk,23,3,Sparrows Point,completed,,1A,North I,,,,,,true,133,2026-03-26T13:53:22Z
+girls-lacrosse,2025-26,regular,2026-03-24,Wilde Lake,Glen Burnie,4,10,Glen Burnie,completed,,2A,West II,,,,,,,131,2026-03-25T03:07:32Z
+girls-lacrosse,2025-26,regular,2026-03-24,Winters Mill,Oakdale,9,10,Oakdale,completed,,2A,North I,,,,,,,196,2026-07-20T13:15:22Z
+girls-lacrosse,2025-26,regular,2026-03-24,Woodlawn,New Town,4,4,New Town,completed,,4A,North I,,,,,,,183,2026-05-01T12:09:34Z
+girls-lacrosse,2025-26,regular,2026-03-25,Albert Einstein,Montgomery Blair,12,14,Montgomery Blair,completed,,4A,North II,,,,,,,211,2026-03-26T15:43:56Z
+girls-lacrosse,2025-26,regular,2026-03-25,Baltimore Polytechnic,Catholic High,17,9,Baltimore Polytechnic,completed,,3A,East I,,,,,,,444,2026-03-26T14:19:58Z
+girls-lacrosse,2025-26,regular,2026-03-25,Brunswick,Tuscarora,7,5,Brunswick,completed,,1A,West I,,,,,,,2,2026-03-26T00:40:50Z
+girls-lacrosse,2025-26,regular,2026-03-25,Catonsville,Private - Mount de Sales,7,14,Private - Mount de Sales,completed,,3A,North II,,,,,,,211,2026-03-25T23:00:13Z
+girls-lacrosse,2025-26,regular,2026-03-25,Chopticon,Great Mills,14,6,Chopticon,completed,,3A,South II,,,,,,,367,2026-03-25T23:28:09Z
+girls-lacrosse,2025-26,regular,2026-03-25,Col. Zadok Magruder,Thomas S. Wootton,3,13,Thomas S. Wootton,completed,,3A,West II,,,,,,,81,2026-03-27T14:24:16Z
+girls-lacrosse,2025-26,regular,2026-03-25,Henry E. Lackey,North Point,0,16,North Point,completed,,1A,South II,,,,,,,314,2026-03-25T23:04:21Z
+girls-lacrosse,2025-26,regular,2026-03-25,Huntingtown,St. Charles,20,2,Huntingtown,completed,,2A,South II,,,,,,,341,2026-03-26T02:31:27Z
+girls-lacrosse,2025-26,regular,2026-03-25,Northern-C,McDonough,23,0,Northern-C,completed,,2A,South I,,,,,,,275,2026-03-25T22:41:15Z
+girls-lacrosse,2025-26,regular,2026-03-25,Northwest,Quince Orchard,5,17,Quince Orchard,completed,,4A,West I,,,,,,,42,2026-04-08T13:12:08Z
+girls-lacrosse,2025-26,regular,2026-03-25,Patuxent,La Plata,2,18,La Plata,completed,,1A,South II,,,,,,,301,2026-03-26T00:14:21Z
+girls-lacrosse,2025-26,regular,2026-03-25,Pikesville,Franklin,8,19,Franklin,completed,,1A,North II,,,,,,,196,2026-03-26T03:59:05Z
+girls-lacrosse,2025-26,regular,2026-03-25,Rising Sun,DE - Caravel Academy,6,16,DE - Caravel Academy,completed,,1A,East I,,,,,,,354,2026-03-27T12:31:29Z
+girls-lacrosse,2025-26,regular,2026-03-25,Seneca Valley,Paint Branch,15,1,Seneca Valley,completed,,4A,West I,,,,,,,55,2026-03-26T00:31:50Z
+girls-lacrosse,2025-26,regular,2026-03-25,Sherwood,Winston Churchill,13,0,Sherwood,completed,,3A,South I,,,,,,,327,2026-03-26T12:02:22Z
+girls-lacrosse,2025-26,regular,2026-03-25,Stephen Decatur,Private - Saints Peter and Paul,10,7,Stephen Decatur,completed,,2A,East II,,,,,,,469,2026-03-25T22:21:47Z
+girls-lacrosse,2025-26,regular,2026-03-25,Westlake,Leonardtown,0,22,Leonardtown,completed,,2A,South II,,,,,,,380,2026-04-27T16:44:36Z
+girls-lacrosse,2025-26,regular,2026-03-26,ACCE,Western-B,18,4,ACCE,completed,,1A,North II,,,,,,true,223,2026-04-17T15:10:16Z
+girls-lacrosse,2025-26,regular,2026-03-26,Baltimore City College,Baltimore Polytechnic,9,19,Baltimore Polytechnic,completed,,3A,East I,,,,,,,432,2026-03-27T01:21:06Z
+girls-lacrosse,2025-26,regular,2026-03-26,Bladensburg,Eleanor Roosevelt,4,16,Eleanor Roosevelt,completed,,4A,South II,,,,,,,328,2026-03-27T14:04:25Z
+girls-lacrosse,2025-26,regular,2026-03-26,Bohemia Manor,Kent County,6,13,Kent County,completed,,1A,East II,,,,,,,393,2026-03-26T21:24:42Z
+girls-lacrosse,2025-26,regular,2026-03-26,CMIT - North,Frederick Douglass-PG,8,3,CMIT - North,completed,,1A,South I,,,,,,,289,2026-03-27T15:03:33Z
+girls-lacrosse,2025-26,regular,2026-03-26,Carver A&T,Overlea,15,0,Carver A&T,completed,,1A,North II,,,,,,,183,2026-07-13T12:34:03Z
+girls-lacrosse,2025-26,regular,2026-03-26,Catoctin,Francis Scott Key,2,17,Francis Scott Key,completed,,1A,West I,,,,,,,16,2026-03-26T23:14:47Z
+girls-lacrosse,2025-26,regular,2026-03-26,Century,Linganore,10,12,Linganore,completed,,1A,West II,,,,,,true,67,2026-03-27T01:08:27Z
+girls-lacrosse,2025-26,regular,2026-03-26,Damascus,Clarksburg,16,3,Damascus,completed,,2A,West I,,,,,,,41,2026-03-27T00:29:11Z
+girls-lacrosse,2025-26,regular,2026-03-26,Duval,Suitland,16,3,Duval,completed,,4A,South II,,,,,,,341,2026-04-12T10:32:05Z
+girls-lacrosse,2025-26,regular,2026-03-26,Fairmont Heights,Oxon Hill,6,7,Oxon Hill,completed,,2A,South I,,,,,,,301,2026-04-16T14:24:18Z
+girls-lacrosse,2025-26,regular,2026-03-26,Fallston,Aberdeen,20,0,Fallston,completed,,1A,North I,,,,,,,145,2026-03-27T11:41:00Z
+girls-lacrosse,2025-26,regular,2026-03-26,Gaithersburg,James Hubert Blake,3,9,James Hubert Blake,completed,,4A,West II,,,,,,,81,2026-03-27T01:11:01Z
+girls-lacrosse,2025-26,regular,2026-03-26,Glenelg,Centennial,17,9,Glenelg,completed,,2A,West I,,,,,,,15,2026-03-27T13:41:19Z
+girls-lacrosse,2025-26,regular,2026-03-26,Gwynn Park,Laurel,3,16,Laurel,completed,,2A,South I,,,,,,true,315,2026-03-29T16:51:20Z
+girls-lacrosse,2025-26,regular,2026-03-26,Hammond,Oakland Mills,10,13,Oakland Mills,completed,,1A,South I,,,,,,,276,2026-03-27T03:48:21Z
+girls-lacrosse,2025-26,regular,2026-03-26,Harford Tech,Bel Air,13,4,Harford Tech,completed,,1A,East I,,,,,,true,367,2026-04-07T15:51:15Z
+girls-lacrosse,2025-26,regular,2026-03-26,Havre de Grace,C. Milton Wright,4,18,C. Milton Wright,completed,,1A,East I,,,,,,,380,2026-03-27T11:45:58Z
+girls-lacrosse,2025-26,regular,2026-03-26,Hereford,Winters Mill,15,7,Hereford,completed,,2A,North I,,,,,,,145,2026-03-27T02:00:39Z
+girls-lacrosse,2025-26,regular,2026-03-26,John F. Kennedy,Richard Montgomery,0,20,Richard Montgomery,completed,,3A,West II,,,,,,true,68,2026-03-26T23:51:16Z
+girls-lacrosse,2025-26,regular,2026-03-26,Joppatowne,Patterson Mill,6,15,Patterson Mill,completed,,1A,North I,,,,,,true,157,2026-03-26T21:23:36Z
+girls-lacrosse,2025-26,regular,2026-03-26,Liberty,Dulaney,3,10,Dulaney,completed,,1A,West II,,,,,,,95,2026-03-26T23:46:54Z
+girls-lacrosse,2025-26,regular,2026-03-26,Loch Raven,Parkville,14,4,Loch Raven,completed,,1A,North I,,,,,,,119,2026-07-13T12:34:03Z
+girls-lacrosse,2025-26,regular,2026-03-26,Long Reach,Atholton,12,2,Long Reach,completed,,2A,West II,,,,,,,94,2026-04-06T12:51:53Z
+girls-lacrosse,2025-26,regular,2026-03-26,Middletown,Urbana,11,13,Urbana,completed,,1A,West I,,,,,,,28,2026-03-27T00:32:17Z
+girls-lacrosse,2025-26,regular,2026-03-26,North East-C,Elkton,4,7,Elkton,completed,,1A,East I,,,,,,,328,2026-03-31T12:20:21Z
+girls-lacrosse,2025-26,regular,2026-03-26,North Harford,Edgewood,18,0,North Harford,completed,,2A,North II,,,,,,true,237,2026-03-27T10:31:46Z
+girls-lacrosse,2025-26,regular,2026-03-26,Northwestern,Bowie,3,12,Bowie,completed,,4A,South I,,,,,,,315,2026-03-27T10:43:12Z
+girls-lacrosse,2025-26,regular,2026-03-26,Northwood,Rockville,4,12,Rockville,completed,,3A,West II,,,,,,,94,2026-04-21T14:34:12Z
+girls-lacrosse,2025-26,regular,2026-03-26,Oakdale,Westminster,5,18,Westminster,completed,,3A,West I,,,,,,true,29,2026-03-27T11:33:32Z
+girls-lacrosse,2025-26,regular,2026-03-26,Parkdale,Dr. Henry A. Wise,9,3,Parkdale,completed,,4A,South II,,,,,,true,366,2026-03-27T02:57:13Z
+girls-lacrosse,2025-26,regular,2026-03-26,Pikesville,Milford Mill Academy,12,0,Pikesville,completed,,1A,North II,,,,,,true,197,2026-03-27T13:28:57Z
+girls-lacrosse,2025-26,regular,2026-03-26,Queen Anne's,Easton,11,9,Queen Anne's,completed,,2A,East I,,,,,,,417,2026-04-01T16:14:07Z
+girls-lacrosse,2025-26,regular,2026-03-26,River Hill,Marriotts Ridge,4,19,Marriotts Ridge,completed,,2A,West II,,,,,,,120,2026-03-27T11:48:05Z
+girls-lacrosse,2025-26,regular,2026-03-26,Smithsburg,Gov. Thomas Johnson,3,18,Gov. Thomas Johnson,completed,,1A,West I,,,,,,,62,2026-05-04T12:57:02Z
+girls-lacrosse,2025-26,regular,2026-03-26,South Carroll,Walkersville,16,5,South Carroll,completed,,1A,West II,,,,,,true,107,2026-03-27T12:56:39Z
+girls-lacrosse,2025-26,regular,2026-03-26,Western Tech,Lansdowne,2,12,Western Tech,completed,,1A,North II,,,,,,true,209,2026-03-30T14:09:25Z
+girls-lacrosse,2025-26,regular,2026-03-26,Wilde Lake,Reservoir,3,19,Reservoir,completed,,2A,West II,,,,,,,132,2026-03-27T15:56:29Z
+girls-lacrosse,2025-26,regular,2026-03-27,Bethesda-CC,Winston Churchill,5,6,Winston Churchill,completed,,4A,West II,,,,,,,68,2026-03-27T23:42:26Z
+girls-lacrosse,2025-26,regular,2026-03-27,Calvert,Westlake,23,1,Calvert,completed,,2A,South II,,,,,,,327,2026-05-04T13:35:26Z
+girls-lacrosse,2025-26,regular,2026-03-27,Carver A&T,Western Tech,5,9,Western Tech,completed,,1A,North II,,,,,,true,184,2026-07-13T12:34:03Z
+girls-lacrosse,2025-26,regular,2026-03-27,Centennial,Wilde Lake,20,0,Centennial,completed,,2A,West II,,,,,,,69,2026-04-02T16:19:13Z
+girls-lacrosse,2025-26,regular,2026-03-27,Col. Zadok Magruder,Paint Branch,15,1,Col. Zadok Magruder,completed,,3A,West II,,,,,,,82,2026-03-30T13:56:24Z
+girls-lacrosse,2025-26,regular,2026-03-27,Crofton,Severna Park,2,13,Severna Park,completed,,3A,East II,,,,,,,470,2026-03-27T23:49:27Z
+girls-lacrosse,2025-26,regular,2026-03-27,Fallston,Towson,15,7,Fallston,completed,,1A,North I,,,,,,,146,2026-03-31T12:45:50Z
+girls-lacrosse,2025-26,regular,2026-03-27,Frederick,North Hagerstown,3,6,North Hagerstown,completed,,3A,West I,,,,,,,2,2026-03-30T13:50:44Z
+girls-lacrosse,2025-26,regular,2026-03-27,Glen Burnie,Meade,15,5,Glen Burnie,completed,,4A,East I,,,,,,,418,2026-04-01T12:46:04Z
+girls-lacrosse,2025-26,regular,2026-03-27,Glenelg,NY-Garden City HS,6,17,NY-Garden City HS,completed,,2A,West I,,,,,,,16,2026-03-27T23:52:28Z
+girls-lacrosse,2025-26,regular,2026-03-27,Guilford Park,Reservoir,4,13,Reservoir,completed,,3A,South I,,,,,,true,290,2026-03-28T00:38:38Z
+girls-lacrosse,2025-26,regular,2026-03-27,Hammond,Long Reach,6,19,Long Reach,completed,,1A,South I,,,,,,,277,2026-03-27T23:40:16Z
+girls-lacrosse,2025-26,regular,2026-03-27,Henry E. Lackey,Huntingtown,0,23,Huntingtown,completed,,1A,South II,,,,,,,315,2026-03-27T13:50:06Z
+girls-lacrosse,2025-26,regular,2026-03-27,Howard,Marriotts Ridge,3,17,Marriotts Ridge,completed,,2A,West II,,,,,,,80,2026-03-28T13:08:37Z
+girls-lacrosse,2025-26,regular,2026-03-27,John F. Kennedy,Montgomery Blair,0,14,Montgomery Blair,completed,,3A,West II,,,,,,true,69,2026-03-28T00:55:17Z
+girls-lacrosse,2025-26,regular,2026-03-27,Kent Island,Stephen Decatur,6,11,Stephen Decatur,completed,,2A,East I,,,,,,,406,2026-03-28T14:15:54Z
+girls-lacrosse,2025-26,regular,2026-03-27,La Plata,North Point,15,1,La Plata,completed,,2A,South II,,,,,,,355,2026-03-27T23:32:46Z
+girls-lacrosse,2025-26,regular,2026-03-27,Manchester Valley,Private-Rolland Park,14,7,Manchester Valley,completed,,2A,North I,,,,,,,184,2026-03-28T00:36:15Z
+girls-lacrosse,2025-26,regular,2026-03-27,McDonough,Great Mills,3,11,Great Mills,completed,,2A,South II,,,,,,,367,2026-12-07T18:38:20Z
+girls-lacrosse,2025-26,regular,2026-03-27,Northeast-AA,Arundel,2,12,Arundel,completed,,2A,East I,,,,,,,392,2026-08-10T17:31:02Z
+girls-lacrosse,2025-26,regular,2026-03-27,Old Mill,Annapolis,1,17,Annapolis,completed,,3A,East I,,,,,,,405,2026-03-27T22:51:13Z
+girls-lacrosse,2025-26,regular,2026-03-27,Queen Anne's,North Caroline,11,10,Queen Anne's,completed,,2A,East I,,,,,,true,418,2026-04-01T16:14:07Z
+girls-lacrosse,2025-26,regular,2026-03-27,Quince Orchard,Walter Johnson,4,7,Walter Johnson,completed,,4A,West II,,,,,,,95,2026-03-28T13:39:25Z
+girls-lacrosse,2025-26,regular,2026-03-27,Rising Sun,Bel Air,6,11,Bel Air,completed,,1A,East I,,,,,,,355,2026-03-30T12:37:15Z
+girls-lacrosse,2025-26,regular,2026-03-27,Severn Run,North County,10,7,Severn Run,completed,,3A,East I,,,,,,,419,2026-03-28T00:15:54Z
+girls-lacrosse,2025-26,regular,2026-03-27,Sherwood,Springbrook,15,0,Sherwood,completed,,3A,South I,,,,,,,328,2026-03-28T19:38:57Z
+girls-lacrosse,2025-26,regular,2026-03-27,South River,Broadneck,9,14,Broadneck,completed,,3A,East II,,,,,,,497,2026-03-27T22:33:44Z
+girls-lacrosse,2025-26,regular,2026-03-27,Southern-AA,Chesapeake-AA,6,13,Chesapeake-AA,completed,,1A,South I,,,,,,true,250,2026-03-27T23:51:53Z
+girls-lacrosse,2025-26,regular,2026-03-27,Sparrows Point,Perry Hall,11,13,Perry Hall,completed,,1A,North I,,,,,,,134,2026-03-30T16:38:10Z
+girls-lacrosse,2025-26,regular,2026-03-27,Urbana,Walt Whitman,20,4,Urbana,completed,,4A,West I,,,,,,,17,2026-03-28T01:18:47Z
+girls-lacrosse,2025-26,regular,2026-03-27,Watkins Mill,Seneca Valley,12,16,Seneca Valley,completed,,3A,West II,,,,,,,120,2026-03-27T23:22:37Z
+girls-lacrosse,2025-26,regular,2026-03-28,Broadneck,Private,8,6,Broadneck,completed,,4A,East I,,,,,,,406,2026-03-28T18:30:47Z
+girls-lacrosse,2025-26,regular,2026-03-28,Towson,Westminster,4,14,Westminster,completed,,3A,North I,,,,,,,172,2026-07-20T13:44:36Z
+girls-lacrosse,2025-26,regular,2026-03-30,Cambridge-South Dorchester,Parkside,5,15,Parkside,completed,,1A,East II,,,,,,,417,2026-04-17T14:44:33Z
+girls-lacrosse,2025-26,regular,2026-03-30,Chesapeake-AA,concordia prep,11,5,Chesapeake-AA,completed,,3A,East I,,,,,,,393,2026-04-13T14:13:24Z
+girls-lacrosse,2025-26,regular,2026-03-30,Elkton,Edgewood,22,1,Elkton,completed,,1A,East II,,,,,,,407,2026-03-30T22:02:47Z
+girls-lacrosse,2025-26,regular,2026-03-30,Henry E. Lackey,Great Mills,2,14,Great Mills,completed,,1A,South II,,,,,,,316,2026-03-30T22:36:27Z
+girls-lacrosse,2025-26,regular,2026-03-30,Howard,Towson,18,10,Howard,completed,,2A,West II,,,,,,,81,2026-04-01T11:42:10Z
+girls-lacrosse,2025-26,regular,2026-03-30,James M. Bennett,Private-Worcester Prep,20,7,James M. Bennett,completed,,3A,East II,,,,,,,509,2026-03-31T11:18:11Z
+girls-lacrosse,2025-26,regular,2026-03-30,Kent County,Easton,8,15,Easton,completed,,1A,East II,,,,,,true,447,2026-09-09T11:23:44Z
+girls-lacrosse,2025-26,regular,2026-03-30,Loch Raven,Carver A&T,15,3,Loch Raven,completed,,1A,North I,,,,,,,120,2026-07-13T12:34:03Z
+girls-lacrosse,2025-26,regular,2026-03-30,Marriotts Ridge,Private- Gerstell Academy,19,6,Marriotts Ridge,completed,,3A,South I,,,,,,,304,2026-03-31T13:43:23Z
+girls-lacrosse,2025-26,regular,2026-03-30,North Caroline,Stephen Decatur,6,18,Stephen Decatur,completed,,2A,East II,,,,,,,432,2026-03-31T20:42:09Z
+girls-lacrosse,2025-26,regular,2026-03-30,North Dorchester,Kent Island,2,20,Kent Island,completed,,1A,East II,,,,,,,431,2026-03-31T11:17:27Z
+girls-lacrosse,2025-26,regular,2026-03-30,North Hagerstown,Gov. Thomas Johnson,6,19,Gov. Thomas Johnson,completed,,3A,West I,,,,,,,55,2026-03-31T01:39:32Z
+girls-lacrosse,2025-26,regular,2026-03-30,Patapsco,Kenwood,7,17,Kenwood,completed,,2A,North II,,,,,,true,263,2026-03-31T11:56:15Z
+girls-lacrosse,2025-26,regular,2026-03-30,Patterson Mill,Havre de Grace,8,6,Patterson Mill,completed,,1A,North I,,,,,,,173,2026-05-04T13:05:11Z
+girls-lacrosse,2025-26,regular,2026-03-30,Pikesville,Lansdowne,20,8,Pikesville,completed,,1A,North II,,,,,,,198,2026-03-31T03:22:19Z
+girls-lacrosse,2025-26,regular,2026-03-30,River Hill,Wilde Lake,19,3,River Hill,completed,,2A,West II,,,,,,,121,2026-03-31T11:17:26Z
+girls-lacrosse,2025-26,regular,2026-03-30,Severna Park,Stone Ridge,9,11,Stone Ridge,completed,,3A,East II,,,,,,,485,2026-04-08T17:24:42Z
+girls-lacrosse,2025-26,regular,2026-03-30,Southern-AA,Northeast-AA,16,0,Southern-AA,completed,,1A,South I,,,,,,,251,2026-03-30T22:27:57Z
+girls-lacrosse,2025-26,regular,2026-03-30,Western Tech,Winters Mill,1,15,Winters Mill,completed,,1A,North II,,,,,,,211,2026-03-31T13:49:39Z
+girls-lacrosse,2025-26,regular,2026-03-31,Brunswick,Walkersville,10,18,Walkersville,completed,,1A,West I,,,,,,,3,2026-04-01T14:49:33Z
+girls-lacrosse,2025-26,regular,2026-03-31,Carver A&T,Dundalk,16,5,Carver A&T,completed,,1A,North II,,,,,,,186,2026-07-13T12:34:03Z
+girls-lacrosse,2025-26,regular,2026-03-31,Catoctin,Tuscarora,10,7,Catoctin,completed,,1A,West I,,,,,,,17,2026-03-31T23:58:35Z
+girls-lacrosse,2025-26,regular,2026-03-31,Catonsville,Dulaney,6,14,Dulaney,completed,,3A,North II,,,,,,,212,2026-03-31T22:09:16Z
+girls-lacrosse,2025-26,regular,2026-03-31,Easton,James M. Bennett,10,11,James M. Bennett,completed,,2A,East II,,,,,,true,447,2026-04-08T14:02:15Z
+girls-lacrosse,2025-26,regular,2026-03-31,Fallston,North Harford,13,7,Fallston,completed,,1A,North I,,,,,,true,147,2026-04-01T02:50:19Z
+girls-lacrosse,2025-26,regular,2026-03-31,Francis Scott Key,Manchester Valley,3,20,Manchester Valley,completed,,1A,West II,,,,,,,82,2026-04-01T10:41:25Z
+girls-lacrosse,2025-26,regular,2026-03-31,Frederick,Linganore,1,19,Linganore,completed,,3A,West I,,,,,,true,3,2026-04-08T18:42:45Z
+girls-lacrosse,2025-26,regular,2026-03-31,Hereford,Perry Hall,18,6,Hereford,completed,,2A,North I,,,,,,,146,2026-04-01T00:31:47Z
+girls-lacrosse,2025-26,regular,2026-03-31,Leonardtown,PA-Strath Haven,7,12,PA-Strath Haven,completed,,4A,East II,,,,,,,511,2026-04-07T12:31:11Z
+girls-lacrosse,2025-26,regular,2026-03-31,Liberty,South Carroll,4,7,South Carroll,completed,,1A,West II,,,,,,,96,2026-03-31T23:59:20Z
+girls-lacrosse,2025-26,regular,2026-03-31,Middletown,Century,7,10,Century,completed,,1A,West I,,,,,,,29,2026-04-02T15:02:42Z
+girls-lacrosse,2025-26,regular,2026-03-31,Oakdale,Urbana,7,15,Urbana,completed,,3A,West I,,,,,,,30,2026-04-01T11:08:31Z
+girls-lacrosse,2025-26,regular,2026-03-31,Overlea,Parkville,1,13,Parkville,completed,,3A,North I,,,,,,,146,2026-04-01T12:49:25Z
+girls-lacrosse,2025-26,regular,2026-03-31,Pikesville,New Town,15,4,Pikesville,completed,,1A,North II,,,,,,true,199,2026-04-01T10:53:43Z
+girls-lacrosse,2025-26,regular,2026-03-31,Queen Anne's,PA,4,12,PA,completed,,2A,East I,,,,,,,419,2026-04-01T16:14:07Z
+girls-lacrosse,2025-26,regular,2026-03-31,Rising Sun,Bohemia Manor,17,6,Rising Sun,completed,,1A,East I,,,,,,,356,2026-04-01T11:39:34Z
+girls-lacrosse,2025-26,regular,2026-03-31,Smithsburg,North Hagerstown,3,16,North Hagerstown,completed,,1A,West I,,,,,,,54,2026-04-01T14:29:59Z
+girls-lacrosse,2025-26,regular,2026-03-31,Sparrows Point,Kenwood,18,4,Sparrows Point,completed,,1A,North I,,,,,,,135,2026-04-01T15:28:35Z
+girls-lacrosse,2025-26,regular,2026-03-31,Towson,Franklin,14,3,Towson,completed,,3A,North I,,,,,,true,174,2026-07-20T13:44:36Z
+girls-lacrosse,2025-26,regular,2026-03-31,Western Tech,Eastern Tech,1,17,Eastern Tech,completed,,1A,North II,,,,,,,212,2026-04-01T12:32:42Z
+girls-lacrosse,2025-26,regular,2026-04-01,Cambridge-South Dorchester,Kent Island,2,11,Kent Island,completed,,1A,East II,,,,,,,418,2026-04-17T14:44:33Z
+girls-lacrosse,2025-26,regular,2026-04-01,Chesapeake-AA,indian creek,15,6,Chesapeake-AA,completed,,3A,East I,,,,,,,394,2026-04-13T14:13:24Z
+girls-lacrosse,2025-26,regular,2026-04-01,Kent County,James M. Bennett,3,15,James M. Bennett,completed,,1A,East II,,,,,,,446,2026-09-09T11:23:44Z
+girls-lacrosse,2025-26,regular,2026-04-01,Manchester Valley,Private-Paul VI,19,6,Manchester Valley,completed,,2A,North I,,,,,,,186,2026-04-02T00:38:22Z
+girls-lacrosse,2025-26,regular,2026-04-01,North Dorchester,North Caroline,2,15,North Caroline,completed,,1A,East II,,,,,,,432,2026-04-01T22:49:17Z
+girls-lacrosse,2025-26,regular,2026-04-01,Patuxent,Henry E. Lackey,13,2,Patuxent,completed,,1A,South II,,,,,,,302,2026-04-01T13:29:03Z
+girls-lacrosse,2025-26,regular,2026-04-01,Westminster,South River,12,11,Westminster,completed,,3A,North II,,,,,,,264,2026-04-01T23:34:02Z
+girls-lacrosse,2025-26,regular,2026-04-02,Boonsboro,Smithsburg,17,6,Boonsboro,completed,,1A,West I,,,,,,,41,2026-05-04T12:56:38Z
+girls-lacrosse,2025-26,regular,2026-04-02,Brunswick,North Hagerstown,10,8,Brunswick,completed,,1A,West I,,,,,,,4,2026-04-02T23:32:57Z
+girls-lacrosse,2025-26,regular,2026-04-02,Catoctin,Middletown,1,19,Middletown,completed,,1A,West I,,,,,,,18,2026-04-03T00:45:58Z
+girls-lacrosse,2025-26,regular,2026-04-02,Dulaney,Urbana,8,6,Dulaney,completed,,3A,North II,,,,,,,226,2026-04-02T22:58:41Z
+girls-lacrosse,2025-26,regular,2026-04-02,Frederick,Gov. Thomas Johnson,3,17,Gov. Thomas Johnson,completed,,3A,West I,,,,,,,4,2026-04-10T10:15:52Z
+girls-lacrosse,2025-26,regular,2026-04-02,Linganore,Catonsville,13,8,Linganore,completed,,3A,West I,,,,,,,18,2026-04-03T00:13:57Z
+girls-lacrosse,2025-26,regular,2026-04-02,Walkersville,Oakdale,4,19,Oakdale,completed,,2A,West I,,,,,,,5,2026-04-03T00:41:54Z
+girls-lacrosse,2025-26,regular,2026-04-06,C. Milton Wright,North Harford,11,10,C. Milton Wright,completed,,2A,North II,,,,,,,225,2026-04-07T00:24:57Z
+girls-lacrosse,2025-26,regular,2026-04-06,McDonough,Chopticon,1,19,Chopticon,completed,,2A,South II,,,,,,,368,2026-12-07T18:38:20Z
+girls-lacrosse,2025-26,regular,2026-04-07,Bel Air,Aberdeen,15,0,Bel Air,completed,,2A,North II,,,,,,,212,2026-04-08T00:59:15Z
+girls-lacrosse,2025-26,regular,2026-04-07,Bethesda-CC,Walter Johnson,4,6,Walter Johnson,completed,,4A,West II,,,,,,,69,2026-04-08T00:20:19Z
+girls-lacrosse,2025-26,regular,2026-04-07,Brunswick,Middletown,0,18,Middletown,completed,,1A,West I,,,,,,,5,2026-04-10T15:10:55Z
+girls-lacrosse,2025-26,regular,2026-04-07,Catoctin,Boonsboro,15,4,Catoctin,completed,,1A,West I,,,,,,,19,2026-04-08T17:03:42Z
+girls-lacrosse,2025-26,regular,2026-04-07,Centennial,Marriotts Ridge,6,16,Marriotts Ridge,completed,,2A,West II,,,,,,,70,2026-04-20T16:12:52Z
+girls-lacrosse,2025-26,regular,2026-04-07,Clarksburg,Northwest,5,16,Northwest,completed,,4A,West I,,,,,,,30,2026-04-08T00:31:07Z
+girls-lacrosse,2025-26,regular,2026-04-07,Edmondson-Westside,Baltimore City College,3,20,Baltimore City College,completed,,1A,South I,,,,,,true,261,2026-04-18T11:29:25Z
+girls-lacrosse,2025-26,regular,2026-04-07,Fallston,Patterson Mill,18,6,Fallston,completed,,1A,North I,,,,,,,148,2026-04-08T11:21:17Z
+girls-lacrosse,2025-26,regular,2026-04-07,Frederick Douglass-PG,Parkdale,4,9,Parkdale,completed,,2A,South I,,,,,,,289,2026-04-07T21:38:00Z
+girls-lacrosse,2025-26,regular,2026-04-07,Harford Tech,Havre de Grace,16,9,Harford Tech,completed,,1A,East I,,,,,,,368,2026-04-08T11:30:21Z
+girls-lacrosse,2025-26,regular,2026-04-07,Howard,River Hill,17,7,Howard,completed,,2A,West II,,,,,,,82,2026-04-08T11:05:57Z
+girls-lacrosse,2025-26,regular,2026-04-07,Laurel,Charles H. Flowers,6,8,Charles H. Flowers,completed,,4A,South I,,,,,,,302,2026-04-08T11:08:53Z
+girls-lacrosse,2025-26,regular,2026-04-07,Long Reach,Guilford Park,13,4,Long Reach,completed,,2A,West II,,,,,,,96,2026-04-09T15:19:06Z
+girls-lacrosse,2025-26,regular,2026-04-07,North Dorchester,Parkside,4,18,Parkside,completed,,1A,East II,,,,,,,430,2026-04-07T22:25:22Z
+girls-lacrosse,2025-26,regular,2026-04-07,Northern-C,Huntingtown,5,20,Huntingtown,completed,,2A,South I,,,,,,,277,2026-04-08T04:21:14Z
+girls-lacrosse,2025-26,regular,2026-04-07,Northwood,Albert Einstein,1,15,Albert Einstein,completed,,3A,West II,,,,,,true,95,2026-04-21T14:34:12Z
+girls-lacrosse,2025-26,regular,2026-04-07,Oakland Mills,Atholton,8,9,Atholton,completed,,2A,West II,,,,,,,108,2026-10-02T12:25:16Z
+girls-lacrosse,2025-26,regular,2026-04-07,Perryville,Bohemia Manor,18,4,Perryville,completed,,1A,East I,,,,,,,341,2026-04-17T12:16:30Z
+girls-lacrosse,2025-26,regular,2026-04-07,Poolesville,Watkins Mill,13,4,Poolesville,completed,,2A,West I,,,,,,,56,2026-04-08T14:58:22Z
+girls-lacrosse,2025-26,regular,2026-04-07,Richard Montgomery,Wheaton,17,3,Richard Montgomery,completed,,4A,North II,,,,,,true,238,2026-04-08T14:39:08Z
+girls-lacrosse,2025-26,regular,2026-04-07,Rising Sun,Elkton,20,10,Rising Sun,completed,,1A,East I,,,,,,,357,2026-04-09T16:18:41Z
+girls-lacrosse,2025-26,regular,2026-04-07,St. Charles,North Point,3,17,North Point,completed,,3A,South II,,,,,,true,341,2026-04-07T23:24:53Z
+girls-lacrosse,2025-26,regular,2026-04-07,Stephen Decatur,Arundel,14,4,Stephen Decatur,completed,,2A,East II,,,,,,,472,2026-05-04T13:39:28Z
+girls-lacrosse,2025-26,regular,2026-04-07,Thomas S. Wootton,Quince Orchard,5,12,Quince Orchard,completed,,3A,West II,,,,,,,133,2026-04-08T11:00:56Z
+girls-lacrosse,2025-26,regular,2026-04-07,Walt Whitman,Winston Churchill,9,6,Walt Whitman,completed,,4A,West II,,,,,,,108,2026-04-08T13:26:34Z
+girls-lacrosse,2025-26,regular,2026-04-07,Wilde Lake,Winters Mill,0,19,Winters Mill,completed,,2A,West II,,,,,,,135,2026-04-08T15:28:47Z
+girls-lacrosse,2025-26,regular,2026-04-08,ACCE,Forest Park,7,3,ACCE,completed,,1A,North II,,,,,,true,224,2026-04-17T15:10:16Z
+girls-lacrosse,2025-26,regular,2026-04-08,Atholton,North County,1,17,North County,completed,,3A,South I,,,,,,,279,2026-04-09T15:44:09Z
+girls-lacrosse,2025-26,regular,2026-04-08,Calvert,North Point,18,3,Calvert,completed,,2A,South II,,,,,,,328,2026-04-09T10:02:16Z
+girls-lacrosse,2025-26,regular,2026-04-08,Cambridge-South Dorchester,North Caroline,3,18,North Caroline,completed,,1A,East II,,,,,,,419,2026-04-17T14:44:33Z
+girls-lacrosse,2025-26,regular,2026-04-08,Centennial,Annapolis,16,5,Centennial,completed,,2A,West II,,,,,,,71,2026-04-20T17:52:53Z
+girls-lacrosse,2025-26,regular,2026-04-08,Century,South Carroll,3,12,South Carroll,completed,,1A,West II,,,,,,,70,2026-04-08T22:49:31Z
+girls-lacrosse,2025-26,regular,2026-04-08,Col. Zadok Magruder,James Hubert Blake,15,3,Col. Zadok Magruder,completed,,3A,West II,,,,,,,83,2026-04-09T18:35:35Z
+girls-lacrosse,2025-26,regular,2026-04-08,Damascus,Seneca Valley,14,0,Damascus,completed,,2A,West I,,,,,,,42,2026-04-09T12:58:45Z
+girls-lacrosse,2025-26,regular,2026-04-08,Francis Scott Key,North Hagerstown,22,4,Francis Scott Key,completed,,1A,West II,,,,,,,83,2026-04-09T10:06:51Z
+girls-lacrosse,2025-26,regular,2026-04-08,Glenelg,Crofton,20,6,Glenelg,completed,,2A,West I,,,,,,,17,2026-04-09T00:21:54Z
+girls-lacrosse,2025-26,regular,2026-04-08,Great Mills,Leonardtown,3,20,Leonardtown,completed,,3A,South II,,,,,,,383,2026-04-09T13:00:26Z
+girls-lacrosse,2025-26,regular,2026-04-08,Guilford Park,Severn Run,1,10,Severn Run,completed,,3A,South I,,,,,,,292,2026-04-09T00:05:09Z
+girls-lacrosse,2025-26,regular,2026-04-08,Hammond,Meade,20,2,Hammond,completed,,1A,South I,,,,,,,278,2026-04-08T23:27:48Z
+girls-lacrosse,2025-26,regular,2026-04-08,Henry E. Lackey,Chopticon,0,14,Chopticon,completed,,1A,South II,,,,,,,318,2026-04-08T22:26:04Z
+girls-lacrosse,2025-26,regular,2026-04-08,Howard,South River,10,23,South River,completed,,2A,West II,,,,,,,83,2026-04-09T11:13:48Z
+girls-lacrosse,2025-26,regular,2026-04-08,Kent Island,Parkside,20,0,Kent Island,completed,,2A,East I,,,,,,,409,2026-04-10T12:23:56Z
+girls-lacrosse,2025-26,regular,2026-04-08,Liberty,Westminster,3,14,Westminster,completed,,1A,West II,,,,,,,97,2026-04-10T18:55:21Z
+girls-lacrosse,2025-26,regular,2026-04-08,Manchester Valley,Broadneck,9,6,Manchester Valley,completed,,2A,North I,,,,,,,187,2026-04-09T10:58:48Z
+girls-lacrosse,2025-26,regular,2026-04-08,Marriotts Ridge,Severna Park,10,6,Marriotts Ridge,completed,,3A,South I,,,,,,,306,2026-04-15T13:02:29Z
+girls-lacrosse,2025-26,regular,2026-04-08,North East-C,Patterson Mill,4,17,Patterson Mill,completed,,1A,East I,,,,,,,329,2026-04-15T15:32:17Z
+girls-lacrosse,2025-26,regular,2026-04-08,Oakland Mills,Glen Burnie,9,10,Glen Burnie,completed,,2A,West II,,,,,,,109,2026-10-02T12:25:16Z
+girls-lacrosse,2025-26,regular,2026-04-08,Patuxent,Westlake,19,0,Patuxent,completed,,1A,South II,,,,,,,303,2026-04-08T22:48:48Z
+girls-lacrosse,2025-26,regular,2026-04-08,Poolesville,Northwest,10,9,Poolesville,completed,,2A,West I,,,,,,,55,2026-04-09T17:42:21Z
+girls-lacrosse,2025-26,regular,2026-04-08,Queen Anne's,James M. Bennett,11,10,Queen Anne's,completed,,2A,East I,,,,,,,420,2026-04-09T01:03:50Z
+girls-lacrosse,2025-26,regular,2026-04-08,Reservoir,Arundel,11,9,Reservoir,completed,,3A,South I,,,,,,,317,2026-04-08T23:50:53Z
+girls-lacrosse,2025-26,regular,2026-04-08,River Hill,Chesapeake-AA,13,4,River Hill,completed,,2A,West II,,,,,,,123,2026-04-09T11:19:22Z
+girls-lacrosse,2025-26,regular,2026-04-08,Sherwood,Gaithersburg,14,0,Sherwood,completed,,3A,South I,,,,,,,329,2026-04-09T14:19:19Z
+girls-lacrosse,2025-26,regular,2026-04-08,Southern-AA,Mount Hebron,3,8,Mount Hebron,completed,,1A,South I,,,,,,true,252,2026-04-09T14:44:09Z
+girls-lacrosse,2025-26,regular,2026-04-08,Springbrook,Paint Branch,17,3,Springbrook,completed,,4A,North II,,,,,,,251,2026-04-10T11:04:04Z
+girls-lacrosse,2025-26,regular,2026-04-08,Suitland,Jackson Reed-DC,4,6,Jackson Reed-DC,completed,,4A,East II,,,,,,,498,2026-08-17T13:11:40Z
+girls-lacrosse,2025-26,regular,2026-04-08,Wilde Lake,Old Mill,4,10,Old Mill,completed,,2A,West II,,,,,,,136,2026-04-09T03:17:23Z
+girls-lacrosse,2025-26,regular,2026-04-09,ACCE,Baltimore Polytechnic,1,21,Baltimore Polytechnic,completed,,1A,North II,,,,,,,225,2026-04-17T15:10:16Z
+girls-lacrosse,2025-26,regular,2026-04-09,Baltimore City College,Western-B,18,0,Baltimore City College,completed,,3A,East I,,,,,,true,434,2026-04-10T12:38:56Z
+girls-lacrosse,2025-26,regular,2026-04-09,Bethesda-CC,Walt Whitman,6,5,Bethesda-CC,completed,,4A,West II,,,,,,,70,2026-04-10T00:28:18Z
+girls-lacrosse,2025-26,regular,2026-04-09,Brunswick,Boonsboro,7,16,Boonsboro,completed,,1A,West I,,,,,,,6,2026-04-10T00:34:57Z
+girls-lacrosse,2025-26,regular,2026-04-09,CMIT - North,Gwynn Park,17,3,CMIT - North,completed,,1A,South I,,,,,,true,290,2026-04-10T13:24:57Z
+girls-lacrosse,2025-26,regular,2026-04-09,Cambridge-South Dorchester,Worcester Prep ( Private),3,10,Worcester Prep ( Private),completed,,1A,East II,,,,,,,420,2026-04-17T14:44:33Z
+girls-lacrosse,2025-26,regular,2026-04-09,Catoctin,Smithsburg,17,7,Catoctin,completed,,1A,West I,,,,,,true,20,2026-04-10T16:08:48Z
+girls-lacrosse,2025-26,regular,2026-04-09,Century,Urbana,4,14,Urbana,completed,,1A,West II,,,,,,,71,2026-04-10T11:25:51Z
+girls-lacrosse,2025-26,regular,2026-04-09,Duval,Bowie,12,0,Duval,completed,,4A,South II,,,,,,,342,2026-04-12T10:32:05Z
+girls-lacrosse,2025-26,regular,2026-04-09,Eleanor Roosevelt,Parkdale,14,2,Eleanor Roosevelt,completed,,4A,South II,,,,,,,355,2026-04-14T18:30:27Z
+girls-lacrosse,2025-26,regular,2026-04-09,Fallston,Bel Air,14,3,Fallston,completed,,1A,North I,,,,,,,149,2026-04-10T11:13:12Z
+girls-lacrosse,2025-26,regular,2026-04-09,Frederick Douglass-PG,Dr. Henry A. Wise,8,2,Frederick Douglass-PG,completed,,2A,South I,,,,,,,290,2026-04-09T21:49:09Z
+girls-lacrosse,2025-26,regular,2026-04-09,Harford Tech,C. Milton Wright,12,14,C. Milton Wright,completed,,1A,East I,,,,,,,369,2026-04-13T16:19:17Z
+girls-lacrosse,2025-26,regular,2026-04-09,Havre de Grace,Bohemia Manor,16,6,Havre de Grace,completed,,1A,East I,,,,,,,383,2026-04-09T11:34:33Z
+girls-lacrosse,2025-26,regular,2026-04-09,John F. Kennedy,Northwood,4,14,Northwood,completed,,3A,West II,,,,,,,70,2026-04-11T15:52:15Z
+girls-lacrosse,2025-26,regular,2026-04-09,Joppatowne,Edgewood,0,16,Edgewood,completed,,1A,North I,,,,,,true,158,2026-04-09T10:06:23Z
+girls-lacrosse,2025-26,regular,2026-04-09,La Plata,McDonough,20,2,La Plata,completed,,2A,South II,,,,,,,356,2026-04-13T15:40:18Z
+girls-lacrosse,2025-26,regular,2026-04-09,Middletown,Walkersville,18,3,Middletown,completed,,1A,West I,,,,,,,32,2026-04-10T00:19:06Z
+girls-lacrosse,2025-26,regular,2026-04-09,Northern-C,St. Charles,21,4,Northern-C,completed,,2A,South I,,,,,,,276,2026-04-10T12:43:00Z
+girls-lacrosse,2025-26,regular,2026-04-09,Northwestern,Bladensburg,3,14,Bladensburg,completed,,4A,South I,,,,,,,316,2026-04-10T12:55:51Z
+girls-lacrosse,2025-26,regular,2026-04-09,Oxon Hill,Laurel,10,4,Oxon Hill,completed,,3A,South II,,,,,,,355,2026-04-09T23:13:54Z
+girls-lacrosse,2025-26,regular,2026-04-09,Perryville,Rising Sun,11,15,Rising Sun,completed,,1A,East I,,,,,,,342,2026-04-17T12:16:30Z
+girls-lacrosse,2025-26,regular,2026-04-09,Quince Orchard,Winston Churchill,15,2,Quince Orchard,completed,,4A,West II,,,,,,,97,2026-04-10T10:40:51Z
+girls-lacrosse,2025-26,regular,2026-04-09,Rockville,Albert Einstein,8,9,Albert Einstein,completed,,3A,West II,,,,,,,108,2026-04-12T17:39:40Z
+girls-lacrosse,2025-26,regular,2026-04-09,Thomas S. Wootton,Walter Johnson,10,9,Thomas S. Wootton,completed,,3A,West II,,,,,,,134,2026-04-10T12:37:38Z
+girls-lacrosse,2025-26,regular,2026-04-09,Watkins Mill,Northwest,2,15,Northwest,completed,,3A,West II,,,,,,,122,2026-04-13T12:15:35Z
+girls-lacrosse,2025-26,regular,2026-04-09,Westlake,Chopticon,3,16,Chopticon,completed,,2A,South II,,,,,,,383,2026-04-09T22:48:28Z
+girls-lacrosse,2025-26,regular,2026-04-09,Wheaton,Montgomery Blair,7,10,Montgomery Blair,completed,,4A,North II,,,,,,,264,2026-04-10T11:19:58Z
+girls-lacrosse,2025-26,regular,2026-04-10,Bladensburg,Duval,10,15,Duval,completed,,4A,South II,,,,,,,330,2026-04-11T21:43:42Z
+girls-lacrosse,2025-26,regular,2026-04-10,Centennial,Howard,18,10,Centennial,completed,,2A,West II,,,,,,,72,2026-04-20T16:12:52Z
+girls-lacrosse,2025-26,regular,2026-04-10,Chesapeake-AA,Annapolis,10,12,Annapolis,completed,,3A,East I,,,,,,,396,2026-04-13T12:38:45Z
+girls-lacrosse,2025-26,regular,2026-04-10,Clarksburg,Seneca Valley,9,5,Clarksburg,completed,,4A,West I,,,,,,,31,2026-04-11T00:18:19Z
+girls-lacrosse,2025-26,regular,2026-04-10,Col. Zadok Magruder,Springbrook,13,1,Col. Zadok Magruder,completed,,3A,West II,,,,,,,84,2026-04-11T10:24:51Z
+girls-lacrosse,2025-26,regular,2026-04-10,Crofton,Broadneck,4,16,Broadneck,completed,,3A,East II,,,,,,true,472,2026-04-11T00:27:45Z
+girls-lacrosse,2025-26,regular,2026-04-10,Damascus,Poolesville,12,2,Damascus,completed,,2A,West I,,,,,,,43,2026-04-11T00:34:21Z
+girls-lacrosse,2025-26,regular,2026-04-10,Edgewood,Baltimore Polytechnic,3,18,Baltimore Polytechnic,completed,,3A,North I,,,,,,,200,2026-04-10T21:38:32Z
+girls-lacrosse,2025-26,regular,2026-04-10,Edmondson-Westside,Western-B,3,12,Western-B,completed,,1A,South I,,,,,,,262,2026-04-18T11:29:25Z
+girls-lacrosse,2025-26,regular,2026-04-10,Fairmont Heights,Charles H. Flowers,2,12,Charles H. Flowers,completed,,2A,South I,,,,,,,302,2026-04-16T14:24:18Z
+girls-lacrosse,2025-26,regular,2026-04-10,Francis Scott Key,Winters Mill,4,7,Winters Mill,completed,,1A,West II,,,,,,,84,2026-04-12T22:50:27Z
+girls-lacrosse,2025-26,regular,2026-04-10,Gaithersburg,Paint Branch,9,5,Gaithersburg,completed,,4A,West II,,,,,,,83,2026-04-11T01:33:05Z
+girls-lacrosse,2025-26,regular,2026-04-10,Glen Burnie,North County,5,14,North County,completed,,4A,East I,,,,,,,420,2026-04-13T02:32:16Z
+girls-lacrosse,2025-26,regular,2026-04-10,Glenelg,Mount Hebron,16,8,Glenelg,completed,,2A,West I,,,,,,,18,2026-04-10T23:52:31Z
+girls-lacrosse,2025-26,regular,2026-04-10,Great Mills,North Point,7,5,Great Mills,completed,,3A,South II,,,,,,,384,2026-04-11T01:56:07Z
+girls-lacrosse,2025-26,regular,2026-04-10,Henry E. Lackey,St. Charles,11,6,Henry E. Lackey,completed,,1A,South II,,,,,,,319,2026-04-10T23:51:28Z
+girls-lacrosse,2025-26,regular,2026-04-10,Huntingtown,McDonough,19,2,Huntingtown,completed,,2A,South II,,,,,,,344,2026-04-11T01:45:24Z
+girls-lacrosse,2025-26,regular,2026-04-10,Joppatowne,North East-C,0,18,North East-C,completed,,1A,North I,,,,,,,159,2026-04-13T10:23:19Z
+girls-lacrosse,2025-26,regular,2026-04-10,Linganore,Oakdale,15,5,Linganore,completed,,3A,West I,,,,,,,19,2026-04-11T15:59:02Z
+girls-lacrosse,2025-26,regular,2026-04-10,Long Reach,Wilde Lake,17,1,Long Reach,completed,,2A,West II,,,,,,,97,2026-04-13T13:55:59Z
+girls-lacrosse,2025-26,regular,2026-04-10,North Caroline,Parkside,13,3,North Caroline,completed,,2A,East II,,,,,,,435,2026-04-12T15:52:09Z
+girls-lacrosse,2025-26,regular,2026-04-10,North Dorchester,Kent County,5,14,Kent County,completed,,1A,East II,,,,,,true,433,2026-04-11T02:22:12Z
+girls-lacrosse,2025-26,regular,2026-04-10,North Harford,Aberdeen,15,0,North Harford,completed,,2A,North II,,,,,,true,240,2026-04-10T11:10:09Z
+girls-lacrosse,2025-26,regular,2026-04-10,Northern-C,Calvert,12,11,Northern-C,completed,,2A,South I,,,,,,,278,2026-04-10T23:44:09Z
+girls-lacrosse,2025-26,regular,2026-04-10,Old Mill,Meade,13,3,Old Mill,completed,,3A,East I,,,,,,,407,2026-04-13T12:25:21Z
+girls-lacrosse,2025-26,regular,2026-04-10,Patuxent,Leonardtown,0,21,Leonardtown,completed,,1A,South II,,,,,,true,304,2026-04-11T00:04:31Z
+girls-lacrosse,2025-26,regular,2026-04-10,Severn Run,Arundel,11,8,Severn Run,completed,,3A,East I,,,,,,,421,2026-04-11T00:40:25Z
+girls-lacrosse,2025-26,regular,2026-04-10,Sherwood,James Hubert Blake,17,1,Sherwood,completed,,3A,South I,,,,,,,330,2026-04-11T00:45:58Z
+girls-lacrosse,2025-26,regular,2026-04-10,South Carroll,Westminster,2,5,Westminster,completed,,1A,West II,,,,,,,111,2026-04-11T00:23:58Z
+girls-lacrosse,2025-26,regular,2026-04-10,Southern-AA,Severna Park,5,17,Severna Park,completed,,1A,South I,,,,,,true,253,2026-04-10T22:56:01Z
+girls-lacrosse,2025-26,regular,2026-04-10,Stephen Decatur,James M. Bennett,12,5,Stephen Decatur,completed,,2A,East II,,,,,,,473,2026-05-04T13:39:28Z
+girls-lacrosse,2025-26,regular,2026-04-11,Broadneck,Private,6,10,Private,completed,,4A,East I,,,,,,,409,2026-04-11T18:13:38Z
+girls-lacrosse,2025-26,regular,2026-04-11,Fairmont Heights,Suitland,7,2,Fairmont Heights,completed,,2A,South I,,,,,,true,303,2026-04-16T14:24:18Z
+girls-lacrosse,2025-26,regular,2026-04-11,Frederick Douglass-PG,Eleanor Roosevelt,7,18,Eleanor Roosevelt,completed,,2A,South I,,,,,,,291,2026-04-11T14:34:50Z
+girls-lacrosse,2025-26,regular,2026-04-11,Glenelg,Private - Roland Park,9,17,Private - Roland Park,completed,,2A,West I,,,,,,,19,2026-04-12T18:19:46Z
+girls-lacrosse,2025-26,regular,2026-04-11,Gwynn Park,Dr. Henry A. Wise,2,9,Dr. Henry A. Wise,completed,,2A,South I,,,,,,,317,2026-05-02T17:07:17Z
+girls-lacrosse,2025-26,regular,2026-04-11,John F. Kennedy,Rockville,1,14,Rockville,completed,,3A,West II,,,,,,,71,2026-04-13T14:37:20Z
+girls-lacrosse,2025-26,regular,2026-04-11,Northwestern,Parkdale,4,16,Parkdale,completed,,4A,South I,,,,,,,317,2026-04-12T17:13:22Z
+girls-lacrosse,2025-26,regular,2026-04-11,Northwood,Wheaton,5,8,Wheaton,completed,,3A,West II,,,,,,true,97,2026-04-21T14:34:12Z
+girls-lacrosse,2025-26,regular,2026-04-11,Richard Montgomery,Montgomery Blair,8,9,Montgomery Blair,completed,,4A,North II,,,,,,,239,2026-04-12T00:27:27Z
+girls-lacrosse,2025-26,regular,2026-04-11,Thomas S. Wootton,Walt Whitman,9,17,Walt Whitman,completed,,3A,West II,,,,,,,135,2026-04-12T13:45:17Z
+girls-lacrosse,2025-26,regular,2026-04-13,Baltimore Polytechnic,park school,14,18,park school,completed,,3A,East I,,,,,,,448,2026-04-14T10:45:41Z
+girls-lacrosse,2025-26,regular,2026-04-13,CMIT - North,Eleanor Roosevelt,6,17,Eleanor Roosevelt,completed,,1A,South I,,,,,,,291,2026-04-15T16:58:13Z
+girls-lacrosse,2025-26,regular,2026-04-13,Calvert,Great Mills,12,3,Calvert,completed,,2A,South II,,,,,,,330,2026-04-14T13:38:27Z
+girls-lacrosse,2025-26,regular,2026-04-13,Carver A&T,Perry Hall,1,19,Perry Hall,completed,,1A,North II,,,,,,,187,2026-07-13T12:34:03Z
+girls-lacrosse,2025-26,regular,2026-04-13,Centennial,River Hill,18,5,Centennial,completed,,2A,West II,,,,,,,73,2026-04-20T16:12:52Z
+girls-lacrosse,2025-26,regular,2026-04-13,Charles H. Flowers,Suitland,9,2,Charles H. Flowers,completed,,4A,East II,,,,,,true,486,2026-04-13T21:44:01Z
+girls-lacrosse,2025-26,regular,2026-04-13,Charles H. Flowers,Suitland,10,2,Charles H. Flowers,completed,,4A,East II,,,,,,,487,2026-04-17T01:20:14Z
+girls-lacrosse,2025-26,regular,2026-04-13,Col. Zadok Magruder,Gaithersburg,12,1,Col. Zadok Magruder,completed,,3A,West II,,,,,,true,85,2026-04-14T13:40:29Z
+girls-lacrosse,2025-26,regular,2026-04-13,Crofton,Quince Orchard,9,14,Quince Orchard,completed,,3A,East II,,,,,,,473,2026-04-14T11:47:22Z
+girls-lacrosse,2025-26,regular,2026-04-13,Damascus,Northwest,17,6,Damascus,completed,,2A,West I,,,,,,,44,2026-04-14T01:52:45Z
+girls-lacrosse,2025-26,regular,2026-04-13,Fairmont Heights,Bladensburg,10,9,Fairmont Heights,completed,,2A,South I,,,,,,,304,2026-04-16T14:24:18Z
+girls-lacrosse,2025-26,regular,2026-04-13,Fallston,Harford Tech,14,4,Fallston,completed,,1A,North I,,,,,,,150,2026-04-14T11:11:27Z
+girls-lacrosse,2025-26,regular,2026-04-13,Frederick Douglass-PG,Duval,5,15,Duval,completed,,2A,South I,,,,,,,292,2026-04-14T00:33:43Z
+girls-lacrosse,2025-26,regular,2026-04-13,Gwynn Park,Northwestern,9,21,Northwestern,completed,,2A,South I,,,,,,,318,2026-04-14T21:04:47Z
+girls-lacrosse,2025-26,regular,2026-04-13,Hammond,Atholton,9,8,Hammond,completed,,1A,South I,,,,,,,279,2026-04-13T23:47:11Z
+girls-lacrosse,2025-26,regular,2026-04-13,Henry E. Lackey,Northern-C,1,22,Northern-C,completed,,1A,South II,,,,,,,320,2026-04-13T23:19:04Z
+girls-lacrosse,2025-26,regular,2026-04-13,Hereford,Private-Gerstell,11,10,Hereford,completed,,2A,North I,,,,,,,147,2026-04-13T21:56:32Z
+girls-lacrosse,2025-26,regular,2026-04-13,Huntingtown,Leonardtown,11,14,Leonardtown,completed,,2A,South II,,,,,,,345,2026-04-13T23:35:05Z
+girls-lacrosse,2025-26,regular,2026-04-13,John F. Kennedy,Albert Einstein,2,15,Albert Einstein,completed,,3A,West II,,,,,,,72,2026-04-18T01:02:42Z
+girls-lacrosse,2025-26,regular,2026-04-13,Kent Island,James M. Bennett,10,9,Kent Island,completed,,2A,East I,,,,,,,410,2026-04-28T12:19:55Z
+girls-lacrosse,2025-26,regular,2026-04-13,La Plata,Chopticon,17,8,La Plata,completed,,2A,South II,,,,,,true,357,2026-04-13T23:41:42Z
+girls-lacrosse,2025-26,regular,2026-04-13,Laurel,Dr. Henry A. Wise,12,2,Laurel,completed,,4A,South I,,,,,,,304,2026-04-14T01:48:02Z
+girls-lacrosse,2025-26,regular,2026-04-13,Linganore,Arundel,18,7,Linganore,completed,,3A,West I,,,,,,true,20,2026-04-14T01:02:31Z
+girls-lacrosse,2025-26,regular,2026-04-13,McDonough,St. Charles,9,3,McDonough,completed,,2A,South II,,,,,,,371,2026-12-07T18:38:20Z
+girls-lacrosse,2025-26,regular,2026-04-13,North Caroline,DE- Lake Forest,11,0,North Caroline,completed,,2A,East II,,,,,,,436,2026-04-13T22:41:47Z
+girls-lacrosse,2025-26,regular,2026-04-13,North Dorchester,Salisbury School,2,16,Salisbury School,completed,,1A,East II,,,,,,,440,2026-04-15T11:03:22Z
+girls-lacrosse,2025-26,regular,2026-04-13,North East-C,Perryville,5,14,Perryville,completed,,1A,East I,,,,,,,331,2026-04-16T12:28:21Z
+girls-lacrosse,2025-26,regular,2026-04-13,Northeast-AA,South River,1,21,South River,completed,,2A,East I,,,,,,,394,2026-08-10T17:31:02Z
+girls-lacrosse,2025-26,regular,2026-04-13,Oxon Hill,Bowie,9,8,Oxon Hill,completed,,3A,South II,,,,,,,356,2026-05-04T14:06:04Z
+girls-lacrosse,2025-26,regular,2026-04-13,Parkdale,Meade,5,6,Meade,completed,,4A,South II,,,,,,,370,2026-04-13T23:25:18Z
+girls-lacrosse,2025-26,regular,2026-04-13,Parkville,Dundalk,13,11,Parkville,completed,,3A,North I,,,,,,,160,2026-07-13T12:34:04Z
+girls-lacrosse,2025-26,regular,2026-04-13,Patterson Mill,Elkton,19,2,Patterson Mill,completed,,1A,North I,,,,,,,176,2026-05-04T13:04:24Z
+girls-lacrosse,2025-26,regular,2026-04-13,Patuxent,North Point,6,7,North Point,completed,,1A,South II,,,,,,,305,2026-04-13T23:08:24Z
+girls-lacrosse,2025-26,regular,2026-04-13,Pikesville,Baltimore City College,10,13,Baltimore City College,completed,,1A,North II,,,,,,,200,2026-04-14T14:08:18Z
+girls-lacrosse,2025-26,regular,2026-04-13,Queen Anne's,DE,4,15,DE,completed,,2A,East I,,,,,,,421,2026-04-15T13:18:15Z
+girls-lacrosse,2025-26,regular,2026-04-13,Rockville,Wheaton,8,2,Rockville,completed,,3A,West II,,,,,,,110,2026-04-14T13:58:36Z
+girls-lacrosse,2025-26,regular,2026-04-13,Sherwood,Paint Branch,16,1,Sherwood,completed,,3A,South I,,,,,,true,331,2026-04-14T02:17:26Z
+girls-lacrosse,2025-26,regular,2026-04-13,Sparrows Point,Western Tech,14,1,Sparrows Point,completed,,1A,North I,,,,,,,136,2026-04-14T15:03:34Z
+girls-lacrosse,2025-26,regular,2026-04-13,Walt Whitman,Walter Johnson,8,9,Walter Johnson,completed,,4A,West II,,,,,,,111,2026-04-14T13:25:55Z
+girls-lacrosse,2025-26,regular,2026-04-13,Watkins Mill,Clarksburg,11,14,Clarksburg,completed,,3A,West II,,,,,,,123,2026-04-14T00:52:20Z
+girls-lacrosse,2025-26,regular,2026-04-14,ACCE,Western-B,16,4,ACCE,completed,,1A,North II,,,,,,true,226,2026-04-17T15:10:16Z
+girls-lacrosse,2025-26,regular,2026-04-14,Arundel,North County,12,6,Arundel,completed,,3A,East II,,,,,,,462,2026-04-15T00:03:12Z
+girls-lacrosse,2025-26,regular,2026-04-14,Baltimore City College,Baltimore Polytechnic,5,16,Baltimore Polytechnic,completed,,3A,East I,,,,,,,436,2026-04-15T11:45:50Z
+girls-lacrosse,2025-26,regular,2026-04-14,Bel Air,C. Milton Wright,4,13,C. Milton Wright,completed,,2A,North II,,,,,,,214,2026-04-15T13:36:18Z
+girls-lacrosse,2025-26,regular,2026-04-14,Boonsboro,St. James (MD),9,3,Boonsboro,completed,,1A,West I,,,,,,,44,2026-05-04T12:56:38Z
+girls-lacrosse,2025-26,regular,2026-04-14,Carver A&T,Parkville,9,5,Carver A&T,completed,,1A,North II,,,,,,,188,2026-07-13T12:34:03Z
+girls-lacrosse,2025-26,regular,2026-04-14,Century,Winters Mill,19,9,Century,completed,,1A,West II,,,,,,,72,2026-04-15T01:22:56Z
+girls-lacrosse,2025-26,regular,2026-04-14,Chesapeake-AA,South River,7,17,South River,completed,,3A,East I,,,,,,,397,2026-04-15T02:17:24Z
+girls-lacrosse,2025-26,regular,2026-04-14,Crofton,Annapolis,15,6,Crofton,completed,,3A,East II,,,,,,,474,2026-04-15T00:09:15Z
+girls-lacrosse,2025-26,regular,2026-04-14,Dulaney,Perry Hall,16,4,Dulaney,completed,,3A,North II,,,,,,,227,2026-04-15T00:03:26Z
+girls-lacrosse,2025-26,regular,2026-04-14,Eastern Tech,Dundalk,22,2,Eastern Tech,completed,,2A,North II,,,,,,,252,2026-04-14T21:19:20Z
+girls-lacrosse,2025-26,regular,2026-04-14,Forest Park,Edmondson-Westside,12,2,Forest Park,completed,,1A,North II,,,,,,true,236,2026-04-14T21:54:33Z
+girls-lacrosse,2025-26,regular,2026-04-14,Francis Scott Key,Liberty,4,11,Liberty,completed,,1A,West II,,,,,,,85,2026-04-15T10:04:25Z
+girls-lacrosse,2025-26,regular,2026-04-14,Glenelg,Long Reach,20,3,Glenelg,completed,,2A,West I,,,,,,,20,2026-04-14T23:36:00Z
+girls-lacrosse,2025-26,regular,2026-04-14,Hammond,Guilford Park,5,11,Guilford Park,completed,,1A,South I,,,,,,,280,2026-04-14T23:24:51Z
+girls-lacrosse,2025-26,regular,2026-04-14,Havre de Grace,Edgewood,16,4,Havre de Grace,completed,,1A,East I,,,,,,,384,2026-04-15T15:05:30Z
+girls-lacrosse,2025-26,regular,2026-04-14,Hereford,Franklin,3,18,Hereford,completed,,2A,North I,,,,,,true,148,2026-04-15T02:19:08Z
+girls-lacrosse,2025-26,regular,2026-04-14,Howard,Reservoir,20,7,Howard,completed,,2A,West II,,,,,,,85,2026-04-15T10:31:19Z
+girls-lacrosse,2025-26,regular,2026-04-14,James Hubert Blake,Springbrook,4,14,Springbrook,completed,,4A,North I,,,,,,,227,2026-04-15T01:50:22Z
+girls-lacrosse,2025-26,regular,2026-04-14,Joppatowne,Aberdeen,5,11,Aberdeen,completed,,1A,North I,,,,,,,160,2026-04-14T21:31:03Z
+girls-lacrosse,2025-26,regular,2026-04-14,Loch Raven,Sparrows Point,3,17,Sparrows Point,completed,,1A,North I,,,,,,,121,2026-07-13T12:34:03Z
+girls-lacrosse,2025-26,regular,2026-04-14,Middletown,Oakdale,14,8,Middletown,completed,,1A,West I,,,,,,,33,2026-04-16T15:18:25Z
+girls-lacrosse,2025-26,regular,2026-04-14,Mount Hebron,Marriotts Ridge,6,17,Marriotts Ridge,completed,,2A,West I,,,,,,true,31,2026-04-15T19:37:09Z
+girls-lacrosse,2025-26,regular,2026-04-14,New Town,Milford Mill Academy,6,0,New Town,completed,,2A,North I,,,,,,true,171,2026-07-13T12:34:03Z
+girls-lacrosse,2025-26,regular,2026-04-14,North East-C,Bohemia Manor,7,6,North East-C,completed,,1A,East I,,,,,,,332,2026-04-15T12:43:58Z
+girls-lacrosse,2025-26,regular,2026-04-14,Northeast-AA,Meade,11,3,Northeast-AA,completed,,2A,East I,,,,,,,395,2026-08-10T17:31:02Z
+girls-lacrosse,2025-26,regular,2026-04-14,Northwood,Richard Montgomery,3,13,Richard Montgomery,completed,,3A,West II,,,,,,,98,2026-04-21T14:34:12Z
+girls-lacrosse,2025-26,regular,2026-04-14,Oakland Mills,Wilde Lake,6,13,Oakland Mills,completed,,2A,West II,,,,,,true,110,2026-10-02T12:25:16Z
+girls-lacrosse,2025-26,regular,2026-04-14,Old Mill,Severn Run,2,15,Severn Run,completed,,3A,East I,,,,,,,408,2026-04-15T13:10:17Z
+girls-lacrosse,2025-26,regular,2026-04-14,Patapsco,Overlea,14,3,Patapsco,completed,,2A,North II,,,,,,,264,2026-04-14T22:03:50Z
+girls-lacrosse,2025-26,regular,2026-04-14,Patterson Mill,North Harford,3,18,North Harford,completed,,1A,North I,,,,,,,177,2026-04-15T11:38:23Z
+girls-lacrosse,2025-26,regular,2026-04-14,Perryville,Harford Tech,9,25,Harford Tech,completed,,1A,East I,,,,,,,343,2026-04-17T12:16:30Z
+girls-lacrosse,2025-26,regular,2026-04-14,Pikesville,Western Tech,9,6,Pikesville,completed,,1A,North II,,,,,,,201,2026-04-15T13:50:35Z
+girls-lacrosse,2025-26,regular,2026-04-14,Poolesville,Seneca Valley,11,2,Poolesville,completed,,2A,West I,,,,,,,58,2026-04-15T01:21:47Z
+girls-lacrosse,2025-26,regular,2026-04-14,Severna Park,Broadneck,7,6,Severna Park,completed,,3A,East II,,,,,,,488,2026-04-15T16:55:16Z
+girls-lacrosse,2025-26,regular,2026-04-14,South Carroll,Manchester Valley,5,15,Manchester Valley,completed,,1A,West II,,,,,,,112,2026-04-14T23:24:52Z
+girls-lacrosse,2025-26,regular,2026-04-14,Southern-AA,Glen Burnie,15,4,Southern-AA,completed,,1A,South I,,,,,,,254,2026-04-14T23:43:13Z
+girls-lacrosse,2025-26,regular,2026-04-14,Towson,Catonsville,9,13,Catonsville,completed,,3A,North I,,,,,,,176,2026-07-20T13:44:36Z
+girls-lacrosse,2025-26,regular,2026-04-14,Westminster,Urbana,8,12,Urbana,completed,,3A,North II,,,,,,,267,2026-04-15T01:07:53Z
+girls-lacrosse,2025-26,regular,2026-04-15,Aberdeen,Glen Burnie,0,21,Glen Burnie,completed,,3A,North I,,,,,,true,188,2026-04-15T23:22:12Z
+girls-lacrosse,2025-26,regular,2026-04-15,Albert Einstein,Wheaton,11,5,Albert Einstein,completed,,4A,North II,,,,,,,215,2026-04-16T11:46:59Z
+girls-lacrosse,2025-26,regular,2026-04-15,Bladensburg,Gwynn Park,,,,scheduled,Cancelled,4A,South II,,,,,,,326,2026-04-24T16:08:38Z
+girls-lacrosse,2025-26,regular,2026-04-15,Calvert,Chopticon,9,7,Calvert,completed,,2A,South II,,,,,,,331,2026-04-21T12:51:26Z
+girls-lacrosse,2025-26,regular,2026-04-15,Cambridge-South Dorchester,Kent County,8,15,Kent County,completed,,1A,East II,,,,,,,421,2026-04-17T14:44:33Z
+girls-lacrosse,2025-26,regular,2026-04-15,Centennial,Atholton,19,0,Centennial,completed,,2A,West II,,,,,,,74,2026-04-20T16:12:52Z
+girls-lacrosse,2025-26,regular,2026-04-15,Col. Zadok Magruder,Sherwood,3,16,Sherwood,completed,,3A,West II,,,,,,,86,2026-04-16T13:51:59Z
+girls-lacrosse,2025-26,regular,2026-04-15,Damascus,Watkins Mill,16,1,Damascus,completed,,2A,West I,,,,,,,45,2026-04-16T11:31:28Z
+girls-lacrosse,2025-26,regular,2026-04-15,Easton,Stephen Decatur,8,13,Stephen Decatur,completed,,2A,East II,,,,,,,448,2026-04-16T13:41:20Z
+girls-lacrosse,2025-26,regular,2026-04-15,Fallston,Rising Sun,17,1,Fallston,completed,,1A,North I,,,,,,,151,2026-04-16T10:43:28Z
+girls-lacrosse,2025-26,regular,2026-04-15,Glenelg,River Hill,15,5,Glenelg,completed,,2A,West I,,,,,,,21,2026-04-15T23:11:53Z
+girls-lacrosse,2025-26,regular,2026-04-15,Kent Island,North Caroline,20,4,Kent Island,completed,,2A,East I,,,,,,,411,2026-04-28T12:19:55Z
+girls-lacrosse,2025-26,regular,2026-04-15,North Dorchester,James M. Bennett,1,19,James M. Bennett,completed,,1A,East II,,,,,,,434,2026-04-16T10:20:11Z
+girls-lacrosse,2025-26,regular,2026-04-15,Quince Orchard,Walt Whitman,16,10,Quince Orchard,completed,,4A,West II,,,,,,,98,2026-04-16T02:30:11Z
+girls-lacrosse,2025-26,regular,2026-04-15,Thomas S. Wootton,Bethesda-CC,7,9,Bethesda-CC,completed,,3A,West II,,,,,,,136,2026-04-16T13:00:44Z
+girls-lacrosse,2025-26,regular,2026-04-15,Walter Johnson,Winston Churchill,10,5,Walter Johnson,completed,,4A,West II,,,,,,,124,2026-10-02T12:25:17Z
+girls-lacrosse,2025-26,regular,2026-04-16,ACCE,Baltimore Polytechnic,3,18,Baltimore Polytechnic,completed,,1A,North II,,,,,,true,227,2026-04-17T15:10:16Z
+girls-lacrosse,2025-26,regular,2026-04-16,Arundel,Glen Burnie,12,5,Arundel,completed,,3A,East II,,,,,,,463,2026-04-16T23:31:55Z
+girls-lacrosse,2025-26,regular,2026-04-16,Baltimore City College,Western-B,1,21,Baltimore City College,completed,,3A,East I,,,,,,true,437,2026-04-16T21:10:14Z
+girls-lacrosse,2025-26,regular,2026-04-16,Bel Air,North Harford,3,11,North Harford,completed,,2A,North II,,,,,,,215,2026-04-20T12:21:16Z
+girls-lacrosse,2025-26,regular,2026-04-16,Bowie,Charles H. Flowers,0,8,Charles H. Flowers,completed,,4A,East II,,,,,,,474,2026-04-17T12:50:24Z
+girls-lacrosse,2025-26,regular,2026-04-16,Brunswick,Smithsburg,17,8,Brunswick,completed,,1A,West I,,,,,,,8,2026-04-17T00:34:39Z
+girls-lacrosse,2025-26,regular,2026-04-16,CMIT - North,Northwestern,14,4,CMIT - North,completed,,1A,South I,,,,,,,292,2026-04-17T12:28:28Z
+girls-lacrosse,2025-26,regular,2026-04-16,Carver A&T,Eastern Tech,2,22,Eastern Tech,completed,,1A,North II,,,,,,,189,2026-07-13T12:34:03Z
+girls-lacrosse,2025-26,regular,2026-04-16,Catoctin,Walkersville,13,12,Catoctin,completed,,1A,West I,,,,,,,21,2026-04-17T11:25:48Z
+girls-lacrosse,2025-26,regular,2026-04-16,Catonsville,Perry Hall,13,9,Catonsville,completed,,3A,North II,,,,,,true,215,2026-04-16T21:55:53Z
+girls-lacrosse,2025-26,regular,2026-04-16,Century,Francis Scott Key,19,7,Century,completed,,1A,West II,,,,,,,73,2026-04-16T22:44:08Z
+girls-lacrosse,2025-26,regular,2026-04-16,Dulaney,Franklin,18,2,Dulaney,completed,,3A,North II,,,,,,,228,2026-04-16T23:40:06Z
+girls-lacrosse,2025-26,regular,2026-04-16,Dundalk,Kenwood,4,17,Kenwood,completed,,4A,North I,,,,,,,148,2026-07-13T12:34:03Z
+girls-lacrosse,2025-26,regular,2026-04-16,Eleanor Roosevelt,Dr. Henry A. Wise,13,1,Eleanor Roosevelt,completed,,4A,South II,,,,,,,358,2026-04-20T15:28:20Z
+girls-lacrosse,2025-26,regular,2026-04-16,Fairmont Heights,Parkdale,4,9,Parkdale,completed,,2A,South I,,,,,,,305,2026-04-28T18:51:12Z
+girls-lacrosse,2025-26,regular,2026-04-16,Frederick,Tuscarora,6,8,Tuscarora,completed,,3A,West I,,,,,,,5,2026-05-04T12:55:20Z
+girls-lacrosse,2025-26,regular,2026-04-16,Gaithersburg,Springbrook,4,15,Springbrook,completed,,4A,West II,,,,,,,85,2026-04-17T10:33:49Z
+girls-lacrosse,2025-26,regular,2026-04-16,Gwynn Park,Duval,0,19,Duval,completed,,2A,South I,,,,,,,319,2026-05-02T17:07:17Z
+girls-lacrosse,2025-26,regular,2026-04-16,Havre de Grace,Elkton,15,6,Havre de Grace,completed,,1A,East I,,,,,,true,385,2026-04-20T12:41:07Z
+girls-lacrosse,2025-26,regular,2026-04-16,Hereford,Towson,11,3,Hereford,completed,,2A,North I,,,,,,,149,2026-04-17T02:28:03Z
+girls-lacrosse,2025-26,regular,2026-04-16,James Hubert Blake,Paint Branch,9,1,James Hubert Blake,completed,,4A,North I,,,,,,,228,2026-04-17T00:15:16Z
+girls-lacrosse,2025-26,regular,2026-04-16,Lansdowne,New Town,9,4,Lansdowne,completed,,2A,North I,,,,,,true,160,2026-05-04T13:24:14Z
+girls-lacrosse,2025-26,regular,2026-04-16,Laurel,Suitland,12,1,Laurel,completed,,4A,South I,,,,,,,305,2026-04-16T22:22:12Z
+girls-lacrosse,2025-26,regular,2026-04-16,Liberty,Winters Mill,10,1,Liberty,completed,,1A,West II,,,,,,,99,2026-04-16T23:49:18Z
+girls-lacrosse,2025-26,regular,2026-04-16,Linganore,Urbana,9,7,Linganore,completed,,3A,West I,,,,,,,21,2026-04-18T12:17:46Z
+girls-lacrosse,2025-26,regular,2026-04-16,Long Reach,Oakland Mills,19,5,Long Reach,completed,,2A,West II,,,,,,,99,2026-04-21T14:31:26Z
+girls-lacrosse,2025-26,regular,2026-04-16,Manchester Valley,Westminster,17,7,Manchester Valley,completed,,2A,North I,,,,,,,189,2026-04-17T10:57:41Z
+girls-lacrosse,2025-26,regular,2026-04-16,Middletown,Boonsboro,19,1,Middletown,completed,,1A,West I,,,,,,,34,2026-04-17T12:07:06Z
+girls-lacrosse,2025-26,regular,2026-04-16,North East-C,Private- Tome School,5,10,Private- Tome School,completed,,1A,East I,,,,,,,333,2026-04-17T12:09:38Z
+girls-lacrosse,2025-26,regular,2026-04-16,Northwest,Seneca Valley,14,3,Northwest,completed,,4A,West I,,,,,,,47,2026-04-20T14:25:54Z
+girls-lacrosse,2025-26,regular,2026-04-16,Northwood,Montgomery Blair,7,10,Montgomery Blair,completed,,3A,West II,,,,,,,99,2026-04-21T14:34:12Z
+girls-lacrosse,2025-26,regular,2026-04-16,Oakdale,Gov. Thomas Johnson,14,4,Oakdale,completed,,3A,West I,,,,,,,34,2026-04-17T11:18:10Z
+girls-lacrosse,2025-26,regular,2026-04-16,Oxon Hill,Bladensburg,10,9,Oxon Hill,completed,,3A,South II,,,,,,,357,2026-05-04T14:06:04Z
+girls-lacrosse,2025-26,regular,2026-04-16,Patapsco,Parkville,8,6,Patapsco,completed,,2A,North II,,,,,,,265,2026-04-17T12:58:17Z
+girls-lacrosse,2025-26,regular,2026-04-16,Patterson Mill,C. Milton Wright,7,16,C. Milton Wright,completed,,1A,North I,,,,,,,178,2026-04-20T13:57:16Z
+girls-lacrosse,2025-26,regular,2026-04-16,Pikesville,Woodlawn,13,1,Pikesville,completed,,1A,North II,,,,,,,202,2026-04-16T21:19:06Z
+girls-lacrosse,2025-26,regular,2026-04-16,Poolesville,Clarksburg,16,6,Poolesville,completed,,2A,West I,,,,,,,59,2026-04-17T13:00:21Z
+girls-lacrosse,2025-26,regular,2026-04-16,Rockville,Richard Montgomery,1,13,Richard Montgomery,completed,,3A,West II,,,,,,,111,2026-04-17T01:04:00Z
+girls-lacrosse,2025-26,regular,2026-04-16,Sparrows Point,Overlea,16,0,Sparrows Point,completed,,1A,North I,,,,,,,138,2026-04-17T16:05:31Z
+girls-lacrosse,2025-26,regular,2026-04-17,Bethesda-CC,Quince Orchard,7,6,Bethesda-CC,completed,,4A,West II,,,,,,,72,2026-04-18T00:18:27Z
+girls-lacrosse,2025-26,regular,2026-04-17,Brunswick,Gov. Thomas Johnson,4,20,Gov. Thomas Johnson,completed,,1A,West I,,,,,,,7,2026-04-22T14:17:53Z
+girls-lacrosse,2025-26,regular,2026-04-17,Cambridge-South Dorchester,James M. Bennett,0,18,James M. Bennett,completed,,1A,East II,,,,,,,422,2026-04-30T12:58:29Z
+girls-lacrosse,2025-26,regular,2026-04-17,Century,Harford Tech,18,8,Century,completed,,1A,West II,,,,,,,77,2026-04-17T23:07:46Z
+girls-lacrosse,2025-26,regular,2026-04-17,Chesapeake-AA,Meade,19,1,Chesapeake-AA,completed,,3A,East I,,,,,,true,398,2026-04-20T12:13:48Z
+girls-lacrosse,2025-26,regular,2026-04-17,Col. Zadok Magruder,Watkins Mill,14,2,Col. Zadok Magruder,completed,,3A,West II,,,,,,,87,2026-04-20T13:35:43Z
+girls-lacrosse,2025-26,regular,2026-04-17,Crofton,South River,1,15,South River,completed,,3A,East II,,,,,,,475,2026-04-18T11:36:59Z
+girls-lacrosse,2025-26,regular,2026-04-17,Damascus,Sherwood,1,14,Sherwood,completed,,2A,West I,,,,,,,46,2026-04-18T12:22:29Z
+girls-lacrosse,2025-26,regular,2026-04-17,Forest Park,Western-B,14,7,Forest Park,completed,,1A,North II,,,,,,,237,2026-04-18T00:45:00Z
+girls-lacrosse,2025-26,regular,2026-04-17,Frederick Douglass-PG,Gwynn Park,16,0,Frederick Douglass-PG,completed,,2A,South I,,,,,,,293,2026-04-17T23:28:09Z
+girls-lacrosse,2025-26,regular,2026-04-17,Hammond,Wilde Lake,13,9,Hammond,completed,,1A,South I,,,,,,,281,2026-04-18T01:19:47Z
+girls-lacrosse,2025-26,regular,2026-04-17,John F. Kennedy,Wheaton,2,16,Wheaton,completed,,3A,West II,,,,,,,73,2026-04-18T01:25:47Z
+girls-lacrosse,2025-26,regular,2026-04-17,Joppatowne,Edmondson-Westside,2,9,Edmondson-Westside,completed,,1A,North I,,,,,,,161,2026-04-20T12:50:26Z
+girls-lacrosse,2025-26,regular,2026-04-17,Kent County,Parkside,17,8,Kent County,completed,,1A,East II,,,,,,,450,2026-09-09T11:23:44Z
+girls-lacrosse,2025-26,regular,2026-04-17,Loch Raven,Overlea,12,1,Loch Raven,completed,,1A,North I,,,,,,,122,2026-07-13T12:34:03Z
+girls-lacrosse,2025-26,regular,2026-04-17,Long Reach,Marriotts Ridge,5,20,Marriotts Ridge,completed,,2A,West II,,,,,,,100,2026-04-21T14:31:26Z
+girls-lacrosse,2025-26,regular,2026-04-17,Mount Hebron,Howard,14,13,Mount Hebron,completed,,2A,West I,,,,,,,32,2026-04-18T00:12:29Z
+girls-lacrosse,2025-26,regular,2026-04-17,North Dorchester,Easton,4,22,Easton,completed,,1A,East II,,,,,,true,435,2026-04-17T21:19:10Z
+girls-lacrosse,2025-26,regular,2026-04-17,North Point,Leonardtown,0,22,Leonardtown,completed,,4A,East II,,,,,,,463,2026-04-20T13:27:55Z
+girls-lacrosse,2025-26,regular,2026-04-17,Northeast-AA,Severn Run,6,15,Severn Run,completed,,2A,East I,,,,,,,396,2026-08-10T17:31:02Z
+girls-lacrosse,2025-26,regular,2026-04-17,Northern-C,Great Mills,20,2,Northern-C,completed,,2A,South I,,,,,,,280,2026-04-17T22:39:39Z
+girls-lacrosse,2025-26,regular,2026-04-17,Old Mill,North County,5,17,North County,completed,,3A,East I,,,,,,,409,2026-04-20T14:36:40Z
+girls-lacrosse,2025-26,regular,2026-04-17,Patuxent,Huntingtown,4,20,Huntingtown,completed,,1A,South II,,,,,,true,306,2026-04-18T01:39:27Z
+girls-lacrosse,2025-26,regular,2026-04-17,Queen Anne's,Stephen Decatur,6,11,Stephen Decatur,completed,,2A,East I,,,,,,,422,2026-04-17T23:53:51Z
+girls-lacrosse,2025-26,regular,2026-04-17,River Hill,Reservoir,16,12,River Hill,completed,,2A,West II,,,,,,,126,2026-04-18T10:53:08Z
+girls-lacrosse,2025-26,regular,2026-04-17,Severna Park,Annapolis,14,1,Severna Park,completed,,3A,East II,,,,,,,489,2026-04-17T23:04:01Z
+girls-lacrosse,2025-26,regular,2026-04-17,South Carroll,Towson,14,5,South Carroll,completed,,1A,West II,,,,,,,109,2026-04-17T21:51:14Z
+girls-lacrosse,2025-26,regular,2026-04-17,Southern-AA,Broadneck,4,18,Broadneck,completed,,1A,South I,,,,,,,255,2026-04-17T22:42:00Z
+girls-lacrosse,2025-26,regular,2026-04-17,Thomas S. Wootton,Winston Churchill,13,9,Thomas S. Wootton,completed,,3A,West II,,,,,,,137,2026-04-18T01:38:52Z
+girls-lacrosse,2025-26,regular,2026-04-17,Westlake,St. Charles,3,7,St. Charles,completed,,2A,South II,,,,,,,384,2026-04-17T22:53:27Z
+girls-lacrosse,2025-26,regular,2026-04-18,Albert Einstein,Richard Montgomery,5,10,Richard Montgomery,completed,,4A,North II,,,,,,,216,2026-04-19T18:41:19Z
+girls-lacrosse,2025-26,regular,2026-04-18,CMIT - North,Laurel,13,2,CMIT - North,completed,,1A,South I,,,,,,,293,2026-04-18T19:44:57Z
+girls-lacrosse,2025-26,regular,2026-04-18,Eleanor Roosevelt,Bowie,13,3,Eleanor Roosevelt,completed,,4A,South II,,,,,,,359,2026-04-20T15:28:20Z
+girls-lacrosse,2025-26,regular,2026-04-18,Poolesville,Springbrook,18,5,Poolesville,completed,,2A,West I,,,,,,,60,2026-04-18T16:40:27Z
+girls-lacrosse,2025-26,regular,2026-04-18,Rockville,Montgomery Blair,1,10,Montgomery Blair,completed,,3A,West II,,,,,,,112,2026-04-20T15:25:15Z
+girls-lacrosse,2025-26,regular,2026-04-18,Seneca Valley,James Hubert Blake,6,3,Seneca Valley,completed,,4A,West I,,,,,,,61,2026-04-18T19:03:18Z
+girls-lacrosse,2025-26,regular,2026-04-20,Arundel,Broadneck,1,14,Broadneck,completed,,3A,East II,,,,,,,464,2026-04-20T23:46:28Z
+girls-lacrosse,2025-26,regular,2026-04-20,Bladensburg,Bowie,8,4,Bladensburg,completed,,4A,South II,,,,,,true,333,2026-04-24T02:17:38Z
+girls-lacrosse,2025-26,regular,2026-04-20,C. Milton Wright,Private - Maryvale,4,23,Private - Maryvale,completed,,2A,North II,,,,,,,229,2026-04-21T15:02:51Z
+girls-lacrosse,2025-26,regular,2026-04-20,CMIT - North,Fairmont Heights,6,0,CMIT - North,completed,,1A,South I,,,,,,true,294,2026-04-22T12:21:19Z
+girls-lacrosse,2025-26,regular,2026-04-20,Calvert,Leonardtown,7,20,Leonardtown,completed,,2A,South II,,,,,,,332,2026-04-21T12:51:26Z
+girls-lacrosse,2025-26,regular,2026-04-20,Chopticon,North Point,9,7,Chopticon,completed,,3A,South II,,,,,,,373,2026-04-21T12:24:21Z
+girls-lacrosse,2025-26,regular,2026-04-20,Damascus,Bethesda-CC,9,10,Bethesda-CC,completed,,2A,West I,,,,,,,47,2026-04-21T12:19:25Z
+girls-lacrosse,2025-26,regular,2026-04-20,Duval,Eleanor Roosevelt,3,14,Eleanor Roosevelt,completed,,4A,South II,,,,,,,346,2026-04-21T13:39:21Z
+girls-lacrosse,2025-26,regular,2026-04-20,Easton,DE cape henlopen,7,20,DE cape henlopen,completed,,2A,East II,,,,,,,450,2026-04-21T10:40:39Z
+girls-lacrosse,2025-26,regular,2026-04-20,Franklin,Woodlawn,11,2,Franklin,completed,,3A,North II,,,,,,,240,2026-04-22T16:36:48Z
+girls-lacrosse,2025-26,regular,2026-04-20,Frederick Douglass-PG,Charles H. Flowers,4,13,Charles H. Flowers,completed,,2A,South I,,,,,,,294,2026-04-20T21:50:51Z
+girls-lacrosse,2025-26,regular,2026-04-20,Glenelg,MD - Good Counsel,4,18,MD - Good Counsel,completed,,2A,West I,,,,,,,22,2026-04-20T23:56:02Z
+girls-lacrosse,2025-26,regular,2026-04-20,Gwynn Park,Oxon Hill,1,17,Oxon Hill,completed,,2A,South I,,,,,,true,321,2026-05-01T21:09:55Z
+girls-lacrosse,2025-26,regular,2026-04-20,Huntingtown,Great Mills,17,2,Huntingtown,completed,,2A,South II,,,,,,true,347,2026-04-21T01:31:05Z
+girls-lacrosse,2025-26,regular,2026-04-20,James M. Bennett,Private-The Salisbury School,15,2,James M. Bennett,completed,,3A,East II,,,,,,,516,2026-04-21T12:30:52Z
+girls-lacrosse,2025-26,regular,2026-04-20,John F. Kennedy,Gaithersburg,6,13,Gaithersburg,completed,,3A,West II,,,,,,,74,2026-04-21T17:30:44Z
+girls-lacrosse,2025-26,regular,2026-04-20,Joppatowne,Kenwood,2,18,Kenwood,completed,,1A,North I,,,,,,,162,2026-04-21T10:48:19Z
+girls-lacrosse,2025-26,regular,2026-04-20,Kent Island,Marriotts Ridge,5,15,Marriotts Ridge,completed,,2A,East I,,,,,,,412,2026-04-21T18:27:41Z
+girls-lacrosse,2025-26,regular,2026-04-20,La Plata,St. Charles,22,2,La Plata,completed,,2A,South II,,,,,,true,358,2026-04-21T14:30:59Z
+girls-lacrosse,2025-26,regular,2026-04-20,Lansdowne,Milford Mill Academy,12,2,Lansdowne,completed,,2A,North I,,,,,,true,161,2026-05-04T13:24:14Z
+girls-lacrosse,2025-26,regular,2026-04-20,Laurel,Northwestern,15,6,Laurel,completed,,4A,South I,,,,,,,307,2026-04-20T23:59:14Z
+girls-lacrosse,2025-26,regular,2026-04-20,Liberty,Private - Gerstell Academy,6,9,Private - Gerstell Academy,completed,,1A,West II,,,,,,,100,2026-04-27T17:45:06Z
+girls-lacrosse,2025-26,regular,2026-04-20,Linganore,Westminster,4,12,Westminster,completed,,3A,West I,,,,,,,22,2026-04-21T00:15:08Z
+girls-lacrosse,2025-26,regular,2026-04-20,Northwest,Walter Johnson,5,10,Walter Johnson,completed,,4A,West I,,,,,,true,48,2026-04-23T15:29:50Z
+girls-lacrosse,2025-26,regular,2026-04-20,Northwood,Thomas S. Wootton,5,12,Thomas S. Wootton,completed,,3A,West II,,,,,,,100,2026-04-21T14:34:12Z
+girls-lacrosse,2025-26,regular,2026-04-20,Oakland Mills,Guilford Park,8,12,Guilford Park,completed,,2A,West II,,,,,,,112,2026-10-02T12:25:16Z
+girls-lacrosse,2025-26,regular,2026-04-20,Parkdale,Suitland,11,2,Parkdale,completed,,4A,South II,,,,,,,372,2026-04-20T22:39:17Z
+girls-lacrosse,2025-26,regular,2026-04-20,Patapsco,Edgewood,0,11,Edgewood,completed,,2A,North II,,,,,,true,266,2026-04-21T11:23:16Z
+girls-lacrosse,2025-26,regular,2026-04-20,Patuxent,Northern-C,4,14,Northern-C,completed,,1A,South II,,,,,,,307,2026-04-20T23:22:54Z
+girls-lacrosse,2025-26,regular,2026-04-20,Poolesville,Quince Orchard,3,14,Quince Orchard,completed,,2A,West I,,,,,,true,61,2026-04-20T23:56:25Z
+girls-lacrosse,2025-26,regular,2026-04-20,Sherwood,Walt Whitman,14,2,Sherwood,completed,,3A,South I,,,,,,,334,2026-04-21T00:38:19Z
+girls-lacrosse,2025-26,regular,2026-04-20,Sparrows Point,Eastern Tech,9,12,Eastern Tech,completed,,1A,North I,,,,,,,139,2026-04-21T13:12:58Z
+girls-lacrosse,2025-26,regular,2026-04-20,Stephen Decatur,DE - Caesar Rodney,15,8,Stephen Decatur,completed,,2A,East II,,,,,,,476,2026-05-04T13:39:28Z
+girls-lacrosse,2025-26,regular,2026-04-20,Tuscarora,North Hagerstown,11,15,North Hagerstown,completed,,3A,West I,,,,,,,45,2026-04-21T16:30:14Z
+girls-lacrosse,2025-26,regular,2026-04-20,Urbana,VA-Riverside,14,6,Urbana,completed,,4A,West I,,,,,,,23,2026-04-27T17:28:45Z
+girls-lacrosse,2025-26,regular,2026-04-21,ACCE,Baltimore City College,2,15,Baltimore City College,completed,,1A,North II,,,,,,true,228,2026-04-22T13:30:06Z
+girls-lacrosse,2025-26,regular,2026-04-21,Bohemia Manor,Aberdeen,16,1,Bohemia Manor,completed,,1A,East II,,,,,,,398,2026-04-22T10:17:50Z
+girls-lacrosse,2025-26,regular,2026-04-21,Boonsboro,Walkersville,5,12,Walkersville,completed,,1A,West I,,,,,,true,46,2026-05-04T12:56:38Z
+girls-lacrosse,2025-26,regular,2026-04-21,Brunswick,Catoctin,9,11,Catoctin,completed,,1A,West I,,,,,,,9,2026-04-22T14:18:43Z
+girls-lacrosse,2025-26,regular,2026-04-21,Carver A&T,Patapsco,18,8,Carver A&T,completed,,1A,North II,,,,,,,190,2026-07-13T12:34:03Z
+girls-lacrosse,2025-26,regular,2026-04-21,Centennial,Reservoir,15,9,Centennial,completed,,2A,West II,,,,,,,75,2026-04-27T15:18:49Z
+girls-lacrosse,2025-26,regular,2026-04-21,Century,Manchester Valley,2,18,Manchester Valley,completed,,1A,West II,,,,,,,74,2026-04-21T23:52:41Z
+girls-lacrosse,2025-26,regular,2026-04-21,Chesapeake-AA,Crofton,12,9,Chesapeake-AA,completed,,3A,East I,,,,,,,399,2026-04-27T11:40:45Z
+girls-lacrosse,2025-26,regular,2026-04-21,Clarksburg,Springbrook,2,10,Springbrook,completed,,4A,West I,,,,,,,34,2026-04-22T00:43:56Z
+girls-lacrosse,2025-26,regular,2026-04-21,Eastern Tech,Kenwood,17,2,Eastern Tech,completed,,2A,North II,,,,,,,255,2026-04-21T23:09:18Z
+girls-lacrosse,2025-26,regular,2026-04-21,Fallston,C. Milton Wright,9,8,Fallston,completed,,1A,North I,,,,,,,152,2026-04-22T11:07:13Z
+girls-lacrosse,2025-26,regular,2026-04-21,Francis Scott Key,Westminster,5,15,Westminster,completed,,1A,West II,,,,,,,87,2026-04-23T11:19:54Z
+girls-lacrosse,2025-26,regular,2026-04-21,Franklin,Perry Hall,9,13,Perry Hall,completed,,3A,North II,,,,,,,241,2026-04-22T16:36:48Z
+girls-lacrosse,2025-26,regular,2026-04-21,Frederick,Oakdale,0,20,Oakdale,completed,,3A,West I,,,,,,true,6,2026-05-04T12:55:20Z
+girls-lacrosse,2025-26,regular,2026-04-21,Harford Tech,North Harford,11,14,North Harford,completed,,1A,East I,,,,,,,373,2026-04-24T15:57:29Z
+girls-lacrosse,2025-26,regular,2026-04-21,Hereford,Catonsville,11,13,Catonsville,completed,,2A,North I,,,,,,,150,2026-04-22T00:49:10Z
+girls-lacrosse,2025-26,regular,2026-04-21,Howard,Long Reach,18,4,Howard,completed,,2A,West II,,,,,,,87,2026-04-23T11:20:55Z
+girls-lacrosse,2025-26,regular,2026-04-21,James Hubert Blake,Richard Montgomery,2,20,Richard Montgomery,completed,,4A,North I,,,,,,,230,2026-04-22T01:09:02Z
+girls-lacrosse,2025-26,regular,2026-04-21,Kent County,Queen Anne's,2,17,Queen Anne's,completed,,1A,East II,,,,,,true,451,2026-09-09T11:23:44Z
+girls-lacrosse,2025-26,regular,2026-04-21,Lansdowne,Woodlawn,6,2,Lansdowne,completed,,2A,North I,,,,,,,162,2026-05-04T13:24:14Z
+girls-lacrosse,2025-26,regular,2026-04-21,Loch Raven,Dundalk,17,5,Loch Raven,completed,,1A,North I,,,,,,,123,2026-07-13T12:34:03Z
+girls-lacrosse,2025-26,regular,2026-04-21,Middletown,Smithsburg,19,0,Middletown,completed,,1A,West I,,,,,,,35,2026-04-22T13:45:25Z
+girls-lacrosse,2025-26,regular,2026-04-21,Mount Hebron,River Hill,17,7,Mount Hebron,completed,,2A,West I,,,,,,,33,2026-04-21T23:05:17Z
+girls-lacrosse,2025-26,regular,2026-04-21,North East-C,Edgewood,8,6,North East-C,completed,,1A,East I,,,,,,,334,2026-04-25T12:57:53Z
+girls-lacrosse,2025-26,regular,2026-04-21,Northeast-AA,North County,5,19,North County,completed,,2A,East I,,,,,,,397,2026-08-10T17:31:02Z
+girls-lacrosse,2025-26,regular,2026-04-21,Oakland Mills,Guilford Park,6,5,Oakland Mills,completed,,2A,West II,,,,,,,113,2026-10-02T12:25:16Z
+girls-lacrosse,2025-26,regular,2026-04-21,Old Mill,Glen Burnie,7,9,Glen Burnie,completed,,3A,East I,,,,,,,410,2026-04-22T14:05:43Z
+girls-lacrosse,2025-26,regular,2026-04-21,Patterson Mill,Bel Air,11,10,Patterson Mill,completed,,1A,North I,,,,,,,179,2026-04-22T14:05:37Z
+girls-lacrosse,2025-26,regular,2026-04-21,Perryville,Elkton,15,12,Perryville,completed,,1A,East I,,,,,,,344,2026-05-04T13:21:11Z
+girls-lacrosse,2025-26,regular,2026-04-21,Rising Sun,Havre de Grace,10,12,Havre de Grace,completed,,1A,East I,,,,,,,360,2026-04-22T16:57:46Z
+girls-lacrosse,2025-26,regular,2026-04-21,Rockville,Watkins Mill,14,11,Rockville,completed,,3A,West II,,,,,,,113,2026-04-22T12:50:59Z
+girls-lacrosse,2025-26,regular,2026-04-21,Severn Run,Meade,16,0,Severn Run,completed,,3A,East I,,,,,,,424,2026-04-22T02:07:45Z
+girls-lacrosse,2025-26,regular,2026-04-21,Severna Park,South River,8,3,Severna Park,completed,,3A,East II,,,,,,,490,2026-04-21T23:47:42Z
+girls-lacrosse,2025-26,regular,2026-04-21,South Carroll,Winters Mill,8,3,South Carroll,completed,,1A,West II,,,,,,,113,2026-04-22T12:20:44Z
+girls-lacrosse,2025-26,regular,2026-04-21,Southern-AA,Annapolis,10,9,Southern-AA,completed,,1A,South I,,,,,,true,256,2026-04-21T23:17:05Z
+girls-lacrosse,2025-26,regular,2026-04-21,Sparrows Point,Parkville,17,0,Sparrows Point,completed,,1A,North I,,,,,,true,140,2026-04-22T15:44:40Z
+girls-lacrosse,2025-26,regular,2026-04-21,Towson,Dulaney,6,16,Dulaney,completed,,3A,North I,,,,,,,178,2026-07-20T13:44:36Z
+girls-lacrosse,2025-26,regular,2026-04-21,Tuscarora,Gov. Thomas Johnson,9,18,Gov. Thomas Johnson,completed,,3A,West I,,,,,,,46,2026-04-22T11:55:22Z
+girls-lacrosse,2025-26,regular,2026-04-21,Walt Whitman,Wheaton,17,1,Walt Whitman,completed,,4A,West II,,,,,,,114,2026-04-22T15:04:47Z
+girls-lacrosse,2025-26,regular,2026-04-21,Western Tech,Milford Mill Academy,13,0,Western Tech,completed,,1A,North II,,,,,,true,215,2026-05-04T13:14:40Z
+girls-lacrosse,2025-26,regular,2026-04-21,Wilde Lake,Atholton,11,15,Atholton,completed,,2A,West II,,,,,,true,140,2026-04-22T00:30:11Z
+girls-lacrosse,2025-26,regular,2026-04-21,Winston Churchill,Montgomery Blair,13,6,Winston Churchill,completed,,4A,West II,,,,,,true,138,2026-04-22T14:59:53Z
+girls-lacrosse,2025-26,regular,2026-04-22,Calvert,La Plata,12,14,La Plata,completed,,2A,South II,,,,,,,333,2026-04-30T12:59:30Z
+girls-lacrosse,2025-26,regular,2026-04-22,Cambridge-South Dorchester,Easton,2,19,Easton,completed,,1A,East II,,,,,,true,423,2026-04-30T12:58:29Z
+girls-lacrosse,2025-26,regular,2026-04-22,Col. Zadok Magruder,Bethesda-CC,5,11,Bethesda-CC,completed,,3A,West II,,,,,,,88,2026-04-23T14:49:26Z
+girls-lacrosse,2025-26,regular,2026-04-22,Damascus,Albert Einstein,19,6,Damascus,completed,,2A,West I,,,,,,,48,2026-04-23T13:52:06Z
+girls-lacrosse,2025-26,regular,2026-04-22,John F. Kennedy,Thomas S. Wootton,1,16,Thomas S. Wootton,completed,,3A,West II,,,,,,,75,2026-04-24T15:33:33Z
+girls-lacrosse,2025-26,regular,2026-04-22,Joppatowne,Northeast-AA,0,17,Northeast-AA,completed,,1A,North I,,,,,,,163,2026-04-23T10:20:43Z
+girls-lacrosse,2025-26,regular,2026-04-22,Kent County,Kent Island,3,21,Kent Island,completed,,1A,East II,,,,,,,452,2026-09-09T11:23:44Z
+girls-lacrosse,2025-26,regular,2026-04-22,Northwood,Paint Branch,12,3,Northwood,completed,,3A,West II,,,,,,,101,2026-04-24T18:16:37Z
+girls-lacrosse,2025-26,regular,2026-04-22,Parkside,James M. Bennett,5,18,James M. Bennett,completed,,2A,East II,,,,,,,463,2026-04-23T00:25:42Z
+girls-lacrosse,2025-26,regular,2026-04-22,Patuxent,Severn Run,4,20,Severn Run,completed,,1A,South II,,,,,,true,308,2026-04-22T22:40:02Z
+girls-lacrosse,2025-26,regular,2026-04-22,Poolesville,Walter Johnson,7,11,Walter Johnson,completed,,2A,West I,,,,,,,62,2026-04-23T02:14:42Z
+girls-lacrosse,2025-26,regular,2026-04-22,Sherwood,Quince Orchard,9,7,Sherwood,completed,,3A,South I,,,,,,,335,2026-04-23T00:55:40Z
+girls-lacrosse,2025-26,regular,2026-04-23,Atholton,Reservoir,2,16,Reservoir,completed,,3A,South I,,,,,,,283,2026-04-27T18:46:05Z
+girls-lacrosse,2025-26,regular,2026-04-23,Bohemia Manor,North Dorchester,14,3,Bohemia Manor,completed,,1A,East II,,,,,,,399,2026-04-23T23:11:21Z
+girls-lacrosse,2025-26,regular,2026-04-23,C. Milton Wright,Edgewood,18,3,C. Milton Wright,completed,,2A,North II,,,,,,,231,2026-04-25T23:14:52Z
+girls-lacrosse,2025-26,regular,2026-04-23,CMIT - North,Oxon Hill,10,5,CMIT - North,completed,,1A,South I,,,,,,,295,2026-04-25T14:13:47Z
+girls-lacrosse,2025-26,regular,2026-04-23,Carver A&T,Kenwood,12,8,Carver A&T,completed,,1A,North II,,,,,,,191,2026-07-13T12:34:03Z
+girls-lacrosse,2025-26,regular,2026-04-23,Catoctin,North Hagerstown,12,11,Catoctin,completed,,1A,West I,,,,,,,23,2026-04-24T11:15:10Z
+girls-lacrosse,2025-26,regular,2026-04-23,Catonsville,Franklin,18,1,Catonsville,completed,,3A,North II,,,,,,true,217,2026-04-23T22:59:40Z
+girls-lacrosse,2025-26,regular,2026-04-23,Century,Liberty,13,16,Liberty,completed,,1A,West II,,,,,,,75,2026-04-24T00:01:15Z
+girls-lacrosse,2025-26,regular,2026-04-23,Clarksburg,Gaithersburg,10,6,Clarksburg,completed,,4A,West I,,,,,,,35,2026-04-24T01:25:02Z
+girls-lacrosse,2025-26,regular,2026-04-23,Elkton,North Harford,2,18,North Harford,completed,,1A,East II,,,,,,,412,2026-04-24T00:31:07Z
+girls-lacrosse,2025-26,regular,2026-04-23,Fairmont Heights,Dr. Henry A. Wise,13,7,Fairmont Heights,completed,,2A,South I,,,,,,,307,2026-04-28T18:51:12Z
+girls-lacrosse,2025-26,regular,2026-04-23,Fallston,Joppatowne,22,0,Fallston,completed,,1A,North I,,,,,,,153,2026-04-24T10:50:08Z
+girls-lacrosse,2025-26,regular,2026-04-23,Forest Park,Baltimore City College,2,10,Baltimore City College,completed,,1A,North II,,,,,,,238,2026-05-04T13:15:57Z
+girls-lacrosse,2025-26,regular,2026-04-23,Francis Scott Key,South Carroll,3,18,South Carroll,completed,,1A,West II,,,,,,true,88,2026-04-26T21:31:40Z
+girls-lacrosse,2025-26,regular,2026-04-23,Frederick,Gov. Thomas Johnson,4,10,Gov. Thomas Johnson,completed,,3A,West I,,,,,,,7,2026-05-04T12:55:20Z
+girls-lacrosse,2025-26,regular,2026-04-23,Frederick Douglass-PG,Suitland,10,1,Frederick Douglass-PG,completed,,2A,South I,,,,,,,295,2026-04-23T21:18:25Z
+girls-lacrosse,2025-26,regular,2026-04-23,Glenelg,Marriotts Ridge,14,6,Glenelg,completed,,2A,West I,,,,,,,23,2026-04-25T05:12:39Z
+girls-lacrosse,2025-26,regular,2026-04-23,Gwynn Park,Charles H. Flowers,0,12,Charles H. Flowers,completed,,2A,South I,,,,,,,322,2026-05-01T17:51:32Z
+girls-lacrosse,2025-26,regular,2026-04-23,Hammond,Winters Mill,1,14,Winters Mill,completed,,1A,South I,,,,,,,282,2026-04-24T12:18:32Z
+girls-lacrosse,2025-26,regular,2026-04-23,Havre de Grace,Aberdeen,15,2,Havre de Grace,completed,,1A,East I,,,,,,,387,2026-04-24T11:53:36Z
+girls-lacrosse,2025-26,regular,2026-04-23,Henry E. Lackey,Westlake,16,2,Henry E. Lackey,completed,,1A,South II,,,,,,,321,2026-04-23T23:40:41Z
+girls-lacrosse,2025-26,regular,2026-04-23,Hereford,Dulaney,3,15,Dulaney,completed,,2A,North I,,,,,,,151,2026-04-24T18:07:05Z
+girls-lacrosse,2025-26,regular,2026-04-23,Howard,Manchester Valley,3,22,Manchester Valley,completed,,2A,West II,,,,,,,88,2026-04-24T11:36:32Z
+girls-lacrosse,2025-26,regular,2026-04-23,Huntingtown,North Point,22,1,Huntingtown,completed,,2A,South II,,,,,,true,348,2026-04-24T11:57:06Z
+girls-lacrosse,2025-26,regular,2026-04-23,Laurel,Bladensburg,5,9,Bladensburg,completed,,4A,South I,,,,,,,308,2026-04-24T14:03:30Z
+girls-lacrosse,2025-26,regular,2026-04-23,Loch Raven,Eastern Tech,6,20,Eastern Tech,completed,,1A,North I,,,,,,,124,2026-07-13T12:34:03Z
+girls-lacrosse,2025-26,regular,2026-04-23,Long Reach,River Hill,6,15,River Hill,completed,,2A,West II,,,,,,,102,2026-04-27T15:03:54Z
+girls-lacrosse,2025-26,regular,2026-04-23,Meade,North County,1,18,North County,completed,,4A,East I,,,,,,,438,2026-05-04T14:13:18Z
+girls-lacrosse,2025-26,regular,2026-04-23,Middletown,Linganore,10,8,Middletown,completed,,1A,West I,,,,,,,36,2026-04-24T10:48:07Z
+girls-lacrosse,2025-26,regular,2026-04-23,Milford Mill Academy,Woodlawn,1,8,Woodlawn,completed,,3A,North II,,,,,,true,252,2026-04-30T12:55:58Z
+girls-lacrosse,2025-26,regular,2026-04-23,Mount Hebron,Centennial,9,11,Centennial,completed,,2A,West I,,,,,,,34,2026-04-27T20:23:01Z
+girls-lacrosse,2025-26,regular,2026-04-23,North East-C,Rising Sun,5,17,Rising Sun,completed,,1A,East I,,,,,,,335,2026-04-25T12:57:53Z
+girls-lacrosse,2025-26,regular,2026-04-23,Northwestern,Duval,2,17,Duval,completed,,4A,South I,,,,,,,321,2026-04-24T12:15:20Z
+girls-lacrosse,2025-26,regular,2026-04-23,Oakdale,Tuscarora,20,3,Oakdale,completed,,3A,West I,,,,,,,36,2026-04-23T23:34:40Z
+girls-lacrosse,2025-26,regular,2026-04-23,Oakland Mills,North County,4,20,North County,completed,,2A,West II,,,,,,true,114,2026-10-02T12:25:16Z
+girls-lacrosse,2025-26,regular,2026-04-23,Parkdale,Bowie,4,3,Parkdale,completed,,4A,South II,,,,,,,373,2026-04-23T22:15:30Z
+girls-lacrosse,2025-26,regular,2026-04-23,Perryville,Bel Air,7,16,Bel Air,completed,,1A,East I,,,,,,,345,2026-05-04T13:21:11Z
+girls-lacrosse,2025-26,regular,2026-04-23,Rockville,James Hubert Blake,11,0,Rockville,completed,,3A,West II,,,,,,,114,2026-04-24T12:39:59Z
+girls-lacrosse,2025-26,regular,2026-04-23,Seneca Valley,Winston Churchill,2,12,Winston Churchill,completed,,4A,West I,,,,,,,62,2026-04-24T00:28:23Z
+girls-lacrosse,2025-26,regular,2026-04-23,Smithsburg,Walkersville,2,15,Walkersville,completed,,1A,West I,,,,,,,59,2026-04-24T01:35:30Z
+girls-lacrosse,2025-26,regular,2026-04-23,Sparrows Point,Patapsco,19,2,Sparrows Point,completed,,1A,North I,,,,,,,141,2026-04-27T17:21:51Z
+girls-lacrosse,2025-26,regular,2026-04-23,Towson,Perry Hall,11,13,Perry Hall,completed,,3A,North I,,,,,,true,179,2026-07-20T13:44:36Z
+girls-lacrosse,2025-26,regular,2026-04-23,Walter Johnson,Montgomery Blair,14,7,Walter Johnson,completed,,4A,West II,,,,,,,127,2026-10-02T12:25:17Z
+girls-lacrosse,2025-26,regular,2026-04-23,Western Tech,New Town,11,2,Western Tech,completed,,1A,North II,,,,,,,216,2026-05-04T13:14:40Z
+girls-lacrosse,2025-26,regular,2026-04-23,Wilde Lake,Guilford Park,5,15,Guilford Park,completed,,2A,West II,,,,,,,141,2026-04-27T13:18:42Z
+girls-lacrosse,2025-26,regular,2026-04-24,Aberdeen,Edgewood,1,14,Edgewood,completed,,3A,North I,,,,,,true,191,2026-04-24T22:02:37Z
+girls-lacrosse,2025-26,regular,2026-04-24,Albert Einstein,Springbrook,13,2,Albert Einstein,completed,,4A,North II,,,,,,,218,2026-04-25T21:05:23Z
+girls-lacrosse,2025-26,regular,2026-04-24,Annapolis,Broadneck,3,19,Broadneck,completed,,4A,East I,,,,,,,399,2026-04-25T00:17:00Z
+girls-lacrosse,2025-26,regular,2026-04-24,Bethesda-CC,Richard Montgomery,12,1,Bethesda-CC,completed,,4A,West II,,,,,,,75,2026-04-24T23:25:14Z
+girls-lacrosse,2025-26,regular,2026-04-24,Boonsboro,Gov. Thomas Johnson,9,16,Gov. Thomas Johnson,completed,,1A,West I,,,,,,,47,2026-05-04T12:56:38Z
+girls-lacrosse,2025-26,regular,2026-04-24,Cambridge-South Dorchester,Queen Anne's,1,16,Queen Anne's,completed,,1A,East II,,,,,,,424,2026-04-30T12:58:29Z
+girls-lacrosse,2025-26,regular,2026-04-24,Chesapeake-AA,Severna park,6,14,Severna park,completed,,3A,East I,,,,,,true,400,2026-04-25T12:27:03Z
+girls-lacrosse,2025-26,regular,2026-04-24,Forest Park,Baltimore Polytechnic,2,16,Baltimore Polytechnic,completed,,1A,North II,,,,,,,241,2026-05-04T14:08:06Z
+girls-lacrosse,2025-26,regular,2026-04-24,Havre de Grace,Bel Air,6,10,Bel Air,completed,,1A,East I,,,,,,,388,2026-04-25T14:38:43Z
+girls-lacrosse,2025-26,regular,2026-04-24,Henry E. Lackey,McDonough,4,9,McDonough,completed,,1A,South II,,,,,,,322,2026-05-04T13:36:16Z
+girls-lacrosse,2025-26,regular,2026-04-24,Hereford,North Harford,8,6,Hereford,completed,,2A,North I,,,,,,,152,2026-04-26T16:00:45Z
+girls-lacrosse,2025-26,regular,2026-04-24,Kent County,North Caroline,6,12,North Caroline,completed,,1A,East II,,,,,,,453,2026-09-09T11:23:44Z
+girls-lacrosse,2025-26,regular,2026-04-24,North Dorchester,Stephen Decatur,,,Stephen Decatur,scheduled,,1A,East II,,,,,,,436,2026-04-27T18:14:00Z
+girls-lacrosse,2025-26,regular,2026-04-24,Northeast-AA,Glen Burnie,11,8,Northeast-AA,completed,,2A,East I,,,,,,true,399,2026-08-10T17:31:02Z
+girls-lacrosse,2025-26,regular,2026-04-24,Northern-C,Leonardtown,4,20,Leonardtown,completed,,2A,South I,,,,,,,282,2026-04-25T01:40:52Z
+girls-lacrosse,2025-26,regular,2026-04-24,Old Mill,Arundel,6,15,Arundel,completed,,3A,East I,,,,,,,411,2026-04-25T21:13:35Z
+girls-lacrosse,2025-26,regular,2026-04-24,Parkside,MD - Private - The Salisbury School,6,8,MD - Private - The Salisbury School,completed,,2A,East II,,,,,,,464,2026-04-25T13:25:39Z
+girls-lacrosse,2025-26,regular,2026-04-24,Patuxent,Calvert,2,12,Calvert,completed,,1A,South II,,,,,,,309,2026-04-25T00:44:01Z
+girls-lacrosse,2025-26,regular,2026-04-24,Severn Run,Crofton,16,6,Crofton,completed,,3A,East I,,,,,,true,426,2026-04-26T12:08:14Z
+girls-lacrosse,2025-26,regular,2026-04-24,Southern-AA,South River,10,14,South River,completed,,1A,South I,,,,,,,257,2026-04-25T01:14:07Z
+girls-lacrosse,2025-26,regular,2026-04-24,Thomas S. Wootton,Northwest,14,6,Thomas S. Wootton,completed,,3A,West II,,,,,,,141,2026-04-25T14:10:18Z
+girls-lacrosse,2025-26,regular,2026-04-24,Wheaton,Paint Branch,17,0,Wheaton,completed,,4A,North II,,,,,,,270,2026-04-28T11:19:33Z
+girls-lacrosse,2025-26,regular,2026-04-25,Damascus,Winston Churchill,12,5,Damascus,completed,,2A,West I,,,,,,,49,2026-04-25T17:10:09Z
+girls-lacrosse,2025-26,regular,2026-04-27,ACCE,Guilford Park,2,14,Guilford Park,completed,,1A,North II,,,,,,,230,2026-04-28T17:32:19Z
+girls-lacrosse,2025-26,regular,2026-04-27,Annapolis,Glen Burnie,14,5,Annapolis,completed,,4A,East I,,,,,,,400,2026-04-27T23:49:46Z
+girls-lacrosse,2025-26,regular,2026-04-27,Arundel,Severna Park,2,20,Severna Park,completed,,3A,East II,,,,,,,466,2026-04-28T12:33:35Z
+girls-lacrosse,2025-26,regular,2026-04-27,Atholton,Baltimore Polytechnic,6,18,Baltimore Polytechnic,completed,,3A,South I,,,,,,true,284,2026-05-04T14:04:56Z
+girls-lacrosse,2025-26,regular,2026-04-27,Bladensburg,Parkdale,9,1,Bladensburg,completed,,4A,South II,,,,,,,335,2026-04-28T01:31:56Z
+girls-lacrosse,2025-26,regular,2026-04-27,Bohemia Manor,Edgewood,7,8,Edgewood,completed,,1A,East II,,,,,,,400,2026-04-28T12:17:52Z
+girls-lacrosse,2025-26,regular,2026-04-27,Broadneck,North County,20,3,Broadneck,completed,,4A,East I,,,,,,,414,2026-04-28T01:04:24Z
+girls-lacrosse,2025-26,regular,2026-04-27,Brunswick,Frederick,8,7,Brunswick,completed,,1A,West I,,,,,,,10,2026-04-29T14:46:13Z
+girls-lacrosse,2025-26,regular,2026-04-27,CMIT - North,Charles H. Flowers,1,9,Charles H. Flowers,completed,,1A,South I,,,,,,,296,2026-04-29T12:24:13Z
+girls-lacrosse,2025-26,regular,2026-04-27,Chesapeake-AA,Old MIll,17,2,Chesapeake-AA,completed,,3A,East I,,,,,,true,401,2026-04-30T13:10:58Z
+girls-lacrosse,2025-26,regular,2026-04-27,Elkton,Private - Tome,8,13,Private - Tome,completed,,1A,East II,,,,,,,413,2026-04-27T21:56:10Z
+girls-lacrosse,2025-26,regular,2026-04-27,Fairmont Heights,Eleanor Roosevelt,5,17,Eleanor Roosevelt,completed,,2A,South I,,,,,,,308,2026-04-28T18:51:12Z
+girls-lacrosse,2025-26,regular,2026-04-27,Fallston,Hereford,3,9,Hereford,completed,,1A,North I,,,,,,,154,2026-04-28T11:43:43Z
+girls-lacrosse,2025-26,regular,2026-04-27,Frederick Douglass-PG,Bowie,2,3,Bowie,completed,,2A,South I,,,,,,,296,2026-04-27T21:39:41Z
+girls-lacrosse,2025-26,regular,2026-04-27,Gwynn Park,Suitland,1,8,Suitland,completed,,2A,South I,,,,,,,323,2026-04-27T21:40:31Z
+girls-lacrosse,2025-26,regular,2026-04-27,Hammond,Reservoir,5,15,Reservoir,completed,,1A,South I,,,,,,true,283,2026-04-28T00:20:26Z
+girls-lacrosse,2025-26,regular,2026-04-27,Lansdowne,Parkville,9,11,Parkville,completed,,2A,North I,,,,,,,163,2026-05-04T13:24:14Z
+girls-lacrosse,2025-26,regular,2026-04-27,Laurel,Duval,6,12,Duval,completed,,4A,South I,,,,,,true,309,2026-04-28T02:06:36Z
+girls-lacrosse,2025-26,regular,2026-04-27,Loch Raven,Kenwood,12,4,Loch Raven,completed,,1A,North I,,,,,,true,125,2026-07-13T12:34:03Z
+girls-lacrosse,2025-26,regular,2026-04-27,Manchester Valley,Winters Mill,20,0,Manchester Valley,completed,,2A,North I,,,,,,,192,2026-04-28T01:44:17Z
+girls-lacrosse,2025-26,regular,2026-04-27,McDonough,North Point,3,12,North Point,completed,,2A,South II,,,,,,true,372,2026-12-07T18:38:20Z
+girls-lacrosse,2025-26,regular,2026-04-27,Montgomery Blair,Paint Branch,13,1,Montgomery Blair,completed,,4A,South I,,,,,,,284,2026-04-28T13:16:25Z
+girls-lacrosse,2025-26,regular,2026-04-27,North Caroline,DE- Indian River,13,15,DE- Indian River,completed,,2A,East II,,,,,,,439,2026-04-28T23:47:45Z
+girls-lacrosse,2025-26,regular,2026-04-27,North Dorchester,Gunston Day School,14,8,North Dorchester,completed,,1A,East II,,,,,,,437,2026-04-28T11:06:58Z
+girls-lacrosse,2025-26,regular,2026-04-27,North East-C,Aberdeen,22,2,North East-C,completed,,1A,East I,,,,,,,336,2026-04-28T19:38:14Z
+girls-lacrosse,2025-26,regular,2026-04-27,Northeast-AA,Crofton,17,4,Crofton,completed,,2A,East I,,,,,,true,400,2026-08-10T17:31:02Z
+girls-lacrosse,2025-26,regular,2026-04-27,Northern-C,La Plata,7,18,La Plata,completed,,2A,South I,,,,,,true,283,2026-04-27T23:56:02Z
+girls-lacrosse,2025-26,regular,2026-04-27,Overlea,Dundalk,7,12,Dundalk,completed,,3A,North I,,,,,,,150,2026-04-27T21:40:58Z
+girls-lacrosse,2025-26,regular,2026-04-27,Oxon Hill,Dr. Henry A. Wise,14,4,Oxon Hill,completed,,3A,South II,,,,,,true,360,2026-05-04T14:06:04Z
+girls-lacrosse,2025-26,regular,2026-04-27,Poolesville,Rockville,13,7,Poolesville,completed,,2A,West I,,,,,,,63,2026-04-28T02:02:13Z
+girls-lacrosse,2025-26,regular,2026-04-27,Queen Anne's,DE,7,8,DE,completed,,2A,East I,,,,,,,425,2026-04-30T11:40:01Z
+girls-lacrosse,2025-26,regular,2026-04-27,Rising Sun,Harford Tech,6,17,Harford Tech,completed,,1A,East I,,,,,,,362,2026-04-28T11:57:11Z
+girls-lacrosse,2025-26,regular,2026-04-27,Seneca Valley,Gaithersburg,5,3,Seneca Valley,completed,,4A,West I,,,,,,,63,2026-04-28T01:12:17Z
+girls-lacrosse,2025-26,regular,2026-04-27,Severn Run,South River,3,24,South River,completed,,3A,East I,,,,,,,427,2026-04-28T01:35:04Z
+girls-lacrosse,2025-26,regular,2026-04-27,Springbrook,Wheaton,8,5,Springbrook,completed,,4A,North II,,,,,,,258,2026-04-29T04:09:28Z
+girls-lacrosse,2025-26,regular,2026-04-27,St. Charles,Great Mills,4,14,Great Mills,completed,,3A,South II,,,,,,,346,2026-04-28T10:27:34Z
+girls-lacrosse,2025-26,regular,2026-04-27,Thomas S. Wootton,Clarksburg,17,2,Thomas S. Wootton,completed,,3A,West II,,,,,,,140,2026-04-28T15:20:40Z
+girls-lacrosse,2025-26,regular,2026-04-27,Walkersville,Tuscarora,14,12,Walkersville,completed,,2A,West I,,,,,,,7,2026-04-27T23:17:04Z
+girls-lacrosse,2025-26,regular,2026-04-27,Walt Whitman,Albert Einstein,18,4,Walt Whitman,completed,,4A,West II,,,,,,,115,2026-04-28T01:20:21Z
+girls-lacrosse,2025-26,regular,2026-04-27,Western Tech,Woodlawn,12,1,Western Tech,completed,,1A,North II,,,,,,,217,2026-05-04T13:14:40Z
+girls-lacrosse,2025-26,regular,2026-04-28,Boonsboro,Tuscarora,9,12,Tuscarora,completed,,1A,West I,,,,,,true,48,2026-05-04T12:56:38Z
+girls-lacrosse,2025-26,regular,2026-04-28,C. Milton Wright,Private - Catholic,21,4,C. Milton Wright,completed,,2A,North II,,,,,,,232,2026-04-30T18:16:47Z
+girls-lacrosse,2025-26,regular,2026-04-28,Catoctin,South Carroll,4,18,South Carroll,completed,,1A,West I,,,,,,,24,2026-04-29T01:14:43Z
+girls-lacrosse,2025-26,regular,2026-04-28,Century,Westminster,10,14,Westminster,completed,,1A,West II,,,,,,,76,2026-04-29T00:22:42Z
+girls-lacrosse,2025-26,regular,2026-04-28,Col. Zadok Magruder,Northwood,15,3,Col. Zadok Magruder,completed,,3A,West II,,,,,,true,89,2026-04-29T16:38:32Z
+girls-lacrosse,2025-26,regular,2026-04-28,Dulaney,Franklin,19,1,Dulaney,completed,,3A,North II,,,,,,true,231,2026-04-28T20:53:15Z
+girls-lacrosse,2025-26,regular,2026-04-28,Eastern Tech,Overlea,18,0,Eastern Tech,completed,,2A,North II,,,,,,,257,2026-04-28T23:04:36Z
+girls-lacrosse,2025-26,regular,2026-04-28,Edmondson-Westside,Western-B,8,6,Edmondson-Westside,completed,,1A,South I,,,,,,,266,2026-04-29T11:08:43Z
+girls-lacrosse,2025-26,regular,2026-04-28,Forest Park,Milford Mill Academy,11,4,Forest Park,completed,,1A,North II,,,,,,true,239,2026-05-04T13:15:57Z
+girls-lacrosse,2025-26,regular,2026-04-28,Francis Scott Key,Frederick,19,0,Francis Scott Key,completed,,1A,West II,,,,,,true,89,2026-04-29T11:09:39Z
+girls-lacrosse,2025-26,regular,2026-04-28,Glenelg,Howard,17,6,Glenelg,completed,,2A,West I,,,,,,,24,2026-04-29T01:13:37Z
+girls-lacrosse,2025-26,regular,2026-04-28,Hereford,Perry Hall,16,4,Hereford,completed,,2A,North I,,,,,,,154,2026-04-29T17:29:36Z
+girls-lacrosse,2025-26,regular,2026-04-28,John F. Kennedy,Watkins Mill,3,16,Watkins Mill,completed,,3A,West II,,,,,,,76,2026-04-29T17:04:41Z
+girls-lacrosse,2025-26,regular,2026-04-28,Joppatowne,Bel Air,0,12,Bel Air,completed,,1A,North I,,,,,,,164,2026-04-29T10:15:49Z
+girls-lacrosse,2025-26,regular,2026-04-28,Kent Island,Easton,15,7,Kent Island,completed,,2A,East I,,,,,,,414,2026-04-30T12:38:35Z
+girls-lacrosse,2025-26,regular,2026-04-28,La Plata,Westlake,20,0,La Plata,completed,,2A,South II,,,,,,,360,2026-04-29T14:07:08Z
+girls-lacrosse,2025-26,regular,2026-04-28,Liberty,Manchester Valley,2,19,Manchester Valley,completed,,1A,West II,,,,,,,102,2026-04-28T23:34:55Z
+girls-lacrosse,2025-26,regular,2026-04-28,Loch Raven,Patapsco,15,1,Loch Raven,completed,,1A,North I,,,,,,,126,2026-07-13T12:34:03Z
+girls-lacrosse,2025-26,regular,2026-04-28,Middletown,Gov. Thomas Johnson,19,4,Middletown,completed,,1A,West I,,,,,,,37,2026-04-29T13:11:28Z
+girls-lacrosse,2025-26,regular,2026-04-28,Mount Hebron,Reservoir,20,5,Mount Hebron,completed,,2A,West I,,,,,,,35,2026-04-28T23:02:04Z
+girls-lacrosse,2025-26,regular,2026-04-28,North Hagerstown,Sandy Spring,16,3,North Hagerstown,completed,,3A,West I,,,,,,,61,2026-04-28T22:14:59Z
+girls-lacrosse,2025-26,regular,2026-04-28,Oakland Mills,Northeast-AA,7,11,Northeast-AA,completed,,2A,West II,,,,,,,115,2026-10-02T12:25:16Z
+girls-lacrosse,2025-26,regular,2026-04-28,Parkville,Dundalk,5,9,Dundalk,completed,,3A,North I,,,,,,,165,2026-07-13T12:34:04Z
+girls-lacrosse,2025-26,regular,2026-04-28,Patterson Mill,Harford Tech,13,16,Harford Tech,completed,,1A,North I,,,,,,,180,2026-05-04T13:08:12Z
+girls-lacrosse,2025-26,regular,2026-04-28,Pikesville,Woodlawn,14,2,Pikesville,completed,,1A,North II,,,,,,,203,2026-04-29T10:08:05Z
+girls-lacrosse,2025-26,regular,2026-04-28,Smithsburg,Oakdale,3,17,Oakdale,completed,,1A,West I,,,,,,,60,2026-05-04T12:57:02Z
+girls-lacrosse,2025-26,regular,2026-04-28,Southern-AA,Meade,18,3,Southern-AA,completed,,1A,South I,,,,,,,258,2026-04-28T23:16:51Z
+girls-lacrosse,2025-26,regular,2026-04-28,Sparrows Point,Carver A&T,15,1,Sparrows Point,completed,,1A,North I,,,,,,,142,2026-04-30T12:51:37Z
+girls-lacrosse,2025-26,regular,2026-04-28,St. Charles,Chopticon,5,20,Chopticon,completed,,3A,South II,,,,,,true,347,2026-04-28T22:33:47Z
+girls-lacrosse,2025-26,regular,2026-04-28,Towson,Catonsville,8,10,Catonsville,completed,,3A,North I,,,,,,,180,2026-07-20T13:44:36Z
+girls-lacrosse,2025-26,regular,2026-04-28,Walkersville,Linganore,2,17,Linganore,completed,,2A,West I,,,,,,,11,2026-04-29T00:07:14Z
+girls-lacrosse,2025-26,regular,2026-04-28,Walter Johnson,Richard Montgomery,14,5,Walter Johnson,completed,,4A,West II,,,,,,,128,2026-10-02T12:25:17Z
+girls-lacrosse,2025-26,regular,2026-04-29,Cambridge-South Dorchester,Stephen Decatur,0,15,Stephen Decatur,completed,,1A,East II,,,,,,,425,2026-04-30T12:58:29Z
+girls-lacrosse,2025-26,regular,2026-04-29,Catoctin,Baltimore City College,11,9,Catoctin,completed,,1A,West I,,,,,,,25,2026-04-30T01:43:10Z
+girls-lacrosse,2025-26,regular,2026-04-29,Chesapeake-AA,Broadneck,7,16,Broadneck,completed,,3A,East I,,,,,,,402,2026-04-30T01:16:59Z
+girls-lacrosse,2025-26,regular,2026-04-29,Clarksburg,James Hubert Blake,1,0,Clarksburg,completed,,4A,West I,,,,,,,37,2026-05-04T00:58:38Z
+girls-lacrosse,2025-26,regular,2026-04-29,Elkton,Aberdeen,21,1,Elkton,completed,,1A,East II,,,,,,true,414,2026-04-30T00:24:09Z
+girls-lacrosse,2025-26,regular,2026-04-29,Hammond,Guilford Park,4,6,Guilford Park,completed,,1A,South I,,,,,,,284,2026-04-29T23:29:32Z
+girls-lacrosse,2025-26,regular,2026-04-29,John F. Kennedy,Springbrook,3,15,Springbrook,completed,,3A,West II,,,,,,,77,2026-04-30T16:52:17Z
+girls-lacrosse,2025-26,regular,2026-04-29,Joppatowne,ACCE,0,13,ACCE,completed,,1A,North I,,,,,,,166,2026-05-04T13:04:24Z
+girls-lacrosse,2025-26,regular,2026-04-29,La Plata,Bowie,13,0,La Plata,completed,,2A,South II,,,,,,,362,2026-04-30T15:14:39Z
+girls-lacrosse,2025-26,regular,2026-04-29,Laurel,Meade,4,6,Meade,completed,,4A,South I,,,,,,,310,2026-04-30T23:55:00Z
+girls-lacrosse,2025-26,regular,2026-04-29,Marriotts Ridge,Leonardtown,17,9,Marriotts Ridge,completed,,3A,South I,,,,,,,311,2026-04-30T10:40:21Z
+girls-lacrosse,2025-26,regular,2026-04-29,North Caroline,James M. Bennett,4,16,James M. Bennett,completed,,2A,East II,,,,,,,440,2026-04-29T20:54:40Z
+girls-lacrosse,2025-26,regular,2026-04-29,North Dorchester,Worcester Prep,4,14,Worcester Prep,completed,,1A,East II,,,,,,,438,2026-04-30T11:05:06Z
+girls-lacrosse,2025-26,regular,2026-04-29,Northern-C,Chopticon,9,19,Chopticon,completed,,2A,South I,,,,,,,284,2026-04-29T23:20:35Z
+girls-lacrosse,2025-26,regular,2026-04-29,Northwest,Albert Einstein,6,9,Albert Einstein,completed,,4A,West I,,,,,,,50,2026-04-30T13:37:29Z
+girls-lacrosse,2025-26,regular,2026-04-29,Patuxent,McDonough,17,3,Patuxent,completed,,1A,South II,,,,,,true,310,2026-04-29T22:27:37Z
+girls-lacrosse,2025-26,regular,2026-04-29,Rockville,Bethesda-CC,2,14,Bethesda-CC,completed,,3A,West II,,,,,,,116,2026-04-30T12:15:43Z
+girls-lacrosse,2025-26,regular,2026-04-29,Severna Park,North County,18,0,Severna Park,completed,,3A,East II,,,,,,,493,2026-04-30T13:32:33Z
+girls-lacrosse,2025-26,regular,2026-04-29,South River,Annapolis,16,3,South River,completed,,3A,East II,,,,,,,506,2026-04-29T22:14:41Z
+girls-lacrosse,2025-26,regular,2026-04-29,Southern-AA,Crofton,9,10,Crofton,completed,,1A,South I,,,,,,,259,2026-04-29T23:32:14Z
+girls-lacrosse,2025-26,regular,2026-04-29,Thomas S. Wootton,Sherwood,13,14,Sherwood,completed,,3A,West II,,,,,,,142,2026-04-30T14:26:56Z
+girls-lacrosse,2025-26,regular,2026-04-29,Walkersville,Gov. Thomas Johnson,7,18,Gov. Thomas Johnson,completed,,2A,West I,,,,,,,12,2026-05-01T11:34:40Z
+girls-lacrosse,2025-26,regular,2026-04-29,Watkins Mill,Paint Branch,14,2,Watkins Mill,completed,,3A,West II,,,,,,,128,2026-04-30T00:50:56Z
+girls-lacrosse,2025-26,regular,2026-04-29,Westlake,St. Charles,9,5,Westlake,completed,,2A,South II,,,,,,,387,2026-04-29T23:30:29Z
+girls-lacrosse,2025-26,regular,2026-04-30,Atholton,Annapolis,0,18,Annapolis,completed,,3A,South I,,,,,,,285,2026-05-01T14:25:25Z
+girls-lacrosse,2025-26,regular,2026-04-30,Boonsboro,Linganore,0,20,Linganore,completed,,1A,West I,,,,,,,49,2026-05-04T12:56:38Z
+girls-lacrosse,2025-26,regular,2026-04-30,Brunswick,MD-St. James-Private,9,11,MD-St. James-Private,completed,,1A,West I,,,,,,,11,2026-04-30T23:41:43Z
+girls-lacrosse,2025-26,regular,2026-04-30,CMIT - North,Suitland,12,4,CMIT - North,completed,,1A,South I,,,,,,true,297,2026-05-03T13:45:27Z
+girls-lacrosse,2025-26,regular,2026-04-30,Catonsville,Dulaney,6,14,Dulaney,completed,,3A,North II,,,,,,,219,2026-04-30T23:12:22Z
+girls-lacrosse,2025-26,regular,2026-04-30,Damascus,Col. Zadok Magruder,10,9,Damascus,completed,,2A,West I,,,,,,,50,2026-04-30T23:22:41Z
+girls-lacrosse,2025-26,regular,2026-04-30,Dr. Henry A. Wise,Charles H. Flowers,0,2,Charles H. Flowers,completed,,4A,North I,,,,,,,387,2026-05-04T14:13:18Z
+girls-lacrosse,2025-26,regular,2026-04-30,Eastern Tech,Parkville,19,0,Eastern Tech,completed,,2A,North II,,,,,,,258,2026-04-30T23:56:26Z
+girls-lacrosse,2025-26,regular,2026-04-30,Edmondson-Westside,Lansdowne,4,8,Lansdowne,completed,,1A,South I,,,,,,,267,2026-04-30T23:12:16Z
+girls-lacrosse,2025-26,regular,2026-04-30,Fairmont Heights,Northwestern,12,1,Fairmont Heights,completed,,2A,South I,,,,,,,309,2026-05-04T13:30:28Z
+girls-lacrosse,2025-26,regular,2026-04-30,Forest Park,Western-B,1,0,Forest Park,completed,,1A,North II,,,,,,,240,2026-05-04T13:15:57Z
+girls-lacrosse,2025-26,regular,2026-04-30,Frederick Douglass-PG,Bladensburg,8,9,Bladensburg,completed,,2A,South I,,,,,,,297,2026-04-30T22:17:24Z
+girls-lacrosse,2025-26,regular,2026-04-30,Gaithersburg,Winston Churchill,0,14,Winston Churchill,completed,,4A,West II,,,,,,,89,2026-05-01T10:18:20Z
+girls-lacrosse,2025-26,regular,2026-04-30,Glenelg,Urbana,18,12,Glenelg,completed,,2A,West I,,,,,,,25,2026-05-01T01:07:34Z
+girls-lacrosse,2025-26,regular,2026-04-30,Gwynn Park,Bowie,0,10,Bowie,completed,,2A,South I,,,,,,true,324,2026-05-01T17:51:32Z
+girls-lacrosse,2025-26,regular,2026-04-30,Hereford,Franklin,16,4,Hereford,completed,,2A,North I,,,,,,,155,2026-05-01T15:32:13Z
+girls-lacrosse,2025-26,regular,2026-04-30,Laurel,Parkdale,6,5,Laurel,completed,,4A,South I,,,,,,,311,2026-05-01T00:22:50Z
+girls-lacrosse,2025-26,regular,2026-04-30,Loch Raven,Carver A&T,15,6,Loch Raven,completed,,1A,North I,,,,,,,127,2026-07-13T12:34:03Z
+girls-lacrosse,2025-26,regular,2026-04-30,Long Reach,Reservoir,11,16,Reservoir,completed,,2A,West II,,,,,,,103,2026-05-01T14:48:18Z
+girls-lacrosse,2025-26,regular,2026-04-30,Manchester Valley,Huntingtown,19,1,Manchester Valley,completed,,2A,North I,,,,,,,194,2026-05-01T00:24:56Z
+girls-lacrosse,2025-26,regular,2026-04-30,McDonough,Westlake,14,3,McDonough,completed,,2A,South II,,,,,,,375,2026-12-07T18:38:20Z
+girls-lacrosse,2025-26,regular,2026-04-30,Middletown,Frederick,15,1,Middletown,completed,,1A,West I,,,,,,,38,2026-05-01T00:07:46Z
+girls-lacrosse,2025-26,regular,2026-04-30,Mount Hebron,Holy Child,17,10,Mount Hebron,completed,,2A,West I,,,,,,,36,2026-05-01T12:00:39Z
+girls-lacrosse,2025-26,regular,2026-04-30,Northwood,Seneca Valley,0,1,Seneca Valley,completed,,3A,West II,,,,,,,103,2026-05-01T12:41:26Z
+girls-lacrosse,2025-26,regular,2026-04-30,Oxon Hill,Eleanor Roosevelt,5,16,Eleanor Roosevelt,completed,,3A,South II,,,,,,,361,2026-05-04T14:06:04Z
+girls-lacrosse,2025-26,regular,2026-04-30,Patapsco,Dundalk,9,5,Patapsco,completed,,2A,North II,,,,,,true,270,2026-05-01T11:08:42Z
+girls-lacrosse,2025-26,regular,2026-04-30,Pikesville,Milford Mill Academy,22,0,Pikesville,completed,,1A,North II,,,,,,,204,2026-04-30T23:06:40Z
+girls-lacrosse,2025-26,regular,2026-04-30,Poolesville,Walt Whitman,4,15,Walt Whitman,completed,,2A,West I,,,,,,,64,2026-05-01T13:52:34Z
+girls-lacrosse,2025-26,regular,2026-04-30,Queen Anne's,Parkside,,,Queen Anne's,scheduled,,2A,East I,,,,,,,426,2026-04-30T17:52:39Z
+girls-lacrosse,2025-26,regular,2026-04-30,Quince Orchard,Montgomery Blair,13,4,Quince Orchard,completed,,4A,West II,,,,,,true,103,2026-05-01T12:44:15Z
+girls-lacrosse,2025-26,regular,2026-04-30,South Carroll,Oakdale,12,3,South Carroll,completed,,1A,West II,,,,,,,116,2026-04-30T23:13:37Z
+girls-lacrosse,2025-26,regular,2026-04-30,Towson,Perry Hall,17,7,Towson,completed,,3A,North I,,,,,,,181,2026-07-20T13:44:36Z
+girls-lacrosse,2025-26,regular,2026-04-30,Tuscarora,North Hagerstown,11,14,North Hagerstown,completed,,3A,West I,,,,,,true,49,2026-05-02T17:36:28Z
+girls-lacrosse,2025-26,regular,2026-04-30,Western Tech,Woodlawn,14,0,Western Tech,completed,,1A,North II,,,,,,,218,2026-05-04T13:14:40Z
+girls-lacrosse,2025-26,regular,2026-04-30,Winters Mill,Westminster,3,17,Westminster,completed,,2A,North I,,,,,,,206,2026-07-20T13:15:22Z
+girls-lacrosse,2025-26,regular,2026-05-01,ACCE,Edmondson-Westside,13,0,ACCE,completed,,1A,North II,,,,,,,229,2026-05-02T05:18:06Z
+girls-lacrosse,2025-26,regular,2026-05-01,Arundel,Meade,20,2,Arundel,completed,,3A,East II,,,,,,,467,2026-05-01T23:09:15Z
+girls-lacrosse,2025-26,regular,2026-05-01,Bohemia Manor,Edgewood,6,5,Bohemia Manor,completed,,1A,East II,,,,,,,401,2026-05-01T20:59:26Z
+girls-lacrosse,2025-26,regular,2026-05-01,Boonsboro,Century,3,25,Century,completed,,1A,West I,,,,,,,50,2026-05-04T12:56:38Z
+girls-lacrosse,2025-26,regular,2026-05-01,Calvert,Huntingtown,6,17,Huntingtown,completed,,2A,South II,,,,,,,335,2026-05-02T14:52:20Z
+girls-lacrosse,2025-26,regular,2026-05-01,Cambridge-South Dorchester,North Dorchester,14,7,Cambridge-South Dorchester,completed,,1A,East II,,,,,,,426,2026-05-03T15:48:28Z
+girls-lacrosse,2025-26,regular,2026-05-01,Carver A&T,Baltimore Polytechnic,1,23,Baltimore Polytechnic,completed,,1A,North II,,,,,,true,194,2026-07-13T12:34:03Z
+girls-lacrosse,2025-26,regular,2026-05-01,Catonsville,Baltimore City College,16,5,Catonsville,completed,,3A,North II,,,,,,,220,2026-05-01T21:22:13Z
+girls-lacrosse,2025-26,regular,2026-05-01,Centennial,Oakland Mills,20,2,Centennial,completed,,2A,West II,,,,,,,77,2026-05-02T01:24:09Z
+girls-lacrosse,2025-26,regular,2026-05-01,Clarksburg,Richard Montgomery,5,15,Richard Montgomery,completed,,4A,West I,,,,,,,38,2026-05-02T00:09:26Z
+girls-lacrosse,2025-26,regular,2026-05-01,Duval,Charles H. Flowers,7,9,Charles H. Flowers,completed,,4A,South II,,,,,,,349,2026-05-02T14:40:30Z
+girls-lacrosse,2025-26,regular,2026-05-01,Eastern Tech,Perry Hall,13,15,Perry Hall,completed,,2A,North II,,,,,,,259,2026-05-01T23:34:55Z
+girls-lacrosse,2025-26,regular,2026-05-01,Fallston,North Harford,11,5,Fallston,completed,,1A,North I,,,,,,,155,2026-05-02T11:54:48Z
+girls-lacrosse,2025-26,regular,2026-05-01,Frederick Douglass-PG,Private,2,14,Private,completed,,2A,South I,,,,,,,298,2026-05-02T00:50:32Z
+girls-lacrosse,2025-26,regular,2026-05-01,Hammond,River Hill,0,18,River Hill,completed,,1A,South I,,,,,,,285,2026-05-01T23:50:27Z
+girls-lacrosse,2025-26,regular,2026-05-01,Harford Tech,Elkton,19,8,Harford Tech,completed,,1A,East I,,,,,,,376,2026-05-01T22:43:42Z
+girls-lacrosse,2025-26,regular,2026-05-01,Havre de Grace,Bel Air,9,11,Bel Air,completed,,1A,East I,,,,,,,389,2026-05-01T23:51:07Z
+girls-lacrosse,2025-26,regular,2026-05-01,Henry E. Lackey,La Plata,0,20,La Plata,completed,,1A,South II,,,,,,,323,2026-05-01T23:00:18Z
+girls-lacrosse,2025-26,regular,2026-05-01,Howard,Wilde Lake,20,0,Howard,completed,,2A,West II,,,,,,,90,2026-05-02T11:14:25Z
+girls-lacrosse,2025-26,regular,2026-05-01,Kent Island,Queen Anne's,10,6,Kent Island,completed,,2A,East I,,,,,,true,415,2026-05-02T13:31:37Z
+girls-lacrosse,2025-26,regular,2026-05-01,Mount Hebron,Winters Mill,17,6,Mount Hebron,completed,,2A,West I,,,,,,,37,2026-05-01T23:32:17Z
+girls-lacrosse,2025-26,regular,2026-05-01,North East-C,Aberdeen,17,0,North East-C,completed,,1A,East I,,,,,,true,337,2026-05-02T05:29:17Z
+girls-lacrosse,2025-26,regular,2026-05-01,Northeast-AA,Old Mill,11,6,Northeast-AA,completed,,2A,East I,,,,,,,402,2026-08-10T17:31:02Z
+girls-lacrosse,2025-26,regular,2026-05-01,Northern-C,North Point,16,5,Northern-C,completed,,2A,South I,,,,,,,285,2026-05-01T23:37:41Z
+girls-lacrosse,2025-26,regular,2026-05-01,Northwest,Gaithersburg,17,2,Northwest,completed,,4A,West I,,,,,,,51,2026-05-02T15:33:54Z
+girls-lacrosse,2025-26,regular,2026-05-01,Overlea,Kenwood,5,18,Kenwood,completed,,3A,North I,,,,,,true,152,2026-05-01T11:50:33Z
+girls-lacrosse,2025-26,regular,2026-05-01,Parkside,Stephen Decatur,2,18,Stephen Decatur,completed,,2A,East II,,,,,,,466,2026-05-01T21:22:20Z
+girls-lacrosse,2025-26,regular,2026-05-01,Patterson Mill,Perryville,15,9,Patterson Mill,completed,,1A,North I,,,,,,,181,2026-05-03T02:25:36Z
+girls-lacrosse,2025-26,regular,2026-05-01,Patuxent,Great Mills,10,11,Great Mills,completed,,1A,South II,,,,,,,311,2026-05-02T00:50:56Z
+girls-lacrosse,2025-26,regular,2026-05-01,Pikesville,Franklin,8,17,Franklin,completed,,1A,North II,,,,,,,205,2026-05-02T10:31:57Z
+girls-lacrosse,2025-26,regular,2026-05-01,Rising Sun,C. Milton Wright,4,18,C. Milton Wright,completed,,1A,East I,,,,,,,363,2026-05-03T14:48:34Z
+girls-lacrosse,2025-26,regular,2026-05-01,Severn Run,Glen Burnie,13,7,Severn Run,completed,,3A,East I,,,,,,,428,2026-05-03T03:26:06Z
+girls-lacrosse,2025-26,regular,2026-05-01,Sherwood,Bethesda-CC,14,5,Sherwood,completed,,3A,South I,,,,,,,337,2026-05-02T01:13:50Z
+girls-lacrosse,2025-26,regular,2026-05-01,Smithsburg,Francis Scott Key,1,19,Francis Scott Key,completed,,1A,West I,,,,,,true,61,2026-05-04T12:57:02Z
+girls-lacrosse,2025-26,regular,2026-05-01,St. Charles,Leonardtown,0,20,Leonardtown,completed,,3A,South II,,,,,,,349,2026-05-02T00:01:59Z
+girls-lacrosse,2025-26,regular,2026-05-01,Watkins Mill,Wheaton,9,8,Watkins Mill,completed,,3A,West II,,,,,,,129,2026-05-01T23:27:27Z
+girls-lacrosse,2025-26,regular,2026-05-01,Winston Churchill,James Hubert Blake,14,1,Winston Churchill,completed,,4A,West II,,,,,,,142,2026-05-03T01:44:12Z
+girls-lacrosse,2025-26,regular,2026-05-02,CMIT - North,Private- Bishop McNamara,2,9,Private- Bishop McNamara,completed,,1A,South I,,,,,,,298,2026-05-03T13:45:27Z
+girls-lacrosse,2025-26,regular,2026-05-02,Crofton,Urbana,9,13,Urbana,completed,,3A,East II,,,,,,,480,2026-05-02T19:27:57Z
+girls-lacrosse,2025-26,regular,2026-05-02,Damascus,Walter Johnson,7,11,Walter Johnson,completed,,2A,West I,,,,,,true,51,2026-05-02T18:36:02Z
+girls-lacrosse,2025-26,regular,2026-05-02,Easton,Private SSPP,8,14,Private SSPP,completed,,2A,East II,,,,,,,453,2026-05-03T15:43:23Z
+girls-lacrosse,2025-26,regular,2026-05-02,North Hagerstown,Saint James,5,11,Saint James,completed,,3A,West I,,,,,,,63,2026-05-02T20:50:59Z
+girls-lacrosse,2025-26,postseason,2026-05-06,Annapolis,Meade,19,1,Annapolis,completed,,4A East I,East I,Region QF,,4,5,Annapolis,,213,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-06,Arundel,Crofton,8,17,Crofton,completed,,3A East II,East II,Region QF,,4,5,Arundel,,258,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-06,Bladensburg,Dr. Henry A. Wise,16,9,Bladensburg,completed,,4A South II,South II,Region QF,,4,5,Bladensburg,,208,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-06,Boonsboro,Smithsburg,13,6,Boonsboro,completed,,1A West I,West I,Region QF,,4,5,Boonsboro,,303,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-06,Bowie,Suitland,13,3,Bowie,completed,,4A East II,East II,Region QF,,4,5,Bowie,,218,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-06,Cambridge-South Dorchester,North Dorchester,16,4,Cambridge-South Dorchester,completed,,1A East II,East II,Region QF,,4,5,Cambridge-South Dorchester,,338,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-06,Chesapeake-AA,Old Mill,16,4,Chesapeake-AA,completed,,3A East I,East I,Region QF,,4,5,Chesapeake-AA,,253,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-06,Guilford Park,Atholton,6,2,Guilford Park,completed,,3A South I,South I,Region QF,,4,5,Guilford Park,,243,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-06,Howard,Wilde Lake,20,0,Howard,completed,,2A West II,West II,Region QF,,3,6,Howard,,267,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-06,Long Reach,Oakland Mills,17,6,Long Reach,completed,,2A West II,West II,Region QF,,4,5,Long Reach,,268,2026-10-02T12:25:16Z
+girls-lacrosse,2025-26,postseason,2026-05-06,McDonough,Westlake,15,3,McDonough,completed,,2A South II,South II,Region QF,,4,5,McDonough,,288,2026-12-07T18:38:21Z
+girls-lacrosse,2025-26,postseason,2026-05-06,North East-C,Rising Sun,2,10,Rising Sun,completed,,1A East I,East I,Region QF,,4,5,North East-C,,333,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-06,Patterson Mill,Joppatowne,17,3,Patterson Mill,completed,,1A North I,North I,Region QF,,4,5,Patterson Mill,,313,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-06,Poolesville,Walkersville,11,9,Poolesville,completed,,2A West I,West I,Region QF,,4,5,Poolesville,,263,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-06,Quince Orchard,Gaithersburg,18,2,Quince Orchard,completed,,4A West II,West II,Region QF,,3,6,Quince Orchard,,187,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-06,Rockville,John F. Kennedy,18,2,Rockville,completed,,3A West II,West II,Region QF,,3,6,Rockville,,227,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-06,Seneca Valley,Clarksburg,9,16,Clarksburg,completed,,4A West I,West I,Region QF,,4,5,Seneca Valley,,183,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-06,Tuscarora,Frederick,6,7,Frederick,completed,,3A West I,West I,Region QF,,4,5,Tuscarora,,223,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-06,Walt Whitman,Winston Churchill,12,7,Walt Whitman,completed,,4A West II,West II,Region QF,,4,5,Walt Whitman,,188,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-06,Watkins Mill,Northwood,10,9,Watkins Mill,completed,,3A West II,West II,Region QF,,4,5,Watkins Mill,,228,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-06,Wheaton,James Hubert Blake,11,6,Wheaton,completed,,4A North II,North II,Region QF,,4,5,Wheaton,,198,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-07,Albert Einstein,Springbrook,17,5,Albert Einstein,completed,,4A North II,North II,Region SF,,2,3,Albert Einstein,,92,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-07,Century,Francis Scott Key,16,4,Century,completed,,1A West II,West II,Region SF,,2,3,Century,,158,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-07,Loch Raven,Sparrows Point,8,16,Sparrows Point,completed,,1A North I,North I,Region SF,,2,3,Loch Raven,,161,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-07,Southern-AA,Hammond,15,2,Southern-AA,completed,,1A South I,South I,Region SF,,2,3,Southern-AA,,167,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-07,Stephen Decatur,Parkside,23,6,Stephen Decatur,completed,,2A East II,East II,Region SF,,1,4,Stephen Decatur,,151,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-07,Urbana,Northwest,17,3,Urbana,completed,,4A West I,West I,Region SF,,2,3,Urbana,,83,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,regular,2026-05-08,Patterson Mill,North East-C,17,4,Patterson Mill,completed,,1A,North I,,,,,,,174,2026-05-04T13:19:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Baltimore Polytechnic,Chesapeake-AA,6,15,Chesapeake-AA,completed,,3A East I,East I,Region SF,,1,4,Baltimore Polytechnic,,124,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Bethesda-CC,Quince Orchard,10,9,Bethesda-CC,completed,,4A West II,West II,Region SF,,2,3,Bethesda-CC,,86,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Broadneck,Annapolis,18,4,Broadneck,completed,,4A East I,East I,Region SF,,1,4,Broadneck,,100,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,C. Milton Wright,North Harford,14,9,C. Milton Wright,completed,,2A North II,North II,Region SF,,2,3,C. Milton Wright,,140,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Catoctin,Brunswick,14,4,Catoctin,completed,,1A West I,West I,Region SF,,2,3,Catoctin,,155,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Centennial,Long Reach,19,1,Centennial,completed,,2A West II,West II,Region SF,,1,4,Centennial,,133,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Charles H. Flowers,Bowie,11,2,Charles H. Flowers,completed,,4A East II,East II,Region SF,,1,4,Charles H. Flowers,,103,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Chopticon,Great Mills,16,3,Chopticon,completed,,3A South II,South II,Region SF,,2,3,Chopticon,,122,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Col. Zadok Magruder,Rockville,13,4,Col. Zadok Magruder,completed,,3A West II,West II,Region SF,,2,3,Col. Zadok Magruder,,110,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Dulaney,Franklin,20,3,Dulaney,completed,,3A North II,North II,Region SF,,1,4,Dulaney,,115,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Duval,Parkdale,11,5,Duval,completed,,4A South II,South II,Region SF,,2,3,Duval,,98,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Eastern Tech,Bel Air,6,11,Bel Air,completed,,2A North II,North II,Region SF,,1,4,Eastern Tech,,139,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Eleanor Roosevelt,Bladensburg,20,8,Eleanor Roosevelt,completed,,4A South II,South II,Region SF,,1,4,Eleanor Roosevelt,,97,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Elkton,Bohemia Manor,13,6,Elkton,completed,,1A East II,East II,Region SF,,2,3,Elkton,,176,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Fallston,Patterson Mill,15,4,Fallston,completed,,1A North I,North I,Region SF,,1,4,Fallston,,160,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Frederick Douglass-PG,Gwynn Park,2,0,Frederick Douglass-PG,completed,,2A South I,South I,Region SF,,2,3,Gwynn Park,,143,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Glenelg,Damascus,18,4,Glenelg,completed,,2A West I,West I,Region SF,,2,3,Glenelg,,131,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Gov. Thomas Johnson,Clarksburg,15,0,Gov. Thomas Johnson,completed,,4A West I,West I,Region SF,,1,5,Gov. Thomas Johnson,,82,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Harford Tech,Rising Sun,19,8,Harford Tech,completed,,1A East I,East I,Region SF,,1,5,Harford Tech,,172,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Havre de Grace,Perryville,14,8,Havre de Grace,completed,,1A East I,East I,Region SF,,2,3,Havre de Grace,,173,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Henry E. Lackey,Bye,,,Henry E. Lackey,scheduled,,1A South II,South II,Region SF,,2,3,Henry E. Lackey,,170,2026-05-08T22:45:16Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Hereford,Lansdowne,22,0,Hereford,completed,,2A North I,North I,Region SF,,2,3,Hereford,,137,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Huntingtown,Calvert,16,4,Huntingtown,completed,,2A South II,South II,Region SF,,2,3,Huntingtown,,146,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Kent County,Cambridge-South Dorchester,11,6,Kent County,completed,,1A East II,East II,Region SF,,1,4,Kent County,,175,2026-09-09T11:23:44Z
+girls-lacrosse,2025-26,postseason,2026-05-08,La Plata,McDonough,19,2,La Plata,completed,,2A South II,South II,Region SF,,1,4,La Plata,,145,2026-12-07T18:38:21Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Leonardtown,North Point,19,2,Leonardtown,completed,,4A East II,East II,Region SF,,2,3,Leonardtown,,104,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Manchester Valley,Winters Mill,20,1,Manchester Valley,completed,,2A North I,North I,Region SF,,1,4,Manchester Valley,,136,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Marriotts Ridge,Reservoir,22,7,Marriotts Ridge,completed,,3A South I,South I,Region SF,,2,3,Marriotts Ridge,,119,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Middletown,Boonsboro,20,2,Middletown,completed,,1A West I,West I,Region SF,,1,4,Middletown,,154,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Montgomery Blair,Paint Branch,21,3,Montgomery Blair,completed,,4A South I,South I,Region SF,,1,4,Montgomery Blair,,94,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Mount Hebron,Poolesville,20,1,Mount Hebron,completed,,2A West I,West I,Region SF,,1,4,Mount Hebron,,130,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,North Caroline,Easton,3,13,Easton,completed,,2A East II,East II,Region SF,,2,3,North Caroline,,152,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,North County,Glen Burnie,14,7,North County,completed,,4A East I,East I,Region SF,,2,3,Meade,,101,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Oakdale,North Hagerstown,20,3,Oakdale,completed,,3A West I,West I,Region SF,,2,3,Oakdale,,107,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Patuxent,Bye,,,Patuxent,scheduled,,1A South II,South II,Region SF,,1,4,Patuxent,,169,2026-05-07T23:24:38Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Perry Hall,Western-B,1,0,Perry Hall,completed,,4A North I,North I,Region SF,,2,3,Honeygo Regional Park,,89,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Pikesville,Carver A&T,19,4,Pikesville,completed,,1A North II,North II,Region SF,,1,4,Pikesville,,163,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Queen Anne's,Northeast-AA,16,2,Queen Anne's,completed,,2A East I,East I,Region SF,,2,3,Queen Anne's,,149,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Richard Montgomery,Wheaton,13,7,Richard Montgomery,completed,,4A North II,North II,Region SF,,1,4,Richard Montgomery,,91,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,River Hill,Howard,10,12,Howard,completed,,2A West II,West II,Region SF,,2,3,River Hill,,134,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Severn Run,Baltimore City College,11,5,Severn Run,completed,,3A East I,East I,Region SF,,2,3,Severn Run,,125,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Severna Park,Crofton,19,7,Severna Park,completed,,3A East II,East II,Region SF,,1,5,Severna Park,,127,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Sherwood,Guilford Park,16,0,Sherwood,completed,,3A South I,South I,Region SF,,1,4,Sherwood,,118,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,South Carroll,Liberty,7,9,Liberty,completed,,1A West II,West II,Region SF,,1,4,South Carroll,,157,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,South River,James M. Bennett,22,4,South River,completed,,3A East II,East II,Region SF,,2,3,South River,,128,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Thomas S. Wootton,Watkins Mill,19,3,Thomas S. Wootton,completed,,3A West II,West II,Region SF,,1,4,Thomas S. Wootton,,109,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Towson,Aberdeen,1,0,Towson,completed,,3A North I,North I,Region SF,,2,3,Towson,,113,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Walter Johnson,Walt Whitman,8,5,Walter Johnson,completed,,4A West II,West II,Region SF,,1,4,Walter Johnson,,85,2026-10-02T12:25:16Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Western Tech,ACCE,10,1,Western Tech,completed,,1A North II,North II,Region SF,,2,3,Arbutus MS Upper Field,,164,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-08,Westminster,Catonsville,12,6,Westminster,completed,,3A North II,North II,Region SF,,2,3,Westminster,,116,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-09,Laurel,Northwestern,1,0,Laurel,completed,,4A South I,South I,Region SF,,2,3,Laurel,,95,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-09,Linganore,Frederick,19,1,Linganore,completed,,3A West I,West I,Region SF,,1,5,Linganore,,106,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Broadneck,North County,15,4,Broadneck,completed,,4A East I,East I,Region Finals,,1,2,Broadneck,,50,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,C. Milton Wright,Bel Air,18,10,C. Milton Wright,completed,,2A North II,North II,Region Finals,,2,4,C. Milton Wright,,65,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,CMIT - North,Southern-AA,1,17,Southern-AA,completed,,1A South I,South I,Region Finals,,1,2,CMIT - North,,75,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Centennial,Howard,17,7,Centennial,completed,,2A West II,West II,Region Finals,,1,3,Centennial,,63,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Century,Liberty,7,8,Liberty,completed,,1A West II,West II,Region Finals,,2,4,Century,,72,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Charles H. Flowers,Leonardtown,2,22,Leonardtown,completed,,4A East II,East II,Region Finals,,1,2,Charles H. Flowers,,51,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Dulaney,Westminster,6,12,Westminster,completed,,3A North II,North II,Region Finals,,1,2,Dulaney,,56,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Edgewood,Towson,4,15,Towson,completed,,3A North I,North I,Region Finals,,1,2,Edgewood,,55,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Eleanor Roosevelt,Duval,12,8,Eleanor Roosevelt,completed,,4A South II,South II,Region Finals,,1,2,Eleanor Roosevelt,,49,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Fallston,Sparrows Point,22,5,Fallston,completed,,1A North I,North I,Region Finals,,1,3,Fallston,,73,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Gov. Thomas Johnson,Urbana,5,17,Urbana,completed,,4A West I,West I,Region Finals,,1,2,Gov. Thomas Johnson,,44,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Harford Tech,Havre de Grace,14,13,Harford Tech,completed,,1A East I,East I,Region Finals,,1,2,Harford Tech,,77,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Kent County,Elkton,13,14,Elkton,completed,,1A East II,East II,Region Finals,,1,2,Kent County,,78,2026-09-09T11:23:44Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Kent Island,Queen Anne's,13,7,Kent Island,completed,,2A East I,East I,Region Finals,,1,2,Kent Island,,68,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Kenwood,Perry Hall,19,2,Perry Hall,completed,,4A North I,North I,Region Finals,,1,2,Kenwood,,46,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,La Plata,Huntingtown,9,17,Huntingtown,completed,,2A South II,South II,Region Finals,,1,2,La Plata,,67,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Linganore,Oakdale,12,4,Linganore,completed,,3A West I,West I,Region Finals,,1,2,Linganore,,53,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Manchester Valley,Hereford,20,7,Manchester Valley,completed,,2A North I,North I,Region Finals,,1,2,Manchester Valley,,64,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Middletown,Catoctin,20,4,Middletown,completed,,1A West I,West I,Region Finals,,1,2,Middletown,,71,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Montgomery Blair,Laurel,17,6,Montgomery Blair,completed,,4A South I,South I,Region Finals,,1,2,Montgomery Blair,,48,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Mount Hebron,Glenelg,8,18,Glenelg,completed,,2A West I,West I,Region Finals,,1,2,Mount Hebron,,62,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Northern-C,Frederick Douglass-PG,17,1,Northern-C,completed,,2A South I,South I,Region Finals,,1,2,Northern-C,,66,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Oxon Hill,Chopticon,0,18,Chopticon,completed,,3A South II,South II,Region Finals,,1,2,Oxon Hill,,58,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Patuxent,Henry E. Lackey,17,2,Patuxent,completed,,1A South II,South II,Region Finals,,1,2,Patuxent,,76,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Pikesville,Western Tech,9,8,Pikesville,completed,,1A North II,North II,Region Finals,,1,2,Pikesville,,74,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Richard Montgomery,Albert Einstein,16,4,Richard Montgomery,completed,,4A North II,North II,Region Finals,,1,2,Richard Montgomery,,47,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Severn Run,Chesapeake-AA,2,13,Chesapeake-AA,completed,,3A East I,East I,Region Finals,,2,4,Severn Run,,59,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Severna Park,South River,13,6,Severna Park,completed,,3A East II,East II,Region Finals,,1,2,Severna Park,,60,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Sherwood,Marriotts Ridge,3,11,Marriotts Ridge,completed,,3A South I,South I,Region Finals,,1,2,Sherwood,,57,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Stephen Decatur,Easton,15,8,Stephen Decatur,completed,,2A East II,East II,Region Finals,,1,3,Stephen Decatur,,69,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Thomas S. Wootton,Col. Zadok Magruder,15,8,Thomas S. Wootton,completed,,3A West II,West II,Region Finals,,1,2,Thomas S. Wootton,,54,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-11,Walter Johnson,Bethesda-CC,10,3,Walter Johnson,completed,,4A West II,West II,Region Finals,,1,2,Walter Johnson,,45,2026-10-02T12:25:16Z
+girls-lacrosse,2025-26,postseason,2026-05-13,Broadneck,Urbana,7,8,Urbana,completed,,4A,,State QF,,4,5,Broadneck,,25,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-13,Centennial,C. Milton Wright,18,2,Centennial,completed,,2A,,State QF,,4,5,Centennial,,35,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-13,Eleanor Roosevelt,Perry Hall,8,19,Perry Hall,completed,,4A,,State QF,,1,8,Eleanor Roosevelt,,22,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-13,Fallston,Patuxent,19,1,Fallston,completed,,1A,,State QF,,1,8,Fallston,,37,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-13,Harford Tech,Southern-AA,8,17,Southern-AA,completed,,1A,,State QF,,4,5,Harford Tech,,40,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-13,Kent Island,Huntingtown,8,5,Kent Island,completed,,2A,,State QF,,3,6,Kent Island,,34,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-13,Leonardtown,Montgomery Blair,19,3,Leonardtown,completed,,4A,,State QF,,2,7,Leonardtown,,23,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-13,Linganore,Chopticon,16,1,Linganore,completed,,3A,,State QF,,4,5,Linganore,,30,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-13,Manchester Valley,Glenelg,11,8,Manchester Valley,completed,,2A,,State QF,,2,7,Manchester Valley,,33,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-13,Marriotts Ridge,Thomas S. Wootton,21,4,Marriotts Ridge,completed,,3A,,State QF,,3,6,Marriotts Ridge,,29,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-13,Pikesville,Elkton,10,17,Elkton,completed,,1A,,State QF,,3,6,Pikesville,,39,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-13,Severna Park,Towson,19,5,Severna Park,completed,,3A,,State QF,,1,8,Severna Park,,27,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-13,Stephen Decatur,Northern-C,21,3,Stephen Decatur,completed,,2A,,State QF,,1,8,Stephen Decatur,,32,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-13,Walter Johnson,Richard Montgomery,14,2,Walter Johnson,completed,,4A,,State QF,,3,6,Walter Johnson,,24,2026-10-02T12:25:16Z
+girls-lacrosse,2025-26,postseason,2026-05-13,Westminster,Chesapeake-AA,15,6,Westminster,completed,,3A,,State QF,,2,7,Westminster,,28,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-14,Middletown,Liberty,9,8,Middletown,completed,,1A,,State QF,,2,7,Middletown,,38,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-15,Leonardtown,Walter Johnson,11,3,Leonardtown,completed,,4A,,State SF,,2,3,Gaithersburg HS,,9,2026-10-02T12:25:16Z
+girls-lacrosse,2025-26,postseason,2026-05-15,Manchester Valley,Kent Island,19,8,Manchester Valley,completed,,2A,,State SF,,2,3,Paint Branch HS,,15,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-15,Severna Park,Linganore,13,3,Severna Park,completed,,3A,,State SF,,1,4,Wheaton HS,,11,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-15,Stephen Decatur,Centennial,4,11,Centennial,completed,,2A,,State SF,,1,4,Glen Burnie HS,,14,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-15,Urbana,Perry Hall,16,4,Urbana,completed,,4A,,State SF,,5,8,Gaithersburg HS,,8,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-15,Westminster,Marriotts Ridge,8,15,Marriotts Ridge,completed,,3A,,State SF,,2,3,Wheaton HS,,12,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-16,Fallston,Southern-AA,5,2,Fallston,completed,,1A,,State SF,,1,5,Glen Burnie HS,,17,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-16,Middletown,Elkton,18,0,Middletown,completed,,1A,,State SF,,2,6,Glen Burnie HS,,18,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-19,Severna Park,Marriotts Ridge,9,8,Severna Park,completed,,3A,,State Finals,,1,3,Stevenson University,,2,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-20,Fallston,Middletown,11,9,Fallston,completed,,1A,,State Finals,,1,2,Stevenson University,,4,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-21,Leonardtown,Urbana,6,8,Urbana,completed,,4A,,State Finals,,2,5,Stevenson University,,1,2026-09-08T19:13:37Z
+girls-lacrosse,2025-26,postseason,2026-05-21,Manchester Valley,Centennial,15,4,Manchester Valley,completed,,2A,,State Finals,,2,4,Stevenson University,,3,2026-09-08T19:13:37Z

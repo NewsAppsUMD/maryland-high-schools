@@ -118,6 +118,20 @@ does not honor Ollama's schema-structured output, so extraction uses
 Championship pages are sent two at a time; other tables one page at a time.
 Results are deduplicated by natural key before writing.
 
+## Current-season scores
+
+`uv run scripts/fetch_scores.py` saves game scores from MPSSAA's
+[Schedules & Live Results](https://www.mpssaa.org/live-scores/) page to
+`data/scores/<school year>/<sport>.csv` (add `--sport football` for one sport).
+Rerun it to refresh. The site shows only each sport's latest season, so run it
+before a new season replaces the old one. The web site does not use these files yet.
+
+Scores are as schools reported them. Some games have no score, `winner` is the
+source's statement and occasionally contradicts the score, and `mismatch` is the
+feed's own flag, which most of those contradictions carry. Check flagged games
+before publishing. The same matchup can appear twice on one day (a doubleheader
+or a duplicate report). School contacts' email addresses are never saved.
+
 ## Web site (newsroom use)
 
 `build_site.py` turns the committed `data/*/record_book.json` into a static

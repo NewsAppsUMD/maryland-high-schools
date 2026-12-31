@@ -1,0 +1,794 @@
+sport,school_year,stage,game_date,home_team,away_team,home_score,away_score,winner,status,result_note,classification,region,round,week,home_seed,away_seed,game_site,mismatch,source_row,modified_at
+boys-basketball,2026-27,regular,1/52027,Reginald Lewis,Lake Clifton,,,,scheduled,,1A,North II,,,,,,,512,2026-11-16T17:40:32Z
+boys-basketball,2026-27,regular,2026-11-30,Baltimore City College,DC- SEED,,,,scheduled,Cancelled,3A,East I,,,,,,,919,2026-12-05T13:56:23Z
+boys-basketball,2026-27,regular,2026-12-04,Albert Einstein,James Hubert Blake,53,65,James Hubert Blake,completed,,4A,North II,,,,,,,415,2026-12-05T01:49:07Z
+boys-basketball,2026-27,regular,2026-12-04,Allegany,Private - Broadfording,57,45,Allegany,completed,,1A,West I,,,,,,,1,2026-12-05T02:06:54Z
+boys-basketball,2026-27,regular,2026-12-04,Arundel,Old Mill,72,68,Old Mill,completed,,3A,East II,,,,,,true,990,2026-12-07T15:40:16Z
+boys-basketball,2026-27,regular,2026-12-04,Bethesda-CC,Richard Montgomery,49,62,Richard Montgomery,completed,,4A,West II,,,,,,,139,2026-12-05T01:57:50Z
+boys-basketball,2026-27,regular,2026-12-04,Bohemia Manor,Rising Sun,72,69,Bohemia Manor,completed,,1A,East I,,,,,,,875,2026-12-05T02:04:45Z
+boys-basketball,2026-27,regular,2026-12-04,Boonsboro,Southern Fulton (PA),47,75,Boonsboro,completed,,1A,West II,,,,,,,254,2026-12-06T12:56:57Z
+boys-basketball,2026-27,regular,2026-12-04,Brunswick,Catoctin,54,37,Brunswick,completed,,1A,West II,,,,,,,208,2026-12-05T12:56:45Z
+boys-basketball,2026-27,regular,2026-12-04,CMIT - South,Riverdale Baptist,25,74,Riverdale Baptist,completed,,1A,South II,,,,,,,783,2026-12-07T14:35:00Z
+boys-basketball,2026-27,regular,2026-12-04,Calvert,Northern-C,72,53,Calvert,completed,,2A,South II,,,,,,,714,2026-12-05T17:16:26Z
+boys-basketball,2026-27,regular,2026-12-04,Carver A&T,Overlea,10,60,Overlea,completed,,2A,North II,,,,,,,484,2026-12-06T01:42:09Z
+boys-basketball,2026-27,regular,2026-12-04,Centennial,Guilford Park,46,48,Guilford Park,completed,,3A,North II,,,,,,true,507,2026-12-08T12:32:59Z
+boys-basketball,2026-27,regular,2026-12-04,Century,C. Milton Wright,41,65,C. Milton Wright,completed,,2A,West I,,,,,,,1,2026-12-05T12:53:07Z
+boys-basketball,2026-27,regular,2026-12-04,Chesapeake Science Point,Green Street Academy,27,65,Green Street Academy,completed,,1A,South I,,,,,,true,599,2026-12-05T11:16:37Z
+boys-basketball,2026-27,regular,2026-12-04,Chesapeake-AA,North County,58,40,Chesapeake-AA,completed,,3A,East I,,,,,,,852,2026-12-05T14:29:44Z
+boys-basketball,2026-27,regular,2026-12-04,Clear Spring,South Hagerstown,63,70,South Hagerstown,completed,,1A,West I,,,,,,,116,2026-12-18T20:38:05Z
+boys-basketball,2026-27,regular,2026-12-04,Col. Zadok Magruder,John F. Kennedy,61,58,Col. Zadok Magruder,completed,,3A,West II,,,,,,,139,2026-12-05T13:02:37Z
+boys-basketball,2026-27,regular,2026-12-04,College Park Academy,Laurel,24,78,Laurel,completed,,1A,South II,,,,,,,806,2026-12-07T13:48:34Z
+boys-basketball,2026-27,regular,2026-12-04,Crisfield,Cambridge-South Dorchester,46,56,Cambridge-South Dorchester,completed,,1A,East II,,,,,,,1036,2026-12-09T15:28:43Z
+boys-basketball,2026-27,regular,2026-12-04,Crossland,Chopticon,51,57,Chopticon,completed,,2A,South I,,,,,,true,576,2026-12-05T03:00:17Z
+boys-basketball,2026-27,regular,2026-12-04,Damascus,Winston Churchill,56,48,Damascus,completed,,3A,West II,,,,,,,162,2026-12-05T15:22:06Z
+boys-basketball,2026-27,regular,2026-12-04,Easton,Stephen Decatur,42,69,Stephen Decatur,completed,,2A,East II,,,,,,,1082,2026-12-07T02:27:56Z
+boys-basketball,2026-27,regular,2026-12-04,Fallston,Bel Air,56,37,Fallston,completed,,2A,East I,,,,,,true,967,2026-12-05T02:25:32Z
+boys-basketball,2026-27,regular,2026-12-04,Friendly,Henry E. Lackey,61,73,Henry E. Lackey,completed,,2A,South I,,,,,,,645,2026-12-05T01:49:43Z
+boys-basketball,2026-27,regular,2026-12-04,Gaithersburg,Wheaton,45,60,Wheaton,completed,,4A,West II,,,,,,,162,2026-12-05T03:54:55Z
+boys-basketball,2026-27,regular,2026-12-04,Glenelg,Reservoir,56,60,Reservoir,completed,,2A,West II,,,,,,,162,2026-12-07T13:17:38Z
+boys-basketball,2026-27,regular,2026-12-04,Gwynn Park,St. Charles,60,49,Gwynn Park,completed,,2A,South I,,,,,,,668,2026-12-05T11:03:26Z
+boys-basketball,2026-27,regular,2026-12-04,Hammond,River Hill,42,56,Hammond,completed,,2A,West II,,,,,,true,185,2026-12-05T02:57:11Z
+boys-basketball,2026-27,regular,2026-12-04,Havre de Grace,Perry Hall,53,87,Perry Hall,completed,,1A,North I,,,,,,,392,2026-12-05T13:27:32Z
+boys-basketball,2026-27,regular,2026-12-04,Hereford,Winters Mill,37,50,Winters Mill,completed,,2A,North I,,,,,,,277,2026-12-07T16:30:15Z
+boys-basketball,2026-27,regular,2026-12-04,Joppatowne,Aberdeen,39,70,Aberdeen,completed,,1A,North I,,,,,,true,415,2026-12-05T01:37:46Z
+boys-basketball,2026-27,regular,2026-12-04,La Plata,Bladensburg,67,69,Bladensburg,completed,,2A,South II,,,,,,,783,2026-12-05T02:18:41Z
+boys-basketball,2026-27,regular,2026-12-04,Liberty,Urbana,49,65,Urbana,completed,,2A,West I,,,,,,,24,2026-12-09T12:54:37Z
+boys-basketball,2026-27,regular,2026-12-04,Long Reach,Atholton,72,71,Long Reach,completed,,2A,West II,,,,,,,208,2026-12-07T17:28:40Z
+boys-basketball,2026-27,regular,2026-12-04,Mount Hebron,Oakland Mills,40,52,Oakland Mills,completed,,3A,South I,,,,,,,622,2026-12-07T15:58:29Z
+boys-basketball,2026-27,regular,2026-12-04,Mountain Ridge,Private-Hertiage,66,56,Mountain Ridge,completed,,1A,West I,,,,,,,47,2026-12-05T01:59:09Z
+boys-basketball,2026-27,regular,2026-12-04,National Academy Foundation (NAF),Benjamin Franklin,39,78,Benjamin Franklin,completed,,1A,North II,,,,,,,576,2026-12-08T18:14:11Z
+boys-basketball,2026-27,regular,2026-12-04,North Caroline,Wicomico,42,76,Wicomico,completed,,2A,East II,,,,,,,1013,2026-12-07T17:08:43Z
+boys-basketball,2026-27,regular,2026-12-04,North Dorchester,Washington,54,59,Washington,completed,,1A,East I,,,,,,true,921,2026-12-05T03:49:40Z
+boys-basketball,2026-27,regular,2026-12-04,North Harford,Edgewood,53,44,North Harford,completed,,2A,East I,,,,,,,990,2026-12-05T14:21:17Z
+boys-basketball,2026-27,regular,2026-12-04,Northeast-AA,Broadneck,60,88,Broadneck,completed,,3A,East I,,,,,,true,875,2026-12-06T12:23:41Z
+boys-basketball,2026-27,regular,2026-12-04,Northwood,Northwest,39,72,Northwest,completed,,3A,West II,,,,,,true,185,2026-12-05T04:11:11Z
+boys-basketball,2026-27,regular,2026-12-04,Parkville,Woodlawn,61,56,Parkville,completed,,4A,North I,,,,,,,346,2026-12-07T12:57:14Z
+boys-basketball,2026-27,regular,2026-12-04,Perryville,North East-C,56,54,Perryville,completed,,1A,East I,,,,,,,898,2026-12-14T12:49:39Z
+boys-basketball,2026-27,regular,2026-12-04,Pikesville,Patterson,44,25,Pikesville,completed,,1A,North I,,,,,,,323,2026-12-06T22:51:15Z
+boys-basketball,2026-27,regular,2026-12-04,Poolesville,Thomas S. Wootton,53,57,Thomas S. Wootton,completed,,2A,West I,,,,,,,93,2026-12-05T02:56:10Z
+boys-basketball,2026-27,regular,2026-12-04,Rockville,Walter Johnson,36,73,Walter Johnson,completed,,3A,West II,,,,,,,208,2026-12-05T16:15:49Z
+boys-basketball,2026-27,regular,2026-12-04,Seneca Valley,Springbrook,71,68,Seneca Valley,completed,,4A,West I,,,,,,,116,2026-12-05T02:59:20Z
+boys-basketball,2026-27,regular,2026-12-04,Severn Run,Crofton,66,40,Severn Run,completed,,4A,East I,,,,,,,898,2026-12-07T14:14:01Z
+boys-basketball,2026-27,regular,2026-12-04,Severna Park,Annapolis,51,15,Severna Park,completed,,4A,East I,,,,,,,921,2026-12-07T15:12:37Z
+boys-basketball,2026-27,regular,2026-12-04,Sherwood,Clarksburg,64,30,Sherwood,completed,,3A,South I,,,,,,,691,2026-12-07T02:17:43Z
+boys-basketball,2026-27,regular,2026-12-04,South Carroll,Smithsburg,42,48,Smithsburg,completed,,1A,West II,,,,,,,185,2026-12-06T17:07:32Z
+boys-basketball,2026-27,regular,2026-12-04,South River,Glen Burnie,79,30,South River,completed,,3A,East II,,,,,,,1036,2026-12-05T02:27:47Z
+boys-basketball,2026-27,regular,2026-12-04,Southern-AA,Meade,78,74,Southern-AA,completed,,2A,West II,,,,,,,139,2026-12-08T15:18:16Z
+boys-basketball,2026-27,regular,2026-12-04,Sparrows Point,Catonsville,26,42,Catonsville,completed,,2A,North II,,,,,,,553,2026-12-14T15:12:05Z
+boys-basketball,2026-27,regular,2026-12-04,Suitland,Leonardtown,44,84,Leonardtown,completed,,4A,South II,,,,,,,806,2026-12-16T15:03:37Z
+boys-basketball,2026-27,regular,2026-12-04,Thomas Stone,North Point,55,69,North Point,completed,,2A,South II,,,,,,,829,2026-12-07T12:49:19Z
+boys-basketball,2026-27,regular,2026-12-04,Towson,Franklin,41,40,Towson,completed,,3A,North I,,,,,,,346,2026-12-09T17:00:16Z
+boys-basketball,2026-27,regular,2026-12-04,Walt Whitman,Montgomery Blair,75,52,Walt Whitman,completed,,4A,West II,,,,,,,208,2026-12-05T02:17:40Z
+boys-basketball,2026-27,regular,2026-12-04,Watkins Mill,Paint Branch,71,102,Paint Branch,completed,,3A,West II,,,,,,,254,2026-12-05T01:38:37Z
+boys-basketball,2026-27,regular,2026-12-04,Western Tech,Gerstell,54,59,Gerstell,completed,,1A,North I,,,,,,,346,2026-12-05T13:20:35Z
+boys-basketball,2026-27,regular,2026-12-04,Westlake,Oxon Hill,38,58,Oxon Hill,completed,,2A,South II,,,,,,true,852,2026-12-05T02:43:48Z
+boys-basketball,2026-27,regular,2026-12-04,Westminster,Gov. Thomas Johnson,69,104,Gov. Thomas Johnson,completed,,3A,West I,,,,,,,1,2026-12-05T03:00:06Z
+boys-basketball,2026-27,regular,2026-12-04,Wilde Lake,Marriotts Ridge,39,43,Marriotts Ridge,completed,,2A,West II,,,,,,true,254,2026-12-07T03:59:34Z
+boys-basketball,2026-27,regular,2026-12-05,Baltimore City College,MD-Indian Creek,85,39,Baltimore City College,completed,,3A,East I,,,,,,,898,2026-12-06T15:21:35Z
+boys-basketball,2026-27,regular,2026-12-05,Baltimore Polytechnic,St. Frances Academy,66,69,St. Frances Academy,completed,,3A,East I,,,,,,,921,2026-12-16T16:48:32Z
+boys-basketball,2026-27,regular,2026-12-05,Bladensburg,DC- Landon,,,,scheduled,,4A,South II,,,,,,,692,2026-12-01T17:32:09Z
+boys-basketball,2026-27,regular,2026-12-05,Cambridge-South Dorchester,Crisfield,56,46,Cambridge-South Dorchester,completed,,1A,East II,,,,,,,1013,2026-12-07T23:49:12Z
+boys-basketball,2026-27,regular,2026-12-05,Central,SEED School,49,91,SEED School,completed,,1A,South II,,,,,,,737,2026-12-06T04:57:18Z
+boys-basketball,2026-27,regular,2026-12-05,Charles H. Flowers,"Jackson Reed, DC",66,78,"Jackson Reed, DC",completed,,4A,South II,,,,,,,714,2026-12-08T12:19:09Z
+boys-basketball,2026-27,regular,2026-12-05,Colonel Richardson,Pocomoke,23,92,Pocomoke,completed,,1A,East I,,,,,,,944,2026-12-06T15:14:37Z
+boys-basketball,2026-27,regular,2026-12-05,Eleanor Roosevelt,Kipp-Legacy,54,69,Kipp-Legacy,completed,,4A,South I,,,,,,,599,2026-12-14T17:09:18Z
+boys-basketball,2026-27,regular,2026-12-05,Fairmont Heights,Ballou,72,37,Fairmont Heights,completed,,2A,South I,,,,,,,599,2026-12-17T06:19:27Z
+boys-basketball,2026-27,regular,2026-12-05,Frederick Douglass-PG,DC - Dunbar,66,46,Frederick Douglass-PG,completed,,2A,South I,,,,,,,622,2026-12-05T23:55:31Z
+boys-basketball,2026-27,regular,2026-12-05,Great Mills,Dr. Henry A. Wise,80,48,Great Mills,completed,,3A,South II,,,,,,,829,2026-12-05T22:34:48Z
+boys-basketball,2026-27,regular,2026-12-05,Kent County,Snow Hill,50,69,Snow Hill,completed,,1A,East I,,,,,,,967,2026-12-07T13:03:02Z
+boys-basketball,2026-27,regular,2026-12-05,Kent Island,James M. Bennett,58,62,James M. Bennett,completed,,2A,East II,,,,,,,1036,2026-12-07T01:34:56Z
+boys-basketball,2026-27,regular,2026-12-05,Rising Sun,PA - Marple Newtown,50,64,PA - Marple Newtown,completed,,2A,East I,,,,,,,922,2026-12-08T13:56:08Z
+boys-basketball,2026-27,regular,2026-12-05,South River,Archbishop Carroll,58,52,South River,completed,,3A,East II,,,,,,,1037,2026-12-06T01:29:55Z
+boys-basketball,2026-27,regular,2026-12-05,St. Charles,Friendship Tech Prep DC,55,66,Friendship Tech Prep DC,completed,,3A,South II,,,,,,,715,2026-12-07T15:02:18Z
+boys-basketball,2026-27,regular,2026-12-05,St. Michael's,Mardela,50,68,,completed,,1A,East I,,,,,,,990,2026-11-18T03:52:18Z
+boys-basketball,2026-27,regular,2026-12-05,Stephen Decatur,Easton,69,42,Stephen Decatur,completed,,3A,East II,,,,,,,1105,2026-12-06T13:14:05Z
+boys-basketball,2026-27,regular,2026-12-05,Williamsport,North Hagerstown,49,55,North Hagerstown,completed,,2A,West I,,,,,,,116,2026-12-06T00:23:16Z
+boys-basketball,2026-27,regular,2026-12-07,Catoctin,VA- Clarke County,60,49,Catoctin,completed,,1A,West II,,,,,,,232,2026-12-08T02:01:53Z
+boys-basketball,2026-27,regular,2026-12-07,Catonsville,"AUS-Hale School-Perth, Australia",42,75,"AUS-Hale School-Perth, Australia",completed,,3A,North II,,,,,,,439,2026-12-08T00:53:05Z
+boys-basketball,2026-27,regular,2026-12-07,Centennial,Reservoir,43,45,Reservoir,completed,,3A,North II,,,,,,,508,2026-12-08T12:31:41Z
+boys-basketball,2026-27,regular,2026-12-07,Central,Patuxent,61,44,Central,completed,,1A,South II,,,,,,,738,2026-12-08T01:30:05Z
+boys-basketball,2026-27,regular,2026-12-07,Century,Owings Mills,45,18,Century,completed,,2A,West I,,,,,,,2,2026-12-08T00:53:37Z
+boys-basketball,2026-27,regular,2026-12-07,Chopticon,North County,47,43,Chopticon,completed,,3A,South II,,,,,,true,807,2026-12-08T01:01:13Z
+boys-basketball,2026-27,regular,2026-12-07,College Park Academy,High Point,45,44,College Park Academy,completed,,1A,South II,,,,,,,824,2026-12-08T13:29:40Z
+boys-basketball,2026-27,regular,2026-12-07,Crossland,La Plata,39,62,La Plata,completed,,2A,South I,,,,,,true,577,2026-12-08T01:19:12Z
+boys-basketball,2026-27,regular,2026-12-07,Eastern Tech,Northeast-AA,51,69,Northeast-AA,completed,,2A,North II,,,,,,true,530,2026-12-15T02:10:58Z
+boys-basketball,2026-27,regular,2026-12-07,Friendly,McDonough,59,98,McDonough,completed,,2A,South I,,,,,,,646,2026-12-09T14:06:42Z
+boys-basketball,2026-27,regular,2026-12-07,Glenelg,Hammond,50,75,Hammond,completed,,2A,West II,,,,,,true,163,2026-12-08T14:26:29Z
+boys-basketball,2026-27,regular,2026-12-07,Guilford Park,Arundel,67,62,Guilford Park,completed,,3A,South I,,,,,,,600,2026-12-09T13:05:13Z
+boys-basketball,2026-27,regular,2026-12-07,Hancock,MD - Lighthouse Christian Cumberland,73,79,MD - Lighthouse Christian Cumberland,completed,,1A,West I,,,,,,,139,2026-12-08T13:40:18Z
+boys-basketball,2026-27,regular,2026-12-07,Havre de Grace,Rising Sun,87,82,Havre de Grace,completed,,1A,North I,,,,,,,393,2026-12-08T15:55:42Z
+boys-basketball,2026-27,regular,2026-12-07,Howard,Oakland Mills,36,69,Oakland Mills,completed,,3A,North II,,,,,,,530,2026-12-08T02:36:31Z
+boys-basketball,2026-27,regular,2026-12-07,Huntingtown,Great Mills,54,53,Huntingtown,completed,,2A,South II,,,,,,,738,2026-12-08T02:11:28Z
+boys-basketball,2026-27,regular,2026-12-07,Kent Island,Private - Park School,65,51,Kent Island,completed,,2A,East II,,,,,,,1037,2026-12-08T15:46:41Z
+boys-basketball,2026-27,regular,2026-12-07,Lansdowne,Carver A&T,67,36,Lansdowne,completed,,2A,North I,,,,,,true,300,2026-12-08T00:58:08Z
+boys-basketball,2026-27,regular,2026-12-07,Long Reach,Mount Hebron,60,64,Mount Hebron,completed,,2A,West II,,,,,,,209,2026-12-08T02:14:53Z
+boys-basketball,2026-27,regular,2026-12-07,Manchester Valley,Tuscarora,64,84,Tuscarora,completed,,2A,North I,,,,,,,369,2026-12-08T12:14:25Z
+boys-basketball,2026-27,regular,2026-12-07,North East-C,Bel Air,62,40,North East-C,completed,,2A,East I,,,,,,true,899,2026-12-16T13:14:39Z
+boys-basketball,2026-27,regular,2026-12-07,North Harford,Perryville,49,60,Perryville,completed,,2A,East I,,,,,,,991,2026-12-08T15:33:40Z
+boys-basketball,2026-27,regular,2026-12-07,Northern-C,Severn Run,38,52,Severn Run,completed,,3A,East II,,,,,,,1060,2026-12-08T01:05:23Z
+boys-basketball,2026-27,regular,2026-12-07,Perry Hall,MD- Calvert Hall,56,63,MD- Calvert Hall,completed,,4A,North I,,,,,,,370,2026-12-08T14:50:59Z
+boys-basketball,2026-27,regular,2026-12-07,Queen Anne's,Private,69,65,Queen Anne's,completed,,2A,East II,,,,,,,1059,2026-12-10T11:12:49Z
+boys-basketball,2026-27,regular,2026-12-07,River Hill,Wilde Lake,39,61,Wilde Lake,completed,,2A,West II,,,,,,,232,2026-12-08T13:58:57Z
+boys-basketball,2026-27,regular,2026-12-07,SEED School,Mt St Joe,,,,scheduled,,1A,South I,,,,,,,714,2026-12-08T18:49:23Z
+boys-basketball,2026-27,regular,2026-12-07,Southern-G,Private - Broadfording,46,53,Private - Broadfording,completed,,1A,West I,,,,,,,93,2026-12-08T13:08:29Z
+boys-basketball,2026-27,regular,2026-12-07,St. Charles,Crofton,60,46,St. Charles,completed,,3A,South II,,,,,,true,716,2026-12-08T14:42:24Z
+boys-basketball,2026-27,regular,2026-12-07,Thomas Stone,Annapolis,73,34,Thomas Stone,completed,,2A,South II,,,,,,,830,2026-12-08T01:27:18Z
+boys-basketball,2026-27,regular,2026-12-07,Washington,Stephen Decatur,36,77,Stephen Decatur,completed,,1A,East II,,,,,,,1060,2026-12-08T01:10:05Z
+boys-basketball,2026-27,regular,2026-12-07,Western Tech,Woodlawn,48,53,Woodlawn,completed,,1A,North I,,,,,,,347,2026-12-08T16:34:16Z
+boys-basketball,2026-27,regular,2026-12-07,Westlake,North Point,44,84,North Point,completed,,2A,South II,,,,,,,853,2026-12-08T15:09:29Z
+boys-basketball,2026-27,regular,2026-12-08,ACCE,Carver Vocational-Technical,46,44,ACCE,completed,,1A,North II,,,,,,,461,2026-12-09T11:04:33Z
+boys-basketball,2026-27,regular,2026-12-08,Baltimore Polytechnic,Mt. Zion Prep,89,35,Baltimore Polytechnic,completed,,3A,East I,,,,,,,922,2026-12-16T16:48:32Z
+boys-basketball,2026-27,regular,2026-12-08,Benjamin Franklin,Reginald Lewis,58,43,Benjamin Franklin,completed,,1A,South I,,,,,,,623,2026-12-09T01:58:20Z
+boys-basketball,2026-27,regular,2026-12-08,Boonsboro,Williamsport,50,52,Williamsport,completed,,1A,West II,,,,,,,255,2026-12-09T15:15:05Z
+boys-basketball,2026-27,regular,2026-12-08,Brunswick,Winters Mill,52,65,Winters Mill,completed,,1A,West II,,,,,,,209,2026-12-09T01:47:28Z
+boys-basketball,2026-27,regular,2026-12-08,Chesapeake Science Point,Northwestern,41,66,Northwestern,completed,,1A,South I,,,,,,,600,2026-12-11T02:27:20Z
+boys-basketball,2026-27,regular,2026-12-08,Clarksburg,Bethesda-CC,45,63,Bethesda-CC,completed,,4A,West I,,,,,,,71,2026-12-09T01:56:55Z
+boys-basketball,2026-27,regular,2026-12-08,Col. Zadok Magruder,Thomas S. Wootton,68,52,Col. Zadok Magruder,completed,,3A,West II,,,,,,,140,2026-12-09T13:44:48Z
+boys-basketball,2026-27,regular,2026-12-08,College Park Academy,Bladensburg,21,92,Bladensburg,completed,,1A,South II,,,,,,,807,2026-12-09T12:53:31Z
+boys-basketball,2026-27,regular,2026-12-08,Colonel Richardson,Queen Anne's,24,71,Queen Anne's,completed,,1A,East I,,,,,,true,945,2026-12-09T00:00:46Z
+boys-basketball,2026-27,regular,2026-12-08,Coppin Academy,Mergenthaler,31,84,Mergenthaler,completed,,1A,North II,,,,,,,484,2026-12-10T14:25:30Z
+boys-basketball,2026-27,regular,2026-12-08,Crisfield,Pocomoke,51,86,Pocomoke,completed,,1A,East II,,,,,,,1037,2026-12-09T15:28:43Z
+boys-basketball,2026-27,regular,2026-12-08,Digital Harbor,City Neighbors,65,9,Digital Harbor,completed,,3A,East I,,,,,,,944,2026-12-08T22:10:16Z
+boys-basketball,2026-27,regular,2026-12-08,Elkton,DE - Appoquinimink,53,52,Elkton,completed,,2A,East I,,,,,,,875,2026-12-09T14:09:44Z
+boys-basketball,2026-27,regular,2026-12-08,Fairmont Heights,Bowie,54,57,Bowie,completed,,2A,South I,,,,,,,600,2026-12-17T06:19:27Z
+boys-basketball,2026-27,regular,2026-12-08,Fallston,Edgewood,52,28,Fallston,completed,,2A,East I,,,,,,,968,2026-12-09T12:39:53Z
+boys-basketball,2026-27,regular,2026-12-08,Francis Scott Key,Middletown,46,64,Middletown,completed,,1A,West II,,,,,,,162,2026-12-09T12:04:33Z
+boys-basketball,2026-27,regular,2026-12-08,Frederick Douglass-B,Lake Clifton,20,70,Lake Clifton,completed,,1A,North II,,,,,,,530,2026-12-11T14:08:44Z
+boys-basketball,2026-27,regular,2026-12-08,Frederick Douglass-PG,Suitland,84,44,Frederick Douglass-PG,completed,,2A,South I,,,,,,true,623,2026-12-09T02:40:45Z
+boys-basketball,2026-27,regular,2026-12-08,Green Street Academy,Forest Park,38,56,Forest Park,completed,,1A,South I,,,,,,true,646,2026-12-09T02:04:50Z
+boys-basketball,2026-27,regular,2026-12-08,Gwynn Park,Paul Laurence Dunbar,39,79,Paul Laurence Dunbar,completed,,2A,South I,,,,,,,669,2026-12-09T17:44:44Z
+boys-basketball,2026-27,regular,2026-12-08,Harford Tech,Aberdeen,57,55,Harford Tech,completed,,1A,North I,,,,,,,369,2026-12-10T16:39:14Z
+boys-basketball,2026-27,regular,2026-12-08,Havre de Grace,Joppatowne,61,27,Havre de Grace,completed,,1A,North I,,,,,,true,394,2026-12-10T12:36:03Z
+boys-basketball,2026-27,regular,2026-12-08,Henry E. Lackey,Oxon Hill,64,57,Henry E. Lackey,completed,,2A,South II,,,,,,,761,2026-12-09T02:08:43Z
+boys-basketball,2026-27,regular,2026-12-08,International HS at Largo,High Point,21,68,High Point,completed,,1A,South II,,,,,,,829,2026-12-09T03:12:46Z
+boys-basketball,2026-27,regular,2026-12-08,James Hubert Blake,Laurel,90,59,James Hubert Blake,completed,,4A,North II,,,,,,,439,2026-12-09T01:45:13Z
+boys-basketball,2026-27,regular,2026-12-08,Kent County,Cambridge-South Dorchester,59,46,Kent County,completed,,1A,East I,,,,,,,968,2026-12-09T12:32:16Z
+boys-basketball,2026-27,regular,2026-12-08,Lake Clifton,Douglass,70,20,Lake Clifton,completed,,1A,North II,,,,,,,553,2026-12-09T14:21:06Z
+boys-basketball,2026-27,regular,2026-12-08,Largo,North Point,64,59,Largo,completed,,3A,South II,,,,,,,737,2026-12-10T15:00:06Z
+boys-basketball,2026-27,regular,2026-12-08,Liberty,Walkersville,60,59,Liberty,completed,,2A,West I,,,,,,,25,2026-12-09T12:54:37Z
+boys-basketball,2026-27,regular,2026-12-08,Mardela,Parkside,0,1,Parkside,completed,,1A,East II,,,,,,true,1083,2026-12-08T12:52:14Z
+boys-basketball,2026-27,regular,2026-12-08,McDonough,Overlea,80,74,McDonough,completed,,2A,South II,,,,,,,807,2026-12-15T12:59:29Z
+boys-basketball,2026-27,regular,2026-12-08,National Academy Foundation (NAF),Bard,54,46,National Academy Foundation (NAF),completed,,1A,North II,,,,,,,577,2026-12-09T13:02:27Z
+boys-basketball,2026-27,regular,2026-12-08,North Dorchester,Kent Island,40,71,Kent Island,completed,,1A,East I,,,,,,,922,2026-12-08T23:41:45Z
+boys-basketball,2026-27,regular,2026-12-08,North Harford,Bel Air,46,44,North Harford,completed,,2A,East I,,,,,,true,992,2026-12-09T13:49:28Z
+boys-basketball,2026-27,regular,2026-12-08,Northwest,Richard Montgomery,72,58,Northwest,completed,,4A,West I,,,,,,,94,2026-12-12T01:44:05Z
+boys-basketball,2026-27,regular,2026-12-08,Northwood,Quince Orchard,41,84,Quince Orchard,completed,,3A,West II,,,,,,,186,2026-12-09T14:37:42Z
+boys-basketball,2026-27,regular,2026-12-08,Patterson Mill,C. Milton Wright,23,53,C. Milton Wright,completed,,1A,North I,,,,,,,438,2026-12-09T13:32:53Z
+boys-basketball,2026-27,regular,2026-12-08,Paul Laurence Dunbar,Patterson,62,24,Paul Laurence Dunbar,completed,,2A,North II,,,,,,,438,2026-12-09T12:49:59Z
+boys-basketball,2026-27,regular,2026-12-08,Poolesville,Montgomery Blair,54,50,Poolesville,completed,,2A,West I,,,,,,,94,2026-12-09T02:07:16Z
+boys-basketball,2026-27,regular,2026-12-08,Potomac,Duval,47,74,Duval,completed,,3A,South II,,,,,,,783,2026-12-09T02:28:58Z
+boys-basketball,2026-27,regular,2026-12-08,Rockville,Sherwood,37,50,Sherwood,completed,,3A,West II,,,,,,,209,2026-12-09T02:52:02Z
+boys-basketball,2026-27,regular,2026-12-08,Seneca Valley,Winston Churchill,53,58,Winston Churchill,completed,,4A,West I,,,,,,,117,2026-12-09T17:06:01Z
+boys-basketball,2026-27,regular,2026-12-08,Smithsburg,North Hagerstown,37,75,North Hagerstown,completed,,1A,West II,,,,,,,278,2026-12-09T15:32:14Z
+boys-basketball,2026-27,regular,2026-12-08,Snow Hill,Wicomico,62,53,Snow Hill,completed,,1A,East II,,,,,,,1129,2026-12-09T10:31:29Z
+boys-basketball,2026-27,regular,2026-12-08,Southern-AA,Parkdale,85,41,Southern-AA,completed,,2A,West II,,,,,,,140,2026-12-09T00:54:53Z
+boys-basketball,2026-27,regular,2026-12-08,Springbrook,Wheaton,92,84,Springbrook,completed,,4A,North II,,,,,,,508,2026-12-12T15:15:37Z
+boys-basketball,2026-27,regular,2026-12-08,St. Michael's,North Caroline,53,71,,completed,,1A,East I,,,,,,,991,2026-11-18T03:52:18Z
+boys-basketball,2026-27,regular,2026-12-08,Surrattsville,Severn Run,54,69,Severn Run,completed,,2A,South I,,,,,,true,691,2026-12-09T02:01:53Z
+boys-basketball,2026-27,regular,2026-12-08,Thomas S. Wootton,Magruder,52,68,Magruder,completed,,3A,West II,,,,,,,232,2026-12-09T16:27:57Z
+boys-basketball,2026-27,regular,2026-12-08,Walt Whitman,John F. Kennedy,60,61,John F. Kennedy,completed,,4A,West II,,,,,,,209,2026-12-09T12:52:30Z
+boys-basketball,2026-27,regular,2026-12-08,Walter Johnson,Albert Einstein,73,55,Walter Johnson,completed,,4A,West II,,,,,,,232,2026-12-09T16:51:01Z
+boys-basketball,2026-27,regular,2026-12-08,Watkins Mill,Gaithersburg,56,58,Gaithersburg,completed,,3A,West II,,,,,,,255,2026-12-09T03:11:22Z
+boys-basketball,2026-27,regular,2026-12-08,Westminster,Urbana,41,65,Urbana,completed,,3A,West I,,,,,,,2,2026-12-09T02:46:06Z
+boys-basketball,2026-27,regular,2026-12-09,Allegany,Northern-G,70,31,Allegany,completed,,1A,West I,,,,,,,2,2026-12-10T01:03:45Z
+boys-basketball,2026-27,regular,2026-12-09,Centennial,Howard,55,60,,completed,,3A,North II,,,,,,,509,2026-11-16T18:07:51Z
+boys-basketball,2026-27,regular,2026-12-09,Chopticon,Colonial Beach,66,20,Chopticon,completed,,3A,South II,,,,,,,808,2026-12-10T00:34:26Z
+boys-basketball,2026-27,regular,2026-12-09,Clear Spring,Southern Fulten,54,77,Southern Fulten,completed,,1A,West I,,,,,,,117,2026-12-18T20:38:05Z
+boys-basketball,2026-27,regular,2026-12-09,Frederick,Tuscarora,51,66,Tuscarora,completed,,3A,West I,,,,,,,24,2026-12-10T14:34:06Z
+boys-basketball,2026-27,regular,2026-12-09,Glenelg,Wilde Lake,50,74,Wilde Lake,completed,,2A,West II,,,,,,,164,2026-12-10T14:11:19Z
+boys-basketball,2026-27,regular,2026-12-09,Guilford Park,Reservoir,79,69,Guilford Park,completed,,3A,South I,,,,,,,601,2026-12-10T00:53:12Z
+boys-basketball,2026-27,regular,2026-12-09,Hammond,Arundel,64,57,Hammond,completed,,2A,West II,,,,,,,187,2026-12-10T01:15:31Z
+boys-basketball,2026-27,regular,2026-12-09,Hereford,Manchester Valley,37,50,Manchester Valley,completed,,2A,North I,,,,,,true,278,2026-12-10T17:11:07Z
+boys-basketball,2026-27,regular,2026-12-09,Huntingtown,Calvert,51,33,Huntingtown,completed,,2A,South II,,,,,,,739,2026-12-10T01:07:55Z
+boys-basketball,2026-27,regular,2026-12-09,La Plata,Thomas Stone,64,61,La Plata,completed,,2A,South II,,,,,,,785,2026-12-10T02:21:33Z
+boys-basketball,2026-27,regular,2026-12-09,Lansdowne,Sparrows Point,53,37,Lansdowne,completed,,2A,North I,,,,,,,301,2026-12-10T02:20:03Z
+boys-basketball,2026-27,regular,2026-12-09,Long Reach,Oakland Mills,65,67,Oakland Mills,completed,,2A,West II,,,,,,,210,2026-12-10T19:04:01Z
+boys-basketball,2026-27,regular,2026-12-09,Marriotts Ridge,Mount Hebron,50,45,Marriotts Ridge,completed,,3A,North II,,,,,,,555,2026-12-10T13:03:17Z
+boys-basketball,2026-27,regular,2026-12-09,Milford Mill Academy,Catonsville,47,66,Catonsville,completed,,3A,North I,,,,,,true,277,2026-12-13T19:53:44Z
+boys-basketball,2026-27,regular,2026-12-09,National Academy Foundation (NAF),Edmondson-Westside,2,0,National Academy Foundation (NAF),completed,,1A,North II,,,,,,,578,2026-12-09T13:03:42Z
+boys-basketball,2026-27,regular,2026-12-09,Owings Mills,Chesapeake-B,44,50,Chesapeake-B,completed,,2A,North I,,,,,,,324,2026-12-09T23:39:20Z
+boys-basketball,2026-27,regular,2026-12-09,Parkside,James M. Bennett,55,52,Parkside,completed,,2A,East II,,,,,,,1106,2026-12-10T00:45:39Z
+boys-basketball,2026-27,regular,2026-12-09,Perry Hall,MD- Friends School,57,51,Perry Hall,completed,,4A,North I,,,,,,,371,2026-12-10T12:20:38Z
+boys-basketball,2026-27,regular,2026-12-09,Perryville,North Harford,65,50,Perryville,completed,,1A,East I,,,,,,,899,2026-12-14T12:49:39Z
+boys-basketball,2026-27,regular,2026-12-09,Pikesville,Randallstown,62,51,Randallstown,completed,,1A,North I,,,,,,true,324,2026-12-10T16:54:35Z
+boys-basketball,2026-27,regular,2026-12-09,River Hill,Atholton,32,58,Atholton,completed,,2A,West II,,,,,,,233,2026-12-10T11:05:59Z
+boys-basketball,2026-27,regular,2026-12-09,South River,North Point,70,62,South River,completed,,3A,East II,,,,,,,1038,2026-12-10T00:54:29Z
+boys-basketball,2026-27,regular,2026-12-09,Stephen Decatur,Arcadia (VA),68,44,Stephen Decatur,completed,,3A,East II,,,,,,,1107,2026-12-10T02:42:41Z
+boys-basketball,2026-27,regular,2026-12-09,Western Tech,Annapolis,57,51,Western Tech,completed,,1A,North I,,,,,,,348,2026-12-09T23:51:57Z
+boys-basketball,2026-27,regular,2026-12-09,Westlake,Lanham Christian,54,61,Lanham Christian,completed,,2A,South II,,,,,,,854,2026-12-10T15:01:16Z
+boys-basketball,2026-27,regular,2026-12-10,Baltimore City College,Digital Harbor,64,33,Baltimore City College,completed,,3A,East I,,,,,,,899,2026-12-11T17:24:35Z
+boys-basketball,2026-27,regular,2026-12-10,Baltimore Polytechnic,Ben Franklin,78,13,Baltimore Polytechnic,completed,,3A,East I,,,,,,,923,2026-12-16T16:48:32Z
+boys-basketball,2026-27,regular,2026-12-10,Benjamin Franklin,Baltimore Polytechnic,13,78,Baltimore Polytechnic,completed,,1A,South I,,,,,,,624,2026-12-12T14:13:54Z
+boys-basketball,2026-27,regular,2026-12-10,CMIT - North,International HS at Largo,84,14,CMIT - North,completed,,1A,South II,,,,,,true,760,2026-12-11T01:15:01Z
+boys-basketball,2026-27,regular,2026-12-10,Cambridge-South Dorchester,James M. Bennett,38,61,,completed,,1A,East II,,,,,,,1015,2026-11-30T15:09:57Z
+boys-basketball,2026-27,regular,2026-12-10,Carver Vocational-Technical,Mergenthaler,,,Mergenthaler,scheduled,,2A,North II,,,,,,,462,2026-12-20T03:51:50Z
+boys-basketball,2026-27,regular,2026-12-10,Central,CMIT - South,59,62,CMIT - South,completed,,1A,South II,,,,,,true,739,2026-12-11T13:22:27Z
+boys-basketball,2026-27,regular,2026-12-10,Charles H. Flowers,Suitland,85,37,Charles H. Flowers,completed,,4A,South II,,,,,,true,715,2026-12-11T01:57:26Z
+boys-basketball,2026-27,regular,2026-12-10,College Park Academy,Surrattsville,24,71,Surrattsville,completed,,1A,South II,,,,,,,808,2026-12-11T13:16:34Z
+boys-basketball,2026-27,regular,2026-12-10,Colonel Richardson,St. Michael's,45,60,St. Michael's,completed,,1A,East I,,,,,,,946,2026-12-11T00:19:54Z
+boys-basketball,2026-27,regular,2026-12-10,Coppin Academy,National Academy Foundation (NAF),62,43,Coppin Academy,completed,,1A,North II,,,,,,true,485,2026-12-11T00:02:35Z
+boys-basketball,2026-27,regular,2026-12-10,Crossland,Fairmont Heights,68,63,Crossland,completed,,2A,South I,,,,,,,578,2026-12-11T03:34:24Z
+boys-basketball,2026-27,regular,2026-12-10,Dr. Henry A. Wise,Parkdale,65,38,Dr. Henry A. Wise,completed,,4A,South II,,,,,,,738,2026-12-11T14:07:56Z
+boys-basketball,2026-27,regular,2026-12-10,Edmondson-Westside,Forest Park,58,60,Forest Park,completed,,1A,South I,,,,,,,669,2026-12-11T13:55:34Z
+boys-basketball,2026-27,regular,2026-12-10,Eleanor Roosevelt,Bowie,48,68,Bowie,completed,,4A,South I,,,,,,,600,2026-12-14T17:09:18Z
+boys-basketball,2026-27,regular,2026-12-10,Elkton,DE - Middletown,52,74,DE - Middletown,completed,,2A,East I,,,,,,,876,2026-12-11T14:04:35Z
+boys-basketball,2026-27,regular,2026-12-10,Frederick Douglass-B,Bard High Early College,55,30,Frederick Douglass-B,completed,,1A,North II,,,,,,,531,2026-12-11T14:08:44Z
+boys-basketball,2026-27,regular,2026-12-10,Frederick Douglass-PG,Largo,62,70,Largo,completed,,2A,South I,,,,,,,624,2026-12-11T03:24:28Z
+boys-basketball,2026-27,regular,2026-12-10,Friendly,Oxon Hill,55,64,Oxon Hill,completed,,2A,South I,,,,,,,647,2026-12-16T00:09:40Z
+boys-basketball,2026-27,regular,2026-12-10,Great Mills,Paul VI Catholic H. S.,43,86,Paul VI Catholic H. S.,completed,,3A,South II,,,,,,,831,2026-12-11T14:23:43Z
+boys-basketball,2026-27,regular,2026-12-10,Green Street Academy,Patterson,54,40,Green Street Academy,completed,,1A,South I,,,,,,,647,2026-12-11T13:18:34Z
+boys-basketball,2026-27,regular,2026-12-10,High Point,Northwestern,63,70,,completed,,4A,South I,,,,,,,624,2026-12-15T20:39:34Z
+boys-basketball,2026-27,regular,2026-12-10,Joppatowne,Fallston,31,60,Fallston,completed,,1A,North I,,,,,,,417,2026-12-11T11:32:59Z
+boys-basketball,2026-27,regular,2026-12-10,Kent County,Queen Anne's,44,52,Queen Anne's,completed,,1A,East I,,,,,,,969,2026-12-11T13:39:51Z
+boys-basketball,2026-27,regular,2026-12-10,Laurel,Bladensburg,58,70,Bladensburg,completed,,4A,South I,,,,,,,647,2026-12-16T02:04:44Z
+boys-basketball,2026-27,regular,2026-12-10,Loch Raven,Parkville,45,80,Parkville,completed,,1A,North I,,,,,,,300,2026-12-11T02:27:49Z
+boys-basketball,2026-27,regular,2026-12-10,Mardela,Snow Hill,41,80,Snow Hill,completed,,1A,East II,,,,,,,1084,2026-12-11T14:13:29Z
+boys-basketball,2026-27,regular,2026-12-10,Mountain Ridge,Private-Global Vision Christian School Broadfording,53,42,Mountain Ridge,completed,,1A,West I,,,,,,,49,2026-12-11T01:53:00Z
+boys-basketball,2026-27,regular,2026-12-10,North Caroline,Kent Island,59,65,Kent Island,completed,,2A,East II,,,,,,,1015,2026-12-11T13:51:06Z
+boys-basketball,2026-27,regular,2026-12-10,North Dorchester,Easton,67,91,Easton,completed,,1A,East I,,,,,,,923,2026-12-11T00:24:58Z
+boys-basketball,2026-27,regular,2026-12-10,Oakdale,Gov. Thomas Johnson,70,78,Gov. Thomas Johnson,completed,,3A,West I,,,,,,,71,2026-12-11T12:23:56Z
+boys-basketball,2026-27,regular,2026-12-10,Queen Anne's,Kent County,52,44,Queen Anne's,completed,,2A,East II,,,,,,,1070,2026-12-14T12:44:28Z
+boys-basketball,2026-27,regular,2026-12-10,Reginald Lewis,Southwestern,50,48,Reginald Lewis,completed,,1A,North II,,,,,,true,508,2026-12-11T18:36:09Z
+boys-basketball,2026-27,regular,2026-12-10,Smithsburg,Williamsport,46,43,Smithsburg,completed,,1A,West II,,,,,,,279,2026-12-11T15:14:14Z
+boys-basketball,2026-27,regular,2026-12-10,South Carroll,Boonsboro,64,65,Boonsboro,completed,,1A,West II,,,,,,true,186,2026-12-11T11:55:07Z
+boys-basketball,2026-27,regular,2026-12-11,Allegany,PA - McConnellsburg,42,53,PA - McConnellsburg,completed,,1A,West I,,,,,,,3,2026-12-12T13:51:08Z
+boys-basketball,2026-27,regular,2026-12-11,Annapolis,Crofton,27,45,Crofton,completed,,4A,East II,,,,,,true,970,2026-12-12T01:38:12Z
+boys-basketball,2026-27,regular,2026-12-11,Arundel,Meade,71,76,Meade,completed,,3A,East II,,,,,,,993,2026-12-12T02:26:08Z
+boys-basketball,2026-27,regular,2026-12-11,Bohemia Manor,Perryville,58,69,Perryville,completed,,1A,East I,,,,,,,876,2026-12-12T01:21:52Z
+boys-basketball,2026-27,regular,2026-12-11,Boonsboro,North Hagerstown,51,77,North Hagerstown,completed,,1A,West II,,,,,,,257,2026-12-12T03:47:36Z
+boys-basketball,2026-27,regular,2026-12-11,C. Milton Wright,North Harford,81,21,C. Milton Wright,completed,,2A,East I,,,,,,true,946,2026-12-12T12:30:02Z
+boys-basketball,2026-27,regular,2026-12-11,CMIT - South,Duval,56,59,Duval,completed,,1A,South II,,,,,,true,785,2026-12-15T15:41:27Z
+boys-basketball,2026-27,regular,2026-12-11,Calvert,Huntingtown,33,51,Huntingtown,completed,,2A,South II,,,,,,,715,2026-12-22T16:36:02Z
+boys-basketball,2026-27,regular,2026-12-11,Catoctin,South Hagerstown,53,45,Catoctin,completed,,1A,West II,,,,,,,233,2026-12-12T13:59:16Z
+boys-basketball,2026-27,regular,2026-12-11,Century,Middletown,36,47,Middletown,completed,,2A,West I,,,,,,,3,2026-12-12T03:51:05Z
+boys-basketball,2026-27,regular,2026-12-11,Chesapeake Science Point,Central,57,58,Central,completed,,1A,South I,,,,,,,601,2026-12-13T15:29:23Z
+boys-basketball,2026-27,regular,2026-12-11,Chesapeake-AA,Northeast-AA,59,69,Northeast-AA,completed,,3A,East I,,,,,,,853,2026-12-14T14:37:25Z
+boys-basketball,2026-27,regular,2026-12-11,Chesapeake-B,Eastern Tech,43,56,Eastern Tech,completed,,2A,North II,,,,,,,508,2026-12-12T00:21:22Z
+boys-basketball,2026-27,regular,2026-12-11,Chopticon,Leonardtown,61,63,Leonardtown,completed,,3A,South II,,,,,,,809,2026-12-12T11:10:13Z
+boys-basketball,2026-27,regular,2026-12-11,Clear Spring,Brunswick,47,86,Brunswick,completed,,1A,West I,,,,,,,118,2026-12-18T20:38:05Z
+boys-basketball,2026-27,regular,2026-12-11,Col. Zadok Magruder,Northwest,60,51,Col. Zadok Magruder,completed,,3A,West II,,,,,,,141,2026-12-12T13:06:43Z
+boys-basketball,2026-27,regular,2026-12-11,Colonel Richardson,Mardela,46,67,Mardela,completed,,1A,East I,,,,,,,947,2026-12-12T10:30:55Z
+boys-basketball,2026-27,regular,2026-12-11,Crisfield,Stephen Decatur,46,52,Stephen Decatur,completed,,1A,East II,,,,,,,1038,2026-12-14T13:10:16Z
+boys-basketball,2026-27,regular,2026-12-11,Damascus,Sherwood,28,60,Sherwood,completed,,3A,West II,,,,,,,163,2026-12-14T13:15:37Z
+boys-basketball,2026-27,regular,2026-12-11,Digital Harbor,Woodlawn,45,50,Woodlawn,completed,,3A,East I,,,,,,true,946,2026-12-12T22:59:07Z
+boys-basketball,2026-27,regular,2026-12-11,Dundalk,Kenwood,41,61,Kenwood,completed,,4A,North I,,,,,,,300,2026-12-13T12:13:41Z
+boys-basketball,2026-27,regular,2026-12-11,Elkton,Rising Sun,71,63,Elkton,completed,,2A,East I,,,,,,,877,2026-12-12T12:51:49Z
+boys-basketball,2026-27,regular,2026-12-11,Fallston,Aberdeen,46,47,Aberdeen,completed,,2A,East I,,,,,,,970,2026-12-12T12:04:23Z
+boys-basketball,2026-27,regular,2026-12-11,Francis Scott Key,River Hill,50,32,Francis Scott Key,completed,,1A,West II,,,,,,,163,2026-12-12T12:35:18Z
+boys-basketball,2026-27,regular,2026-12-11,Franklin,Dulaney,45,47,Dulaney,completed,,3A,North II,,,,,,true,462,2026-12-14T16:28:33Z
+boys-basketball,2026-27,regular,2026-12-11,Glen Burnie,North County,49,38,Glen Burnie,completed,,4A,East I,,,,,,,830,2026-12-15T02:56:00Z
+boys-basketball,2026-27,regular,2026-12-11,Glenelg,Atholton,59,78,Atholton,completed,,2A,West II,,,,,,,165,2026-12-14T14:07:32Z
+boys-basketball,2026-27,regular,2026-12-11,Gwynn Park,Potomac,65,23,Gwynn Park,completed,,2A,South I,,,,,,true,670,2026-12-12T10:37:46Z
+boys-basketball,2026-27,regular,2026-12-11,Harford Tech,Edgewood,65,49,Harford Tech,completed,,1A,North I,,,,,,,370,2026-12-16T23:10:47Z
+boys-basketball,2026-27,regular,2026-12-11,Henry E. Lackey,Eleanor Roosevelt,53,45,Henry E. Lackey,completed,,2A,South II,,,,,,,762,2026-12-12T02:42:32Z
+boys-basketball,2026-27,regular,2026-12-11,Hereford,Owings Mills,60,27,Hereford,completed,,2A,North I,,,,,,,279,2026-12-12T00:18:09Z
+boys-basketball,2026-27,regular,2026-12-11,Huntingtown,Northern-C,72,46,Huntingtown,completed,,2A,South II,,,,,,,740,2026-12-12T01:49:37Z
+boys-basketball,2026-27,regular,2026-12-11,James Hubert Blake,Montgomery Blair,74,36,James Hubert Blake,completed,,4A,North II,,,,,,,440,2026-12-12T03:03:56Z
+boys-basketball,2026-27,regular,2026-12-11,Lansdowne,New Town,31,65,New Town,completed,,2A,North I,,,,,,,302,2026-12-12T01:16:35Z
+boys-basketball,2026-27,regular,2026-12-11,McDonough,St. Charles,48,44,St. Charles,completed,,2A,South II,,,,,,true,808,2026-12-15T12:59:29Z
+boys-basketball,2026-27,regular,2026-12-11,North East-C,ASPIRA Academy (DE),56,54,North East-C,completed,,2A,East I,,,,,,,900,2026-12-16T13:14:39Z
+boys-basketball,2026-27,regular,2026-12-11,Northern-G,Hancock,81,51,Northern-G,completed,,1A,West I,,,,,,true,71,2026-12-12T01:51:43Z
+boys-basketball,2026-27,regular,2026-12-11,Northwood,Watkins Mill,44,57,Watkins Mill,completed,,3A,West II,,,,,,,187,2026-12-15T13:00:48Z
+boys-basketball,2026-27,regular,2026-12-11,Old Mill,Severn Run,47,68,Severn Run,completed,,3A,East II,,,,,,,1014,2026-12-14T13:02:22Z
+boys-basketball,2026-27,regular,2026-12-11,Patterson Mill,Bel Air,56,29,Patterson Mill,completed,,1A,North I,,,,,,,439,2026-12-13T19:06:55Z
+boys-basketball,2026-27,regular,2026-12-11,Patuxent,Calvert,35,62,Calvert,completed,,1A,South II,,,,,,,854,2026-12-12T01:45:14Z
+boys-basketball,2026-27,regular,2026-12-11,Paul Laurence Dunbar,Milford Mill Academy,43,59,Milford Mill Academy,completed,,2A,North II,,,,,,,439,2026-12-14T03:02:51Z
+boys-basketball,2026-27,regular,2026-12-11,Pikesville,SEED School,44,47,SEED School,completed,,1A,North I,,,,,,,325,2026-12-12T01:56:05Z
+boys-basketball,2026-27,regular,2026-12-11,Quince Orchard,Springbrook,61,67,Springbrook,completed,,4A,West II,,,,,,,186,2026-12-12T22:27:49Z
+boys-basketball,2026-27,regular,2026-12-11,Rockville,Thomas S. Wootton,28,56,Thomas S. Wootton,completed,,3A,West II,,,,,,,210,2026-12-12T02:00:00Z
+boys-basketball,2026-27,regular,2026-12-11,SEED School,Towson,,,,scheduled,,1A,South I,,,,,,,715,2026-12-08T18:49:23Z
+boys-basketball,2026-27,regular,2026-12-11,Seneca Valley,Gaithersburg,64,59,Seneca Valley,completed,,4A,West I,,,,,,,118,2026-12-14T13:29:16Z
+boys-basketball,2026-27,regular,2026-12-11,Severna Park,Broadneck,42,51,Broadneck,completed,,4A,East I,,,,,,true,922,2026-12-14T12:05:42Z
+boys-basketball,2026-27,regular,2026-12-11,Southern-AA,South River,73,64,Southern-AA,completed,,2A,West II,,,,,,,141,2026-12-12T03:31:58Z
+boys-basketball,2026-27,regular,2026-12-11,Southern-G,WV - Elkins,35,57,WV - Elkins,completed,,1A,West I,,,,,,,94,2026-12-12T02:00:01Z
+boys-basketball,2026-27,regular,2026-12-11,Sparrows Point,Patapsco,58,50,Sparrows Point,completed,,2A,North II,,,,,,,555,2026-12-14T15:12:05Z
+boys-basketball,2026-27,regular,2026-12-11,Thomas Stone,Westlake,43,51,Westlake,completed,,2A,South II,,,,,,,832,2026-12-12T11:46:13Z
+boys-basketball,2026-27,regular,2026-12-11,Towson,Perry Hall,,,,scheduled,,3A,North I,,,,,,,347,2026-12-07T21:31:46Z
+boys-basketball,2026-27,regular,2026-12-11,Urbana,Clarksburg,67,41,Urbana,completed,,4A,West I,,,,,,,26,2026-12-12T16:17:10Z
+boys-basketball,2026-27,regular,2026-12-11,Walkersville,Linganore,38,61,Linganore,completed,,2A,West I,,,,,,,72,2026-12-12T01:24:55Z
+boys-basketball,2026-27,regular,2026-12-11,Walter Johnson,Richard Montgomery,85,53,Walter Johnson,completed,,4A,West II,,,,,,,233,2026-12-12T17:34:24Z
+boys-basketball,2026-27,regular,2026-12-11,Washington,Wicomico,36,57,Wicomico,completed,,1A,East II,,,,,,,1061,2026-12-12T00:38:44Z
+boys-basketball,2026-27,regular,2026-12-11,Westminster,Private- Gerstell Academy,48,54,Private- Gerstell Academy,completed,,3A,West I,,,,,,,3,2026-12-12T02:05:31Z
+boys-basketball,2026-27,regular,2026-12-11,Wheaton,Paint Branch,48,67,Paint Branch,completed,,4A,North II,,,,,,,532,2026-12-16T16:19:00Z
+boys-basketball,2026-27,regular,2026-12-11,Winston Churchill,John F. Kennedy,48,55,John F. Kennedy,completed,,4A,West II,,,,,,,256,2026-12-12T18:42:23Z
+boys-basketball,2026-27,regular,2026-12-11,Winters Mill,Reservoir,67,45,Winters Mill,completed,,2A,North I,,,,,,,394,2026-12-12T01:07:33Z
+boys-basketball,2026-27,regular,2026-12-12,Catonsville,Woodlawn,54,50,Catonsville,completed,,3A,North II,,,,,,,441,2026-12-12T21:36:20Z
+boys-basketball,2026-27,regular,2026-12-12,Crossland,Suitland HS,52,48,Crossland,completed,,2A,South I,,,,,,,579,2026-12-12T23:43:36Z
+boys-basketball,2026-27,regular,2026-12-12,Edmondson-Westside,Kenwood,56,34,Edmondson-Westside,completed,,1A,South I,,,,,,,670,2026-12-14T13:50:07Z
+boys-basketball,2026-27,regular,2026-12-12,Fort Hill,PA- Windber,51,35,Fort Hill,completed,,1A,West I,,,,,,,24,2026-12-14T15:44:20Z
+boys-basketball,2026-27,regular,2026-12-12,Frederick,Good Counsel,44,62,Good Counsel,completed,,3A,West I,,,,,,,25,2026-12-13T02:26:53Z
+boys-basketball,2026-27,regular,2026-12-12,Gov. Thomas Johnson,Tuscarora VA,69,61,Gov. Thomas Johnson,completed,,4A,West I,,,,,,,3,2026-12-12T20:14:15Z
+boys-basketball,2026-27,regular,2026-12-12,Green Street Academy,Dulaney,62,51,Green Street Academy,completed,,1A,South I,,,,,,,648,2026-12-13T14:26:32Z
+boys-basketball,2026-27,regular,2026-12-12,Lake Clifton,Dundalk,70,19,Lake Clifton,completed,,1A,North II,,,,,,true,554,2026-12-14T13:50:09Z
+boys-basketball,2026-27,regular,2026-12-12,Largo,VA- Gainsville,59,65,VA- Gainsville,completed,,3A,South II,,,,,,,739,2026-12-17T18:31:22Z
+boys-basketball,2026-27,regular,2026-12-12,Loch Raven,Reginald Lewis,67,50,Loch Raven,completed,,1A,North I,,,,,,,301,2026-12-12T16:16:40Z
+boys-basketball,2026-27,regular,2026-12-12,New Town,DC-maret,50,40,New Town,completed,,3A,North II,,,,,,,485,2026-12-13T01:11:13Z
+boys-basketball,2026-27,regular,2026-12-12,North Caroline,MD-St. Peter & Paul,47,68,MD-St. Peter & Paul,completed,,2A,East II,,,,,,,1016,2026-12-13T21:43:44Z
+boys-basketball,2026-27,regular,2026-12-12,Overlea,Baltimore City College,49,50,Baltimore City College,completed,,3A,North I,,,,,,,302,2026-12-14T11:45:05Z
+boys-basketball,2026-27,regular,2026-12-12,Parkville,Mergenthaler,76,38,Parkville,completed,,4A,North I,,,,,,,348,2026-12-14T12:54:42Z
+boys-basketball,2026-27,regular,2026-12-12,Patterson,Kipp DC College Prep,50,54,Kipp DC College Prep,completed,,3A,East I,,,,,,,970,2026-12-12T22:05:28Z
+boys-basketball,2026-27,regular,2026-12-12,Randallstown,Baltimore Polytechnic,36,69,Baltimore Polytechnic,completed,,2A,North I,,,,,,true,347,2026-12-15T15:19:20Z
+boys-basketball,2026-27,regular,2026-12-12,SEED School,St. Paul's,,,,scheduled,,1A,South I,,,,,,,716,2026-12-08T18:49:23Z
+boys-basketball,2026-27,regular,2026-12-12,Sparrows Point,Benjamin Franklin,,,,scheduled,Postponed,2A,North II,,,,,,,556,2026-12-14T15:12:05Z
+boys-basketball,2026-27,regular,2026-12-12,Suitland,Crossland,48,52,Crossland,completed,,4A,South II,,,,,,,809,2026-12-14T14:25:57Z
+boys-basketball,2026-27,regular,2026-12-12,Tuscarora,"St. Johns - Frederick, MD non - mpssaa",74,51,Tuscarora,completed,,3A,West I,,,,,,,95,2026-12-13T13:02:45Z
+boys-basketball,2026-27,regular,2026-12-14,Albert Einstein,Springbrook,46,66,Springbrook,completed,,4A,North II,,,,,,,417,2026-12-15T13:47:49Z
+boys-basketball,2026-27,regular,2026-12-14,Atholton,Reservoir,70,43,Atholton,completed,,3A,South I,,,,,,,579,2026-12-15T14:12:17Z
+boys-basketball,2026-27,regular,2026-12-14,Bethesda-CC,Walt Whitman,54,43,Bethesda-CC,completed,,4A,West II,,,,,,,141,2026-12-15T01:52:32Z
+boys-basketball,2026-27,regular,2026-12-14,Calvert,VA- Colonial Beach,76,28,Calvert,completed,,2A,South II,,,,,,,717,2026-12-22T16:36:02Z
+boys-basketball,2026-27,regular,2026-12-14,Catonsville,Crofton,47,42,Catonsville,completed,,3A,North II,,,,,,,442,2026-12-15T00:10:19Z
+boys-basketball,2026-27,regular,2026-12-14,Centennial,Gov. Thomas Johnson,40,79,,completed,,3A,North II,,,,,,,510,2026-11-16T18:07:51Z
+boys-basketball,2026-27,regular,2026-12-14,Chesapeake Science Point,Leonardtown,28,80,Leonardtown,completed,,1A,South I,,,,,,true,602,2026-12-15T13:16:58Z
+boys-basketball,2026-27,regular,2026-12-14,Clarksburg,Paint Branch,46,48,Paint Branch,completed,,4A,West I,,,,,,,73,2026-12-15T03:03:28Z
+boys-basketball,2026-27,regular,2026-12-14,Col. Zadok Magruder,Walter Johnson,77,73,Col. Zadok Magruder,completed,,3A,West II,,,,,,,142,2026-12-15T15:58:44Z
+boys-basketball,2026-27,regular,2026-12-14,Coppin Academy,Washington Leadership,39,78,Washington Leadership,completed,,1A,North II,,,,,,,486,2026-12-15T00:16:00Z
+boys-basketball,2026-27,regular,2026-12-14,Crisfield,Wicomico,59,45,Crisfield,completed,,1A,East II,,,,,,,1039,2026-12-15T12:53:48Z
+boys-basketball,2026-27,regular,2026-12-14,Damascus,Thomas S. Wootton,58,66,Thomas S. Wootton,completed,,3A,West II,,,,,,,164,2026-12-15T14:33:27Z
+boys-basketball,2026-27,regular,2026-12-14,Fallston,Dulaney,63,55,Fallston,completed,,2A,East I,,,,,,,971,2026-12-15T12:10:35Z
+boys-basketball,2026-27,regular,2026-12-14,Frederick,South Hagerstown,65,47,Frederick,completed,,3A,West I,,,,,,,26,2026-12-16T14:26:05Z
+boys-basketball,2026-27,regular,2026-12-14,Gaithersburg,Quince Orchard,40,47,Quince Orchard,completed,,4A,West II,,,,,,,165,2026-12-15T23:47:51Z
+boys-basketball,2026-27,regular,2026-12-14,Green Street Academy,Severna Park,49,73,Severna Park,completed,,1A,South I,,,,,,true,649,2026-12-15T01:32:07Z
+boys-basketball,2026-27,regular,2026-12-14,Hammond,Wilde Lake,70,82,Wilde Lake,completed,,2A,West II,,,,,,,188,2026-12-15T01:10:13Z
+boys-basketball,2026-27,regular,2026-12-14,Hancock,WV - Paw Paw,63,68,WV - Paw Paw,completed,,1A,West I,,,,,,,141,2026-12-18T13:56:09Z
+boys-basketball,2026-27,regular,2026-12-14,Howard,Guilford Park,44,48,Guilford Park,completed,,3A,North II,,,,,,,532,2026-12-15T12:52:54Z
+boys-basketball,2026-27,regular,2026-12-14,International HS at Largo,Crossland,14,71,Crossland,completed,,1A,South II,,,,,,true,831,2026-12-16T16:10:36Z
+boys-basketball,2026-27,regular,2026-12-14,John F. Kennedy,Richard Montgomery,50,47,John F. Kennedy,completed,,4A,North II,,,,,,,464,2026-12-15T17:55:52Z
+boys-basketball,2026-27,regular,2026-12-14,La Plata,Potomac,,,,scheduled,Postponed,2A,South II,,,,,,,786,2026-12-14T15:26:27Z
+boys-basketball,2026-27,regular,2026-12-14,Lansdowne,Patapsco,38,58,Patapsco,completed,,2A,North I,,,,,,,303,2026-12-15T04:20:25Z
+boys-basketball,2026-27,regular,2026-12-14,Laurel,Broadneck,57,75,Broadneck,completed,,4A,South I,,,,,,,649,2026-12-16T02:04:44Z
+boys-basketball,2026-27,regular,2026-12-14,Linganore,Seneca Valley,53,61,Seneca Valley,completed,,3A,West I,,,,,,,48,2026-12-15T01:55:59Z
+boys-basketball,2026-27,regular,2026-12-14,Marriotts Ridge,Oakland Mills,31,32,,completed,,3A,North II,,,,,,,556,2026-11-23T15:47:06Z
+boys-basketball,2026-27,regular,2026-12-14,North Caroline,Glen Burnie,53,69,Glen Burnie,completed,,2A,East II,,,,,,,1017,2026-12-15T04:09:21Z
+boys-basketball,2026-27,regular,2026-12-14,North Dorchester,Arcadia,58,74,Arcadia,completed,,1A,East I,,,,,,,924,2026-12-15T11:23:19Z
+boys-basketball,2026-27,regular,2026-12-14,Northern-C,Indian Creek School,70,63,Northern-C,completed,,3A,East II,,,,,,,1062,2026-12-15T01:06:47Z
+boys-basketball,2026-27,regular,2026-12-14,Northwood,Rockville,53,63,Rockville,completed,,3A,West II,,,,,,true,188,2026-12-15T13:51:34Z
+boys-basketball,2026-27,regular,2026-12-14,Patuxent,Southern-AA,31,74,Southern-AA,completed,,1A,South II,,,,,,,855,2026-12-15T00:36:50Z
+boys-basketball,2026-27,regular,2026-12-14,Paul Laurence Dunbar,Edgewood,47,45,Paul Laurence Dunbar,completed,,2A,North II,,,,,,,440,2026-12-15T14:54:31Z
+boys-basketball,2026-27,regular,2026-12-14,Pikesville,Forest Park,54,46,Pikesville,completed,,1A,North I,,,,,,,326,2026-12-15T01:46:35Z
+boys-basketball,2026-27,regular,2026-12-14,Poolesville,Sherwood,41,61,Sherwood,completed,,2A,West I,,,,,,,95,2026-12-15T02:12:09Z
+boys-basketball,2026-27,regular,2026-12-14,River Hill,Mount Hebron,38,43,Mount Hebron,completed,,2A,West II,,,,,,,235,2026-12-15T14:30:05Z
+boys-basketball,2026-27,regular,2026-12-14,South Carroll,Westminster,59,47,South Carroll,completed,,1A,West II,,,,,,,187,2026-12-15T13:35:41Z
+boys-basketball,2026-27,regular,2026-12-14,Towson,Parkdale,65,41,Towson,completed,,3A,North I,,,,,,,348,2026-12-15T01:27:08Z
+boys-basketball,2026-27,regular,2026-12-14,Western Tech,Chesapeake-AA,56,65,Chesapeake-AA,completed,,1A,North I,,,,,,true,349,2026-12-15T16:20:26Z
+boys-basketball,2026-27,regular,2026-12-14,Westlake,St. Charles,35,61,St. Charles,completed,,2A,South II,,,,,,true,856,2026-12-15T14:31:04Z
+boys-basketball,2026-27,regular,2026-12-14,Wheaton,Montgomery Blair,62,64,Montgomery Blair,completed,,4A,North II,,,,,,,533,2026-12-16T16:19:00Z
+boys-basketball,2026-27,regular,2026-12-15,Aberdeen,Bel Air,62,20,Aberdeen,completed,,3A,North I,,,,,,,372,2026-12-16T01:16:22Z
+boys-basketball,2026-27,regular,2026-12-15,Allegany,WV - Hampshire,69,35,Allegany,completed,,1A,West I,,,,,,,4,2026-12-16T01:55:39Z
+boys-basketball,2026-27,regular,2026-12-15,Baltimore Polytechnic,Old Mill,71,31,Baltimore Polytechnic,completed,,3A,East I,,,,,,,925,2026-12-16T16:48:32Z
+boys-basketball,2026-27,regular,2026-12-15,Bladensburg,Bowie,66,70,,completed,,4A,South I,,,,,,,695,2026-12-01T17:32:09Z
+boys-basketball,2026-27,regular,2026-12-15,Brunswick,Walkersville,72,47,Brunswick,completed,,1A,West II,,,,,,,211,2026-12-16T01:17:47Z
+boys-basketball,2026-27,regular,2026-12-15,CMIT - North,Largo,17,72,Largo,completed,,1A,South II,,,,,,,761,2026-12-16T10:22:21Z
+boys-basketball,2026-27,regular,2026-12-15,CMIT - South,Surrattsville,37,68,,completed,,1A,South II,,,,,,,786,2026-11-23T15:04:28Z
+boys-basketball,2026-27,regular,2026-12-15,Central,Gwynn Park,48,73,Gwynn Park,completed,,1A,South II,,,,,,,741,2026-12-16T03:22:35Z
+boys-basketball,2026-27,regular,2026-12-15,Century,Westminster,51,48,Century,completed,,2A,West I,,,,,,,4,2026-12-16T01:28:03Z
+boys-basketball,2026-27,regular,2026-12-15,Clear Spring,Catoctin,59,44,,completed,,1A,West I,,,,,,,119,2026-12-14T16:20:49Z
+boys-basketball,2026-27,regular,2026-12-15,College Park Academy,Oxon Hill,27,83,Oxon Hill,completed,,1A,South II,,,,,,,809,2026-12-16T13:58:04Z
+boys-basketball,2026-27,regular,2026-12-15,Dr. Henry A. Wise,Duval,73,82,Duval,completed,,4A,South II,,,,,,,739,2026-12-16T15:17:00Z
+boys-basketball,2026-27,regular,2026-12-15,Edgewood,Mergenthaler,50,54,Mergenthaler,completed,,3A,North I,,,,,,,419,2026-12-17T13:55:50Z
+boys-basketball,2026-27,regular,2026-12-15,Edmondson-Westside,Long Reach,90,44,Edmondson-Westside,completed,,1A,South I,,,,,,,671,2026-12-16T13:51:34Z
+boys-basketball,2026-27,regular,2026-12-15,Elkton,North East-C,76,40,Elkton,completed,,2A,East I,,,,,,,878,2026-12-16T02:14:32Z
+boys-basketball,2026-27,regular,2026-12-15,Fairmont Heights,Potomac,67,79,,completed,,2A,South I,,,,,,,602,2026-12-09T01:12:50Z
+boys-basketball,2026-27,regular,2026-12-15,Fort Hill,WV- University,58,88,WV- University,completed,,1A,West I,,,,,,,25,2026-12-16T12:09:41Z
+boys-basketball,2026-27,regular,2026-12-15,Francis Scott Key,Manchester Valley,39,52,Manchester Valley,completed,,1A,West II,,,,,,,164,2026-12-16T12:54:03Z
+boys-basketball,2026-27,regular,2026-12-15,Frederick Douglass-PG,Friendly,65,61,Frederick Douglass-PG,completed,,2A,South I,,,,,,true,625,2026-12-16T02:10:20Z
+boys-basketball,2026-27,regular,2026-12-15,Gov. Thomas Johnson,Urbana,77,74,Gov. Thomas Johnson,completed,,4A,West I,,,,,,,5,2026-12-16T02:13:19Z
+boys-basketball,2026-27,regular,2026-12-15,Harford Tech,North Harford,63,43,Harford Tech,completed,,1A,North I,,,,,,true,371,2026-12-16T23:10:47Z
+boys-basketball,2026-27,regular,2026-12-15,Havre de Grace,C. Milton Wright,70,68,Havre de Grace,completed,,1A,North I,,,,,,,395,2026-12-16T12:33:48Z
+boys-basketball,2026-27,regular,2026-12-15,High Point,Charles H. Flowers,11,118,,completed,,4A,South I,,,,,,,625,2026-12-15T20:39:34Z
+boys-basketball,2026-27,regular,2026-12-15,Huntingtown,Meade,30,67,Meade,completed,,2A,South II,,,,,,,742,2026-12-16T11:09:08Z
+boys-basketball,2026-27,regular,2026-12-15,Joppatowne,Patterson Mill,42,59,Patterson Mill,completed,,1A,North I,,,,,,true,418,2026-12-16T11:24:48Z
+boys-basketball,2026-27,regular,2026-12-15,Kent County,North Caroline,66,70,North Caroline,completed,,1A,East I,,,,,,,970,2026-12-16T13:04:52Z
+boys-basketball,2026-27,regular,2026-12-15,Lake Clifton,BARD,69,4,Lake Clifton,completed,,1A,North II,,,,,,,555,2026-12-16T14:18:04Z
+boys-basketball,2026-27,regular,2026-12-15,Laurel,Northwestern,80,46,Laurel,completed,,4A,South I,,,,,,true,650,2026-12-16T02:06:03Z
+boys-basketball,2026-27,regular,2026-12-15,Middletown,Williamsport,50,42,Middletown,completed,,2A,West I,,,,,,,49,2026-12-16T01:38:20Z
+boys-basketball,2026-27,regular,2026-12-15,North Dorchester,Cambridge-South Dorchester,42,70,Cambridge-South Dorchester,completed,,1A,East I,,,,,,,925,2026-12-16T02:30:03Z
+boys-basketball,2026-27,regular,2026-12-15,North Point,Bishop McNamara,57,84,Bishop McNamara,completed,,4A,East II,,,,,,,1041,2026-12-16T15:44:55Z
+boys-basketball,2026-27,regular,2026-12-15,Parkdale,Suitland,59,38,Parkdale,completed,,4A,South II,,,,,,,786,2026-12-16T02:55:59Z
+boys-basketball,2026-27,regular,2026-12-15,Perryville,Rising Sun,78,53,,completed,,1A,East I,,,,,,,901,2026-11-30T16:36:35Z
+boys-basketball,2026-27,regular,2026-12-15,Pocomoke,Stephen Decatur,67,76,Stephen Decatur,completed,,1A,East II,,,,,,,1107,2026-12-16T17:22:23Z
+boys-basketball,2026-27,regular,2026-12-15,Queen Anne's,Easton,44,50,Easton,completed,,2A,East II,,,,,,,1062,2026-12-16T12:36:24Z
+boys-basketball,2026-27,regular,2026-12-15,SEED School,Digital Harbor,78,52,,completed,,1A,South I,,,,,,,717,2026-12-08T18:49:23Z
+boys-basketball,2026-27,regular,2026-12-15,Snow Hill,James M. Bennett,41,80,James M. Bennett,completed,,1A,East II,,,,,,true,1131,2026-12-17T13:10:49Z
+boys-basketball,2026-27,regular,2026-12-15,South Carroll,Liberty,47,52,Liberty,completed,,1A,West II,,,,,,true,188,2026-12-16T13:07:05Z
+boys-basketball,2026-27,regular,2026-12-15,Southern-G,WV - Keyser,34,60,WV - Keyser,completed,,1A,West I,,,,,,,95,2026-12-16T05:19:37Z
+boys-basketball,2026-27,regular,2026-12-15,St. Michael's,Kent Island,37,72,,completed,,1A,East I,,,,,,,993,2026-11-18T03:52:18Z
+boys-basketball,2026-27,regular,2026-12-15,Tuscarora,North Hagerstown,80,84,North Hagerstown,completed,,3A,West I,,,,,,,96,2026-12-15T12:31:50Z
+boys-basketball,2026-27,regular,2026-12-15,Washington,Mardela,40,53,Mardela,completed,,1A,East II,,,,,,,1062,2026-12-17T12:29:55Z
+boys-basketball,2026-27,regular,2026-12-15,Winters Mill,North County,53,26,Winters Mill,completed,,2A,North I,,,,,,,395,2026-12-16T01:23:39Z
+boys-basketball,2026-27,regular,2026-12-16,Bethesda-CC,Montgomery Blair,54,38,Bethesda-CC,completed,,4A,West II,,,,,,,142,2026-12-17T01:42:55Z
+boys-basketball,2026-27,regular,2026-12-16,Boonsboro,Smithsburg,66,37,Boonsboro,completed,,1A,West II,,,,,,,258,2026-12-17T02:08:41Z
+boys-basketball,2026-27,regular,2026-12-16,Calvert,Leonardtown,62,87,Leonardtown,completed,,2A,South II,,,,,,,718,2026-12-22T16:36:02Z
+boys-basketball,2026-27,regular,2026-12-16,Carver A&T,Perry Hall,38,71,Perry Hall,completed,,2A,North II,,,,,,,486,2026-12-17T13:19:06Z
+boys-basketball,2026-27,regular,2026-12-16,Catonsville,Woodlawn,43,47,Woodlawn,completed,,3A,North II,,,,,,,443,2026-12-17T02:34:28Z
+boys-basketball,2026-27,regular,2026-12-16,Centennial,Marriotts Ridge,,,,scheduled,,3A,North II,,,,,,,511,2026-11-16T18:07:51Z
+boys-basketball,2026-27,regular,2026-12-16,Chesapeake-B,Patapsco,54,60,Patapsco,completed,,2A,North II,,,,,,,509,2026-12-17T15:48:52Z
+boys-basketball,2026-27,regular,2026-12-16,Chopticon,Great Mills,48,85,Great Mills,completed,,3A,South II,,,,,,,810,2026-12-17T13:45:00Z
+boys-basketball,2026-27,regular,2026-12-16,Col. Zadok Magruder,James Hubert Blake,69,60,Col. Zadok Magruder,completed,,3A,West II,,,,,,,143,2026-12-17T14:01:03Z
+boys-basketball,2026-27,regular,2026-12-16,Eastern Tech,Dundalk,44,57,Dundalk,completed,,2A,North II,,,,,,,532,2026-12-17T14:27:53Z
+boys-basketball,2026-27,regular,2026-12-16,Elkton,Aberdeen,41,42,Aberdeen,completed,,2A,East I,,,,,,true,879,2026-12-17T11:24:01Z
+boys-basketball,2026-27,regular,2026-12-16,Glenelg,Mount Hebron,45,41,Glenelg,completed,,2A,West II,,,,,,true,166,2026-12-17T13:55:26Z
+boys-basketball,2026-27,regular,2026-12-16,Hammond,Atholton,63,69,Atholton,completed,,2A,West II,,,,,,,189,2026-12-17T01:02:51Z
+boys-basketball,2026-27,regular,2026-12-16,Hereford,Randallstown,31,55,Randallstown,completed,,2A,North I,,,,,,,280,2026-12-17T03:50:04Z
+boys-basketball,2026-27,regular,2026-12-16,Howard,Reservoir,44,61,Reservoir,completed,,3A,North II,,,,,,,533,2026-12-17T01:09:02Z
+boys-basketball,2026-27,regular,2026-12-16,La Plata,Annapolis,56,33,La Plata,completed,,2A,South II,,,,,,,787,2026-12-17T14:58:47Z
+boys-basketball,2026-27,regular,2026-12-16,Lansdowne,Milford Mill Academy,42,64,Milford Mill Academy,completed,,2A,North I,,,,,,true,304,2026-12-17T02:38:42Z
+boys-basketball,2026-27,regular,2026-12-16,Linganore,Oakdale,57,61,Oakdale,completed,,3A,West I,,,,,,,49,2026-12-17T12:07:18Z
+boys-basketball,2026-27,regular,2026-12-16,Loch Raven,Overlea,24,75,Overlea,completed,,1A,North I,,,,,,,302,2026-12-17T00:08:15Z
+boys-basketball,2026-27,regular,2026-12-16,Long Reach,Guilford Park,69,68,Long Reach,completed,,2A,West II,,,,,,,212,2026-12-17T14:40:52Z
+boys-basketball,2026-27,regular,2026-12-16,Manchester Valley,Northeast-AA,59,62,Northeast-AA,completed,,2A,North I,,,,,,,372,2026-12-17T12:54:41Z
+boys-basketball,2026-27,regular,2026-12-16,Mardela,Washington,53,40,Mardela,completed,,1A,East II,,,,,,,1086,2026-12-17T12:43:36Z
+boys-basketball,2026-27,regular,2026-12-16,McDonough,VA- Langley,73,62,McDonough,completed,,2A,South II,,,,,,,809,2026-12-17T00:51:56Z
+boys-basketball,2026-27,regular,2026-12-16,Northern-G,PA-Turkeyfoot,35,68,PA-Turkeyfoot,completed,,1A,West I,,,,,,,72,2026-12-17T13:31:13Z
+boys-basketball,2026-27,regular,2026-12-16,Northwest,Seneca Valley,36,53,,completed,,4A,West I,,,,,,,96,2026-11-24T23:23:20Z
+boys-basketball,2026-27,regular,2026-12-16,Northwood,John F. Kennedy,24,89,John F. Kennedy,completed,,3A,West II,,,,,,true,189,2026-12-18T13:09:16Z
+boys-basketball,2026-27,regular,2026-12-16,Owings Mills,Franklin,46,65,Franklin,completed,,2A,North I,,,,,,,326,2026-12-16T23:43:39Z
+boys-basketball,2026-27,regular,2026-12-16,Parkside,Broadneck,64,70,Broadneck,completed,,2A,East II,,,,,,,1107,2026-12-17T02:04:09Z
+boys-basketball,2026-27,regular,2026-12-16,Perry Hall,Carver Vocational-Technical,71,36,Perry Hall,completed,,4A,North I,,,,,,,373,2026-12-16T23:39:55Z
+boys-basketball,2026-27,regular,2026-12-16,Pikesville,Dulaney,58,36,Pikesville,completed,,1A,North I,,,,,,,327,2026-12-17T14:48:45Z
+boys-basketball,2026-27,regular,2026-12-16,Poolesville,Damascus,53,45,Poolesville,completed,,2A,West I,,,,,,,96,2026-12-17T02:51:06Z
+boys-basketball,2026-27,regular,2026-12-16,Quince Orchard,Winston Churchill,65,63,Quince Orchard,completed,,4A,West II,,,,,,,188,2026-12-17T03:05:17Z
+boys-basketball,2026-27,regular,2026-12-16,Richard Montgomery,Wheaton,76,38,Richard Montgomery,completed,,4A,North II,,,,,,,488,2026-12-17T03:10:54Z
+boys-basketball,2026-27,regular,2026-12-16,River Hill,Oakland Mills,40,57,Oakland Mills,completed,,2A,West II,,,,,,,236,2026-12-17T14:09:48Z
+boys-basketball,2026-27,regular,2026-12-16,Rockville,Albert Einstein,34,63,Albert Einstein,completed,,3A,West II,,,,,,true,212,2026-12-17T12:19:26Z
+boys-basketball,2026-27,regular,2026-12-16,Sherwood,Gaithersburg,78,41,Sherwood,completed,,3A,South I,,,,,,,695,2026-12-17T03:09:17Z
+boys-basketball,2026-27,regular,2026-12-16,Sparrows Point,Kenwood,25,67,Sparrows Point,completed,,2A,North II,,,,,,,557,2026-12-17T20:11:26Z
+boys-basketball,2026-27,regular,2026-12-16,Springbrook,Paint Branch,71,46,Springbrook,completed,,4A,North II,,,,,,,511,2026-12-18T21:44:57Z
+boys-basketball,2026-27,regular,2026-12-16,Thomas S. Wootton,Walter Johnson,50,87,Walter Johnson,completed,,3A,West II,,,,,,,235,2026-12-17T14:14:10Z
+boys-basketball,2026-27,regular,2026-12-16,Thomas Stone,St. Charles,45,51,St. Charles,completed,,2A,South II,,,,,,,833,2026-12-17T01:26:45Z
+boys-basketball,2026-27,regular,2026-12-16,Towson,Parkville,57,72,Parkville,completed,,3A,North I,,,,,,,349,2026-12-17T00:48:39Z
+boys-basketball,2026-27,regular,2026-12-16,Walt Whitman,MD- Landon,63,74,MD- Landon,completed,,4A,West II,,,,,,,211,2026-12-17T01:58:45Z
+boys-basketball,2026-27,regular,2026-12-16,Watkins Mill,Clarksburg,97,96,Watkins Mill,completed,,3A,West II,,,,,,,257,2026-12-17T02:15:31Z
+boys-basketball,2026-27,regular,2026-12-16,Western Tech,New Town,32,69,New Town,completed,,1A,North I,,,,,,true,350,2026-12-17T01:05:35Z
+boys-basketball,2026-27,regular,2026-12-16,Westlake,Severna Park,48,63,Severna Park,completed,,2A,South II,,,,,,,857,2026-12-17T14:09:40Z
+boys-basketball,2026-27,regular,2026-12-16,Wilde Lake,Glen Burnie,74,63,Wilde Lake,completed,,2A,West II,,,,,,,258,2026-12-17T16:19:25Z
+boys-basketball,2026-27,regular,2026-12-17,ACCE,National Academy Foundation (NAF),68,41,ACCE,completed,,1A,North II,,,,,,true,462,2026-12-18T15:34:35Z
+boys-basketball,2026-27,regular,2026-12-17,Baltimore Polytechnic,Mergenthaler,62,18,Baltimore Polytechnic,completed,,3A,East I,,,,,,,926,2026-12-18T14:52:08Z
+boys-basketball,2026-27,regular,2026-12-17,Benjamin Franklin,Forest Park,30,65,Forest Park,completed,,1A,South I,,,,,,true,626,2026-12-18T01:56:39Z
+boys-basketball,2026-27,regular,2026-12-17,Bladensburg,Suitland,100,46,,completed,,4A,South I,,,,,,,696,2026-12-01T17:32:09Z
+boys-basketball,2026-27,regular,2026-12-17,Bohemia Manor,Bel Air,66,48,Bohemia Manor,completed,,1A,East I,,,,,,true,877,2026-12-18T11:11:54Z
+boys-basketball,2026-27,regular,2026-12-17,CMIT - North,Frederick Douglass-PG,40,61,Frederick Douglass-PG,completed,,1A,South II,,,,,,,762,2026-12-18T02:05:48Z
+boys-basketball,2026-27,regular,2026-12-17,CMIT - South,Potomac,51,50,,completed,,1A,South II,,,,,,,787,2026-11-23T15:04:28Z
+boys-basketball,2026-27,regular,2026-12-17,Cambridge-South Dorchester,Queen Anne's,50,68,Queen Anne's,completed,,1A,East II,,,,,,,1017,2026-12-18T00:44:28Z
+boys-basketball,2026-27,regular,2026-12-17,Central,College Park Academy,50,52,College Park Academy,completed,,1A,South II,,,,,,,742,2026-12-18T00:36:34Z
+boys-basketball,2026-27,regular,2026-12-17,Colonel Richardson,Kent Island,41,73,Kent Island,completed,,1A,East I,,,,,,true,948,2026-12-17T23:47:59Z
+boys-basketball,2026-27,regular,2026-12-17,Coppin Academy,Southwestern,44,55,Southwestern,completed,,1A,North II,,,,,,,487,2026-12-17T22:19:42Z
+boys-basketball,2026-27,regular,2026-12-17,Crisfield,Mardela,74,52,Crisfield,completed,,1A,East II,,,,,,,1040,2026-12-18T14:06:16Z
+boys-basketball,2026-27,regular,2026-12-17,Crossland,Gwynn Park,43,77,Gwynn Park,completed,,2A,South I,,,,,,true,581,2026-12-18T03:36:51Z
+boys-basketball,2026-27,regular,2026-12-17,Duval,Charles H. Flowers,56,90,Charles H. Flowers,completed,,4A,South II,,,,,,,763,2026-12-18T03:08:55Z
+boys-basketball,2026-27,regular,2026-12-17,Eleanor Roosevelt,Northwestern,,,,scheduled,,4A,South I,,,,,,,602,2026-12-02T16:53:45Z
+boys-basketball,2026-27,regular,2026-12-17,Fort Hill,Private MD- GVCS Broadfording,65,48,Fort Hill,completed,,1A,West I,,,,,,,26,2026-12-18T01:36:10Z
+boys-basketball,2026-27,regular,2026-12-17,Frederick Douglass-B,Green Street Academy,24,75,Green Street Academy,completed,,1A,North II,,,,,,true,532,2026-12-18T14:42:41Z
+boys-basketball,2026-27,regular,2026-12-17,Friendly,Surrattsville,46,54,Surrattsville,completed,,2A,South I,,,,,,true,649,2026-12-18T18:33:54Z
+boys-basketball,2026-27,regular,2026-12-17,High Point,Parkdale,43,69,,completed,,4A,South I,,,,,,,626,2026-12-15T20:39:34Z
+boys-basketball,2026-27,regular,2026-12-17,International HS at Largo,Fairmont Heights,,,,scheduled,,1A,South II,,,,,,,832,2026-11-30T19:18:03Z
+boys-basketball,2026-27,regular,2026-12-17,Kent County,St. Michael's,60,48,Kent County,completed,,1A,East I,,,,,,,971,2026-12-18T13:38:50Z
+boys-basketball,2026-27,regular,2026-12-17,Lake Clifton,Carver Vocational-Technical,84,27,Lake Clifton,completed,,1A,North II,,,,,,,556,2026-12-18T11:34:26Z
+boys-basketball,2026-27,regular,2026-12-17,Largo,Oxon Hill,82,43,Largo,completed,,3A,South II,,,,,,,741,2026-12-18T14:48:12Z
+boys-basketball,2026-27,regular,2026-12-17,Laurel,Dr. Henry A. Wise,71,62,Laurel,completed,,4A,South I,,,,,,,651,2026-12-18T02:33:07Z
+boys-basketball,2026-27,regular,2026-12-17,North Caroline,Easton,42,59,Easton,completed,,2A,East II,,,,,,true,1019,2026-12-18T01:32:44Z
+boys-basketball,2026-27,regular,2026-12-17,Northeast-AA,Glen Burnie,48,61,Glen Burnie,completed,,3A,East I,,,,,,,879,2026-12-18T13:59:33Z
+boys-basketball,2026-27,regular,2026-12-17,Patterson Mill,North Harford,75,45,Patterson Mill,completed,,1A,North I,,,,,,,441,2026-12-18T13:48:14Z
+boys-basketball,2026-27,regular,2026-12-17,Paul Laurence Dunbar,Baltimore City College,38,50,Baltimore City College,completed,,2A,North II,,,,,,,441,2026-12-18T00:15:14Z
+boys-basketball,2026-27,regular,2026-12-17,Pocomoke,Wicomico,83,66,Pocomoke,completed,,1A,East II,,,,,,,1108,2026-12-18T11:15:07Z
+boys-basketball,2026-27,regular,2026-12-17,Reginald Lewis,Patterson,35,73,Patterson,completed,,1A,North II,,,,,,true,510,2026-12-23T01:08:52Z
+boys-basketball,2026-27,regular,2026-12-17,Rising Sun,Private - Tome,,,,scheduled,Cancelled,2A,East I,,,,,,,926,2026-12-17T18:18:05Z
+boys-basketball,2026-27,regular,2026-12-17,South River,Crofton,69,61,South River,completed,,3A,East II,,,,,,,1040,2026-12-18T01:38:19Z
+boys-basketball,2026-27,regular,2026-12-17,Washington,James M. Bennett,35,72,James M. Bennett,completed,,1A,East II,,,,,,true,1063,2026-12-18T12:54:57Z
+boys-basketball,2026-27,regular,2026-12-18,Albert Einstein,John F. Kennedy,46,72,John F. Kennedy,completed,,4A,North II,,,,,,,419,2026-12-19T13:15:57Z
+boys-basketball,2026-27,regular,2026-12-18,Bethesda-CC,Quince Orchard,54,70,Quince Orchard,completed,,4A,West II,,,,,,,143,2026-12-18T23:44:43Z
+boys-basketball,2026-27,regular,2026-12-18,Bohemia Manor,North East-C,76,74,Bohemia Manor,completed,,1A,East I,,,,,,,878,2026-12-19T02:38:02Z
+boys-basketball,2026-27,regular,2026-12-18,Boonsboro,Walkersville,63,39,Boonsboro,completed,,1A,West II,,,,,,,259,2026-12-19T04:38:31Z
+boys-basketball,2026-27,regular,2026-12-18,Brunswick,Smithsburg,59,51,Brunswick,completed,,1A,West II,,,,,,,212,2026-12-19T01:45:15Z
+boys-basketball,2026-27,regular,2026-12-18,Carver A&T,Parkville,38,87,Parkville,completed,,2A,North II,,,,,,true,487,2026-12-21T12:16:58Z
+boys-basketball,2026-27,regular,2026-12-18,Catoctin,Williamsport,51,43,Catoctin,completed,,1A,West II,,,,,,,235,2026-12-19T02:28:59Z
+boys-basketball,2026-27,regular,2026-12-18,Catonsville,New Town,42,79,New Town,completed,,3A,North II,,,,,,,444,2026-12-19T01:50:58Z
+boys-basketball,2026-27,regular,2026-12-18,Chesapeake Science Point,Severna Park,44,75,Severna Park,completed,,1A,South I,,,,,,,603,2026-12-19T01:25:27Z
+boys-basketball,2026-27,regular,2026-12-18,Chesapeake-AA,Arundel,56,59,Arundel,completed,,3A,East I,,,,,,,855,2026-12-21T14:47:16Z
+boys-basketball,2026-27,regular,2026-12-18,Chesapeake-B,Kenwood,44,78,Kenwood,completed,,2A,North II,,,,,,,510,2026-12-21T14:53:29Z
+boys-basketball,2026-27,regular,2026-12-18,Chopticon,Chantilly,52,76,Chantilly,completed,,3A,South II,,,,,,,811,2026-12-19T11:04:45Z
+boys-basketball,2026-27,regular,2026-12-18,Clear Spring,Middletown,65,99,Middletown,completed,,1A,West I,,,,,,,120,2026-12-30T17:44:23Z
+boys-basketball,2026-27,regular,2026-12-18,Col. Zadok Magruder,Gaithersburg,22,67,Col. Zadok Magruder,completed,,3A,West II,,,,,,true,144,2026-12-19T13:04:51Z
+boys-basketball,2026-27,regular,2026-12-18,Colonel Richardson,DE-Sussex Central,35,67,DE-Sussex Central,completed,,1A,East I,,,,,,,949,2026-12-19T00:29:01Z
+boys-basketball,2026-27,regular,2026-12-18,Damascus,Clarksburg,46,45,Damascus,completed,,3A,West II,,,,,,,166,2026-12-19T13:54:05Z
+boys-basketball,2026-27,regular,2026-12-18,Eastern Tech,Patapsco,65,37,Eastern Tech,completed,,2A,North II,,,,,,,533,2026-12-19T00:26:40Z
+boys-basketball,2026-27,regular,2026-12-18,Edmondson-Westside,Guilford Park,73,50,Edmondson-Westside,completed,,1A,South I,,,,,,true,672,2026-12-19T16:45:02Z
+boys-basketball,2026-27,regular,2026-12-18,Forest Park,Patterson,50,30,Forest Park,completed,,2A,North II,,,,,,true,419,2026-12-19T14:27:42Z
+boys-basketball,2026-27,regular,2026-12-18,Frederick,Oakdale,43,60,Oakdale,completed,,3A,West I,,,,,,,27,2026-12-19T11:03:41Z
+boys-basketball,2026-27,regular,2026-12-18,Great Mills,Leonardtown,78,76,Great Mills,completed,,3A,South II,,,,,,,833,2026-12-19T01:09:37Z
+boys-basketball,2026-27,regular,2026-12-18,Hancock,WV - Berkeley Springs,33,71,WV - Berkeley Springs,completed,,1A,West I,,,,,,,142,2026-12-21T13:21:13Z
+boys-basketball,2026-27,regular,2026-12-18,Harford Tech,C. Milton Wright,35,69,,completed,,1A,North I,,,,,,,372,2026-11-18T16:11:59Z
+boys-basketball,2026-27,regular,2026-12-18,Havre de Grace,Edgewood,65,46,Havre de Grace,completed,,1A,North I,,,,,,true,396,2026-12-19T12:02:34Z
+boys-basketball,2026-27,regular,2026-12-18,Hereford,Dulaney,41,40,Hereford,completed,,2A,North I,,,,,,,281,2026-12-19T15:23:42Z
+boys-basketball,2026-27,regular,2026-12-18,James Hubert Blake,Paint Branch,58,45,James Hubert Blake,completed,,4A,North II,,,,,,,442,2026-12-19T03:12:23Z
+boys-basketball,2026-27,regular,2026-12-18,Joppatowne,Southwestern,45,42,Joppatowne,completed,,1A,North I,,,,,,,419,2026-12-19T12:47:45Z
+boys-basketball,2026-27,regular,2026-12-18,Largo,VA- Patriot,,,,scheduled,,3A,South II,,,,,,,742,2026-12-07T14:30:37Z
+boys-basketball,2026-27,regular,2026-12-18,Liberty,Westminster,60,37,Liberty,completed,,2A,West I,,,,,,,27,2026-12-19T00:57:08Z
+boys-basketball,2026-27,regular,2026-12-18,Linganore,South Hagerstown,59,46,Linganore,completed,,3A,West I,,,,,,,50,2026-12-19T03:01:51Z
+boys-basketball,2026-27,regular,2026-12-18,Loch Raven,Towson,21,64,Towson,completed,,1A,North I,,,,,,,303,2026-12-19T01:16:23Z
+boys-basketball,2026-27,regular,2026-12-18,Manchester Valley,Winters Mill,47,55,Winters Mill,completed,,2A,North I,,,,,,,373,2026-12-19T05:46:38Z
+boys-basketball,2026-27,regular,2026-12-18,Marriotts Ridge,Baltimore City College,,,,scheduled,,3A,North II,,,,,,,558,2026-11-23T15:47:06Z
+boys-basketball,2026-27,regular,2026-12-18,Milford Mill Academy,Woodlawn,41,56,Woodlawn,completed,,3A,North I,,,,,,true,280,2026-12-21T14:40:06Z
+boys-basketball,2026-27,regular,2026-12-18,Mountain Ridge,Southern-G,71,45,Mountain Ridge,completed,,1A,West I,,,,,,,51,2026-12-19T03:13:14Z
+boys-basketball,2026-27,regular,2026-12-18,North Hagerstown,Urbana,66,68,Urbana,completed,,3A,West I,,,,,,,120,2026-12-19T01:39:03Z
+boys-basketball,2026-27,regular,2026-12-18,Northern-G,PA-Shanksville,55,42,Northern-G,completed,,1A,West I,,,,,,,73,2026-12-19T13:04:42Z
+boys-basketball,2026-27,regular,2026-12-18,Northwood,Wheaton,46,65,Wheaton,completed,,3A,West II,,,,,,,190,2026-12-22T17:12:47Z
+boys-basketball,2026-27,regular,2026-12-18,Oakland Mills,TN - Father Ryan,29,50,TN - Father Ryan,completed,,3A,South I,,,,,,,650,2026-12-19T11:40:13Z
+boys-basketball,2026-27,regular,2026-12-18,Old Mill,Meade,49,61,Meade,completed,,3A,East II,,,,,,,1016,2026-12-19T02:00:32Z
+boys-basketball,2026-27,regular,2026-12-18,Overlea,Perry Hall,72,61,Overlea,completed,,3A,North I,,,,,,,304,2026-12-19T01:30:14Z
+boys-basketball,2026-27,regular,2026-12-18,Owings Mills,Randallstown,14,70,Randallstown,completed,,2A,North I,,,,,,true,327,2026-12-19T00:58:46Z
+boys-basketball,2026-27,regular,2026-12-18,Patuxent,Northern-C,49,71,Northern-C,completed,,1A,South II,,,,,,,856,2026-12-19T01:21:41Z
+boys-basketball,2026-27,regular,2026-12-18,Perryville,Elkton,,,,scheduled,,1A,East I,,,,,,,902,2026-11-30T16:36:35Z
+boys-basketball,2026-27,regular,2026-12-18,Pikesville,Franklin,58,59,Franklin,completed,,1A,North I,,,,,,,328,2026-12-19T17:56:02Z
+boys-basketball,2026-27,regular,2026-12-18,Poolesville,Northwest,40,45,Northwest,completed,,2A,West I,,,,,,,97,2026-12-19T02:35:37Z
+boys-basketball,2026-27,regular,2026-12-18,Reginald Lewis,Ben Franklin,43,56,Ben Franklin,completed,,1A,North II,,,,,,,507,2026-12-23T01:08:52Z
+boys-basketball,2026-27,regular,2026-12-18,Richard Montgomery,Montgomery Blair,41,45,Montgomery Blair,completed,,4A,North II,,,,,,,489,2026-12-19T18:54:26Z
+boys-basketball,2026-27,regular,2026-12-18,SEED School,Gerstell,,,,scheduled,,1A,South I,,,,,,,718,2026-12-08T18:49:23Z
+boys-basketball,2026-27,regular,2026-12-18,Severn Run,Broadneck,66,69,Broadneck,completed,,4A,East I,,,,,,,903,2026-12-19T01:31:01Z
+boys-basketball,2026-27,regular,2026-12-18,Sherwood,Springbrook,45,49,Springbrook,completed,,3A,South I,,,,,,,696,2026-12-19T01:39:15Z
+boys-basketball,2026-27,regular,2026-12-18,Snow Hill,Parkside,,,,scheduled,Postponed,1A,East II,,,,,,,1132,2026-12-18T11:56:13Z
+boys-basketball,2026-27,regular,2026-12-18,South Carroll,Century,45,61,Century,completed,,1A,West II,,,,,,,189,2026-12-19T01:44:27Z
+boys-basketball,2026-27,regular,2026-12-18,Southern-AA,North County,60,27,Southern-AA,completed,,2A,West II,,,,,,,143,2026-12-19T01:54:40Z
+boys-basketball,2026-27,regular,2026-12-18,Sparrows Point,Dundalk,45,64,Dundalk,completed,,2A,North II,,,,,,,558,2026-12-21T16:07:50Z
+boys-basketball,2026-27,regular,2026-12-18,Surrattsville,Calvert,65,61,Surrattsville,completed,,2A,South I,,,,,,,695,2026-12-19T21:26:43Z
+boys-basketball,2026-27,regular,2026-12-18,Thomas S. Wootton,Walt Whitman,50,69,Walt Whitman,completed,,3A,West II,,,,,,,236,2026-12-20T19:29:26Z
+boys-basketball,2026-27,regular,2026-12-18,Tuscarora,Gov. Thomas Johnson,79,84,Gov. Thomas Johnson,completed,,3A,West I,,,,,,,97,2026-12-19T14:19:31Z
+boys-basketball,2026-27,regular,2026-12-18,Walter Johnson,Winston Churchill,52,44,Walter Johnson,completed,,4A,West II,,,,,,,236,2026-12-21T00:57:21Z
+boys-basketball,2026-27,regular,2026-12-18,Watkins Mill,Seneca Valley,50,70,Seneca Valley,completed,,3A,West II,,,,,,,258,2026-12-19T02:30:17Z
+boys-basketball,2026-27,regular,2026-12-18,Western Tech,Lansdowne,42,39,Western Tech,completed,,1A,North I,,,,,,true,351,2026-12-19T01:16:36Z
+boys-basketball,2026-27,regular,2026-12-19,Bladensburg,North Point,,,,scheduled,,4A,South I,,,,,,,697,2026-12-01T17:32:09Z
+boys-basketball,2026-27,regular,2026-12-19,Bowie,DC,,,,scheduled,,4A,East II,,,,,,,1062,2026-12-05T20:45:05Z
+boys-basketball,2026-27,regular,2026-12-19,Charles H. Flowers,Largo,,,,scheduled,,4A,South II,,,,,,,731,2026-12-07T00:31:41Z
+boys-basketball,2026-27,regular,2026-12-19,Charles H. Flowers,Meade,76,59,Charles H. Flowers,completed,,4A,South II,,,,,,,717,2026-12-20T01:22:52Z
+boys-basketball,2026-27,regular,2026-12-19,Digital Harbor,Olney - PA,66,70,Olney - PA,completed,,3A,East I,,,,,,,948,2026-12-19T19:41:46Z
+boys-basketball,2026-27,regular,2026-12-19,Eastern Tech,MD - City Neighbors,82,55,Eastern Tech,completed,,2A,North II,,,,,,,534,2026-12-19T17:11:20Z
+boys-basketball,2026-27,regular,2026-12-19,Frederick Douglass-PG,DC - Coolidge,,,,scheduled,,2A,South I,,,,,,,627,2026-11-30T14:40:59Z
+boys-basketball,2026-27,regular,2026-12-19,Gwynn Park,Archbishop Carroll,54,68,Archbishop Carroll,completed,,2A,South I,,,,,,,673,2026-12-22T17:29:15Z
+boys-basketball,2026-27,regular,2026-12-19,Henry E. Lackey,Riverdale Baptist,53,82,Riverdale Baptist,completed,,2A,South II,,,,,,,763,2026-12-21T18:29:51Z
+boys-basketball,2026-27,regular,2026-12-19,Huntingtown,McKinley Tech,12,51,McKinley Tech,completed,,2A,South II,,,,,,,743,2026-12-19T17:33:03Z
+boys-basketball,2026-27,regular,2026-12-19,Oakland Mills,MD - St. Pauls,51,39,Oakland Mills,completed,,3A,South I,,,,,,,651,2026-12-19T20:57:28Z
+boys-basketball,2026-27,regular,2026-12-19,Pocomoke,Pingry School,53,48,Pocomoke,completed,,1A,East II,,,,,,,1109,2026-12-20T14:49:15Z
+boys-basketball,2026-27,regular,2026-12-19,Potomac,Westlake,26,69,Westlake,completed,,3A,South II,,,,,,,785,2026-12-23T03:49:10Z
+boys-basketball,2026-27,regular,2026-12-19,Snow Hill,NJ-Hackettstown,59,48,Snow Hill,completed,,1A,East II,,,,,,,1133,2026-12-23T19:25:08Z
+boys-basketball,2026-27,regular,2026-12-19,Stephen Decatur,Northern Valley Regional (NJ),59,63,Northern Valley Regional (NJ),completed,,3A,East II,,,,,,,1110,2026-12-19T23:09:47Z
+boys-basketball,2026-27,regular,2026-12-19,Westlake,Theodore Roosevelt,61,73,Theodore Roosevelt,completed,,2A,South II,,,,,,,858,2026-12-20T14:49:37Z
+boys-basketball,2026-27,regular,2026-12-19,Wilde Lake,Milford Mill Academy,,,,scheduled,Cancelled,2A,West II,,,,,,,259,2026-12-21T14:13:40Z
+boys-basketball,2026-27,regular,2026-12-21,Albert Einstein,Wheaton,72,66,Albert Einstein,completed,,4A,North II,,,,,,,420,2026-12-22T12:48:33Z
+boys-basketball,2026-27,regular,2026-12-21,Arundel,Kenwood,50,41,Arundel,completed,,3A,East II,,,,,,,995,2026-12-22T00:53:35Z
+boys-basketball,2026-27,regular,2026-12-21,Atholton,Annapolis,70,40,Atholton,completed,,3A,South I,,,,,,,581,2026-12-22T16:24:53Z
+boys-basketball,2026-27,regular,2026-12-21,Bohemia Manor,Fallston,44,57,Fallston,completed,,1A,East I,,,,,,,879,2026-12-22T11:42:07Z
+boys-basketball,2026-27,regular,2026-12-21,Brunswick,Williamsport,51,39,Brunswick,completed,,1A,West II,,,,,,,213,2026-12-22T02:40:45Z
+boys-basketball,2026-27,regular,2026-12-21,Carver Vocational-Technical,Baltimore Polytechnic,,,,scheduled,,2A,North II,,,,,,,464,2026-12-08T20:20:21Z
+boys-basketball,2026-27,regular,2026-12-21,Catoctin,Smithsburg,51,42,Catoctin,completed,,1A,West II,,,,,,,236,2026-12-22T11:53:14Z
+boys-basketball,2026-27,regular,2026-12-21,Col. Zadok Magruder,Sherwood,77,79,Sherwood,completed,,3A,West II,,,,,,,145,2026-12-22T14:57:36Z
+boys-basketball,2026-27,regular,2026-12-21,Damascus,Seneca Valley,45,47,Seneca Valley,completed,,3A,West II,,,,,,,167,2026-12-22T15:11:04Z
+boys-basketball,2026-27,regular,2026-12-21,Dr. Henry A. Wise,Broadneck,67,60,Dr. Henry A. Wise,completed,,4A,South II,,,,,,,741,2026-12-22T02:55:36Z
+boys-basketball,2026-27,regular,2026-12-21,Edmondson-Westside,Indian Creek,70,48,Edmondson-Westside,completed,,1A,South I,,,,,,,673,2026-12-28T13:14:33Z
+boys-basketball,2026-27,regular,2026-12-21,Fort Hill,Boonsboro,42,66,Boonsboro,completed,,1A,West I,,,,,,,27,2026-12-22T11:31:35Z
+boys-basketball,2026-27,regular,2026-12-21,Frederick,Urbana,60,65,Frederick,completed,,3A,West I,,,,,,,28,2026-12-22T20:43:55Z
+boys-basketball,2026-27,regular,2026-12-21,Gaithersburg,Paint Branch,63,74,Paint Branch,completed,,4A,West II,,,,,,,168,2026-12-22T12:21:54Z
+boys-basketball,2026-27,regular,2026-12-21,Glenelg,Centennial,63,48,Glenelg,completed,,2A,West II,,,,,,,167,2026-12-22T14:22:43Z
+boys-basketball,2026-27,regular,2026-12-21,Hammond,Towson,63,59,Hammond,completed,,2A,West II,,,,,,,190,2026-12-22T00:44:41Z
+boys-basketball,2026-27,regular,2026-12-21,Hancock,PA- Forbes Road,64,33,Hancock,completed,,1A,West I,,,,,,,143,2026-12-22T10:10:09Z
+boys-basketball,2026-27,regular,2026-12-21,Harford Tech,Bel Air,81,64,,completed,,1A,North I,,,,,,,373,2026-11-18T16:11:59Z
+boys-basketball,2026-27,regular,2026-12-21,James Hubert Blake,Springbrook,80,52,James Hubert Blake,completed,,4A,North II,,,,,,,443,2026-12-22T02:36:56Z
+boys-basketball,2026-27,regular,2026-12-21,Kent Island,Crofton,65,48,Kent Island,completed,,2A,East II,,,,,,,1042,2026-12-22T16:09:30Z
+boys-basketball,2026-27,regular,2026-12-21,Linganore,Tuscarora,62,64,Tuscarora,completed,,3A,West I,,,,,,true,51,2026-12-22T02:37:58Z
+boys-basketball,2026-27,regular,2026-12-21,Loch Raven,Perry Hall,18,80,Perry Hall,completed,,1A,North I,,,,,,,304,2026-12-21T23:55:49Z
+boys-basketball,2026-27,regular,2026-12-21,Long Reach,Howard,91,70,Long Reach,completed,,2A,West II,,,,,,,213,2026-12-22T16:38:30Z
+boys-basketball,2026-27,regular,2026-12-21,Marriotts Ridge,Reservoir,57,46,,completed,,3A,North II,,,,,,,559,2026-11-23T15:47:06Z
+boys-basketball,2026-27,regular,2026-12-21,Mountain Ridge,WV-Keyser,66,46,Mountain Ridge,completed,,1A,West I,,,,,,,52,2026-12-22T02:07:26Z
+boys-basketball,2026-27,regular,2026-12-21,Northwood,Montgomery Blair,52,63,Montgomery Blair,completed,,3A,West II,,,,,,,191,2026-12-22T17:24:18Z
+boys-basketball,2026-27,regular,2026-12-21,Oakdale,North Hagerstown,73,58,Oakdale,completed,,3A,West I,,,,,,,74,2026-12-22T01:39:20Z
+boys-basketball,2026-27,regular,2026-12-21,Overlea,Concordia Prep - Private,51,72,Concordia Prep - Private,completed,,3A,North I,,,,,,,305,2026-12-21T23:29:02Z
+boys-basketball,2026-27,regular,2026-12-21,Owings Mills,MD - Bard,53,33,Owings Mills,completed,,2A,North I,,,,,,,328,2026-12-22T00:40:34Z
+boys-basketball,2026-27,regular,2026-12-21,Patuxent,La Plata,35,85,La Plata,completed,,1A,South II,,,,,,true,857,2026-12-22T00:32:55Z
+boys-basketball,2026-27,regular,2026-12-21,Poolesville,Clarksburg,64,62,Poolesville,completed,,2A,West I,,,,,,,98,2026-12-22T03:06:45Z
+boys-basketball,2026-27,regular,2026-12-21,Queen Anne's,Parkside,49,44,Queen Anne's,completed,,2A,East II,,,,,,,1064,2026-12-22T12:05:39Z
+boys-basketball,2026-27,regular,2026-12-21,Quince Orchard,Walter Johnson,59,77,Walter Johnson,completed,,4A,West II,,,,,,,190,2026-12-22T13:16:12Z
+boys-basketball,2026-27,regular,2026-12-21,River Hill,Guilford Park,84,86,Guilford Park,completed,,2A,West II,,,,,,true,237,2026-12-22T14:01:22Z
+boys-basketball,2026-27,regular,2026-12-21,Rockville,John F. Kennedy,27,62,John F. Kennedy,completed,,3A,West II,,,,,,,213,2026-12-22T12:32:08Z
+boys-basketball,2026-27,regular,2026-12-21,SEED School,McDonough,,,,scheduled,,1A,South I,,,,,,,719,2026-12-08T18:49:23Z
+boys-basketball,2026-27,regular,2026-12-21,South Hagerstown,Gov. Thomas Johnson,,,,scheduled,,4A,West I,,,,,,,51,2026-11-23T15:09:54Z
+boys-basketball,2026-27,regular,2026-12-21,Thomas S. Wootton,Bethesda-CC,54,58,Bethesda-CC,completed,,3A,West II,,,,,,,237,2026-12-22T17:18:56Z
+boys-basketball,2026-27,regular,2026-12-21,Walt Whitman,Winston Churchill,70,60,Walt Whitman,completed,,4A,West II,,,,,,,213,2026-12-22T01:36:28Z
+boys-basketball,2026-27,regular,2026-12-21,Watkins Mill,Northwest,59,67,Northwest,completed,,3A,West II,,,,,,,259,2026-12-22T01:46:33Z
+boys-basketball,2026-27,regular,2026-12-21,Wilde Lake,Mount Hebron,62,31,Wilde Lake,completed,,2A,West II,,,,,,,260,2026-12-22T16:58:04Z
+boys-basketball,2026-27,regular,2026-12-22,ACCE,Southwestern,39,51,,completed,,1A,North II,,,,,,,463,2026-12-01T15:54:46Z
+boys-basketball,2026-27,regular,2026-12-22,Baltimore Polytechnic,Carver Vocational-Technical,86,10,Baltimore Polytechnic,completed,,3A,East I,,,,,,,927,2026-12-22T13:43:02Z
+boys-basketball,2026-27,regular,2026-12-22,Benjamin Franklin,Baltimore City College,18,70,Baltimore City College,completed,,1A,South I,,,,,,,627,2026-12-23T03:57:55Z
+boys-basketball,2026-27,regular,2026-12-22,Bladensburg,Mt. Zion,,,,scheduled,,4A,South I,,,,,,,711,2026-12-01T17:32:09Z
+boys-basketball,2026-27,regular,2026-12-22,Century,Glenelg,49,47,Century,completed,,2A,West I,,,,,,,6,2026-12-22T23:47:06Z
+boys-basketball,2026-27,regular,2026-12-22,Clear Spring,Boonsboro,39,76,Boonsboro,completed,,1A,West I,,,,,,,121,2026-12-30T17:44:23Z
+boys-basketball,2026-27,regular,2026-12-22,Coppin Academy,Patterson,41,61,,completed,,1A,North II,,,,,,,488,2026-12-09T14:37:28Z
+boys-basketball,2026-27,regular,2026-12-22,Forest Park,Paul Laurence Dunbar,50,45,Forest Park,completed,,2A,North II,,,,,,true,420,2026-12-23T00:31:57Z
+boys-basketball,2026-27,regular,2026-12-22,Francis Scott Key,South Carroll,76,64,Francis Scott Key,completed,,1A,West II,,,,,,,165,2026-12-23T13:04:03Z
+boys-basketball,2026-27,regular,2026-12-22,Franklin,Hereford,38,31,Franklin,completed,,3A,North II,,,,,,,480,2026-12-23T00:18:37Z
+boys-basketball,2026-27,regular,2026-12-22,Glen Burnie,MD Private-Chapelgate Christian Academy,56,66,MD Private-Chapelgate Christian Academy,completed,,4A,East I,,,,,,,834,2026-12-23T15:19:21Z
+boys-basketball,2026-27,regular,2026-12-22,Havre de Grace,Eastern Tech,58,62,Eastern Tech,completed,,1A,North I,,,,,,,397,2026-12-22T22:32:30Z
+boys-basketball,2026-27,regular,2026-12-22,Hereford,Franklin,31,38,Franklin,completed,,2A,North I,,,,,,,282,2026-12-23T04:00:27Z
+boys-basketball,2026-27,regular,2026-12-22,Joppatowne,North East-C,49,54,North East-C,completed,,1A,North I,,,,,,,420,2026-12-28T11:22:13Z
+boys-basketball,2026-27,regular,2026-12-22,Lake Clifton,Mergenthaler,71,42,Lake Clifton,completed,,1A,North II,,,,,,,557,2026-12-23T13:18:40Z
+boys-basketball,2026-27,regular,2026-12-22,Liberty,Manchester Valley,72,49,Liberty,completed,,2A,West I,,,,,,,28,2026-12-23T19:49:09Z
+boys-basketball,2026-27,regular,2026-12-22,Middletown,Walkersville,73,53,Middletown,completed,,2A,West I,,,,,,,51,2026-12-23T01:31:35Z
+boys-basketball,2026-27,regular,2026-12-22,Mountain Ridge,WV-Bridgeport,54,88,WV-Bridgeport,completed,,1A,West I,,,,,,,50,2026-12-23T02:58:44Z
+boys-basketball,2026-27,regular,2026-12-22,National Academy Foundation (NAF),City neighbors,50,53,City neighbors,completed,,1A,North II,,,,,,,581,2026-12-23T15:43:14Z
+boys-basketball,2026-27,regular,2026-12-22,Northern-G,PA-Meyersdale,28,64,PA-Meyersdale,completed,,1A,West I,,,,,,,74,2026-12-23T01:30:43Z
+boys-basketball,2026-27,regular,2026-12-22,Patterson Mill,Elkton,50,53,,completed,,1A,North I,,,,,,,442,2026-11-18T13:29:17Z
+boys-basketball,2026-27,regular,2026-12-22,Perryville,Aberdeen,85,63,,completed,,1A,East I,,,,,,,903,2026-11-30T16:36:35Z
+boys-basketball,2026-27,regular,2026-12-22,Potomac,DC T Roosevelt -Show Place Arena,,,,scheduled,,3A,South II,,,,,,,803,2026-12-04T18:44:12Z
+boys-basketball,2026-27,regular,2026-12-22,Reginald Lewis,Frederick Douglass-B,89,79,Reginald Lewis,completed,,1A,North II,,,,,,true,511,2026-12-23T01:04:14Z
+boys-basketball,2026-27,regular,2026-12-22,Rising Sun,Bel Air,76,56,,completed,,2A,East I,,,,,,,927,2026-11-23T16:08:26Z
+boys-basketball,2026-27,regular,2026-12-22,Southern-G,WV - Elkins,32,74,WV - Elkins,completed,,1A,West I,,,,,,,97,2026-12-23T13:04:05Z
+boys-basketball,2026-27,regular,2026-12-23,Bladensburg,DC-Theodore Roosevelt,,,,scheduled,,4A,South I,,,,,,,712,2026-12-01T17:32:09Z
+boys-basketball,2026-27,regular,2026-12-23,Potomac,Southern-AA,,,,scheduled,,3A,South II,,,,,,,804,2026-12-04T18:44:12Z
+boys-basketball,2026-27,regular,2026-12-23,Reservoir,Arundel,63,45,Reservoir,completed,,3A,South I,,,,,,,675,2026-12-24T00:13:42Z
+boys-basketball,2026-27,regular,2026-12-26,Bel Air,Kenwood,18,71,Kenwood,completed,,3A,North I,,,,,,true,412,2026-12-28T15:37:16Z
+boys-basketball,2026-27,regular,2026-12-26,Charles H. Flowers,Bladensburg,,,,scheduled,,4A,South II,,,,,,,723,2026-12-07T00:31:41Z
+boys-basketball,2026-27,regular,2026-12-26,Crofton,McDonough,46,53,McDonough,completed,,4A,East II,,,,,,,1033,2026-12-28T14:13:03Z
+boys-basketball,2026-27,regular,2026-12-26,Digital Harbor,Dulaney,58,49,Digital Harbor,completed,,3A,East I,,,,,,,964,2026-12-27T03:19:29Z
+boys-basketball,2026-27,regular,2026-12-26,Easton,DE Woodbridge,,,,scheduled,,2A,East II,,,,,,,1102,2026-12-03T21:27:51Z
+boys-basketball,2026-27,regular,2026-12-26,Harford Tech,Wilde Lake,,,,scheduled,,1A,North I,,,,,,,389,2026-11-18T16:11:59Z
+boys-basketball,2026-27,regular,2026-12-26,Mardela,Saint Peter and Paul (Private),54,61,Saint Peter and Paul (Private),completed,,1A,East II,,,,,,,1102,2026-12-30T14:34:40Z
+boys-basketball,2026-27,regular,2026-12-26,Milford Mill Academy,Charles H. Flowers,38,71,Charles H. Flowers,completed,,3A,North I,,,,,,,297,2026-12-27T12:41:48Z
+boys-basketball,2026-27,regular,2026-12-26,North Hagerstown,Northwest,66,55,North Hagerstown,completed,,3A,West I,,,,,,,136,2026-12-27T21:16:22Z
+boys-basketball,2026-27,regular,2026-12-26,Overlea,Randallstown,62,66,Randallstown,completed,,3A,North I,,,,,,,320,2026-12-27T02:08:39Z
+boys-basketball,2026-27,regular,2026-12-26,Paint Branch,Private- Archbishop Curley,,,,scheduled,,4A,South I,,,,,,,596,2026-12-09T20:08:59Z
+boys-basketball,2026-27,regular,2026-12-26,Parkside,DE-Dover,49,57,DE-Dover,completed,,2A,East II,,,,,,,1125,2026-12-27T01:56:17Z
+boys-basketball,2026-27,regular,2026-12-26,Patapsco,Kenwood Holiday Tournament,,,,scheduled,,3A,North I,,,,,,,343,2026-11-16T21:42:04Z
+boys-basketball,2026-27,regular,2026-12-26,Paul Laurence Dunbar,Seneca Valley,63,57,Paul Laurence Dunbar,completed,,2A,North II,,,,,,,443,2026-12-27T14:15:48Z
+boys-basketball,2026-27,regular,2026-12-26,Randallstown,Private,,,,scheduled,,2A,North I,,,,,,,366,2026-11-16T18:44:19Z
+boys-basketball,2026-27,regular,2026-12-26,Sparrows Point,Cristo Rey,,,,scheduled,,2A,North II,,,,,,,573,2026-12-03T21:13:19Z
+boys-basketball,2026-27,regular,2026-12-26,Wicomico,PolyTech- DE,36,49,PolyTech- DE,completed,,2A,East II,,,,,,,1148,2026-12-27T00:27:34Z
+boys-basketball,2026-27,regular,2026-12-28,Albert Einstein,Green Street Academy,72,64,Albert Einstein,completed,,4A,North II,,,,,,,435,2026-12-29T13:05:25Z
+boys-basketball,2026-27,regular,2026-12-28,Broadneck,Beach Slam,55,76,Beach Slam,completed,,4A,East II,,,,,,,1010,2026-12-28T20:55:35Z
+boys-basketball,2026-27,regular,2026-12-28,Cambridge-South Dorchester,Sussex Tech (DE),,,,scheduled,,1A,East II,,,,,,,1033,2026-11-30T15:09:57Z
+boys-basketball,2026-27,regular,2026-12-28,Catoctin,Liberty,34,58,Liberty,completed,,1A,West II,,,,,,,251,2026-12-29T15:05:51Z
+boys-basketball,2026-27,regular,2026-12-28,Catonsville,Severna Park,57,71,Severna Park,completed,,3A,North II,,,,,,,458,2026-12-28T22:32:54Z
+boys-basketball,2026-27,regular,2026-12-28,Central,Patuxent,55,57,,completed,,1A,South II,,,,,,,757,2026-11-23T15:23:42Z
+boys-basketball,2026-27,regular,2026-12-28,Century,Urbana,47,56,Urbana,completed,,2A,West I,,,,,,,21,2026-12-29T00:29:25Z
+boys-basketball,2026-27,regular,2026-12-28,Chesapeake-AA,Smithsburg,,,,scheduled,,3A,East I,,,,,,,856,2026-11-30T15:15:06Z
+boys-basketball,2026-27,regular,2026-12-28,Crofton,Dundalk,30,80,Dundalk,completed,,4A,East II,,,,,,,1034,2026-12-30T17:10:00Z
+boys-basketball,2026-27,regular,2026-12-28,Digital Harbor,North County,71,35,Digital Harbor,completed,,3A,East I,,,,,,,965,2026-12-29T02:39:20Z
+boys-basketball,2026-27,regular,2026-12-28,Dulaney,Dunbar,50,54,Dunbar,completed,,4A,North I,,,,,,,298,2026-12-30T14:44:09Z
+boys-basketball,2026-27,regular,2026-12-28,Francis Scott Key,Bethesda-CC,42,50,Bethesda-CC,completed,,1A,West II,,,,,,,182,2026-12-29T13:50:36Z
+boys-basketball,2026-27,regular,2026-12-28,Franklin,Chopticon,48,46,Franklin,completed,,3A,North II,,,,,,,466,2026-12-29T13:49:07Z
+boys-basketball,2026-27,regular,2026-12-28,Glen Burnie,St. Michael's,,,,scheduled,,4A,East I,,,,,,,849,2026-12-16T15:34:06Z
+boys-basketball,2026-27,regular,2026-12-28,Gov. Thomas Johnson,Magruder,,,,scheduled,,4A,West I,,,,,,,21,2026-11-23T16:02:47Z
+boys-basketball,2026-27,regular,2026-12-28,Great Mills,Annapolis Area Christian High School,87,53,Great Mills,completed,,3A,South II,,,,,,,849,2026-12-29T12:40:21Z
+boys-basketball,2026-27,regular,2026-12-28,Green Street Academy,Einstein,58,66,Einstein,completed,,1A,South I,,,,,,,665,2026-12-29T15:16:49Z
+boys-basketball,2026-27,regular,2026-12-28,Henry E. Lackey,Springbrook,61,58,Henry E. Lackey,completed,,2A,South II,,,,,,,780,2026-12-29T15:12:11Z
+boys-basketball,2026-27,regular,2026-12-28,Huntingtown,Annapolis,73,46,Huntingtown,completed,,2A,South II,,,,,,,757,2026-12-28T23:36:45Z
+boys-basketball,2026-27,regular,2026-12-28,James M. Bennett,DE-Dover,50,59,DE-Dover,completed,,3A,East II,,,,,,,1102,2026-12-30T10:33:46Z
+boys-basketball,2026-27,regular,2026-12-28,John F. Kennedy,St. Charles,,,,scheduled,,4A,North II,,,,,,,481,2026-11-19T13:26:54Z
+boys-basketball,2026-27,regular,2026-12-28,Kenwood,Private - New Hope Academy,65,38,Kenwood,completed,,4A,North I,,,,,,,344,2026-12-30T02:00:37Z
+boys-basketball,2026-27,regular,2026-12-28,La Plata,Oxon Hill,73,59,La Plata,completed,,2A,South II,,,,,,,803,2026-12-28T23:35:50Z
+boys-basketball,2026-27,regular,2026-12-28,Largo,Governors Challenge,,,,scheduled,,3A,South II,,,,,,,757,2026-12-07T14:30:37Z
+boys-basketball,2026-27,regular,2026-12-28,Laurel,Tuscarora,,,,scheduled,,4A,South I,,,,,,,665,2026-11-16T17:44:07Z
+boys-basketball,2026-27,regular,2026-12-28,Leonardtown,Patuxent Tournament,,,,scheduled,,4A,East II,,,,,,,1102,2026-12-09T23:15:19Z
+boys-basketball,2026-27,regular,2026-12-28,Linganore,PA - Pennsbury,54,62,PA - Pennsbury,completed,,3A,West I,,,,,,,67,2026-12-29T00:41:42Z
+boys-basketball,2026-27,regular,2026-12-28,Long Reach,DC- Coolidge,78,75,Long Reach,completed,,2A,West II,,,,,,,228,2026-12-30T20:02:02Z
+boys-basketball,2026-27,regular,2026-12-28,Manchester Valley,Woodlawn,58,39,Manchester Valley,completed,,2A,North I,,,,,,,389,2026-12-29T14:13:42Z
+boys-basketball,2026-27,regular,2026-12-28,Marriotts Ridge,Montgomery Blair,,,,scheduled,,3A,North II,,,,,,,573,2026-11-23T15:47:06Z
+boys-basketball,2026-27,regular,2026-12-28,Meade,Wheaton,78,39,Meade,completed,,4A,East I,,,,,,,857,2026-12-29T12:59:02Z
+boys-basketball,2026-27,regular,2026-12-28,Middletown,Clarksburg,75,56,Middletown,completed,,2A,West I,,,,,,,67,2026-12-29T20:31:30Z
+boys-basketball,2026-27,regular,2026-12-28,North Caroline,DE- Cape Henlopen,25,64,DE- Cape Henlopen,completed,,2A,East II,,,,,,,1033,2026-12-29T13:30:07Z
+boys-basketball,2026-27,regular,2026-12-28,North Hagerstown,Charles H. Flowers,67,62,North Hagerstown,completed,,3A,West I,,,,,,,137,2026-12-29T16:46:50Z
+boys-basketball,2026-27,regular,2026-12-28,North Harford,Cristo Rey,72,77,Cristo Rey,completed,,2A,East I,,,,,,,996,2026-12-29T17:29:40Z
+boys-basketball,2026-27,regular,2026-12-28,North Point,"School of Graphic Communication Arts, NY",,,,scheduled,,4A,East II,,,,,,,1056,2026-12-01T15:58:43Z
+boys-basketball,2026-27,regular,2026-12-28,Northwest,Flowers or Milford Mills,,,,scheduled,,4A,West I,,,,,,,114,2026-11-24T23:23:20Z
+boys-basketball,2026-27,regular,2026-12-28,Oakland Mills,DE - St. Marks,52,48,Oakland Mills,completed,,3A,South I,,,,,,,665,2026-12-29T04:05:39Z
+boys-basketball,2026-27,regular,2026-12-28,Overlea,Seneca Valley,67,43,Overlea,completed,,3A,North I,,,,,,,321,2026-12-29T02:04:15Z
+boys-basketball,2026-27,regular,2026-12-28,Owings Mills,Overlea,,,,scheduled,,2A,North I,,,,,,,343,2026-11-17T13:24:44Z
+boys-basketball,2026-27,regular,2026-12-28,Paint Branch,Private- McDonogh School,,,,scheduled,,4A,South I,,,,,,,597,2026-12-09T20:08:59Z
+boys-basketball,2026-27,regular,2026-12-28,Parkville,Private - Gerstell Academy,69,38,Parkville,completed,,4A,North I,,,,,,,366,2026-12-29T14:27:30Z
+boys-basketball,2026-27,regular,2026-12-28,Patapsco,Kenwood Holiday Tournament,,,,scheduled,,3A,North I,,,,,,,344,2026-11-16T21:42:04Z
+boys-basketball,2026-27,regular,2026-12-28,Paul Laurence Dunbar,Dulaney,,,,scheduled,,2A,North II,,,,,,,444,2026-11-17T19:18:48Z
+boys-basketball,2026-27,regular,2026-12-28,Pikesville,Friends School of Baltimore,65,56,Pikesville,completed,,1A,North I,,,,,,,343,2026-12-29T23:28:56Z
+boys-basketball,2026-27,regular,2026-12-28,Quince Orchard,Williamsport,65,45,Quince Orchard,completed,,4A,West II,,,,,,,205,2026-12-29T18:32:49Z
+boys-basketball,2026-27,regular,2026-12-28,Randallstown,Private,,,,scheduled,,2A,North I,,,,,,,367,2026-11-16T18:44:19Z
+boys-basketball,2026-27,regular,2026-12-28,SEED School,River Hill,,,,scheduled,,1A,South I,,,,,,,720,2026-12-08T18:49:23Z
+boys-basketball,2026-27,regular,2026-12-28,Severn Run,Kent Island,,,,scheduled,,4A,East I,,,,,,,918,2026-11-17T20:22:11Z
+boys-basketball,2026-27,regular,2026-12-28,Snow Hill,Tower Hill,,,,scheduled,,1A,East II,,,,,,,1148,2026-11-30T17:08:17Z
+boys-basketball,2026-27,regular,2026-12-28,South Carroll,Glenelg,,,,scheduled,,1A,West II,,,,,,,205,2026-11-29T22:43:21Z
+boys-basketball,2026-27,regular,2026-12-28,South River,Howard Delaware,60,81,Howard Delaware,completed,,3A,East II,,,,,,,1056,2026-12-28T23:26:19Z
+boys-basketball,2026-27,regular,2026-12-28,Southern-G,PA - Turkeyfoot,63,52,Southern-G,completed,,1A,West I,,,,,,,113,2026-12-29T01:22:08Z
+boys-basketball,2026-27,regular,2026-12-28,St. Charles,Severna Park,,,,scheduled,,3A,South II,,,,,,,734,2026-11-24T15:24:13Z
+boys-basketball,2026-27,regular,2026-12-28,Stephen Decatur,Sussex Central (DE),58,64,Sussex Central (DE),completed,,3A,East II,,,,,,,1125,2026-12-28T23:50:03Z
+boys-basketball,2026-27,regular,2026-12-28,Surrattsville,Northern-C,59,58,,completed,,2A,South I,,,,,,,711,2026-11-16T19:31:39Z
+boys-basketball,2026-27,regular,2026-12-28,Thomas Stone,Springbrook,,,,scheduled,,2A,South II,,,,,,,849,2026-11-23T14:20:40Z
+boys-basketball,2026-27,regular,2026-12-28,Tuscarora,Winter Jam - TBD,,,,scheduled,,3A,West I,,,,,,,113,2026-11-17T15:54:11Z
+boys-basketball,2026-27,regular,2026-12-28,Walt Whitman,VA- Heritage,,,,scheduled,Cancelled,4A,West II,,,,,,,228,2026-12-30T16:58:54Z
+boys-basketball,2026-27,regular,2026-12-28,Walter Johnson,Private- Sandy Springs,48,74,Private- Sandy Springs,completed,,4A,West II,,,,,,,251,2026-12-29T13:02:21Z
+boys-basketball,2026-27,regular,2026-12-28,Westlake,Douglass,,,,scheduled,,2A,South II,,,,,,,872,2026-11-18T14:18:57Z
+boys-basketball,2026-27,regular,2026-12-28,Wicomico,Woodbridge -DE,49,61,Woodbridge -DE,completed,,2A,East II,,,,,,,1149,2026-12-29T04:09:55Z
+boys-basketball,2026-27,regular,2026-12-28,Wilde Lake,Lansdowne,,,,scheduled,,2A,West II,,,,,,,275,2026-11-16T21:50:32Z
+boys-basketball,2026-27,regular,2026-12-28,Winters Mill,Lake Clifton,58,44,Winters Mill,completed,,2A,North I,,,,,,,412,2026-12-28T21:31:34Z
+boys-basketball,2026-27,regular,2026-12-28,Woodlawn,Winters Mill,,,,scheduled,,4A,North I,,,,,,,412,2026-11-17T14:50:18Z
+boys-basketball,2026-27,regular,2026-12-29,Albert Einstein,Laurel,65,60,Albert Einstein,completed,,4A,North II,,,,,,,436,2026-12-30T12:58:25Z
+boys-basketball,2026-27,regular,2026-12-29,Allegany,Frederick Douglass-B,89,40,Allegany,completed,,1A,West I,,,,,,,21,2026-12-29T23:56:33Z
+boys-basketball,2026-27,regular,2026-12-29,Baltimore Polytechnic,Towson,67,23,Baltimore Polytechnic,completed,,3A,East I,,,,,,,928,2026-12-30T00:33:32Z
+boys-basketball,2026-27,regular,2026-12-29,Benjamin Franklin,Parkdale,36,43,Parkdale,completed,,1A,South I,,,,,,,628,2026-12-30T14:32:40Z
+boys-basketball,2026-27,regular,2026-12-29,Bowie,Gwynn Park,,,,scheduled,,4A,East II,,,,,,,1079,2026-11-24T19:10:00Z
+boys-basketball,2026-27,regular,2026-12-29,Broadneck,Beach Slam,62,54,Broadneck,completed,,4A,East II,,,,,,,1011,2026-12-29T20:16:36Z
+boys-basketball,2026-27,regular,2026-12-29,Central,Patuxent,,,,scheduled,,1A,South II,,,,,,,758,2026-11-23T15:23:42Z
+boys-basketball,2026-27,regular,2026-12-29,Century,Catoctin,51,21,Century,completed,,2A,West I,,,,,,,22,2026-12-30T13:37:28Z
+boys-basketball,2026-27,regular,2026-12-29,Clarksburg,Brunswick,,,,scheduled,,4A,West I,,,,,,,91,2026-11-19T04:23:40Z
+boys-basketball,2026-27,regular,2026-12-29,Coppin Academy,Fallston,,,,scheduled,,1A,North II,,,,,,,504,2026-12-09T14:37:28Z
+boys-basketball,2026-27,regular,2026-12-29,Edgewood,New Hope,,,,scheduled,,3A,North I,,,,,,,435,2026-12-01T15:20:55Z
+boys-basketball,2026-27,regular,2026-12-29,Edmondson-Westside,Seed(DC),78,48,Edmondson-Westside,completed,,1A,South I,,,,,,,688,2026-12-30T02:28:02Z
+boys-basketball,2026-27,regular,2026-12-29,Fallston,Chesapeake-AA,,,,scheduled,,2A,East I,,,,,,,973,2026-11-17T12:54:47Z
+boys-basketball,2026-27,regular,2026-12-29,Fort Hill,South Hagerstown,48,52,South Hagerstown,completed,,1A,West I,,,,,,,44,2026-12-30T01:30:32Z
+boys-basketball,2026-27,regular,2026-12-29,Francis Scott Key,Glenelg,56,52,Francis Scott Key,completed,,1A,West II,,,,,,,183,2026-12-31T13:55:38Z
+boys-basketball,2026-27,regular,2026-12-29,Franklin,gerstell,37,47,gerstell,completed,,3A,North II,,,,,,,467,2026-12-30T13:55:28Z
+boys-basketball,2026-27,regular,2026-12-29,Gaithersburg,Mclean,71,35,Gaithersburg,completed,,4A,West II,,,,,,,182,2026-12-30T02:58:23Z
+boys-basketball,2026-27,regular,2026-12-29,Great Mills,John F. Kennedy,66,62,Great Mills,completed,,3A,South II,,,,,,,850,2026-12-30T01:01:32Z
+boys-basketball,2026-27,regular,2026-12-29,Green Street Academy,Catonsville,77,83,Catonsville,completed,,1A,South I,,,,,,,666,2026-12-30T17:14:30Z
+boys-basketball,2026-27,regular,2026-12-29,Guilford Park,Baltimore City College,73,56,Baltimore City College,completed,,3A,South I,,,,,,true,619,2026-12-30T01:44:47Z
+boys-basketball,2026-27,regular,2026-12-29,Harford Tech,Mervo,,,,scheduled,,1A,North I,,,,,,,390,2026-11-18T16:11:59Z
+boys-basketball,2026-27,regular,2026-12-29,Henry E. Lackey,Annapolis,65,40,Henry E. Lackey,completed,,2A,South II,,,,,,,781,2026-12-30T00:13:26Z
+boys-basketball,2026-27,regular,2026-12-29,High Point,Gwynn Park Holiday Mixer,,,,scheduled,,4A,South I,,,,,,,642,2026-12-16T15:02:15Z
+boys-basketball,2026-27,regular,2026-12-29,Huntingtown,Crossland,53,49,Huntingtown,completed,,2A,South II,,,,,,,758,2026-12-29T21:30:40Z
+boys-basketball,2026-27,regular,2026-12-29,La Plata,Springbrook,,,,scheduled,,2A,South II,,,,,,,804,2026-11-23T15:23:25Z
+boys-basketball,2026-27,regular,2026-12-29,Largo,Governors Challenge,,,,scheduled,,3A,South II,,,,,,,758,2026-12-07T14:30:37Z
+boys-basketball,2026-27,regular,2026-12-29,Leonardtown,Patuxent Tournament,,,,scheduled,,4A,East II,,,,,,,1103,2026-12-09T23:15:19Z
+boys-basketball,2026-27,regular,2026-12-29,Liberty,Bethesda-CC,,,,scheduled,,2A,West I,,,,,,,45,2026-11-16T19:46:46Z
+boys-basketball,2026-27,regular,2026-12-29,Linganore,TBA,68,64,Linganore,completed,,3A,West I,,,,,,,68,2026-12-29T23:33:26Z
+boys-basketball,2026-27,regular,2026-12-29,Long Reach,Private- Sandy Spring,57,72,Private- Sandy Spring,completed,,2A,West II,,,,,,,229,2026-12-30T20:02:02Z
+boys-basketball,2026-27,regular,2026-12-29,Meade,St. Mary's Ryken,52,44,Meade,completed,,4A,East I,,,,,,,858,2026-12-30T15:23:07Z
+boys-basketball,2026-27,regular,2026-12-29,Middletown,Yorktown - VA,67,61,Middletown,completed,,2A,West I,,,,,,,68,2026-12-30T01:39:44Z
+boys-basketball,2026-27,regular,2026-12-29,Mountain Ridge,Boonsboro,50,63,Boonsboro,completed,,1A,West I,,,,,,,67,2026-12-30T02:37:10Z
+boys-basketball,2026-27,regular,2026-12-29,New Town,VA- patriot,55,54,New Town,completed,,3A,North II,,,,,,,488,2026-12-30T14:51:42Z
+boys-basketball,2026-27,regular,2026-12-29,North East-C,Newark Charter (DE),,,,scheduled,,2A,East I,,,,,,,918,2026-12-14T13:25:56Z
+boys-basketball,2026-27,regular,2026-12-29,North Point,Frederick Douglass-PG,,,,scheduled,,4A,East II,,,,,,,1057,2026-12-01T15:58:43Z
+boys-basketball,2026-27,regular,2026-12-29,Northern-C,Hammond,57,63,Hammond,completed,,3A,East II,,,,,,,1080,2026-12-29T19:45:15Z
+boys-basketball,2026-27,regular,2026-12-29,Northern-G,PA-Berlin,29,72,PA-Berlin,completed,,1A,West I,,,,,,,90,2026-12-30T02:30:27Z
+boys-basketball,2026-27,regular,2026-12-29,Northern-G,PA-Perry Traditional,39,60,PA-Perry Traditional,completed,,1A,West I,,,,,,,91,2026-12-30T02:30:27Z
+boys-basketball,2026-27,regular,2026-12-29,Oakland Mills,DE - Cape Henlopen,54,57,DE - Cape Henlopen,completed,,3A,South I,,,,,,,666,2026-12-30T11:18:45Z
+boys-basketball,2026-27,regular,2026-12-29,Owings Mills,Overlea,,,,scheduled,,2A,North I,,,,,,,344,2026-11-17T13:24:44Z
+boys-basketball,2026-27,regular,2026-12-29,Oxon Hill,North Point,,,,scheduled,,3A,South II,,,,,,,781,2026-12-01T17:57:09Z
+boys-basketball,2026-27,regular,2026-12-29,Parkside,DE-Seaford,49,68,DE-Seaford,completed,,2A,East II,,,,,,,1126,2026-12-30T01:32:37Z
+boys-basketball,2026-27,regular,2026-12-29,Parkville,Private - Chapelgate Christian Academy,62,47,Parkville,completed,,4A,North I,,,,,,,367,2026-12-30T19:23:10Z
+boys-basketball,2026-27,regular,2026-12-29,Patterson,DCI,44,36,Patterson,completed,,3A,East I,,,,,,,987,2026-12-29T21:12:31Z
+boys-basketball,2026-27,regular,2026-12-29,Patterson Mill,North County,,,,scheduled,,1A,North I,,,,,,,458,2026-11-18T13:29:17Z
+boys-basketball,2026-27,regular,2026-12-29,Patuxent,Leonardtown,35,85,Leonardtown,completed,,1A,South II,,,,,,,873,2026-12-30T00:37:30Z
+boys-basketball,2026-27,regular,2026-12-29,Perry Hall,MD- New Hope Academy,60,55,Perry Hall,completed,,4A,North I,,,,,,,376,2026-12-30T13:39:43Z
+boys-basketball,2026-27,regular,2026-12-29,Poolesville,CMIT,72,34,Poolesville,completed,,2A,West I,,,,,,,113,2026-12-30T14:17:29Z
+boys-basketball,2026-27,regular,2026-12-29,Reginald Lewis,Owings Mills,,,,scheduled,,1A,North II,,,,,,,527,2026-11-16T17:40:32Z
+boys-basketball,2026-27,regular,2026-12-29,Richard Montgomery,Thomas S. Wootton,68,50,Richard Montgomery,completed,,4A,North II,,,,,,,504,2026-12-30T01:59:22Z
+boys-basketball,2026-27,regular,2026-12-29,SEED School,Westminster,,,,scheduled,,1A,South I,,,,,,,721,2026-12-08T18:49:23Z
+boys-basketball,2026-27,regular,2026-12-29,Severn Run,Kent Island,,,,scheduled,,4A,East I,,,,,,,919,2026-11-17T20:22:11Z
+boys-basketball,2026-27,regular,2026-12-29,Severna Park,Tuscarora,,,,scheduled,,4A,East I,,,,,,,942,2026-11-30T20:45:15Z
+boys-basketball,2026-27,regular,2026-12-29,South Carroll,Urbana,74,77,,completed,,1A,West II,,,,,,,206,2026-11-29T22:43:21Z
+boys-basketball,2026-27,regular,2026-12-29,South River,TBD,64,70,TBD,completed,,3A,East II,,,,,,,1057,2026-12-29T19:58:49Z
+boys-basketball,2026-27,regular,2026-12-29,St. Charles,Severna Park,,,,scheduled,,3A,South II,,,,,,,735,2026-11-24T15:24:13Z
+boys-basketball,2026-27,regular,2026-12-29,Surrattsville,Chopticon,,,,scheduled,,2A,South I,,,,,,,712,2026-11-16T19:31:39Z
+boys-basketball,2026-27,regular,2026-12-29,Thomas Stone,Oxon Hill,,,,scheduled,,2A,South II,,,,,,,850,2026-11-23T14:20:40Z
+boys-basketball,2026-27,regular,2026-12-29,Tuscarora,Winter Jam - TBA,,,,scheduled,,3A,West I,,,,,,,114,2026-11-17T15:54:11Z
+boys-basketball,2026-27,regular,2026-12-29,Walkersville,Mountain Ridge,,,,scheduled,,2A,West I,,,,,,,90,2026-11-19T16:55:08Z
+boys-basketball,2026-27,regular,2026-12-29,Walter Johnson,Private- Bethel Academy,49,55,Private- Bethel Academy,completed,,4A,West II,,,,,,,252,2026-12-29T19:45:19Z
+boys-basketball,2026-27,regular,2026-12-29,Westlake,Graphics (NY),,,,scheduled,,2A,South II,,,,,,,873,2026-11-18T14:18:57Z
+boys-basketball,2026-27,regular,2026-12-29,Winters Mill,River Hill,51,48,Winters Mill,completed,,2A,North I,,,,,,,413,2026-12-30T02:49:55Z
+boys-basketball,2026-27,regular,2026-12-29,Woodlawn,Winters Mill,,,,scheduled,,4A,North I,,,,,,,413,2026-11-17T14:50:18Z
+boys-basketball,2026-27,regular,2026-12-30,Allegany,South Hagerstown,54,33,Allegany,completed,,1A,West I,,,,,,,22,2026-12-31T00:28:52Z
+boys-basketball,2026-27,regular,2026-12-30,Baltimore Polytechnic,Guilford Park,82,35,Baltimore Polytechnic,completed,,3A,East I,,,,,,,929,2026-12-31T03:36:54Z
+boys-basketball,2026-27,regular,2026-12-30,Bowie,Gwynn Park,,,,scheduled,,4A,East II,,,,,,,1080,2026-11-24T19:10:00Z
+boys-basketball,2026-27,regular,2026-12-30,Cambridge-South Dorchester,Polytech (DE),,,,scheduled,,1A,East II,,,,,,,1034,2026-11-30T15:09:57Z
+boys-basketball,2026-27,regular,2026-12-30,Coppin Academy,NHA,,,,scheduled,,1A,North II,,,,,,,505,2026-12-09T14:37:28Z
+boys-basketball,2026-27,regular,2026-12-30,Easton,DE Sussex Central,,,,scheduled,,2A,East II,,,,,,,1103,2026-12-03T21:27:51Z
+boys-basketball,2026-27,regular,2026-12-30,Edgewood,Perry Hall,38,69,,completed,,3A,North I,,,,,,,436,2026-12-01T15:20:55Z
+boys-basketball,2026-27,regular,2026-12-30,Edmondson-Westside,Towson,,,,scheduled,,1A,South I,,,,,,,689,2026-11-30T13:18:57Z
+boys-basketball,2026-27,regular,2026-12-30,Fallston,Reginald Lewis,,,,scheduled,,2A,East I,,,,,,,974,2026-11-17T12:54:47Z
+boys-basketball,2026-27,regular,2026-12-30,Fort Hill,Frederick Douglass-B,84,26,Fort Hill,completed,,1A,West I,,,,,,,45,2026-12-31T14:01:36Z
+boys-basketball,2026-27,regular,2026-12-30,Gaithersburg,Friendly,72,67,Gaithersburg,completed,,4A,West II,,,,,,,183,2026-12-31T02:13:37Z
+boys-basketball,2026-27,regular,2026-12-30,Guilford Park,Benjamin Franklin,,,,scheduled,,3A,South I,,,,,,,620,2026-11-17T15:24:46Z
+boys-basketball,2026-27,regular,2026-12-30,High Point,Gwynn Park Holiday Mixer,,,,scheduled,,4A,South I,,,,,,,643,2026-12-16T15:02:15Z
+boys-basketball,2026-27,regular,2026-12-30,James M. Bennett,DE-Seaford,60,59,James M. Bennett,completed,,3A,East II,,,,,,,1103,2026-12-31T14:13:11Z
+boys-basketball,2026-27,regular,2026-12-30,Mardela,Sussex Tech (DE),,,,scheduled,,1A,East II,,,,,,,1103,2026-11-17T12:51:30Z
+boys-basketball,2026-27,regular,2026-12-30,Mountain Ridge,Walkersville,53,47,Mountain Ridge,completed,,1A,West I,,,,,,,68,2026-12-31T04:08:26Z
+boys-basketball,2026-27,regular,2026-12-30,New Town,St Vincent palottii,60,59,New Town,completed,,3A,North II,,,,,,,489,2026-12-30T19:40:50Z
+boys-basketball,2026-27,regular,2026-12-30,North Harford,Owings Mills,48,52,Owings Mills,completed,,2A,East I,,,,,,,997,2026-12-30T22:51:03Z
+boys-basketball,2026-27,regular,2026-12-30,Patterson,Parkdale,45,22,Patterson,completed,,3A,East I,,,,,,,988,2026-12-30T19:00:45Z
+boys-basketball,2026-27,regular,2026-12-30,Patterson Mill,Sparrows Point,,,,scheduled,,1A,North I,,,,,,,459,2026-11-18T13:29:17Z
+boys-basketball,2026-27,regular,2026-12-30,Poolesville,Richard Montgomery,41,56,Richard Montgomery,completed,,2A,West I,,,,,,,114,2026-12-31T00:27:00Z
+boys-basketball,2026-27,regular,2026-12-30,Snow Hill,DE-Delmar,,,,scheduled,,1A,East II,,,,,,,1149,2026-11-30T17:08:17Z
+boys-basketball,2026-27,regular,2026-12-30,Stephen Decatur,Caesar Rodney (DE),55,48,Stephen Decatur,completed,,3A,East II,,,,,,,1126,2026-12-31T01:52:09Z

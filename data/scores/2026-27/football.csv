@@ -1,0 +1,1040 @@
+sport,school_year,stage,game_date,home_team,away_team,home_score,away_score,winner,status,result_note,classification,region,round,week,home_seed,away_seed,game_site,mismatch,source_row,modified_at
+football,2026-27,regular,,Aberdeen,Bel Air,6,29,Bel Air,completed,,,,,Week 5,,,,,906,2026-10-03T02:15:53Z
+football,2026-27,regular,,Aberdeen,Edgewood,14,9,Aberdeen,completed,,,,,Week 2,,,,,297,2026-09-12T00:19:24Z
+football,2026-27,regular,,Aberdeen,Fallston,34,7,Aberdeen,completed,,,,,Week 4,,,,,703,2026-09-26T02:05:41Z
+football,2026-27,regular,,Aberdeen,Harford Tech,32,6,Aberdeen,completed,,,,,Week 1,,,,,93,2026-09-10T16:37:43Z
+football,2026-27,regular,,Aberdeen,Havre de Grace,22,20,Aberdeen,completed,,,,,Week 6,,,,,1109,2026-10-10T02:37:58Z
+football,2026-27,regular,,Aberdeen,Joppatowne,35,0,Aberdeen,completed,,,,,Week 8,,,,,1515,2026-10-24T02:09:45Z
+football,2026-27,regular,,Aberdeen,North East-C,51,12,Aberdeen,completed,,,,,Week 7,,,,,1312,2026-10-16T00:11:18Z
+football,2026-27,regular,,Aberdeen,North Harford,38,7,Aberdeen,completed,,,,,Week 3,,,,,500,2026-09-19T01:17:16Z
+football,2026-27,regular,,Aberdeen,Patterson Mill,30,26,Aberdeen,completed,,,,,Week 9,,,,,1718,2026-10-31T02:01:17Z
+football,2026-27,regular,,Reginald Lewis,Carver Vocational-Technical,0,32,Carver Vocational-Technical,completed,,,,,Week 7,,,,,1403,2026-10-16T14:37:50Z
+football,2026-27,regular,,Reginald Lewis,Central,12,34,Central,completed,,,,,Week 2,,,,,388,2026-09-11T15:28:42Z
+football,2026-27,regular,,Reginald Lewis,Digital Harbor,2,0,Reginald Lewis,completed,,,,,Week 1,,,,,184,2026-10-02T12:02:02Z
+football,2026-27,regular,,Reginald Lewis,Edmondson-Westside,6,60,Edmondson-Westside,completed,,,,,Week 4,,,,,794,2026-09-26T15:37:57Z
+football,2026-27,regular,,Reginald Lewis,Frederick Douglass-B,0,40,Frederick Douglass-B,completed,,,,,Week 5,,,,,997,2026-10-04T02:12:07Z
+football,2026-27,regular,,Reginald Lewis,Green Street Academy,6,66,Green Street Academy,completed,,,,,Week 3,,,,,591,2026-09-19T13:13:00Z
+football,2026-27,regular,,Reginald Lewis,Lake Clifton,0,41,Lake Clifton,completed,,,,,Week 8,,,,,1606,2026-10-23T21:54:12Z
+football,2026-27,regular,,Reginald Lewis,Patterson,8,12,Patterson,completed,,,,,Week 6,,,,,1200,2026-10-12T22:08:52Z
+football,2026-27,regular,,Suitland,Charles H. Flowers,6,7,Charles H. Flowers,completed,,,,,Week 9,,,,,1641,2026-11-02T13:46:17Z
+football,2026-27,regular,,Suitland,Eleanor Roosevelt,40,6,Suitland,completed,,,,,Week 5,,,,,829,2026-10-04T14:22:20Z
+football,2026-27,regular,,Suitland,Laurel,44,0,Suitland,completed,,,,,Week 4,,,,,626,2026-09-27T14:41:38Z
+football,2026-27,regular,,Suitland,Oxon Hill,32,8,Suitland,completed,,,,,Week 3,,,,,423,2026-09-18T13:59:59Z
+football,2026-27,regular,2026-09-04,Albert Einstein,Springbrook,12,14,Springbrook,completed,,4A_3A,South,,Week 1,,,,,151,2026-09-08T15:59:10Z
+football,2026-27,regular,2026-09-04,Allegany,PA- Hollidaysburg,9,31,PA- Hollidaysburg,completed,,1A,West,,Week 1,,,,,1,2026-09-15T18:18:50Z
+football,2026-27,regular,2026-09-04,Bel Air,Edgewood,18,20,Edgewood,completed,,2A,North,,Week 1,,,,,131,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-04,Bohemia Manor,Kent County,35,12,Bohemia Manor,completed,,1A,East,,Week 1,,,,,221,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-04,Boonsboro,Middletown,7,18,Middletown,completed,,1A,North,,Week 1,,,,,131,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-04,Broadneck,MD- St. Mary’s,29,27,Broadneck,completed,,4A,East,,Week 1,,,,,231,2026-09-08T15:57:50Z
+football,2026-27,regular,2026-09-04,Brunswick,Williamsport,7,16,Williamsport,completed,,1A,North,,Week 1,,,,,111,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-04,C. Milton Wright,Fallston,16,49,Fallston,completed,,2A,North,,Week 1,,,,,141,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-04,Calvert,Leonardtown,27,15,Calvert,completed,,2A_1A,East,,Week 1,,,,,241,2026-09-15T12:08:20Z
+football,2026-27,regular,2026-09-04,Cambridge-South Dorchester,Kent Island,13,14,Kent Island,completed,,1A,East,,Week 1,,,,true,251,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-04,Carver Vocational-Technical,Atholton,16,0,Carver Vocational-Technical,completed,,2A,North,,Week 1,,,,,101,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-04,Catoctin,Gov. Thomas Johnson,8,26,Gov. Thomas Johnson,completed,,1A,North,,Week 1,,,,,121,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-04,Catonsville,Marriotts Ridge,7,43,Marriotts Ridge,completed,,3A,North,,Week 1,,,,,71,2026-09-08T15:56:35Z
+football,2026-27,regular,2026-09-04,Central,Northwestern,32,22,Central,completed,,,,,Week 1,,,,,146,2026-09-10T16:37:43Z
+football,2026-27,regular,2026-09-04,Century,South Hagerstown,39,12,Century,completed,,2A_1A,West,,Week 1,,,,,21,2026-09-08T15:55:39Z
+football,2026-27,regular,2026-09-04,Clarksburg,Seneca Valley,0,38,Seneca Valley,completed,,4A,West,,Week 1,,,,,1,2026-09-08T15:57:50Z
+football,2026-27,regular,2026-09-04,Clear Spring,WV- Berkeley Springs,12,41,WV- Berkeley Springs,completed,,1A,West,,Week 1,,,,,51,2026-09-15T18:18:50Z
+football,2026-27,regular,2026-09-04,Col. Zadok Magruder,Sherwood,0,57,Sherwood,completed,,4A_3A,West,,Week 1,,,,,51,2026-09-08T15:59:10Z
+football,2026-27,regular,2026-09-04,Colonel Richardson,James M. Bennett,6,7,James M. Bennett,completed,,1A,East,,Week 1,,,,,241,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-04,Crossland,Bladensburg,50,0,Crossland,completed,,2A,East,,Week 1,,,,,241,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-04,Damascus,Richard Montgomery,55,18,Damascus,completed,,3A,West,,Week 1,,,,,21,2026-09-08T15:56:35Z
+football,2026-27,regular,2026-09-04,Dundalk,MD- Bishop McNamara,6,33,MD- Bishop McNamara,completed,,4A,East,,Week 1,,,,,271,2026-09-08T15:57:50Z
+football,2026-27,regular,2026-09-04,Duval,Potomac,0,30,Potomac,completed,,4A,South,,Week 1,,,,,181,2026-09-08T15:57:50Z
+football,2026-27,regular,2026-09-04,Easton,DE- Caesar Rodney,46,22,Easton,completed,,2A_1A,East,,Week 1,,,,,291,2026-09-08T15:55:39Z
+football,2026-27,regular,2026-09-04,Fairmont Heights,Chesapeake-AA,0,47,Chesapeake-AA,completed,,2A,East,,Week 1,,,,,251,2026-09-09T03:20:44Z
+football,2026-27,regular,2026-09-04,Fort Hill,Northern-G,48,0,Fort Hill,completed,,1A,West,,Week 1,,,,,11,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-04,Franklin,Westminster,22,6,Franklin,completed,,3A,North,,Week 1,,,,,81,2026-09-08T15:56:35Z
+football,2026-27,regular,2026-09-04,Frederick Douglass-B,Overlea,6,35,Overlea,completed,,1A,South,,Week 1,,,,true,151,2026-09-17T17:41:37Z
+football,2026-27,regular,2026-09-04,Frederick Douglass-PG,Suitland,0,15,Suitland,completed,,2A,East,,Week 1,,,,,261,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-04,Friendly,DC- Anacostia,6,42,DC- Anacostia,completed,,2A_1A,South,,Week 1,,,,,211,2026-09-08T17:53:17Z
+football,2026-27,regular,2026-09-04,Gaithersburg,Walter Johnson,19,20,Walter Johnson,completed,,4A,West,,Week 1,,,,,11,2026-09-08T15:57:50Z
+football,2026-27,regular,2026-09-04,Glen Burnie,Perry Hall,,,Glen Burnie,completed,,4A,East,,Week 1,,,,true,241,2026-09-08T15:57:50Z
+football,2026-27,regular,2026-09-04,Glenelg,South Carroll,14,17,South Carroll,completed,,2A,West,,Week 1,,,,,1,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-04,Guilford Park,Frederick,35,6,Guilford Park,completed,,3A,South,,Week 1,,,,,171,2026-09-08T15:56:35Z
+football,2026-27,regular,2026-09-04,Gwynn Park,Bowie,56,6,Gwynn Park,completed,,2A,East,,Week 1,,,,,271,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-04,Hammond,Centennial,60,12,Hammond,completed,,2A_1A,East,,Week 1,,,,,261,2026-09-08T15:55:39Z
+football,2026-27,regular,2026-09-04,Harford Tech,Aberdeen,6,32,Aberdeen,completed,,2A_1A,North,,Week 1,,,,,131,2026-09-08T15:55:39Z
+football,2026-27,regular,2026-09-04,Havre de Grace,Perryville,8,42,Perryville,completed,,1A,South,,Week 1,,,,,191,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-04,Henry E. Lackey,St. Charles,0,30,St. Charles,completed,,2A_1A,East,,Week 1,,,,,251,2026-09-08T15:55:39Z
+football,2026-27,regular,2026-09-04,Howard,Mount Hebron,43,0,Howard,completed,,2A,West,,Week 1,,,,,11,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-04,John F. Kennedy,Walt Whitman,0,46,Walt Whitman,completed,,4A_3A,South,,Week 1,,,,,161,2026-09-08T15:59:10Z
+football,2026-27,regular,2026-09-04,La Plata,Thomas Stone,21,33,Thomas Stone,completed,,2A,South,,Week 1,,,,,191,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-04,Lake Clifton,Forest Park,0,36,Forest Park,completed,,1A,South,,Week 1,,,,true,171,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-04,Lansdowne,Sparrows Point,6,50,Sparrows Point,completed,,2A,North,,Week 1,,,,,91,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-04,Largo,Oxon Hill,20,21,Oxon Hill,completed,,2A,East,,Week 1,,,,,281,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-04,Liberty,Walkersville,8,64,Walkersville,completed,,2A_1A,West,,Week 1,,,,,31,2026-09-08T15:55:39Z
+football,2026-27,regular,2026-09-04,Linganore,Mergenthaler,,,Linganore,completed,,3A,West,,Week 1,,,,true,1,2026-09-08T15:56:35Z
+football,2026-27,regular,2026-09-04,Loch Raven,Eastern Tech,14,28,Eastern Tech,completed,,1A,North,,Week 1,,,,,91,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-04,Long Reach,Patterson,47,0,Long Reach,completed,,2A,West,,Week 1,,,,,21,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-04,Manchester Valley,Hereford,30,29,Manchester Valley,completed,,2A,North,,Week 1,,,,,111,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-04,McDonough,North Point,1,0,McDonough,completed,,2A,South,,Week 1,,,,,201,2026-10-31T02:30:59Z
+football,2026-27,regular,2026-09-04,Meade,Old Mill,8,32,Old Mill,completed,,4A,East,,Week 1,,,,,251,2026-09-08T15:57:50Z
+football,2026-27,regular,2026-09-04,Montgomery Blair,Wheaton,39,21,Montgomery Blair,completed,,4A,North,,Week 1,,,,,101,2026-09-08T15:57:50Z
+football,2026-27,regular,2026-09-04,Mountain Ridge,Southern-G,58,9,Mountain Ridge,completed,,1A,West,,Week 1,,,,,21,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-04,New Town,Baltimore City College,0,2,Baltimore City College,completed,,3A,North,,Week 1,,,,,101,2026-10-01T15:55:35Z
+football,2026-27,regular,2026-09-04,North Caroline,DE- Lake Forest,14,49,DE- Lake Forest,completed,,2A,East,,Week 1,,,,,231,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-04,North County,Kenwood,6,0,North County,completed,,4A,East,,Week 1,,,,,261,2026-09-08T15:57:50Z
+football,2026-27,regular,2026-09-04,North East-C,MD- Riverdale Baptist,6,54,MD- Riverdale Baptist,completed,,2A_1A,North,,Week 1,,,,,101,2026-09-08T15:55:39Z
+football,2026-27,regular,2026-09-04,North Hagerstown,Tuscarora,7,14,Tuscarora,completed,,3A,West,,Week 1,,,,,61,2026-09-08T15:56:35Z
+football,2026-27,regular,2026-09-04,North Harford,Joppatowne,28,6,North Harford,completed,,2A,North,,Week 1,,,,,151,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-04,Northeast-AA,Rising Sun,41,0,Northeast-AA,completed,,2A,South,,Week 1,,,,,161,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-04,Northern-C,Chopticon,52,18,Northern-C,completed,,2A,South,,Week 1,,,,,181,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-04,Northwest,James Hubert Blake,29,14,Northwest,completed,,4A,West,,Week 1,,,,,21,2026-09-08T15:57:50Z
+football,2026-27,regular,2026-09-04,Northwood,Watkins Mill,20,10,Northwood,completed,,3A,West,,Week 1,,,,,31,2026-09-08T15:56:35Z
+football,2026-27,regular,2026-09-04,Oakdale,MD- St. John’s Catholic Prep,63,8,Oakdale,completed,,3A,West,,Week 1,,,,,11,2026-09-08T15:56:35Z
+football,2026-27,regular,2026-09-04,Oakland Mills,Baltimore Polytechnic,30,6,Oakland Mills,completed,,,,,Week 1,,,,,106,2026-10-02T12:25:15Z
+football,2026-27,regular,2026-09-04,Owings Mills,Urbana,6,62,Urbana,completed,,2A_1A,West,,Week 1,,,,,1,2026-09-08T15:55:39Z
+football,2026-27,regular,2026-09-04,Parkside,DE- Delmar,48,0,Parkside,completed,,2A,East,,Week 1,,,,,291,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-04,Patterson Mill,Elkton,13,40,Elkton,completed,,1A,South,,Week 1,,,,,201,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-04,Patuxent,Westlake,2,0,Patuxent,completed,,1A,East,,Week 1,,,,true,211,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-04,Paul Laurence Dunbar,Milford Mill Academy,42,7,Paul Laurence Dunbar,completed,,2A_1A,South,,Week 1,,,,,171,2026-09-08T15:55:39Z
+football,2026-27,regular,2026-09-04,Pikesville,Patapsco,14,7,Pikesville,completed,,1A,North,,Week 1,,,,,71,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-04,Poolesville,Winters Mill,0,57,Winters Mill,completed,,2A,West,,Week 1,,,,,71,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-04,Queen Anne's,Annapolis,0,39,Annapolis,completed,,2A_1A,East,,Week 1,,,,,281,2026-09-08T15:55:39Z
+football,2026-27,regular,2026-09-04,Quince Orchard,Paint Branch,28,0,Quince Orchard,completed,,4A,West,,Week 1,,,,,31,2026-09-08T15:57:50Z
+football,2026-27,regular,2026-09-04,Randallstown,South River,10,14,South River,completed,,2A_1A,West,,Week 1,,,,,11,2026-09-08T15:55:39Z
+football,2026-27,regular,2026-09-04,Reginald Lewis,Digital Harbor,2,0,Reginald Lewis,completed,,1A,South,,Week 1,,,,,181,2026-10-02T12:02:28Z
+football,2026-27,regular,2026-09-04,Reservoir,Woodlawn,21,14,Reservoir,completed,,3A,South,,Week 1,,,,,181,2026-09-08T15:56:35Z
+football,2026-27,regular,2026-09-04,River Hill,Arundel,6,14,Arundel,completed,,2A,West,,Week 1,,,,,51,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-04,Rockville,Thomas S. Wootton,0,47,Thomas S. Wootton,completed,,3A,West,,Week 1,,,,,41,2026-09-08T15:56:35Z
+football,2026-27,regular,2026-09-04,SEED School,Parkville,56,0,SEED School,completed,,1A,North,,Week 1,,,,,141,2026-09-15T12:52:13Z
+football,2026-27,regular,2026-09-04,Severna Park,MD- Severn School,10,36,MD- Severn School,completed,,4A_3A,East,,Week 1,,,,,261,2026-09-08T15:59:10Z
+football,2026-27,regular,2026-09-04,Smithsburg,Francis Scott Key,24,21,Smithsburg,completed,,1A,West,,Week 1,,,,,61,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-04,Snow Hill,Wicomico,21,43,Wicomico,completed,,1A,East,,Week 1,,,,,281,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-04,Southern-AA,Crofton,0,44,Crofton,completed,,2A_1A,East,,Week 1,,,,,231,2026-09-08T15:55:39Z
+football,2026-27,regular,2026-09-04,Stephen Decatur,DE- Laurel,34,0,Stephen Decatur,completed,,3A,South,,Week 1,,,,,211,2026-09-08T15:56:35Z
+football,2026-27,regular,2026-09-04,Western Tech,Chesapeake-B,22,28,Chesapeake-B,completed,,1A,North,,Week 1,,,,,81,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-04,Wilde Lake,Severn Run,8,45,Severn Run,completed,,2A,West,,Week 1,,,,,61,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-04,Winston Churchill,Bethesda-CC,20,19,Winston Churchill,completed,,4A,West,,Week 1,,,,,71,2026-09-08T15:57:50Z
+football,2026-27,regular,2026-09-05,Central,Northwestern,22,32,Central,completed,,2A_1A,South,,Week 1,,,,true,201,2026-09-08T15:55:39Z
+football,2026-27,regular,2026-09-05,Eleanor Roosevelt,DC- Digital Pioneers,8,32,DC- Digital Pioneers,completed,,4A,South,,Week 1,,,,,191,2026-09-15T13:34:19Z
+football,2026-27,regular,2026-09-05,Huntingtown,Great Mills,30,14,Huntingtown,completed,,2A,South,,Week 1,,,,,171,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-05,Laurel,Parkdale,19,37,Parkdale,completed,,4A,North,,Week 1,,,,,131,2026-09-08T15:57:50Z
+football,2026-27,regular,2026-09-05,Oakland Mills,Baltimore Polytechnic,30,6,Oakland Mills,completed,,2A,West,,Week 1,,,,,41,2026-09-08T15:51:07Z
+football,2026-27,regular,2026-09-05,Surrattsville,DC- Phelps,20,42,DC- Phelps,completed,,2A_1A,South,,Week 1,,,,,221,2026-09-08T15:55:39Z
+football,2026-27,regular,2026-09-05,Towson,Dulaney,22,14,Towson,completed,,3A,East,,Week 1,,,,,271,2026-09-08T15:56:35Z
+football,2026-27,regular,2026-09-09,Henry E. Lackey,North Point,27,25,Henry E. Lackey,completed,,2A_1A,East,,Week 6,,,,,256,2026-10-10T01:04:15Z
+football,2026-27,regular,2026-09-10,Arundel,Severn Run,7,17,Severn Run,completed,,4A_3A,East,,Week 2,,,,,222,2026-09-11T00:26:26Z
+football,2026-27,regular,2026-09-10,Bel Air,Overlea,34,14,Bel Air,completed,,2A,North,,Week 2,,,,,132,2026-09-11T13:22:10Z
+football,2026-27,regular,2026-09-10,Bethesda-CC,Montgomery Blair,50,36,Bethesda-CC,completed,,4A,North,,Week 2,,,,,82,2026-09-11T02:07:56Z
+football,2026-27,regular,2026-09-10,Brunswick,Tuscarora,14,44,Tuscarora,completed,,1A,North,,Week 2,,,,,112,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-10,Catoctin,VA- Clarke County,7,49,VA- Clarke County,completed,,1A,North,,Week 2,,,,,122,2026-09-15T18:18:50Z
+football,2026-27,regular,2026-09-10,Catonsville,Dulaney,20,19,Catonsville,completed,,3A,North,,Week 2,,,,,72,2026-09-11T00:56:45Z
+football,2026-27,regular,2026-09-10,Century,Marriotts Ridge,20,13,Century,completed,,2A_1A,West,,Week 2,,,,,22,2026-09-11T00:40:06Z
+football,2026-27,regular,2026-09-10,Chesapeake-AA,Patterson,54,0,Chesapeake-AA,completed,,3A,South,,Week 2,,,,,142,2026-09-11T13:38:42Z
+football,2026-27,regular,2026-09-10,Chesapeake-B,Woodlawn,16,24,Woodlawn,completed,,2A_1A,South,,Week 2,,,,,182,2026-09-10T22:30:18Z
+football,2026-27,regular,2026-09-10,Clarksburg,Col. Zadok Magruder,32,7,Clarksburg,completed,,4A,West,,Week 2,,,,,2,2026-09-11T12:10:21Z
+football,2026-27,regular,2026-09-10,Clear Spring,Green Street Academy,16,14,Clear Spring,completed,,1A,West,,Week 2,,,,,52,2026-09-14T20:53:31Z
+football,2026-27,regular,2026-09-10,Crofton,Old Mill,16,15,Crofton,completed,,4A_3A,East,,Week 2,,,,,232,2026-09-11T01:46:58Z
+football,2026-27,regular,2026-09-10,Crossland,VA- Alexandria City,0,35,VA- Alexandria City,completed,,2A,East,,Week 2,,,,,242,2026-09-11T15:44:13Z
+football,2026-27,regular,2026-09-10,Damascus,Thomas S. Wootton,42,7,Damascus,completed,,3A,West,,Week 2,,,,,22,2026-09-11T13:14:23Z
+football,2026-27,regular,2026-09-10,Dundalk,MD- Our Lady of Mount Carmel,8,48,MD- Our Lady of Mount Carmel,completed,,4A,East,,Week 2,,,,,272,2026-09-11T13:26:47Z
+football,2026-27,regular,2026-09-10,Francis Scott Key,South Hagerstown,31,13,Francis Scott Key,completed,,1A,North,,Week 2,,,,,102,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-10,Franklin,Parkville,42,0,Franklin,completed,,3A,North,,Week 2,,,,,82,2026-09-12T13:16:35Z
+football,2026-27,regular,2026-09-10,Frederick,DE- Smyrna,12,44,DE- Smyrna,completed,,4A_3A,West,,Week 2,,,,,2,2026-09-11T13:46:36Z
+football,2026-27,regular,2026-09-10,Glenelg,River Hill,35,25,Glenelg,completed,,2A,West,,Week 2,,,,,2,2026-09-11T00:41:51Z
+football,2026-27,regular,2026-09-10,Guilford Park,MD- St. Vincent Pallotti,35,0,Guilford Park,completed,,3A,South,,Week 2,,,,,172,2026-09-11T11:59:46Z
+football,2026-27,regular,2026-09-10,Gwynn Park,New Town,8,6,Gwynn Park,completed,,2A,East,,Week 2,,,,,272,2026-09-11T13:35:11Z
+football,2026-27,regular,2026-09-10,Hammond,MD- Boys Latin,0,42,MD- Boys Latin,completed,,2A_1A,East,,Week 2,,,,,262,2026-09-10T22:52:40Z
+football,2026-27,regular,2026-09-10,Henry E. Lackey,Leonardtown,35,0,Henry E. Lackey,completed,,2A_1A,East,,Week 2,,,,,252,2026-09-11T00:06:45Z
+football,2026-27,regular,2026-09-10,Hereford,South River,16,14,Hereford,completed,,2A_1A,North,,Week 2,,,,,82,2026-09-11T05:20:53Z
+football,2026-27,regular,2026-09-10,Howard,Reservoir,30,0,Howard,completed,,2A,West,,Week 2,,,,,12,2026-09-11T02:31:47Z
+football,2026-27,regular,2026-09-10,James Hubert Blake,Walt Whitman,0,2,Walt Whitman,completed,,4A,North,,Week 2,,,,,92,2026-10-31T02:26:48Z
+football,2026-27,regular,2026-09-10,Lansdowne,Towson,0,44,Towson,completed,,2A,North,,Week 2,,,,,92,2026-09-11T02:43:56Z
+football,2026-27,regular,2026-09-10,Largo,Glen Burnie,50,34,Largo,completed,,2A,East,,Week 2,,,,true,282,2026-09-11T13:56:04Z
+football,2026-27,regular,2026-09-10,Liberty,MD- St. John’s Catholic Prep,32,28,Liberty,completed,,2A_1A,West,,Week 2,,,,,32,2026-09-14T18:26:19Z
+football,2026-27,regular,2026-09-10,Linganore,Meade,49,14,Linganore,completed,,3A,West,,Week 2,,,,,2,2026-09-11T01:53:16Z
+football,2026-27,regular,2026-09-10,Long Reach,Kenwood,7,32,Kenwood,completed,,2A,West,,Week 2,,,,,22,2026-09-13T14:42:31Z
+football,2026-27,regular,2026-09-10,Manchester Valley,North Hagerstown,28,7,Manchester Valley,completed,,2A,North,,Week 2,,,,,112,2026-09-11T01:32:42Z
+football,2026-27,regular,2026-09-10,McDonough,Calvert,15,35,Calvert,completed,,2A,South,,Week 2,,,,,202,2026-10-31T02:30:59Z
+football,2026-27,regular,2026-09-10,Milford Mill Academy,Broadneck,48,25,Milford Mill Academy,completed,,3A,North,,Week 2,,,,true,92,2026-09-11T14:21:47Z
+football,2026-27,regular,2026-09-10,Mount Hebron,Centennial,34,6,Mount Hebron,completed,,2A,West,,Week 2,,,,,32,2026-09-11T01:00:33Z
+football,2026-27,regular,2026-09-10,Northeast-AA,Severna Park,3,10,Severna Park,completed,,2A,South,,Week 2,,,,,162,2026-09-11T11:33:24Z
+football,2026-27,regular,2026-09-10,Northwest,Winston Churchill,13,28,Winston Churchill,completed,,4A,West,,Week 2,,,,,22,2026-09-11T00:56:21Z
+football,2026-27,regular,2026-09-10,Northwood,Gaithersburg,0,41,Gaithersburg,completed,,3A,West,,Week 2,,,,true,32,2026-09-11T13:28:24Z
+football,2026-27,regular,2026-09-10,Oakdale,Gov. Thomas Johnson,42,6,Oakdale,completed,,3A,West,,Week 2,,,,,12,2026-09-11T00:50:56Z
+football,2026-27,regular,2026-09-10,Oakland Mills,Perry Hall,55,12,Oakland Mills,completed,,2A,West,,Week 2,,,,true,42,2026-09-11T09:59:33Z
+football,2026-27,regular,2026-09-10,Owings Mills,North County,20,22,North County,completed,,2A_1A,West,,Week 2,,,,,2,2026-09-11T01:16:21Z
+football,2026-27,regular,2026-09-10,Paint Branch,Albert Einstein,59,0,Paint Branch,completed,,4A,North,,Week 2,,,,,112,2026-09-11T05:54:01Z
+football,2026-27,regular,2026-09-10,Patuxent,Thomas Stone,48,7,Patuxent,completed,,1A,East,,Week 2,,,,,212,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-10,Pikesville,Eastern Tech,20,49,Eastern Tech,completed,,1A,North,,Week 2,,,,,72,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-10,Poolesville,Rockville,39,0,Poolesville,completed,,2A,West,,Week 2,,,,,72,2026-09-11T01:51:41Z
+football,2026-27,regular,2026-09-10,Quince Orchard,Walter Johnson,68,0,Quince Orchard,completed,,4A,West,,Week 2,,,,,32,2026-09-11T02:34:40Z
+football,2026-27,regular,2026-09-10,Randallstown,Baltimore City College,12,28,Baltimore City College,completed,,2A_1A,West,,Week 2,,,,,12,2026-09-11T14:01:58Z
+football,2026-27,regular,2026-09-10,Richard Montgomery,John F. Kennedy,18,32,John F. Kennedy,completed,,4A,West,,Week 2,,,,,42,2026-09-11T04:37:03Z
+football,2026-27,regular,2026-09-10,Seneca Valley,Sherwood,6,21,Sherwood,completed,,4A,West,,Week 2,,,,,52,2026-09-11T03:48:42Z
+football,2026-27,regular,2026-09-10,Smithsburg,Williamsport,21,14,Smithsburg,completed,,1A,West,,Week 2,,,,,62,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-10,South Carroll,Walkersville,18,44,Walkersville,completed,,2A_1A,West,,Week 2,,,,true,42,2026-09-11T12:08:54Z
+football,2026-27,regular,2026-09-10,Southern-AA,Annapolis,7,45,Annapolis,completed,,2A_1A,East,,Week 2,,,,,232,2026-09-10T23:57:27Z
+football,2026-27,regular,2026-09-10,Sparrows Point,Patapsco,34,16,Sparrows Point,completed,,2A_1A,South,,Week 2,,,,,192,2026-09-11T14:33:31Z
+football,2026-27,regular,2026-09-10,Western Tech,Loch Raven,12,38,Loch Raven,completed,,1A,North,,Week 2,,,,,82,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-10,Westlake,Chopticon,12,0,Westlake,completed,,2A,South,,Week 2,,,,,222,2026-09-11T13:19:37Z
+football,2026-27,regular,2026-09-10,Westminster,Urbana,21,31,Urbana,completed,,3A,North,,Week 2,,,,,112,2026-09-11T00:49:21Z
+football,2026-27,regular,2026-09-10,Wheaton,Springbrook,58,0,Wheaton,completed,,4A,North,,Week 2,,,,,122,2026-09-14T14:50:31Z
+football,2026-27,regular,2026-09-10,Wilde Lake,Atholton,31,7,Wilde Lake,completed,,2A,West,,Week 2,,,,,62,2026-09-11T13:20:10Z
+football,2026-27,regular,2026-09-10,Winters Mill,Watkins Mill,69,8,Winters Mill,completed,,2A,North,,Week 2,,,,,122,2026-09-11T02:38:51Z
+football,2026-27,regular,2026-09-11,Aberdeen,Edgewood,14,9,Aberdeen,completed,,3A,East,,Week 2,,,,,282,2026-09-12T00:19:49Z
+football,2026-27,regular,2026-09-11,Allegany,WV- Frankfort,13,31,WV- Frankfort,completed,,1A,West,,Week 2,,,,,2,2026-09-15T18:18:50Z
+football,2026-27,regular,2026-09-11,Bel Air,Overlea,34,14,Bel Air,completed,,,,,Week 2,,,,,323,2026-09-11T13:21:39Z
+football,2026-27,regular,2026-09-11,Bladensburg,Bowie,0,28,Bowie,completed,,4A,South,,Week 2,,,,,152,2026-09-12T00:00:01Z
+football,2026-27,regular,2026-09-11,Cambridge-South Dorchester,James M. Bennett,18,14,Cambridge-South Dorchester,completed,,1A,East,,Week 2,,,,,252,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-11,Carver Vocational-Technical,Forest Park,0,38,Forest Park,completed,,2A,North,,Week 2,,,,true,102,2026-09-13T20:51:55Z
+football,2026-27,regular,2026-09-11,Charles H. Flowers,Eleanor Roosevelt,42,0,Charles H. Flowers,completed,,4A,South,,Week 2,,,,,162,2026-09-11T23:20:35Z
+football,2026-27,regular,2026-09-11,Colonel Richardson,DE- Delmar,14,20,DE- Delmar,completed,,1A,East,,Week 2,,,,,242,2026-09-15T18:18:50Z
+football,2026-27,regular,2026-09-11,Duval,Oxon Hill,0,35,Oxon Hill,completed,,4A,South,,Week 2,,,,true,182,2026-09-12T15:54:17Z
+football,2026-27,regular,2026-09-11,Edmondson-Westside,Baltimore Polytechnic,8,39,Baltimore Polytechnic,completed,,,,,Week 2,,,,,352,2026-09-12T15:56:26Z
+football,2026-27,regular,2026-09-11,Elkton,Harford Tech,35,0,Elkton,completed,,2A_1A,North,,Week 2,,,,,92,2026-09-12T13:16:09Z
+football,2026-27,regular,2026-09-11,Frederick Douglass-B,Fairmont Heights,0,21,Fairmont Heights,completed,,1A,South,,Week 2,,,,true,152,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-11,Friendly,DC- KIPP College Prep,6,47,DC- KIPP College Prep,completed,,2A_1A,South,,Week 2,,,,,212,2026-09-14T23:02:29Z
+football,2026-27,regular,2026-09-11,Green Street Academy,Clear Spring,14,16,Clear Spring,completed,,,,,Week 2,,,,,384,2026-09-12T01:36:09Z
+football,2026-27,regular,2026-09-11,Havre de Grace,Bohemia Manor,17,0,Havre de Grace,completed,,1A,South,,Week 2,,,,,192,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-11,Huntingtown,North Point,14,7,Huntingtown,completed,,2A,South,,Week 2,,,,,172,2026-09-12T01:11:10Z
+football,2026-27,regular,2026-09-11,La Plata,Great Mills,0,47,Great Mills,completed,,2A,South,,Week 2,,,,,192,2026-09-13T19:18:21Z
+football,2026-27,regular,2026-09-11,Lake Clifton,Frederick Douglass-PG,0,37,Frederick Douglass-PG,completed,,1A,South,,Week 2,,,,true,172,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-11,Laurel,Dr. Henry A. Wise,2,0,Laurel,completed,,4A,North,,Week 2,,,,,132,2026-10-31T02:33:09Z
+football,2026-27,regular,2026-09-11,Mergenthaler,DC- Coolidge,6,0,Mergenthaler,completed,,4A_3A,North,,Week 2,,,,,92,2026-09-12T02:18:55Z
+football,2026-27,regular,2026-09-11,Middletown,Kent Island,28,0,Middletown,completed,,2A_1A,West,,Week 2,,,,,52,2026-09-14T13:26:23Z
+football,2026-27,regular,2026-09-11,Mountain Ridge,Boonsboro,21,24,Boonsboro,completed,,1A,West,,Week 2,,,,,22,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-11,North Caroline,Queen Anne's,14,10,North Caroline,completed,,2A,East,,Week 2,,,,,232,2026-09-12T22:59:12Z
+football,2026-27,regular,2026-09-11,North Harford,Fallston,6,42,Fallston,completed,,2A,North,,Week 2,,,,,152,2026-09-12T11:09:04Z
+football,2026-27,regular,2026-09-11,Northern-C,St. Charles,10,20,St. Charles,completed,,2A,South,,Week 2,,,,,182,2026-09-12T00:33:08Z
+football,2026-27,regular,2026-09-11,Northwestern,Suitland,0,53,Suitland,completed,,4A,North,,Week 2,,,,,142,2026-09-14T12:22:46Z
+football,2026-27,regular,2026-09-11,Parkdale,Potomac,6,27,Potomac,completed,,4A,South,,Week 2,,,,,202,2026-09-12T00:32:45Z
+football,2026-27,regular,2026-09-11,Parkside,Easton,14,46,Easton,completed,,2A,East,,Week 2,,,,true,292,2026-09-12T01:08:58Z
+football,2026-27,regular,2026-09-11,Patterson Mill,Rising Sun,35,23,Patterson Mill,completed,,1A,South,,Week 2,,,,,202,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-11,Paul Laurence Dunbar,DC- Dunbar,34,6,Paul Laurence Dunbar,completed,,2A_1A,South,,Week 2,,,,,172,2026-09-11T12:14:31Z
+football,2026-27,regular,2026-09-11,Perryville,C. Milton Wright,26,6,Perryville,completed,,1A,East,,Week 2,,,,,232,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-11,Reginald Lewis,Central,12,34,Central,completed,,1A,South,,Week 2,,,,true,182,2026-09-15T12:52:13Z
+football,2026-27,regular,2026-09-11,SEED School,Digital Harbor,5,0,SEED School,completed,,1A,North,,Week 2,,,,true,142,2026-09-15T12:52:13Z
+football,2026-27,regular,2026-09-11,Snow Hill,VA- Nandua,42,6,Snow Hill,completed,,1A,East,,Week 2,,,,,282,2026-09-15T18:18:50Z
+football,2026-27,regular,2026-09-11,Southern-G,WV- Madonna,54,0,Southern-G,completed,,1A,West,,Week 2,,,,,42,2026-09-15T18:18:50Z
+football,2026-27,regular,2026-09-11,Surrattsville,DC- Anacostia,24,48,DC- Anacostia,completed,,2A_1A,South,,Week 2,,,,,222,2026-09-11T23:35:06Z
+football,2026-27,regular,2026-09-11,Washington,North East-C,44,0,Washington,completed,,1A,East,,Week 2,,,,true,272,2026-09-14T19:50:51Z
+football,2026-27,regular,2026-09-11,Wicomico,Stephen Decatur,0,42,Stephen Decatur,completed,,2A,East,,Week 2,,,,,302,2026-09-12T00:38:37Z
+football,2026-27,regular,2026-09-12,Edmondson-Westside,Baltimore Polytechnic,8,39,Baltimore Polytechnic,completed,,2A_1A,South,,Week 2,,,,,152,2026-09-12T15:56:51Z
+football,2026-27,regular,2026-09-12,Eleanor Roosevelt,Charles H. Flowers,0,42,Charles H. Flowers,completed,,,,,Week 2,,,,,218,2026-09-15T13:34:02Z
+football,2026-27,regular,2026-09-12,Fort Hill,PA- Belmont Charter,44,8,Fort Hill,completed,,1A,West,,Week 2,,,,,12,2026-09-15T18:18:50Z
+football,2026-27,regular,2026-09-17,Fort Hill,Southern-G,75,0,Fort Hill,completed,,1A,West,,Week 3,,,,,13,2026-09-18T01:29:43Z
+football,2026-27,regular,2026-09-17,James Hubert Blake,Springbrook,0,2,Springbrook,completed,,4A,North,,Week 3,,,,,93,2026-10-31T02:26:48Z
+football,2026-27,regular,2026-09-17,Northwest,Bethesda-CC,7,14,Bethesda-CC,completed,,4A,West,,Week 3,,,,,23,2026-09-18T01:57:40Z
+football,2026-27,regular,2026-09-17,Parkside,James M. Bennett,27,6,Parkside,completed,,2A,East,,Week 3,,,,,293,2026-09-18T00:39:39Z
+football,2026-27,regular,2026-09-17,Watkins Mill,John F. Kennedy,6,26,John F. Kennedy,completed,,3A,West,,Week 3,,,,,53,2026-09-18T02:09:47Z
+football,2026-27,regular,2026-09-18,Allegany,Mountain Ridge,26,27,Mountain Ridge,completed,,1A,West,,Week 3,,,,,3,2026-09-19T01:41:00Z
+football,2026-27,regular,2026-09-18,Annapolis,Glen Burnie,28,27,Annapolis,completed,,4A,East,,Week 3,,,,,223,2026-09-19T14:20:25Z
+football,2026-27,regular,2026-09-18,Atholton,Reservoir,15,23,Reservoir,completed,,3A,North,,Week 3,,,,,123,2026-09-22T13:16:42Z
+football,2026-27,regular,2026-09-18,Baltimore City College,Patterson,46,0,Baltimore City College,completed,,3A,East,,Week 3,,,,true,223,2026-09-21T00:59:58Z
+football,2026-27,regular,2026-09-18,Baltimore Polytechnic,Digital Harbor,47,0,Baltimore Polytechnic,completed,,3A,East,,Week 3,,,,,233,2026-09-18T22:25:04Z
+football,2026-27,regular,2026-09-18,Bel Air,Elkton,20,33,Elkton,completed,,2A,North,,Week 3,,,,,133,2026-09-19T13:27:36Z
+football,2026-27,regular,2026-09-18,Bladensburg,Duval,0,34,Duval,completed,,4A,South,,Week 3,,,,,153,2026-09-22T13:40:09Z
+football,2026-27,regular,2026-09-18,Bohemia Manor,Perryville,0,51,Perryville,completed,,1A,East,,Week 3,,,,,223,2026-09-19T03:05:33Z
+football,2026-27,regular,2026-09-18,Bowie,Potomac,14,36,Potomac,completed,,4A,East,,Week 3,,,,,283,2026-09-19T03:42:59Z
+football,2026-27,regular,2026-09-18,Broadneck,Arundel,48,12,Broadneck,completed,,4A,East,,Week 3,,,,,233,2026-09-19T11:35:49Z
+football,2026-27,regular,2026-09-18,Brunswick,Boonsboro,7,42,Boonsboro,completed,,1A,North,,Week 3,,,,,113,2026-09-19T01:00:28Z
+football,2026-27,regular,2026-09-18,C. Milton Wright,Joppatowne,21,0,C. Milton Wright,completed,,2A,North,,Week 3,,,,,143,2026-09-19T02:05:29Z
+football,2026-27,regular,2026-09-18,Calvert,Henry E. Lackey,12,31,Henry E. Lackey,completed,,2A_1A,East,,Week 3,,,,,243,2026-09-19T13:21:39Z
+football,2026-27,regular,2026-09-18,Cambridge-South Dorchester,DE- Laurel,21,28,DE- Laurel,completed,,1A,East,,Week 3,,,,,253,2026-09-21T12:03:57Z
+football,2026-27,regular,2026-09-18,Carver Vocational-Technical,Mergenthaler,0,58,Mergenthaler,completed,,2A,North,,Week 3,,,,,103,2026-09-19T02:36:34Z
+football,2026-27,regular,2026-09-18,Catoctin,Williamsport,8,35,Williamsport,completed,,1A,North,,Week 3,,,,,123,2026-09-19T16:47:43Z
+football,2026-27,regular,2026-09-18,Catonsville,New Town,3,47,New Town,completed,,3A,North,,Week 3,,,,true,73,2026-09-19T01:03:45Z
+football,2026-27,regular,2026-09-18,Central,Friendly,32,20,Central,completed,,2A_1A,South,,Week 3,,,,,203,2026-09-19T20:54:32Z
+football,2026-27,regular,2026-09-18,Century,Westminster,6,20,Westminster,completed,,2A_1A,West,,Week 3,,,,,23,2026-09-19T13:44:53Z
+football,2026-27,regular,2026-09-18,Charles H. Flowers,Dr. Henry A. Wise,2,0,Charles H. Flowers,completed,,4A,South,,Week 3,,,,,163,2026-10-31T02:33:09Z
+football,2026-27,regular,2026-09-18,Colonel Richardson,Washington,28,0,Colonel Richardson,completed,,1A,East,,Week 3,,,,,243,2026-09-19T00:39:41Z
+football,2026-27,regular,2026-09-18,Crofton,Severna Park,21,11,Crofton,completed,,4A_3A,East,,Week 3,,,,,233,2026-09-19T14:42:39Z
+football,2026-27,regular,2026-09-18,Crossland,Largo,0,42,Largo,completed,,2A,East,,Week 3,,,,,243,2026-09-19T02:39:35Z
+football,2026-27,regular,2026-09-18,Damascus,Clarksburg,42,14,Damascus,completed,,3A,West,,Week 3,,,,,23,2026-09-19T10:55:28Z
+football,2026-27,regular,2026-09-18,Eleanor Roosevelt,Parkdale,28,7,Eleanor Roosevelt,completed,,4A,South,,Week 3,,,,,193,2026-09-19T13:17:51Z
+football,2026-27,regular,2026-09-18,Fairmont Heights,Gwynn Park,0,47,Gwynn Park,completed,,2A,East,,Week 3,,,,true,253,2026-09-19T13:59:19Z
+football,2026-27,regular,2026-09-18,Forest Park,Paul Laurence Dunbar,14,36,Paul Laurence Dunbar,completed,,2A_1A,South,,Week 3,,,,,163,2026-09-19T03:05:33Z
+football,2026-27,regular,2026-09-18,Francis Scott Key,Manchester Valley,12,13,Manchester Valley,completed,,1A,North,,Week 3,,,,,103,2026-09-19T11:11:12Z
+football,2026-27,regular,2026-09-18,Frederick,South Hagerstown,38,12,Frederick,completed,,4A_3A,West,,Week 3,,,,,3,2026-09-20T12:37:31Z
+football,2026-27,regular,2026-09-18,Frederick Douglass-PG,Surrattsville,32,6,Frederick Douglass-PG,completed,,2A,East,,Week 3,,,,,263,2026-09-19T17:07:01Z
+football,2026-27,regular,2026-09-18,Gaithersburg,Seneca Valley,0,30,Seneca Valley,completed,,4A,West,,Week 3,,,,,13,2026-09-19T13:16:06Z
+football,2026-27,regular,2026-09-18,Glenelg,Wilde Lake,21,26,Wilde Lake,completed,,2A,West,,Week 3,,,,,3,2026-09-19T00:35:12Z
+football,2026-27,regular,2026-09-18,Green Street Academy,Reginald Lewis,64,6,Green Street Academy,completed,,1A,South,,Week 3,,,,true,163,2026-09-19T19:41:48Z
+football,2026-27,regular,2026-09-18,Harford Tech,Edgewood,23,6,Harford Tech,completed,,2A_1A,North,,Week 3,,,,,133,2026-09-19T11:37:08Z
+football,2026-27,regular,2026-09-18,Havre de Grace,Rising Sun,44,19,Havre de Grace,completed,,1A,South,,Week 3,,,,,193,2026-09-19T13:41:54Z
+football,2026-27,regular,2026-09-18,Hereford,Kenwood,22,28,Kenwood,completed,,2A_1A,North,,Week 3,,,,true,83,2026-09-19T01:13:57Z
+football,2026-27,regular,2026-09-18,Howard,Marriotts Ridge,28,0,Howard,completed,,2A,West,,Week 3,,,,,13,2026-09-19T14:26:32Z
+football,2026-27,regular,2026-09-18,Huntingtown,McDonough,42,7,Huntingtown,completed,,2A,South,,Week 3,,,,,173,2026-10-31T02:26:04Z
+football,2026-27,regular,2026-09-18,Kent County,North East-C,64,0,Kent County,completed,,1A,East,,Week 3,,,,,263,2026-09-22T11:18:13Z
+football,2026-27,regular,2026-09-18,Kent Island,Easton,7,49,Easton,completed,,2A_1A,East,,Week 3,,,,,273,2026-09-19T15:23:53Z
+football,2026-27,regular,2026-09-18,Lake Clifton,Edmondson-Westside,2,0,Lake Clifton,completed,,1A,South,,Week 3,,,,,173,2026-10-01T15:59:09Z
+football,2026-27,regular,2026-09-18,Laurel,Northwestern,67,6,Laurel,completed,,4A,North,,Week 3,,,,,133,2026-09-19T01:45:56Z
+football,2026-27,regular,2026-09-18,Liberty,South Carroll,25,27,South Carroll,completed,,2A_1A,West,,Week 3,,,,,33,2026-09-19T01:57:01Z
+football,2026-27,regular,2026-09-18,Linganore,Tuscarora,49,7,Linganore,completed,,3A,West,,Week 3,,,,,3,2026-09-19T01:15:42Z
+football,2026-27,regular,2026-09-18,Long Reach,Mount Hebron,42,34,Long Reach,completed,,2A,West,,Week 3,,,,,23,2026-09-22T16:57:19Z
+football,2026-27,regular,2026-09-18,Meade,North County,46,0,Meade,completed,,4A,East,,Week 3,,,,true,253,2026-09-19T02:58:53Z
+football,2026-27,regular,2026-09-18,Middletown,Oakdale,7,35,Oakdale,completed,,2A_1A,West,,Week 3,,,,,53,2026-09-19T15:42:54Z
+football,2026-27,regular,2026-09-18,Milford Mill Academy,Perry Hall,53,6,Milford Mill Academy,completed,,3A,North,,Week 3,,,,true,93,2026-09-21T18:11:12Z
+football,2026-27,regular,2026-09-18,Montgomery Blair,Paint Branch,23,18,Montgomery Blair,completed,,4A,North,,Week 3,,,,,103,2026-09-19T13:52:16Z
+football,2026-27,regular,2026-09-18,North Caroline,Stephen Decatur,7,44,Stephen Decatur,completed,,2A,East,,Week 3,,,,,233,2026-09-19T13:45:44Z
+football,2026-27,regular,2026-09-18,North Hagerstown,Gov. Thomas Johnson,35,14,North Hagerstown,completed,,3A,West,,Week 3,,,,,63,2026-09-19T01:29:14Z
+football,2026-27,regular,2026-09-18,North Harford,Aberdeen,6,38,Aberdeen,completed,,2A,North,,Week 3,,,,true,153,2026-09-19T11:55:37Z
+football,2026-27,regular,2026-09-18,Northern-G,Clear Spring,14,6,Northern-G,completed,,1A,West,,Week 3,,,,,33,2026-09-19T12:57:55Z
+football,2026-27,regular,2026-09-18,Northwood,Albert Einstein,35,20,Northwood,completed,,3A,West,,Week 3,,,,,33,2026-09-19T13:16:47Z
+football,2026-27,regular,2026-09-18,Oakland Mills,Hammond,43,14,Oakland Mills,completed,,2A,West,,Week 3,,,,,43,2026-09-19T17:40:59Z
+football,2026-27,regular,2026-09-18,Old Mill,Severn Run,21,13,Old Mill,completed,,4A_3A,East,,Week 3,,,,,243,2026-09-19T00:22:01Z
+football,2026-27,regular,2026-09-18,Overlea,Dundalk,12,29,Dundalk,completed,,3A,East,,Week 3,,,,,253,2026-09-19T11:42:54Z
+football,2026-27,regular,2026-09-18,Owings Mills,Franklin,6,44,Franklin,completed,,2A_1A,West,,Week 3,,,,,3,2026-09-19T01:41:59Z
+football,2026-27,regular,2026-09-18,Patterson Mill,Fallston,21,13,Patterson Mill,completed,,1A,South,,Week 3,,,,,203,2026-09-20T19:05:39Z
+football,2026-27,regular,2026-09-18,Patuxent,St. Charles,21,38,St. Charles,completed,,1A,East,,Week 3,,,,,213,2026-09-19T01:01:45Z
+football,2026-27,regular,2026-09-18,Pikesville,Loch Raven,6,28,Loch Raven,completed,,1A,North,,Week 3,,,,true,73,2026-09-19T22:20:44Z
+football,2026-27,regular,2026-09-18,Poolesville,Wheaton,0,42,Wheaton,completed,,2A,West,,Week 3,,,,,73,2026-09-19T01:49:48Z
+football,2026-27,regular,2026-09-18,Quince Orchard,VA- Stone Bridge,20,6,Quince Orchard,completed,,4A,West,,Week 3,,,,,33,2026-09-19T04:54:42Z
+football,2026-27,regular,2026-09-18,Randallstown,Woodlawn,18,20,Woodlawn,completed,,2A_1A,West,,Week 3,,,,,13,2026-09-20T13:41:28Z
+football,2026-27,regular,2026-09-18,Richard Montgomery,Col. Zadok Magruder,19,28,Col. Zadok Magruder,completed,,4A,West,,Week 3,,,,,43,2026-09-19T03:01:04Z
+football,2026-27,regular,2026-09-18,River Hill,Guilford Park,13,35,Guilford Park,completed,,2A,West,,Week 3,,,,,53,2026-09-19T13:37:04Z
+football,2026-27,regular,2026-09-18,Rockville,Sherwood,0,51,Sherwood,completed,,3A,West,,Week 3,,,,,43,2026-09-19T16:24:50Z
+football,2026-27,regular,2026-09-18,SEED School,South River,31,13,SEED School,completed,,1A,North,,Week 3,,,,,143,2026-09-18T11:18:30Z
+football,2026-27,regular,2026-09-18,Smithsburg,WV- Berkeley Springs,36,20,Smithsburg,completed,,1A,West,,Week 3,,,,,63,2026-09-21T14:07:45Z
+football,2026-27,regular,2026-09-18,Snow Hill,VA- Arcadia,35,6,Snow Hill,completed,,1A,East,,Week 3,,,,,283,2026-09-19T11:11:12Z
+football,2026-27,regular,2026-09-18,Southern-AA,Patapsco,15,12,Southern-AA,completed,,2A_1A,East,,Week 3,,,,,233,2026-09-19T11:01:39Z
+football,2026-27,regular,2026-09-18,Thomas S. Wootton,Walt Whitman,14,28,Walt Whitman,completed,,4A_3A,West,,Week 3,,,,,63,2026-09-19T12:04:30Z
+football,2026-27,regular,2026-09-18,Thomas Stone,Chopticon,13,21,Chopticon,completed,,2A,South,,Week 3,,,,,213,2026-09-19T01:01:15Z
+football,2026-27,regular,2026-09-18,Walkersville,Urbana,37,8,Walkersville,completed,,2A_1A,West,,Week 3,,,,,63,2026-09-19T02:18:34Z
+football,2026-27,regular,2026-09-18,Walter Johnson,Winston Churchill,6,35,Winston Churchill,completed,,4A,West,,Week 3,,,,,63,2026-09-19T17:37:31Z
+football,2026-27,regular,2026-09-18,Westlake,Great Mills,26,14,Westlake,completed,,2A,South,,Week 3,,,,,223,2026-09-19T00:44:29Z
+football,2026-27,regular,2026-09-18,Wicomico,Queen Anne's,42,0,Wicomico,completed,,2A,East,,Week 3,,,,,303,2026-09-19T00:15:22Z
+football,2026-27,regular,2026-09-18,Winters Mill,Centennial,49,6,Winters Mill,completed,,2A,North,,Week 3,,,,,123,2026-09-19T11:18:29Z
+football,2026-27,regular,2026-09-19,Chesapeake-B,Sparrows Point,12,6,Chesapeake-B,completed,,2A_1A,South,,Week 3,,,,,183,2026-09-20T01:40:37Z
+football,2026-27,regular,2026-09-19,Dulaney,Parkville,13,12,Dulaney,completed,,4A_3A,North,,Week 3,,,,,103,2026-09-19T19:55:03Z
+football,2026-27,regular,2026-09-19,Eastern Tech,Lansdowne,47,0,Eastern Tech,completed,,2A,North,,Week 3,,,,,83,2026-09-19T18:34:05Z
+football,2026-27,regular,2026-09-19,Friendly,Central,20,32,Central,completed,,,,,Week 3,,,,,557,2026-09-21T21:39:56Z
+football,2026-27,regular,2026-09-19,La Plata,Leonardtown,6,32,Leonardtown,completed,,2A,South,,Week 3,,,,true,193,2026-09-21T14:44:35Z
+football,2026-27,regular,2026-09-19,Northern-C,North Point,6,14,North Point,completed,,2A,South,,Week 3,,,,,183,2026-09-20T01:34:39Z
+football,2026-27,regular,2026-09-19,Suitland,Oxon Hill,24,16,Suitland,completed,,4A,South,,Week 3,,,,true,213,2026-09-18T14:00:23Z
+football,2026-27,regular,2026-09-19,Western Tech,Towson,6,40,Towson,completed,,1A,North,,Week 3,,,,true,83,2026-09-19T22:37:11Z
+football,2026-27,regular,2026-09-22,Chesapeake-AA,DE- First State Military Academy,40,0,Chesapeake-AA,completed,,3A,South,,Week 3,,,,,143,2026-09-22T23:04:17Z
+football,2026-27,regular,2026-09-24,Clarksburg,Richard Montgomery,36,28,Clarksburg,completed,,4A,West,,Week 4,,,,,4,2026-09-25T02:07:05Z
+football,2026-27,regular,2026-09-24,Kent Island,James M. Bennett,34,6,Kent Island,completed,,2A_1A,East,,Week 4,,,,,274,2026-09-25T16:52:06Z
+football,2026-27,regular,2026-09-24,Montgomery Blair,Albert Einstein,62,6,Montgomery Blair,completed,,4A,North,,Week 4,,,,,104,2026-09-25T02:01:24Z
+football,2026-27,regular,2026-09-24,Queen Anne's,Stephen Decatur,0,35,Stephen Decatur,completed,,2A_1A,East,,Week 4,,,,,284,2026-09-26T01:33:57Z
+football,2026-27,regular,2026-09-24,Quince Orchard,Seneca Valley,35,0,Quince Orchard,completed,,4A,West,,Week 4,,,,,34,2026-09-25T02:23:39Z
+football,2026-27,regular,2026-09-24,Thomas Stone,Great Mills,0,31,Great Mills,completed,,2A,South,,Week 4,,,,,214,2026-09-25T00:09:50Z
+football,2026-27,regular,2026-09-24,Walter Johnson,Thomas S. Wootton,13,7,Walter Johnson,completed,,4A,West,,Week 4,,,,true,64,2026-09-26T14:35:39Z
+football,2026-27,regular,2026-09-24,Winston Churchill,Walt Whitman,35,14,Winston Churchill,completed,,4A,West,,Week 4,,,,,74,2026-09-25T14:22:21Z
+football,2026-27,regular,2026-09-25,Annapolis,Broadneck,0,41,Broadneck,completed,,4A,East,,Week 4,,,,,224,2026-09-26T10:59:50Z
+football,2026-27,regular,2026-09-25,Arundel,Old Mill,0,42,Old Mill,completed,,4A_3A,East,,Week 4,,,,,224,2026-09-28T18:50:03Z
+football,2026-27,regular,2026-09-25,Bel Air,Joppatowne,43,13,Bel Air,completed,,2A,North,,Week 4,,,,true,134,2026-09-26T03:34:09Z
+football,2026-27,regular,2026-09-25,Bethesda-CC,Wheaton,35,0,Bethesda-CC,completed,,4A,North,,Week 4,,,,,84,2026-09-26T00:49:53Z
+football,2026-27,regular,2026-09-25,Bladensburg,Parkdale,0,53,Parkdale,completed,,4A,South,,Week 4,,,,,154,2026-09-26T01:32:44Z
+football,2026-27,regular,2026-09-25,Bohemia Manor,North East-C,35,0,Bohemia Manor,completed,,1A,East,,Week 4,,,,,224,2026-09-26T01:21:59Z
+football,2026-27,regular,2026-09-25,Cambridge-South Dorchester,Wicomico,6,30,Wicomico,completed,,1A,East,,Week 4,,,,,254,2026-09-28T18:52:47Z
+football,2026-27,regular,2026-09-25,Catoctin,Boonsboro,7,55,Boonsboro,completed,,1A,North,,Week 4,,,,,124,2026-09-27T14:58:01Z
+football,2026-27,regular,2026-09-25,Catonsville,Milford Mill Academy,13,44,Milford Mill Academy,completed,,3A,North,,Week 4,,,,,74,2026-09-26T00:22:17Z
+football,2026-27,regular,2026-09-25,Century,South Carroll,24,21,Century,completed,,2A_1A,West,,Week 4,,,,,24,2026-09-26T01:07:31Z
+football,2026-27,regular,2026-09-25,Colonel Richardson,Parkside,7,35,Parkside,completed,,1A,East,,Week 4,,,,,244,2026-09-26T01:28:48Z
+football,2026-27,regular,2026-09-25,Dr. Henry A. Wise,Bowie,0,2,Bowie,completed,,4A,South,,Week 4,,,,,174,2026-10-31T02:33:09Z
+football,2026-27,regular,2026-09-25,Dundalk,Kenwood,40,34,Dundalk,completed,,4A,East,,Week 4,,,,,274,2026-09-25T23:46:17Z
+football,2026-27,regular,2026-09-25,Eastern Tech,Patapsco,34,14,Eastern Tech,completed,,2A,North,,Week 4,,,,true,84,2026-09-26T03:12:41Z
+football,2026-27,regular,2026-09-25,Elkton,Rising Sun,59,10,Elkton,completed,,2A_1A,North,,Week 4,,,,,94,2026-09-26T14:53:42Z
+football,2026-27,regular,2026-09-25,Fairmont Heights,Friendly,0,2,Friendly,completed,,2A,East,,Week 4,,,,,254,2026-09-27T00:23:09Z
+football,2026-27,regular,2026-09-25,Fallston,Aberdeen,7,34,Aberdeen,completed,,2A_1A,North,,Week 4,,,,,124,2026-09-28T11:27:42Z
+football,2026-27,regular,2026-09-25,Forest Park,Baltimore City College,8,26,Baltimore City College,completed,,2A_1A,South,,Week 4,,,,,164,2026-09-26T00:53:08Z
+football,2026-27,regular,2026-09-25,Fort Hill,PA- Hollidaysburg,35,21,Fort Hill,completed,,1A,West,,Week 4,,,,,14,2026-09-26T02:52:17Z
+football,2026-27,regular,2026-09-25,Francis Scott Key,Tuscarora,12,9,Francis Scott Key,completed,,1A,North,,Week 4,,,,,104,2026-09-26T13:43:52Z
+football,2026-27,regular,2026-09-25,Franklin,Woodlawn,35,0,Franklin,completed,,3A,North,,Week 4,,,,,84,2026-09-26T18:36:41Z
+football,2026-27,regular,2026-09-25,Frederick Douglass-B,Green Street Academy,20,6,Frederick Douglass-B,completed,,1A,South,,Week 4,,,,,154,2026-09-28T12:53:57Z
+football,2026-27,regular,2026-09-25,Glen Burnie,North County,36,6,Glen Burnie,completed,,4A,East,,Week 4,,,,,244,2026-09-26T13:19:02Z
+football,2026-27,regular,2026-09-25,Glenelg,Marriotts Ridge,13,21,Marriotts Ridge,completed,,2A,West,,Week 4,,,,,4,2026-09-26T00:32:55Z
+football,2026-27,regular,2026-09-25,Gov. Thomas Johnson,South Hagerstown,16,19,South Hagerstown,completed,,4A_3A,West,,Week 4,,,,,14,2026-09-26T01:14:49Z
+football,2026-27,regular,2026-09-25,Guilford Park,Reservoir,41,6,Guilford Park,completed,,3A,South,,Week 4,,,,,174,2026-09-26T14:50:57Z
+football,2026-27,regular,2026-09-25,Gwynn Park,Largo,22,24,Largo,completed,,2A,East,,Week 4,,,,true,274,2026-09-26T14:25:47Z
+football,2026-27,regular,2026-09-25,Havre de Grace,C. Milton Wright,18,7,Havre de Grace,completed,,1A,South,,Week 4,,,,,194,2026-09-26T14:49:40Z
+football,2026-27,regular,2026-09-25,Howard,Hammond,55,12,Howard,completed,,2A,West,,Week 4,,,,,14,2026-09-26T01:22:50Z
+football,2026-27,regular,2026-09-25,Huntingtown,Henry E. Lackey,10,6,Huntingtown,completed,,2A,South,,Week 4,,,,,174,2026-09-26T03:11:35Z
+football,2026-27,regular,2026-09-25,James Hubert Blake,Sherwood,13,14,Sherwood,completed,,4A,North,,Week 4,,,,,94,2026-09-26T03:15:54Z
+football,2026-27,regular,2026-09-25,John F. Kennedy,Springbrook,40,8,John F. Kennedy,completed,,4A_3A,South,,Week 4,,,,,164,2026-09-26T03:48:07Z
+football,2026-27,regular,2026-09-25,La Plata,Calvert,0,53,Calvert,completed,,2A,South,,Week 4,,,,,194,2026-09-26T13:17:39Z
+football,2026-27,regular,2026-09-25,Lake Clifton,Carver Vocational-Technical,0,26,Carver Vocational-Technical,completed,,,,,Week 4,,,,,792,2026-09-26T20:33:29Z
+football,2026-27,regular,2026-09-25,Liberty,Westminster,0,38,Westminster,completed,,2A_1A,West,,Week 4,,,,,34,2026-09-26T00:30:50Z
+football,2026-27,regular,2026-09-25,Loch Raven,Sparrows Point,0,13,Sparrows Point,completed,,1A,North,,Week 4,,,,,94,2026-09-26T01:18:33Z
+football,2026-27,regular,2026-09-25,Long Reach,River Hill,7,35,River Hill,completed,,2A,West,,Week 4,,,,true,24,2026-09-28T15:05:55Z
+football,2026-27,regular,2026-09-25,Manchester Valley,Winters Mill,0,38,Winters Mill,completed,,2A,North,,Week 4,,,,,114,2026-09-27T13:19:17Z
+football,2026-27,regular,2026-09-25,Meade,Crofton,6,42,Crofton,completed,,4A,East,,Week 4,,,,,254,2026-09-26T01:00:58Z
+football,2026-27,regular,2026-09-25,Middletown,Frederick,42,7,Middletown,completed,,2A_1A,West,,Week 4,,,,,54,2026-09-26T01:46:48Z
+football,2026-27,regular,2026-09-25,Mountain Ridge,Southern-AA,56,6,Mountain Ridge,completed,,1A,West,,Week 4,,,,,24,2026-09-26T02:05:14Z
+football,2026-27,regular,2026-09-25,North Caroline,Easton,17,28,Easton,completed,,2A,East,,Week 4,,,,,234,2026-09-27T00:11:22Z
+football,2026-27,regular,2026-09-25,North Hagerstown,VA- Central Woodstock,28,21,North Hagerstown,completed,,3A,West,,Week 4,,,,,64,2026-09-26T01:25:06Z
+football,2026-27,regular,2026-09-25,North Harford,Harford Tech,14,16,Harford Tech,completed,,2A,North,,Week 4,,,,,154,2026-09-26T17:02:24Z
+football,2026-27,regular,2026-09-25,Northeast-AA,Williamsport,6,21,Williamsport,completed,,2A,South,,Week 4,,,,,164,2026-09-26T12:10:45Z
+football,2026-27,regular,2026-09-25,Northern-C,McDonough,41,7,Northern-C,completed,,2A,South,,Week 4,,,,,184,2026-10-31T02:26:04Z
+football,2026-27,regular,2026-09-25,Northern-G,WV- Frankfort,13,37,WV- Frankfort,completed,,1A,West,,Week 4,,,,,34,2026-09-26T03:26:38Z
+football,2026-27,regular,2026-09-25,Northwest,Paint Branch,14,28,Paint Branch,completed,,4A,West,,Week 4,,,,,24,2026-09-26T00:59:48Z
+football,2026-27,regular,2026-09-25,Northwestern,Eleanor Roosevelt,0,46,Eleanor Roosevelt,completed,,4A,North,,Week 4,,,,,144,2026-09-26T00:56:26Z
+football,2026-27,regular,2026-09-25,Oakdale,Damascus,30,3,Oakdale,completed,,3A,West,,Week 4,,,,,14,2026-09-28T10:43:19Z
+football,2026-27,regular,2026-09-25,Oakland Mills,Wilde Lake,32,8,Oakland Mills,completed,,2A,West,,Week 4,,,,,44,2026-09-26T13:03:36Z
+football,2026-27,regular,2026-09-25,Overlea,Dulaney,30,14,Overlea,completed,,3A,East,,Week 4,,,,,254,2026-09-26T19:05:52Z
+football,2026-27,regular,2026-09-25,Owings Mills,New Town,0,49,New Town,completed,,2A_1A,West,,Week 4,,,,true,4,2026-09-25T22:43:35Z
+football,2026-27,regular,2026-09-25,Oxon Hill,Potomac,28,26,Oxon Hill,completed,,4A_3A,South,,Week 4,,,,,204,2026-09-26T11:15:27Z
+football,2026-27,regular,2026-09-25,Patterson,Mergenthaler,0,46,Mergenthaler,completed,,3A,East,,Week 4,,,,true,244,2026-09-28T13:42:16Z
+football,2026-27,regular,2026-09-25,Patuxent,North Point,14,19,North Point,completed,,1A,East,,Week 4,,,,,214,2026-09-26T00:40:06Z
+football,2026-27,regular,2026-09-25,Paul Laurence Dunbar,Baltimore Polytechnic,0,30,Paul Laurence Dunbar,completed,,2A_1A,South,,Week 4,,,,true,174,2026-09-26T13:03:41Z
+football,2026-27,regular,2026-09-25,Perryville,Edgewood,41,0,Perryville,completed,,1A,East,,Week 4,,,,,234,2026-09-27T15:05:12Z
+football,2026-27,regular,2026-09-25,Pikesville,Northwood,22,20,Pikesville,completed,,1A,North,,Week 4,,,,,74,2026-09-26T04:39:25Z
+football,2026-27,regular,2026-09-25,Poolesville,Centennial,24,21,Poolesville,completed,,2A,West,,Week 4,,,,,74,2026-09-26T02:51:29Z
+football,2026-27,regular,2026-09-25,Randallstown,Hereford,32,22,Randallstown,completed,,2A_1A,West,,Week 4,,,,,14,2026-09-26T16:28:04Z
+football,2026-27,regular,2026-09-25,Reginald Lewis,Edmondson-Westside,6,60,Edmondson-Westside,completed,,1A,South,,Week 4,,,,,184,2026-09-26T15:38:21Z
+football,2026-27,regular,2026-09-25,Rockville,Col. Zadok Magruder,13,42,Col. Zadok Magruder,completed,,3A,West,,Week 4,,,,true,44,2026-09-27T17:04:21Z
+football,2026-27,regular,2026-09-25,SEED School,PA- Penn Wood,10,3,SEED School,completed,,1A,North,,Week 4,,,,,144,2026-09-26T13:04:22Z
+football,2026-27,regular,2026-09-25,Severn Run,Severna Park,21,14,Severn Run,completed,,4A_3A,East,,Week 4,,,,,254,2026-09-26T11:14:58Z
+football,2026-27,regular,2026-09-25,Smithsburg,Brunswick,28,6,Smithsburg,completed,,1A,West,,Week 4,,,,,64,2026-09-26T02:32:35Z
+football,2026-27,regular,2026-09-25,South River,Urbana,6,17,Urbana,completed,,3A,South,,Week 4,,,,,154,2026-09-26T01:26:33Z
+football,2026-27,regular,2026-09-25,Southern-G,Clear Spring,41,6,Southern-G,completed,,1A,West,,Week 4,,,,,44,2026-09-26T00:58:54Z
+football,2026-27,regular,2026-09-25,Sparrows Point,Chesapeake-B,6,12,Chesapeake-B,completed,,,,,Week 3,,,,,559,2026-09-20T01:18:21Z
+football,2026-27,regular,2026-09-25,Walkersville,Linganore,6,46,Linganore,completed,,2A_1A,West,,Week 4,,,,,64,2026-09-26T00:47:55Z
+football,2026-27,regular,2026-09-25,Washington,Snow Hill,0,36,Snow Hill,completed,,1A,East,,Week 4,,,,true,274,2026-09-28T15:58:42Z
+football,2026-27,regular,2026-09-25,Watkins Mill,Gaithersburg,0,61,Gaithersburg,completed,,3A,West,,Week 4,,,,,54,2026-09-26T01:32:07Z
+football,2026-27,regular,2026-09-25,Westlake,Leonardtown,26,15,Westlake,completed,,2A,South,,Week 4,,,,,224,2026-09-26T00:44:22Z
+football,2026-27,regular,2026-09-26,Allegany,DC- Maret,57,21,Allegany,completed,,1A,West,,Week 4,,,,,4,2026-09-26T20:58:50Z
+football,2026-27,regular,2026-09-26,Central,Surrattsville,16,14,Central,completed,,2A_1A,South,,Week 4,,,,,204,2026-09-26T19:26:57Z
+football,2026-27,regular,2026-09-26,Charles H. Flowers,Duval,40,7,Charles H. Flowers,completed,,4A,South,,Week 4,,,,,164,2026-09-26T19:58:15Z
+football,2026-27,regular,2026-09-26,Chesapeake-B,Towson,0,12,Towson,completed,,2A_1A,South,,Week 4,,,,,184,2026-09-26T18:53:45Z
+football,2026-27,regular,2026-09-26,Crossland,Frederick Douglass-PG,0,42,Frederick Douglass-PG,completed,,2A,East,,Week 4,,,,,244,2026-09-26T21:11:11Z
+football,2026-27,regular,2026-09-26,Lake Clifton,Carver Vocational-Technical,0,26,Carver Vocational-Technical,completed,,1A,South,,Week 4,,,,,174,2026-09-26T20:33:45Z
+football,2026-27,regular,2026-09-26,Laurel,Suitland,0,44,Suitland,completed,,4A,North,,Week 4,,,,,134,2026-09-27T13:24:17Z
+football,2026-27,regular,2026-09-26,Mount Hebron,Atholton,14,34,Atholton,completed,,2A,West,,Week 4,,,,,34,2026-09-26T22:45:07Z
+football,2026-27,regular,2026-09-26,Parkville,Perry Hall,21,16,Parkville,completed,,4A_3A,North,,Week 4,,,,,124,2026-09-27T20:11:55Z
+football,2026-27,regular,2026-09-26,St. Charles,Chopticon,41,0,St. Charles,completed,,3A,South,,Week 4,,,,,164,2026-09-26T18:01:22Z
+football,2026-27,regular,2026-09-26,Western Tech,Lansdowne,14,15,Lansdowne,completed,,1A,North,,Week 4,,,,,84,2026-09-28T14:54:11Z
+football,2026-27,regular,2026-09-28,Patterson Mill,Chesapeake-AA,22,38,Chesapeake-AA,completed,,1A,South,,Week 4,,,,,204,2026-09-29T13:52:45Z
+football,2026-27,regular,2026-10-01,Clarksburg,Sherwood,6,31,Sherwood,completed,,4A,West,,Week 5,,,,,5,2026-10-02T14:20:32Z
+football,2026-27,regular,2026-10-01,Damascus,Rockville,62,0,Damascus,completed,,3A,West,,Week 5,,,,true,25,2026-10-02T16:04:10Z
+football,2026-27,regular,2026-10-01,Northwood,John F. Kennedy,28,36,John F. Kennedy,completed,,3A,West,,Week 5,,,,true,35,2026-10-02T14:52:26Z
+football,2026-27,regular,2026-10-01,Parkside,Wicomico,14,28,Wicomico,completed,,2A,East,,Week 5,,,,,295,2026-10-02T13:44:50Z
+football,2026-27,regular,2026-10-01,Perryville,Rising Sun,41,6,Perryville,completed,,1A,East,,Week 5,,,,,235,2026-10-07T12:54:05Z
+football,2026-27,regular,2026-10-01,Snow Hill,Stephen Decatur,14,56,Stephen Decatur,completed,,1A,East,,Week 5,,,,,285,2026-10-03T18:16:49Z
+football,2026-27,regular,2026-10-02,Allegany,Brunswick,28,6,Allegany,completed,,1A,West,,Week 5,,,,true,5,2026-10-03T12:59:05Z
+football,2026-27,regular,2026-10-02,Annapolis,Arundel,29,7,Annapolis,completed,,4A,East,,Week 5,,,,,225,2026-10-04T00:15:33Z
+football,2026-27,regular,2026-10-02,Atholton,Guilford Park,0,55,Guilford Park,completed,,3A,North,,Week 5,,,,,125,2026-10-05T12:30:01Z
+football,2026-27,regular,2026-10-02,Baltimore City College,Mergenthaler,8,24,Mergenthaler,completed,,3A,East,,Week 5,,,,,225,2026-10-05T12:29:21Z
+football,2026-27,regular,2026-10-02,Bel Air,Aberdeen,29,6,Bel Air,completed,,2A,North,,Week 5,,,,,135,2026-10-03T20:20:59Z
+football,2026-27,regular,2026-10-02,Bethesda-CC,Paint Branch,8,15,Paint Branch,completed,,4A,North,,Week 5,,,,,85,2026-10-03T00:35:35Z
+football,2026-27,regular,2026-10-02,Bohemia Manor,DE- Sussex Tech,7,42,DE- Sussex Tech,completed,,1A,East,,Week 5,,,,,225,2026-10-03T01:35:00Z
+football,2026-27,regular,2026-10-02,Boonsboro,Williamsport,7,27,Williamsport,completed,,1A,North,,Week 5,,,,,135,2026-10-05T12:41:55Z
+football,2026-27,regular,2026-10-02,Bowie,Oxon Hill,2,0,Bowie,completed,,4A,East,,Week 5,,,,,285,2026-10-02T13:44:48Z
+football,2026-27,regular,2026-10-02,Broadneck,Glen Burnie,39,21,Broadneck,completed,,4A,East,,Week 5,,,,,235,2026-10-03T11:27:36Z
+football,2026-27,regular,2026-10-02,C. Milton Wright,North Harford,41,20,C. Milton Wright,completed,,2A,North,,Week 5,,,,true,145,2026-10-03T01:34:23Z
+football,2026-27,regular,2026-10-02,Calvert,Chopticon,35,0,Calvert,completed,,2A_1A,East,,Week 5,,,,,245,2026-10-03T13:17:36Z
+football,2026-27,regular,2026-10-02,Catoctin,South Hagerstown,14,34,South Hagerstown,completed,,1A,North,,Week 5,,,,,125,2026-10-03T15:54:43Z
+football,2026-27,regular,2026-10-02,Century,North Hagerstown,7,17,North Hagerstown,completed,,2A_1A,West,,Week 5,,,,,25,2026-10-03T00:03:14Z
+football,2026-27,regular,2026-10-02,Charles H. Flowers,Parkdale,27,8,Charles H. Flowers,completed,,4A,South,,Week 5,,,,,165,2026-10-03T02:39:00Z
+football,2026-27,regular,2026-10-02,Chesapeake-AA,Crofton,17,20,Crofton,completed,,3A,South,,Week 5,,,,,145,2026-10-05T12:39:05Z
+football,2026-27,regular,2026-10-02,Clear Spring,WV- East Hardy,12,50,WV- East Hardy,completed,,1A,West,,Week 5,,,,,55,2026-10-05T00:38:09Z
+football,2026-27,regular,2026-10-02,Col. Zadok Magruder,Thomas S. Wootton,21,20,Col. Zadok Magruder,completed,,4A_3A,West,,Week 5,,,,,55,2026-10-03T14:59:16Z
+football,2026-27,regular,2026-10-02,Colonel Richardson,Cambridge-South Dorchester,25,35,Cambridge-South Dorchester,completed,,1A,East,,Week 5,,,,,245,2026-10-03T09:38:18Z
+football,2026-27,regular,2026-10-02,Crossland,Friendly,53,22,Crossland,completed,,2A,East,,Week 5,,,,,245,2026-10-03T00:12:32Z
+football,2026-27,regular,2026-10-02,Dr. Henry A. Wise,Duval,0,2,Duval,completed,,4A,South,,Week 5,,,,,175,2026-10-31T02:33:09Z
+football,2026-27,regular,2026-10-02,Dundalk,Perry Hall,41,6,Dundalk,completed,,4A,East,,Week 5,,,,,275,2026-10-05T13:55:56Z
+football,2026-27,regular,2026-10-02,Eastern Tech,Sparrows Point,14,21,Sparrows Point,completed,,2A,North,,Week 5,,,,,85,2026-10-03T03:43:58Z
+football,2026-27,regular,2026-10-02,Easton,James M. Bennett,42,0,Easton,completed,,2A_1A,East,,Week 5,,,,,295,2026-10-04T16:37:12Z
+football,2026-27,regular,2026-10-02,Elkton,North East-C,68,0,Elkton,completed,,2A_1A,North,,Week 5,,,,,95,2026-10-03T17:57:05Z
+football,2026-27,regular,2026-10-02,Fairmont Heights,Largo,0,51,Largo,completed,,2A,East,,Week 5,,,,,255,2026-10-04T13:02:06Z
+football,2026-27,regular,2026-10-02,Fallston,Harford Tech,0,14,Harford Tech,completed,,2A_1A,North,,Week 5,,,,,125,2026-10-05T12:35:36Z
+football,2026-27,regular,2026-10-02,Forest Park,Baltimore Polytechnic,28,29,Baltimore Polytechnic,completed,,2A_1A,South,,Week 5,,,,,165,2026-10-03T19:01:24Z
+football,2026-27,regular,2026-10-02,Fort Hill,WV– Bridgeport,43,42,Fort Hill,completed,,1A,West,,Week 5,,,,,15,2026-10-03T02:54:00Z
+football,2026-27,regular,2026-10-02,Francis Scott Key,Winters Mill,0,14,Winters Mill,completed,,1A,North,,Week 5,,,,,105,2026-10-03T14:27:46Z
+football,2026-27,regular,2026-10-02,Franklin,Milford Mill Academy,2,19,Milford Mill Academy,completed,,3A,North,,Week 5,,,,,85,2026-10-03T16:03:21Z
+football,2026-27,regular,2026-10-02,Frederick Douglass-B,Reginald Lewis,38,0,Frederick Douglass-B,completed,,1A,South,,Week 5,,,,true,155,2026-10-05T13:51:51Z
+football,2026-27,regular,2026-10-02,Gaithersburg,Northwest,2,31,Northwest,completed,,4A,West,,Week 5,,,,,15,2026-10-03T11:58:29Z
+football,2026-27,regular,2026-10-02,Glenelg,Oakland Mills,7,29,Oakland Mills,completed,,2A,West,,Week 5,,,,,5,2026-10-03T01:07:57Z
+football,2026-27,regular,2026-10-02,Great Mills,Leonardtown,49,22,Great Mills,completed,,4A_3A,East,,Week 5,,,,,285,2026-10-03T01:17:03Z
+football,2026-27,regular,2026-10-02,Gwynn Park,Surrattsville,49,0,Gwynn Park,completed,,2A,East,,Week 5,,,,,275,2026-10-03T02:10:35Z
+football,2026-27,regular,2026-10-02,Havre de Grace,Edgewood,0,36,Edgewood,completed,,1A,South,,Week 5,,,,,195,2026-10-03T13:57:46Z
+football,2026-27,regular,2026-10-02,Hereford,Parkville,19,9,Hereford,completed,,2A_1A,North,,Week 5,,,,,85,2026-10-04T13:47:32Z
+football,2026-27,regular,2026-10-02,Howard,Long Reach,41,6,Howard,completed,,2A,West,,Week 5,,,,,15,2026-10-03T17:52:37Z
+football,2026-27,regular,2026-10-02,James Hubert Blake,Montgomery Blair,32,14,James Hubert Blake,completed,,4A,North,,Week 5,,,,,95,2026-10-03T02:44:30Z
+football,2026-27,regular,2026-10-02,Kent County,Queen Anne's,0,14,Queen Anne's,completed,,1A,East,,Week 5,,,,,265,2026-10-04T18:36:37Z
+football,2026-27,regular,2026-10-02,La Plata,North Point,0,40,North Point,completed,,2A,South,,Week 5,,,,,195,2026-10-03T00:36:44Z
+football,2026-27,regular,2026-10-02,Lake Clifton,Paul Laurence Dunbar,0,82,Paul Laurence Dunbar,completed,,1A,South,,Week 5,,,,,175,2026-10-04T12:40:08Z
+football,2026-27,regular,2026-10-02,Lansdowne,Northeast-AA,0,44,Northeast-AA,completed,,2A,North,,Week 5,,,,,95,2026-10-03T00:50:00Z
+football,2026-27,regular,2026-10-02,Linganore,Frederick,35,0,Linganore,completed,,3A,West,,Week 5,,,,,5,2026-10-03T03:23:10Z
+football,2026-27,regular,2026-10-02,Loch Raven,Chesapeake-B,20,16,Loch Raven,completed,,1A,North,,Week 5,,,,,95,2026-10-02T13:13:14Z
+football,2026-27,regular,2026-10-02,Manchester Valley,Liberty,20,23,Liberty,completed,,2A,North,,Week 5,,,,,115,2026-10-03T18:16:51Z
+football,2026-27,regular,2026-10-02,Meade,Severna Park,22,20,Meade,completed,,4A,East,,Week 5,,,,,255,2026-10-03T00:44:14Z
+football,2026-27,regular,2026-10-02,Middletown,Tuscarora,35,19,Middletown,completed,,2A_1A,West,,Week 5,,,,,55,2026-10-03T16:19:03Z
+football,2026-27,regular,2026-10-02,Mount Hebron,Wilde Lake,10,48,Wilde Lake,completed,,2A,West,,Week 5,,,,,35,2026-10-03T00:47:40Z
+football,2026-27,regular,2026-10-02,Mountain Ridge,WV- Frankfort,21,43,WV- Frankfort,completed,,1A,West,,Week 5,,,,,25,2026-10-03T02:53:00Z
+football,2026-27,regular,2026-10-02,North Caroline,Kent Island,6,35,Kent Island,completed,,2A,East,,Week 5,,,,,235,2026-10-05T10:47:55Z
+football,2026-27,regular,2026-10-02,North County,Old Mill,0,35,Old Mill,completed,,4A,East,,Week 5,,,,,265,2026-10-03T12:17:44Z
+football,2026-27,regular,2026-10-02,Northern-C,Thomas Stone,45,0,Northern-C,completed,,2A,South,,Week 5,,,,,185,2026-10-03T00:53:54Z
+football,2026-27,regular,2026-10-02,Northern-G,WV– Hampshire,12,39,WV– Hampshire,completed,,1A,West,,Week 5,,,,,35,2026-10-03T13:18:29Z
+football,2026-27,regular,2026-10-02,Oakdale,Urbana,29,8,Oakdale,completed,,3A,West,,Week 5,,,,,15,2026-10-03T13:00:44Z
+football,2026-27,regular,2026-10-02,Overlea,Kenwood,12,16,Kenwood,completed,,3A,East,,Week 5,,,,,255,2026-10-05T14:57:26Z
+football,2026-27,regular,2026-10-02,Owings Mills,Woodlawn,22,28,Woodlawn,completed,,2A_1A,West,,Week 5,,,,,5,2026-10-03T02:14:31Z
+football,2026-27,regular,2026-10-02,Patterson,Digital Harbor,2,0,Patterson,completed,,3A,East,,Week 5,,,,,245,2026-10-13T11:01:00Z
+football,2026-27,regular,2026-10-02,Patterson Mill,Joppatowne,42,7,Patterson Mill,completed,,1A,South,,Week 5,,,,,205,2026-10-04T18:45:45Z
+football,2026-27,regular,2026-10-02,Patuxent,Huntingtown,21,35,Huntingtown,completed,,1A,East,,Week 5,,,,,215,2026-10-03T01:32:05Z
+football,2026-27,regular,2026-10-02,Perryville,Rising Sun,41,6,Perryville,completed,,,,,Week 5,,,,,1013,2026-10-07T12:53:39Z
+football,2026-27,regular,2026-10-02,Pikesville,Western Tech,20,22,Western Tech,completed,,1A,North,,Week 5,,,,,75,2026-10-03T22:05:39Z
+football,2026-27,regular,2026-10-02,Quince Orchard,Winston Churchill,41,0,Quince Orchard,completed,,4A,West,,Week 5,,,,,35,2026-10-03T03:00:31Z
+football,2026-27,regular,2026-10-02,Randallstown,Catonsville,22,14,Randallstown,completed,,2A_1A,West,,Week 5,,,,,15,2026-10-05T13:49:22Z
+football,2026-27,regular,2026-10-02,Reservoir,Marriotts Ridge,0,27,Marriotts Ridge,completed,,3A,South,,Week 5,,,,,185,2026-10-03T13:17:37Z
+football,2026-27,regular,2026-10-02,Richard Montgomery,Wheaton,20,49,Wheaton,completed,,4A,West,,Week 5,,,,,45,2026-10-03T13:33:45Z
+football,2026-27,regular,2026-10-02,River Hill,Hammond,16,8,River Hill,completed,,2A,West,,Week 5,,,,,55,2026-10-04T01:01:41Z
+football,2026-27,regular,2026-10-02,SEED School,MD- St. John’s Catholic Prep,46,20,SEED School,completed,,1A,North,,Week 5,,,,,145,2026-10-04T19:32:50Z
+football,2026-27,regular,2026-10-02,Seneca Valley,Walter Johnson,47,0,Seneca Valley,completed,,4A,West,,Week 5,,,,,55,2026-10-03T14:47:01Z
+football,2026-27,regular,2026-10-02,Smithsburg,Poolesville,63,0,Smithsburg,completed,,1A,West,,Week 5,,,,,65,2026-10-03T07:25:58Z
+football,2026-27,regular,2026-10-02,South Carroll,Westminster,0,16,Westminster,completed,,2A_1A,West,,Week 5,,,,,45,2026-10-03T17:11:44Z
+football,2026-27,regular,2026-10-02,South River,Severn Run,7,14,Severn Run,completed,,3A,South,,Week 5,,,,,155,2026-10-03T00:15:21Z
+football,2026-27,regular,2026-10-02,Southern-AA,Centennial,35,0,Southern-AA,completed,,2A_1A,East,,Week 5,,,,,235,2026-10-03T01:31:09Z
+football,2026-27,regular,2026-10-02,Southern-G,WV- Berkeley Springs,11,21,WV- Berkeley Springs,completed,,1A,West,,Week 5,,,,,45,2026-10-03T03:25:58Z
+football,2026-27,regular,2026-10-02,Springbrook,Walt Whitman,0,42,Walt Whitman,completed,,4A_3A,South,,Week 5,,,,,185,2026-10-03T15:00:30Z
+football,2026-27,regular,2026-10-02,Walkersville,Gov. Thomas Johnson,58,19,Walkersville,completed,,2A_1A,West,,Week 5,,,,,65,2026-10-03T00:53:13Z
+football,2026-27,regular,2026-10-02,Washington,VA- Nandua,20,10,Washington,completed,,1A,East,,Week 5,,,,,275,2026-10-03T13:18:45Z
+football,2026-27,regular,2026-10-02,Watkins Mill,Albert Einstein,6,36,Albert Einstein,completed,,3A,West,,Week 5,,,,,55,2026-10-03T01:32:06Z
+football,2026-27,regular,2026-10-02,Westlake,St. Charles,14,28,St. Charles,completed,,2A,South,,Week 5,,,,,225,2026-10-03T01:13:33Z
+football,2026-27,regular,2026-10-03,Eleanor Roosevelt,Suitland,6,40,Suitland,completed,,4A,South,,Week 5,,,,,195,2026-10-05T12:28:14Z
+football,2026-27,regular,2026-10-03,Frederick Douglass-PG,Central,16,12,Frederick Douglass-PG,completed,,2A,East,,Week 5,,,,,265,2026-10-03T20:53:39Z
+football,2026-27,regular,2026-10-03,Green Street Academy,Carver Vocational-Technical,12,29,Carver Vocational-Technical,completed,,1A,South,,Week 5,,,,true,165,2026-10-03T20:44:09Z
+football,2026-27,regular,2026-10-03,Kent County,Queen Anne's,0,14,Queen Anne's,completed,,,,,Week 5,,,,,1011,2026-10-04T18:36:13Z
+football,2026-27,regular,2026-10-03,Laurel,Potomac,2,0,Laurel,completed,,4A,North,,Week 5,,,,,135,2026-10-02T19:17:15Z
+football,2026-27,regular,2026-10-03,McDonough,Henry E. Lackey,6,49,Henry E. Lackey,completed,,2A,South,,Week 5,,,,,205,2026-10-31T02:30:59Z
+football,2026-27,regular,2026-10-03,New Town,Dulaney,26,21,New Town,completed,,3A,North,,Week 5,,,,true,105,2026-10-04T00:53:44Z
+football,2026-27,regular,2026-10-03,Northwestern,Bladensburg,22,20,Northwestern,completed,,4A,North,,Week 5,,,,,145,2026-10-03T21:11:10Z
+football,2026-27,regular,2026-10-03,Patapsco,Towson,6,30,Towson,completed,,3A,East,,Week 5,,,,true,265,2026-10-03T20:27:46Z
+football,2026-27,regular,2026-10-08,Huntingtown,Chopticon,42,0,Huntingtown,completed,,2A,South,,Week 6,,,,,176,2026-10-09T16:55:51Z
+football,2026-27,regular,2026-10-08,Parkside,Kent Island,6,28,Kent Island,completed,,2A,East,,Week 6,,,,,296,2026-10-09T16:54:22Z
+football,2026-27,regular,2026-10-08,Rockville,Clarksburg,6,61,Clarksburg,completed,,3A,West,,Week 6,,,,,46,2026-10-10T16:56:50Z
+football,2026-27,regular,2026-10-08,Walter Johnson,Bethesda-CC,0,60,Bethesda-CC,completed,,4A,West,,Week 6,,,,,66,2026-10-13T02:02:45Z
+football,2026-27,regular,2026-10-09,Albert Einstein,John F. Kennedy,8,28,John F. Kennedy,completed,,4A_3A,South,,Week 6,,,,,156,2026-10-10T11:42:00Z
+football,2026-27,regular,2026-10-09,Allegany,Southern-G,55,17,Allegany,completed,,1A,West,,Week 6,,,,,6,2026-10-10T12:03:15Z
+football,2026-27,regular,2026-10-09,Annapolis,Meade,28,16,Annapolis,completed,,4A,East,,Week 6,,,,,226,2026-10-10T13:13:49Z
+football,2026-27,regular,2026-10-09,Baltimore Polytechnic,Mergenthaler,44,0,Mergenthaler,completed,,3A,East,,Week 6,,,,true,236,2026-10-12T13:26:34Z
+football,2026-27,regular,2026-10-09,Bel Air,Fallston,42,13,Bel Air,completed,,2A,North,,Week 6,,,,,136,2026-10-12T06:30:42Z
+football,2026-27,regular,2026-10-09,Bladensburg,Charles H. Flowers,63,0,Charles H. Flowers,completed,,4A,South,,Week 6,,,,true,156,2026-10-10T01:33:11Z
+football,2026-27,regular,2026-10-09,Bohemia Manor,Elkton,14,61,Elkton,completed,,1A,East,,Week 6,,,,,226,2026-10-10T01:37:52Z
+football,2026-27,regular,2026-10-09,Boonsboro,WV- Musselman,21,24,WV- Musselman,completed,,1A,North,,Week 6,,,,,136,2026-10-10T17:55:53Z
+football,2026-27,regular,2026-10-09,Broadneck,North County,49,13,Broadneck,completed,,4A,East,,Week 6,,,,,236,2026-10-10T04:16:05Z
+football,2026-27,regular,2026-10-09,Brunswick,Middletown,7,42,Middletown,completed,,1A,North,,Week 6,,,,,116,2026-10-10T12:10:05Z
+football,2026-27,regular,2026-10-09,C. Milton Wright,Harford Tech,21,14,C. Milton Wright,completed,,2A,North,,Week 6,,,,,146,2026-10-10T01:28:43Z
+football,2026-27,regular,2026-10-09,Calvert,Great Mills,17,24,Great Mills,completed,,2A_1A,East,,Week 6,,,,,246,2026-10-10T13:10:42Z
+football,2026-27,regular,2026-10-09,Cambridge-South Dorchester,Kent County,52,28,Cambridge-South Dorchester,completed,,1A,East,,Week 6,,,,,256,2026-10-10T02:33:49Z
+football,2026-27,regular,2026-10-09,Carver Vocational-Technical,Edmondson-Westside,24,22,Carver Vocational-Technical,completed,,2A,North,,Week 6,,,,,106,2026-10-12T20:30:19Z
+football,2026-27,regular,2026-10-09,Catoctin,Walkersville,0,55,Walkersville,completed,,1A,North,,Week 6,,,,,126,2026-10-10T08:53:58Z
+football,2026-27,regular,2026-10-09,Catonsville,Franklin,6,50,Franklin,completed,,3A,North,,Week 6,,,,,76,2026-10-10T00:48:28Z
+football,2026-27,regular,2026-10-09,Chesapeake-AA,Severn Run,21,0,Chesapeake-AA,completed,,3A,South,,Week 6,,,,,146,2026-10-10T00:50:07Z
+football,2026-27,regular,2026-10-09,Clear Spring,Smithsburg,0,56,Smithsburg,completed,,1A,West,,Week 6,,,,,56,2026-10-12T12:50:48Z
+football,2026-27,regular,2026-10-09,Colonel Richardson,Snow Hill,20,21,Snow Hill,completed,,1A,East,,Week 6,,,,,246,2026-10-10T01:31:05Z
+football,2026-27,regular,2026-10-09,Damascus,Westminster,14,21,Westminster,completed,,3A,West,,Week 6,,,,,26,2026-10-10T14:14:08Z
+football,2026-27,regular,2026-10-09,Dulaney,Perry Hall,12,28,Dulaney,completed,,4A_3A,North,,Week 6,,,,true,106,2026-10-10T00:34:38Z
+football,2026-27,regular,2026-10-09,Dundalk,Parkville,12,6,Dundalk,completed,,4A,East,,Week 6,,,,,276,2026-10-10T02:35:00Z
+football,2026-27,regular,2026-10-09,Eastern Tech,DC- KIPP DC Legacy,6,47,DC- KIPP DC Legacy,completed,,2A,North,,Week 6,,,,,86,2026-10-10T11:18:27Z
+football,2026-27,regular,2026-10-09,Forest Park,Digital Harbor,38,9,Forest Park,completed,,2A_1A,South,,Week 6,,,,true,166,2026-10-10T14:27:29Z
+football,2026-27,regular,2026-10-09,Fort Hill,Mountain Ridge,36,7,Fort Hill,completed,,1A,West,,Week 6,,,,,16,2026-10-10T02:20:00Z
+football,2026-27,regular,2026-10-09,Francis Scott Key,Liberty,24,39,Liberty,completed,,1A,North,,Week 6,,,,,106,2026-10-10T13:22:02Z
+football,2026-27,regular,2026-10-09,Frederick,Tuscarora,22,18,Frederick,completed,,4A_3A,West,,Week 6,,,,,6,2026-10-10T01:05:46Z
+football,2026-27,regular,2026-10-09,Frederick Douglass-B,Lake Clifton,26,6,Frederick Douglass-B,completed,,1A,South,,Week 6,,,,,156,2026-10-10T01:05:08Z
+football,2026-27,regular,2026-10-09,Frederick Douglass-PG,Largo,0,6,Largo,completed,,2A,East,,Week 6,,,,,266,2026-10-11T17:01:20Z
+football,2026-27,regular,2026-10-09,Gaithersburg,Winston Churchill,0,35,Winston Churchill,completed,,4A,West,,Week 6,,,,,16,2026-10-10T10:19:19Z
+football,2026-27,regular,2026-10-09,Glen Burnie,Arundel,34,26,Glen Burnie,completed,,4A,East,,Week 6,,,,,246,2026-10-11T14:19:09Z
+football,2026-27,regular,2026-10-09,Glenelg,Howard,6,35,Howard,completed,,2A,West,,Week 6,,,,,6,2026-10-13T13:54:06Z
+football,2026-27,regular,2026-10-09,Gov. Thomas Johnson,Urbana,0,38,Urbana,completed,,4A_3A,West,,Week 6,,,,,16,2026-10-10T00:35:13Z
+football,2026-27,regular,2026-10-09,Gwynn Park,Central,53,0,Gwynn Park,completed,,2A,East,,Week 6,,,,,276,2026-10-10T16:17:56Z
+football,2026-27,regular,2026-10-09,Hammond,Reservoir,14,17,Reservoir,completed,,2A_1A,East,,Week 6,,,,,266,2026-10-10T01:37:24Z
+football,2026-27,regular,2026-10-09,Havre de Grace,Aberdeen,20,22,Aberdeen,completed,,1A,South,,Week 6,,,,,196,2026-10-10T13:02:30Z
+football,2026-27,regular,2026-10-09,Henry E. Lackey,North Point,27,25,Henry E. Lackey,completed,,,,,Week 6,,,,,1182,2026-10-10T01:03:50Z
+football,2026-27,regular,2026-10-09,Hereford,Overlea,20,6,Hereford,completed,,2A_1A,North,,Week 6,,,,,86,2026-10-10T02:43:11Z
+football,2026-27,regular,2026-10-09,James Hubert Blake,Col. Zadok Magruder,42,15,James Hubert Blake,completed,,4A,North,,Week 6,,,,,96,2026-10-10T01:14:12Z
+football,2026-27,regular,2026-10-09,James M. Bennett,Stephen Decatur,6,42,Stephen Decatur,completed,,3A,South,,Week 6,,,,,206,2026-10-10T13:49:53Z
+football,2026-27,regular,2026-10-09,Kenwood,Woodlawn,20,18,Kenwood,completed,,4A_3A,North,,Week 6,,,,,116,2026-10-12T12:12:50Z
+football,2026-27,regular,2026-10-09,La Plata,St. Charles,0,42,St. Charles,completed,,2A,South,,Week 6,,,,,196,2026-10-12T00:25:32Z
+football,2026-27,regular,2026-10-09,Laurel,Duval,26,16,Laurel,completed,,4A,North,,Week 6,,,,true,136,2026-10-10T02:19:30Z
+football,2026-27,regular,2026-10-09,Linganore,Oakdale,7,35,Oakdale,completed,,3A,West,,Week 6,,,,,6,2026-10-10T00:50:07Z
+football,2026-27,regular,2026-10-09,Long Reach,Atholton,12,26,Atholton,completed,,,,,Week 6,,,,,1120,2026-10-12T01:41:10Z
+football,2026-27,regular,2026-10-09,Manchester Valley,South Carroll,21,35,South Carroll,completed,,2A,North,,Week 6,,,,,116,2026-10-10T13:20:31Z
+football,2026-27,regular,2026-10-09,McDonough,Leonardtown,14,42,Leonardtown,completed,,2A,South,,Week 6,,,,,206,2026-10-31T02:30:59Z
+football,2026-27,regular,2026-10-09,Milford Mill Academy,New Town,21,8,Milford Mill Academy,completed,,3A,North,,Week 6,,,,,96,2026-10-10T14:02:07Z
+football,2026-27,regular,2026-10-09,Montgomery Blair,Walt Whitman,26,30,Walt Whitman,completed,,4A,North,,Week 6,,,,,106,2026-10-10T13:24:37Z
+football,2026-27,regular,2026-10-09,Mount Hebron,Marriotts Ridge,0,42,Marriotts Ridge,completed,,2A,West,,Week 6,,,,true,36,2026-10-12T20:43:53Z
+football,2026-27,regular,2026-10-09,North Caroline,Wicomico,20,27,Wicomico,completed,,2A,East,,Week 6,,,,,236,2026-10-10T04:11:23Z
+football,2026-27,regular,2026-10-09,North Harford,North East-C,58,0,North Harford,completed,,2A,North,,Week 6,,,,,156,2026-10-10T12:06:12Z
+football,2026-27,regular,2026-10-09,Northern-G,PA- North Star,0,12,PA- North Star,completed,,1A,West,,Week 6,,,,,36,2026-10-10T02:53:30Z
+football,2026-27,regular,2026-10-09,Northwest,Seneca Valley,28,31,Seneca Valley,completed,,4A,West,,Week 6,,,,,26,2026-10-10T01:20:52Z
+football,2026-27,regular,2026-10-09,Northwestern,Potomac,0,55,Potomac,completed,,4A,North,,Week 6,,,,,146,2026-10-10T03:04:46Z
+football,2026-27,regular,2026-10-09,Oakland Mills,Guilford Park,24,34,Guilford Park,completed,,2A,West,,Week 6,,,,,46,2026-10-10T17:59:43Z
+football,2026-27,regular,2026-10-09,Old Mill,Severna Park,39,17,Old Mill,completed,,4A_3A,East,,Week 6,,,,,246,2026-10-11T13:06:08Z
+football,2026-27,regular,2026-10-09,Owings Mills,Randallstown,8,30,Randallstown,completed,,2A_1A,West,,Week 6,,,,,6,2026-10-09T22:27:08Z
+football,2026-27,regular,2026-10-09,Paint Branch,Springbrook,55,0,Paint Branch,completed,,4A,North,,Week 6,,,,,116,2026-10-10T02:28:30Z
+football,2026-27,regular,2026-10-09,Patterson Mill,Edgewood,29,42,Edgewood,completed,,1A,South,,Week 6,,,,,206,2026-10-11T02:25:29Z
+football,2026-27,regular,2026-10-09,Patuxent,Northern-C,29,41,Northern-C,completed,,1A,East,,Week 6,,,,,216,2026-10-10T00:17:45Z
+football,2026-27,regular,2026-10-09,Paul Laurence Dunbar,Baltimore City College,8,6,Paul Laurence Dunbar,completed,,2A_1A,South,,Week 6,,,,,176,2026-10-10T01:25:28Z
+football,2026-27,regular,2026-10-09,Pikesville,Sparrows Point,8,14,Sparrows Point,completed,,1A,North,,Week 6,,,,,76,2026-10-10T01:50:16Z
+football,2026-27,regular,2026-10-09,Poolesville,Northwood,27,36,Northwood,completed,,2A,West,,Week 6,,,,,76,2026-10-10T03:11:34Z
+football,2026-27,regular,2026-10-09,Queen Anne's,Easton,16,48,Easton,completed,,2A_1A,East,,Week 6,,,,true,286,2026-10-11T20:54:21Z
+football,2026-27,regular,2026-10-09,Quince Orchard,Sherwood,9,0,Quince Orchard,completed,,4A,West,,Week 6,,,,,36,2026-10-10T04:30:33Z
+football,2026-27,regular,2026-10-09,Reginald Lewis,Patterson,8,12,Patterson,completed,,1A,South,,Week 6,,,,true,186,2026-10-12T22:09:17Z
+football,2026-27,regular,2026-10-09,Richard Montgomery,Thomas S. Wootton,59,27,Richard Montgomery,completed,,4A,West,,Week 6,,,,,46,2026-10-10T14:50:59Z
+football,2026-27,regular,2026-10-09,Rising Sun,Joppatowne,15,12,Rising Sun,completed,,2A_1A,North,,Week 6,,,,,116,2026-10-10T13:33:05Z
+football,2026-27,regular,2026-10-09,SEED School,Perryville,35,32,SEED School,completed,,1A,North,,Week 6,,,,,146,2026-10-10T13:10:42Z
+football,2026-27,regular,2026-10-09,South Hagerstown,WV- Washington,14,55,WV- Washington,completed,,4A_3A,West,,Week 6,,,,,76,2026-10-10T01:28:44Z
+football,2026-27,regular,2026-10-09,South River,Crofton,20,41,Crofton,completed,,3A,South,,Week 6,,,,,156,2026-10-10T00:56:58Z
+football,2026-27,regular,2026-10-09,Southern-AA,MD- St. John’s Catholic Prep,6,42,MD- St. John’s Catholic Prep,completed,,2A_1A,East,,Week 6,,,,,236,2026-10-10T01:19:42Z
+football,2026-27,regular,2026-10-09,Suitland,Bowie,37,0,Suitland,completed,,4A,South,,Week 6,,,,,216,2026-10-10T15:47:01Z
+football,2026-27,regular,2026-10-09,Washington,VA- Arcadia,0,20,VA- Arcadia,completed,,1A,East,,Week 6,,,,,276,2026-10-10T16:18:49Z
+football,2026-27,regular,2026-10-09,Watkins Mill,Wheaton,0,49,Wheaton,completed,,3A,West,,Week 6,,,,,56,2026-10-10T00:49:54Z
+football,2026-27,regular,2026-10-09,Western Tech,Patapsco,0,40,Patapsco,completed,,1A,North,,Week 6,,,,,86,2026-10-10T15:20:09Z
+football,2026-27,regular,2026-10-09,Williamsport,North Hagerstown,24,7,Williamsport,completed,,2A_1A,South,,Week 6,,,,,76,2026-10-10T00:23:02Z
+football,2026-27,regular,2026-10-09,Winters Mill,Century,35,55,Century,completed,,2A,North,,Week 6,,,,,126,2026-10-10T02:33:50Z
+football,2026-27,regular,2026-10-10,Central,Gwynn Park,0,53,Gwynn Park,completed,,,,,Week 6,,,,,1162,2026-10-10T16:48:04Z
+football,2026-27,regular,2026-10-10,Crossland,Fairmont Heights,18,19,Fairmont Heights,completed,,2A,East,,Week 6,,,,,246,2026-10-10T21:11:17Z
+football,2026-27,regular,2026-10-10,Dr. Henry A. Wise,Eleanor Roosevelt,46,21,Dr. Henry A. Wise,completed,,4A,South,,Week 6,,,,,176,2026-10-10T21:55:58Z
+football,2026-27,regular,2026-10-10,Friendly,Surrattsville,16,26,Surrattsville,completed,,2A_1A,South,,Week 6,,,,,216,2026-10-11T23:03:43Z
+football,2026-27,regular,2026-10-10,Lansdowne,Chesapeake-B,12,16,Chesapeake-B,completed,,2A,North,,Week 6,,,,,96,2026-10-10T19:23:14Z
+football,2026-27,regular,2026-10-10,Loch Raven,Towson,12,43,Towson,completed,,1A,North,,Week 6,,,,true,96,2026-10-10T20:24:07Z
+football,2026-27,regular,2026-10-10,Long Reach,Atholton,12,26,Atholton,completed,,2A,West,,Week 6,,,,,26,2026-10-12T01:41:35Z
+football,2026-27,regular,2026-10-10,Northeast-AA,Centennial,35,0,Northeast-AA,completed,,2A,South,,Week 6,,,,,166,2026-10-10T20:51:00Z
+football,2026-27,regular,2026-10-10,Parkdale,Oxon Hill,0,48,Oxon Hill,completed,,4A,South,,Week 6,,,,true,206,2026-10-10T20:51:25Z
+football,2026-27,regular,2026-10-10,River Hill,Wilde Lake,14,0,River Hill,completed,,2A,West,,Week 6,,,,,56,2026-10-11T11:02:37Z
+football,2026-27,regular,2026-10-10,Thomas Stone,Westlake,0,42,Westlake,completed,,2A,South,,Week 6,,,,,216,2026-10-10T17:57:54Z
+football,2026-27,regular,2026-10-15,Baltimore City College,Digital Harbor,28,7,Baltimore City College,completed,,3A,East,,Week 7,,,,true,227,2026-10-15T22:25:17Z
+football,2026-27,regular,2026-10-15,Bohemia Manor,Rising Sun,8,34,Bohemia Manor,completed,,1A,East,,Week 7,,,,true,227,2026-10-16T11:12:24Z
+football,2026-27,regular,2026-10-15,C. Milton Wright,Edgewood,7,17,Edgewood,completed,,2A,North,,Week 7,,,,,147,2026-10-16T01:19:05Z
+football,2026-27,regular,2026-10-15,Cambridge-South Dorchester,Snow Hill,22,3,Cambridge-South Dorchester,completed,,1A,East,,Week 7,,,,,257,2026-10-16T00:47:30Z
+football,2026-27,regular,2026-10-15,Clear Spring,Boonsboro,0,75,Boonsboro,completed,,1A,West,,Week 7,,,,,57,2026-10-16T11:36:28Z
+football,2026-27,regular,2026-10-15,Col. Zadok Magruder,John F. Kennedy,50,38,Col. Zadok Magruder,completed,,4A_3A,West,,Week 7,,,,,57,2026-10-16T13:31:03Z
+football,2026-27,regular,2026-10-15,Colonel Richardson,VA- Nandua,30,0,Colonel Richardson,completed,,1A,East,,Week 7,,,,,247,2026-10-16T00:28:31Z
+football,2026-27,regular,2026-10-15,Eastern Tech,Towson,7,34,Towson,completed,,2A,North,,Week 7,,,,,87,2026-10-16T01:56:04Z
+football,2026-27,regular,2026-10-15,Easton,Stephen Decatur,55,37,Easton,completed,,2A_1A,East,,Week 7,,,,,297,2026-10-16T15:23:42Z
+football,2026-27,regular,2026-10-15,Fallston,Joppatowne,15,14,Fallston,completed,,2A_1A,North,,Week 7,,,,,127,2026-10-19T12:02:30Z
+football,2026-27,regular,2026-10-15,Franklin,Dundalk,26,12,Franklin,completed,,3A,North,,Week 7,,,,,87,2026-10-19T14:01:33Z
+football,2026-27,regular,2026-10-15,Frederick Douglass-B,Baltimore Polytechnic,0,42,Baltimore Polytechnic,completed,,1A,South,,Week 7,,,,,157,2026-10-19T12:37:20Z
+football,2026-27,regular,2026-10-15,Green Street Academy,Edmondson-Westside,12,50,Edmondson-Westside,completed,,1A,South,,Week 7,,,,,167,2026-10-15T21:36:41Z
+football,2026-27,regular,2026-10-15,Havre de Grace,Harford Tech,12,13,Harford Tech,completed,,1A,South,,Week 7,,,,,197,2026-10-16T02:15:07Z
+football,2026-27,regular,2026-10-15,Kent County,Washington,42,37,Kent County,completed,,1A,East,,Week 7,,,,,267,2026-10-16T14:49:21Z
+football,2026-27,regular,2026-10-15,Kenwood,Perry Hall,16,6,Kenwood,completed,,4A_3A,North,,Week 7,,,,,117,2026-10-17T17:18:29Z
+football,2026-27,regular,2026-10-15,Lansdowne,Patapsco,32,36,Patapsco,completed,,2A,North,,Week 7,,,,,97,2026-10-15T23:45:27Z
+football,2026-27,regular,2026-10-15,Loch Raven,Rockville,14,6,Loch Raven,completed,,1A,North,,Week 7,,,,,97,2026-10-16T01:12:56Z
+football,2026-27,regular,2026-10-15,Long Reach,Oakland Mills,6,50,Oakland Mills,completed,,2A,West,,Week 7,,,,,27,2026-10-18T23:59:27Z
+football,2026-27,regular,2026-10-15,Milford Mill Academy,Woodlawn,48,12,Milford Mill Academy,completed,,3A,North,,Week 7,,,,,97,2026-10-16T00:27:24Z
+football,2026-27,regular,2026-10-15,Montgomery Blair,Springbrook,43,0,Montgomery Blair,completed,,4A,North,,Week 7,,,,,107,2026-10-16T02:23:13Z
+football,2026-27,regular,2026-10-15,Mount Hebron,Hammond,0,16,Hammond,completed,,2A,West,,Week 7,,,,,37,2026-10-16T00:25:56Z
+football,2026-27,regular,2026-10-15,North East-C,Aberdeen,12,51,Aberdeen,completed,,2A_1A,North,,Week 7,,,,,107,2026-10-16T13:14:47Z
+football,2026-27,regular,2026-10-15,North Harford,Centennial,41,0,North Harford,completed,,2A,North,,Week 7,,,,,157,2026-10-16T12:03:40Z
+football,2026-27,regular,2026-10-15,Northern-C,Calvert,30,34,Calvert,completed,,2A,South,,Week 7,,,,,187,2026-10-16T00:56:37Z
+football,2026-27,regular,2026-10-15,Northwood,Wheaton,0,43,Wheaton,completed,,3A,West,,Week 7,,,,,37,2026-10-16T15:11:04Z
+football,2026-27,regular,2026-10-15,Owings Mills,Catonsville,20,6,Owings Mills,completed,,2A_1A,West,,Week 7,,,,,7,2026-10-16T01:58:55Z
+football,2026-27,regular,2026-10-15,Patterson Mill,Bel Air,20,42,Bel Air,completed,,1A,South,,Week 7,,,,true,207,2026-10-16T13:23:00Z
+football,2026-27,regular,2026-10-15,Patuxent,Leonardtown,27,28,Leonardtown,completed,,1A,East,,Week 7,,,,,217,2026-10-16T01:21:48Z
+football,2026-27,regular,2026-10-15,Paul Laurence Dunbar,Mergenthaler,24,26,Mergenthaler,completed,,2A_1A,South,,Week 7,,,,,177,2026-10-17T19:29:21Z
+football,2026-27,regular,2026-10-15,Perryville,Elkton,7,21,Elkton,completed,,1A,East,,Week 7,,,,,237,2026-10-16T12:45:25Z
+football,2026-27,regular,2026-10-15,Pikesville,Chesapeake-B,6,16,Chesapeake-B,completed,,1A,North,,Week 7,,,,true,77,2026-10-16T13:25:56Z
+football,2026-27,regular,2026-10-15,Queen Anne's,James M. Bennett,28,22,Queen Anne's,completed,,2A_1A,East,,Week 7,,,,true,287,2026-10-16T10:30:28Z
+football,2026-27,regular,2026-10-15,Randallstown,New Town,22,20,Randallstown,completed,,2A_1A,West,,Week 7,,,,,17,2026-10-16T15:12:16Z
+football,2026-27,regular,2026-10-15,Reginald Lewis,Carver Vocational-Technical,0,32,Carver Vocational-Technical,completed,,1A,South,,Week 7,,,,,187,2026-10-16T14:38:12Z
+football,2026-27,regular,2026-10-15,River Hill,Reservoir,8,7,River Hill,completed,,2A,West,,Week 7,,,,,57,2026-10-16T17:11:52Z
+football,2026-27,regular,2026-10-15,Thomas S. Wootton,Sherwood,0,35,Sherwood,completed,,4A_3A,West,,Week 7,,,,,67,2026-10-16T01:01:45Z
+football,2026-27,regular,2026-10-15,Western Tech,Sparrows Point,12,7,Western Tech,completed,,1A,North,,Week 7,,,,true,87,2026-10-17T14:41:09Z
+football,2026-27,regular,2026-10-15,Wicomico,Kent Island,26,21,Wicomico,completed,,2A,East,,Week 7,,,,,307,2026-10-16T00:40:13Z
+football,2026-27,regular,2026-10-15,Wilde Lake,Marriotts Ridge,13,21,Marriotts Ridge,completed,,2A,West,,Week 7,,,,,67,2026-10-16T21:35:48Z
+football,2026-27,regular,2026-10-15,Williamsport,South Hagerstown,40,8,Williamsport,completed,,2A_1A,South,,Week 7,,,,,77,2026-10-16T13:36:45Z
+football,2026-27,regular,2026-10-16,Allegany,WV- Keyser,49,20,Allegany,completed,,1A,West,,Week 7,,,,,7,2026-10-17T11:49:00Z
+football,2026-27,regular,2026-10-16,Annapolis,North County,49,0,Annapolis,completed,,4A,East,,Week 7,,,,,227,2026-10-17T01:25:48Z
+football,2026-27,regular,2026-10-16,Arundel,Severna Park,26,34,Severna Park,completed,,4A_3A,East,,Week 7,,,,,227,2026-10-17T01:15:55Z
+football,2026-27,regular,2026-10-16,Bethesda-CC,James Hubert Blake,20,19,Bethesda-CC,completed,,4A,North,,Week 7,,,,,87,2026-10-17T02:30:52Z
+football,2026-27,regular,2026-10-16,Broadneck,Old Mill,7,35,Old Mill,completed,,4A,East,,Week 7,,,,,237,2026-10-17T03:32:00Z
+football,2026-27,regular,2026-10-16,Brunswick,South Carroll,0,50,South Carroll,completed,,1A,North,,Week 7,,,,,117,2026-10-17T01:14:58Z
+football,2026-27,regular,2026-10-16,Chopticon,Great Mills,7,20,Great Mills,completed,,3A,South,,Week 7,,,,,197,2026-10-17T01:50:12Z
+football,2026-27,regular,2026-10-16,Clarksburg,Quince Orchard,0,55,Quince Orchard,completed,,4A,West,,Week 7,,,,,7,2026-10-20T00:42:44Z
+football,2026-27,regular,2026-10-16,Crofton,Severn Run,19,22,Severn Run,completed,,4A_3A,East,,Week 7,,,,,237,2026-10-17T01:38:57Z
+football,2026-27,regular,2026-10-16,Crossland,Gwynn Park,0,42,Gwynn Park,completed,,2A,East,,Week 7,,,,,247,2026-10-17T00:39:00Z
+football,2026-27,regular,2026-10-16,Damascus,Albert Einstein,56,0,Damascus,completed,,3A,West,,Week 7,,,,,27,2026-10-17T15:09:16Z
+football,2026-27,regular,2026-10-16,Dr. Henry A. Wise,Potomac,51,14,Dr. Henry A. Wise,completed,,4A,South,,Week 7,,,,,177,2026-10-18T15:11:25Z
+football,2026-27,regular,2026-10-16,Eleanor Roosevelt,Bowie,34,20,Eleanor Roosevelt,completed,,4A,South,,Week 7,,,,,197,2026-10-17T13:17:28Z
+football,2026-27,regular,2026-10-16,Fairmont Heights,Surrattsville,29,6,Fairmont Heights,completed,,2A,East,,Week 7,,,,,257,2026-10-18T03:01:42Z
+football,2026-27,regular,2026-10-16,Fort Hill,North Hagerstown,42,6,Fort Hill,completed,,1A,West,,Week 7,,,,,17,2026-10-17T16:04:04Z
+football,2026-27,regular,2026-10-16,Francis Scott Key,Century,10,29,Century,completed,,1A,North,,Week 7,,,,,107,2026-10-17T13:26:36Z
+football,2026-27,regular,2026-10-16,Frederick,Urbana,23,20,Frederick,completed,,4A_3A,West,,Week 7,,,,,7,2026-10-17T02:54:29Z
+football,2026-27,regular,2026-10-16,Gaithersburg,Richard Montgomery,21,19,Gaithersburg,completed,,4A,West,,Week 7,,,,,17,2026-10-17T03:47:44Z
+football,2026-27,regular,2026-10-16,Glen Burnie,Meade,38,52,Meade,completed,,4A,East,,Week 7,,,,,247,2026-10-20T12:41:25Z
+football,2026-27,regular,2026-10-16,Gov. Thomas Johnson,Tuscarora,28,56,Tuscarora,completed,,4A_3A,West,,Week 7,,,,,17,2026-10-17T04:01:57Z
+football,2026-27,regular,2026-10-16,Huntingtown,St. Charles,28,16,Huntingtown,completed,,2A,South,,Week 7,,,,,177,2026-10-17T00:50:15Z
+football,2026-27,regular,2026-10-16,La Plata,Henry E. Lackey,6,43,Henry E. Lackey,completed,,2A,South,,Week 7,,,,,197,2026-10-17T00:07:44Z
+football,2026-27,regular,2026-10-16,Laurel,Bladensburg,44,0,Laurel,completed,,4A,North,,Week 7,,,,,137,2026-10-17T02:40:52Z
+football,2026-27,regular,2026-10-16,Manchester Valley,Westminster,14,42,Westminster,completed,,2A,North,,Week 7,,,,,117,2026-10-17T13:22:23Z
+football,2026-27,regular,2026-10-16,McDonough,Westlake,0,41,Westlake,completed,,2A,South,,Week 7,,,,,207,2026-10-31T02:30:59Z
+football,2026-27,regular,2026-10-16,Middletown,Linganore,24,38,Linganore,completed,,2A_1A,West,,Week 7,,,,,57,2026-10-16T12:55:03Z
+football,2026-27,regular,2026-10-16,Mountain Ridge,Northern-G,40,0,Mountain Ridge,completed,,1A,West,,Week 7,,,,,27,2026-10-17T13:13:20Z
+football,2026-27,regular,2026-10-16,North Caroline,Parkside,35,41,Parkside,completed,,2A,East,,Week 7,,,,,237,2026-10-18T14:20:23Z
+football,2026-27,regular,2026-10-16,Northeast-AA,Chesapeake-AA,21,16,Northeast-AA,completed,,2A,South,,Week 7,,,,,167,2026-10-20T13:50:26Z
+football,2026-27,regular,2026-10-16,Northwest,Walter Johnson,20,0,Northwest,completed,,4A,West,,Week 7,,,,,27,2026-10-17T01:59:46Z
+football,2026-27,regular,2026-10-16,Paint Branch,Walt Whitman,41,6,Paint Branch,completed,,4A,North,,Week 7,,,,,117,2026-10-17T02:59:49Z
+football,2026-27,regular,2026-10-16,Poolesville,Watkins Mill,31,0,Poolesville,completed,,2A,West,,Week 7,,,,true,77,2026-10-17T02:40:10Z
+football,2026-27,regular,2026-10-16,SEED School,MD- Mount St. Joseph,20,42,MD- Mount St. Joseph,completed,,1A,North,,Week 7,,,,,147,2026-10-17T15:39:25Z
+football,2026-27,regular,2026-10-16,Seneca Valley,Winston Churchill,13,14,Winston Churchill,completed,,4A,West,,Week 7,,,,,57,2026-10-17T16:02:14Z
+football,2026-27,regular,2026-10-16,Smithsburg,Catoctin,42,13,Smithsburg,completed,,1A,West,,Week 7,,,,,67,2026-10-17T03:13:55Z
+football,2026-27,regular,2026-10-16,Southern-AA,South River,6,39,South River,completed,,2A_1A,East,,Week 7,,,,,237,2026-10-17T00:11:33Z
+football,2026-27,regular,2026-10-16,Southern-G,WV- Tucker County,6,20,WV- Tucker County,completed,,1A,West,,Week 7,,,,,47,2026-10-17T02:36:18Z
+football,2026-27,regular,2026-10-16,Thomas Stone,North Point,7,35,North Point,completed,,2A,South,,Week 7,,,,,217,2026-10-17T00:49:18Z
+football,2026-27,regular,2026-10-16,Walkersville,Oakdale,23,25,Oakdale,completed,,2A_1A,West,,Week 7,,,,,67,2026-10-17T02:31:41Z
+football,2026-27,regular,2026-10-16,Western Tech,Sparrows Point,12,7,Western Tech,completed,,,,,Week 7,,,,,1412,2026-10-17T14:40:43Z
+football,2026-27,regular,2026-10-16,Williamsport,South Hagerstown,40,8,Williamsport,completed,,,,,Week 7,,,,,1363,2026-10-16T13:36:31Z
+football,2026-27,regular,2026-10-16,Winters Mill,Liberty,6,28,Liberty,completed,,2A,North,,Week 7,,,,,127,2026-10-20T11:10:50Z
+football,2026-27,regular,2026-10-17,Charles H. Flowers,Oxon Hill,14,12,Charles H. Flowers,completed,,4A,South,,Week 7,,,,,167,2026-10-17T20:56:42Z
+football,2026-27,regular,2026-10-17,Duval,Suitland,0,55,Suitland,completed,,4A,South,,Week 7,,,,,187,2026-10-17T23:47:13Z
+football,2026-27,regular,2026-10-17,Forest Park,Patterson,36,0,Forest Park,completed,,2A_1A,South,,Week 7,,,,true,167,2026-10-17T23:03:55Z
+football,2026-27,regular,2026-10-17,Frederick Douglass-PG,Friendly,56,0,Frederick Douglass-PG,completed,,2A,East,,Week 7,,,,,267,2026-10-17T21:11:16Z
+football,2026-27,regular,2026-10-17,Glenelg,Guilford Park,0,32,Guilford Park,completed,,2A,West,,Week 7,,,,,7,2026-10-20T13:46:18Z
+football,2026-27,regular,2026-10-17,Hereford,Dulaney,38,0,Hereford,completed,,2A_1A,North,,Week 7,,,,,87,2026-10-17T22:17:31Z
+football,2026-27,regular,2026-10-17,Howard,Atholton,44,0,Howard,completed,,2A,West,,Week 7,,,,true,17,2026-10-17T20:53:53Z
+football,2026-27,regular,2026-10-17,Largo,Central,68,2,Largo,completed,,2A,East,,Week 7,,,,true,287,2026-10-19T01:39:17Z
+football,2026-27,regular,2026-10-17,Northwestern,Parkdale,6,53,Parkdale,completed,,4A,North,,Week 7,,,,,147,2026-10-17T19:53:42Z
+football,2026-27,regular,2026-10-17,Overlea,Parkville,30,0,Overlea,completed,,3A,East,,Week 7,,,,,257,2026-10-17T22:30:53Z
+football,2026-27,regular,2026-10-19,Kent County,VA- Nandua,42,7,Kent County,completed,,1A,East,,Week 4,,,,,264,2026-10-20T11:22:11Z
+football,2026-27,regular,2026-10-22,Bethesda-CC,Springbrook,61,0,Bethesda-CC,completed,,4A,North,,Week 8,,,,,88,2026-10-23T00:47:47Z
+football,2026-27,regular,2026-10-22,James Hubert Blake,Paint Branch,26,13,James Hubert Blake,completed,,4A,North,,Week 8,,,,,98,2026-10-23T01:43:31Z
+football,2026-27,regular,2026-10-22,La Plata,McDonough,18,32,McDonough,completed,,2A,South,,Week 8,,,,true,198,2026-10-31T02:26:04Z
+football,2026-27,regular,2026-10-22,Poolesville,Albert Einstein,14,34,Albert Einstein,completed,,2A,West,,Week 8,,,,,78,2026-10-23T03:03:50Z
+football,2026-27,regular,2026-10-22,Richard Montgomery,No Game/Open Date,0,0,,completed,BYE/No Game,4A,West,,Week 8,,,,,48,2026-10-24T02:04:23Z
+football,2026-27,regular,2026-10-22,Western Tech,Eastern Tech,25,31,Eastern Tech,completed,,1A,North,,Week 8,,,,true,88,2026-10-23T00:45:01Z
+football,2026-27,regular,2026-10-23,Allegany,Northern-G,45,0,Allegany,completed,,1A,West,,Week 8,,,,,8,2026-10-24T00:21:07Z
+football,2026-27,regular,2026-10-23,Annapolis,Old Mill,7,21,Old Mill,completed,,4A,East,,Week 8,,,,,228,2026-10-24T01:31:38Z
+football,2026-27,regular,2026-10-23,Arundel,Crofton,7,35,Crofton,completed,,4A_3A,East,,Week 8,,,,,228,2026-10-24T00:10:58Z
+football,2026-27,regular,2026-10-23,Baltimore Polytechnic,Patterson,45,0,Baltimore Polytechnic,completed,,3A,East,,Week 8,,,,,238,2026-10-24T00:30:55Z
+football,2026-27,regular,2026-10-23,Bel Air,C. Milton Wright,31,17,Bel Air,completed,,2A,North,,Week 8,,,,,138,2026-10-24T02:09:48Z
+football,2026-27,regular,2026-10-23,Bohemia Manor,Harford Tech,29,40,Harford Tech,completed,,1A,East,,Week 8,,,,,228,2026-10-24T02:11:52Z
+football,2026-27,regular,2026-10-23,Boonsboro,North Hagerstown,19,18,Boonsboro,completed,,1A,North,,Week 8,,,,,138,2026-10-24T13:42:09Z
+football,2026-27,regular,2026-10-23,Broadneck,Meade,42,35,Broadneck,completed,,4A,East,,Week 8,,,,,238,2026-10-24T11:36:41Z
+football,2026-27,regular,2026-10-23,Brunswick,Walkersville,0,63,Walkersville,completed,,1A,North,,Week 8,,,,,118,2026-10-24T11:57:57Z
+football,2026-27,regular,2026-10-23,Cambridge-South Dorchester,Washington,44,0,Cambridge-South Dorchester,completed,,1A,East,,Week 8,,,,,258,2026-10-24T02:00:34Z
+football,2026-27,regular,2026-10-23,Catoctin,Middletown,7,47,Middletown,completed,,1A,North,,Week 8,,,,,128,2026-10-24T10:07:33Z
+football,2026-27,regular,2026-10-23,Catonsville,Woodlawn,0,32,Woodlawn,completed,,3A,North,,Week 8,,,,,78,2026-10-23T22:50:52Z
+football,2026-27,regular,2026-10-23,Charles H. Flowers,Potomac,30,6,Charles H. Flowers,completed,,4A,South,,Week 8,,,,,168,2026-10-24T20:32:16Z
+football,2026-27,regular,2026-10-23,Chesapeake-AA,South River,21,20,Chesapeake-AA,completed,,3A,South,,Week 8,,,,,148,2026-10-25T11:25:42Z
+football,2026-27,regular,2026-10-23,Chesapeake-B,Patapsco,0,24,Patapsco,completed,,2A_1A,South,,Week 8,,,,,188,2026-10-24T11:25:57Z
+football,2026-27,regular,2026-10-23,Chopticon,Leonardtown,16,14,Chopticon,completed,,3A,South,,Week 8,,,,,198,2026-10-24T01:48:25Z
+football,2026-27,regular,2026-10-23,Clear Spring,WV- Petersburg,13,55,WV- Petersburg,completed,,1A,West,,Week 8,,,,,58,2026-10-26T14:46:16Z
+football,2026-27,regular,2026-10-23,Colonel Richardson,Kent County,40,57,Kent County,completed,,1A,East,,Week 8,,,,,248,2026-10-24T02:00:05Z
+football,2026-27,regular,2026-10-23,Damascus,Sherwood,29,34,Sherwood,completed,,3A,West,,Week 8,,,,,28,2026-10-24T12:47:32Z
+football,2026-27,regular,2026-10-23,Dr. Henry A. Wise,Suitland,14,7,Dr. Henry A. Wise,completed,,4A,South,,Week 8,,,,,178,2026-10-24T19:32:37Z
+football,2026-27,regular,2026-10-23,Dundalk,Dulaney,24,0,Dundalk,completed,,4A,East,,Week 8,,,,,278,2026-10-24T01:28:55Z
+football,2026-27,regular,2026-10-23,Fairmont Heights,Frederick Douglass-PG,3,22,Frederick Douglass-PG,completed,,2A,East,,Week 8,,,,,258,2026-10-24T15:56:25Z
+football,2026-27,regular,2026-10-23,Fallston,Edgewood,13,48,Edgewood,completed,,2A_1A,North,,Week 8,,,,,128,2026-10-26T11:35:12Z
+football,2026-27,regular,2026-10-23,Forest Park,Mergenthaler,0,28,Mergenthaler,completed,,2A_1A,South,,Week 8,,,,,168,2026-10-23T22:33:26Z
+football,2026-27,regular,2026-10-23,Fort Hill,Smithsburg,49,14,Fort Hill,completed,,1A,West,,Week 8,,,,,18,2026-10-24T14:05:11Z
+football,2026-27,regular,2026-10-23,Francis Scott Key,Westminster,7,42,Westminster,completed,,1A,North,,Week 8,,,,,108,2026-10-24T13:24:24Z
+football,2026-27,regular,2026-10-23,Franklin,New Town,28,19,Franklin,completed,,3A,North,,Week 8,,,,,88,2026-10-24T19:06:21Z
+football,2026-27,regular,2026-10-23,Frederick Douglass-B,Edmondson-Westside,44,12,Edmondson-Westside,completed,,1A,South,,Week 8,,,,true,158,2026-10-26T17:47:26Z
+football,2026-27,regular,2026-10-23,Gaithersburg,Col. Zadok Magruder,20,12,Gaithersburg,completed,,4A,West,,Week 8,,,,,18,2026-10-26T13:09:47Z
+football,2026-27,regular,2026-10-23,Glen Burnie,Severn Run,14,36,Severn Run,completed,,4A,East,,Week 8,,,,,248,2026-10-25T15:08:32Z
+football,2026-27,regular,2026-10-23,Glenelg,Long Reach,51,0,Glenelg,completed,,2A,West,,Week 8,,,,,8,2026-10-24T00:40:11Z
+football,2026-27,regular,2026-10-23,Green Street Academy,Baltimore City College,0,59,Baltimore City College,completed,,1A,South,,Week 8,,,,,168,2026-10-23T01:28:14Z
+football,2026-27,regular,2026-10-23,Gwynn Park,Friendly,2,0,Gwynn Park,completed,,2A,East,,Week 8,,,,,278,2026-10-26T16:07:52Z
+football,2026-27,regular,2026-10-23,Havre de Grace,North Harford,20,0,Havre de Grace,completed,,1A,South,,Week 8,,,,,198,2026-10-24T01:27:06Z
+football,2026-27,regular,2026-10-23,Henry E. Lackey,Great Mills,21,37,Great Mills,completed,,2A_1A,East,,Week 8,,,,,258,2026-10-24T00:52:51Z
+football,2026-27,regular,2026-10-23,Hereford,Perry Hall,51,13,Hereford,completed,,2A_1A,North,,Week 8,,,,true,88,2026-10-24T13:29:03Z
+football,2026-27,regular,2026-10-23,Howard,Guilford Park,0,35,Guilford Park,completed,,2A,West,,Week 8,,,,,18,2026-10-24T08:56:57Z
+football,2026-27,regular,2026-10-23,Huntingtown,Northern-C,24,16,Huntingtown,completed,,2A,South,,Week 8,,,,,178,2026-10-24T01:27:31Z
+football,2026-27,regular,2026-10-23,Joppatowne,Aberdeen,0,35,Aberdeen,completed,,2A_1A,North,,Week 8,,,,,148,2026-10-24T23:37:38Z
+football,2026-27,regular,2026-10-23,Kent Island,Stephen Decatur,24,35,Stephen Decatur,completed,,2A_1A,East,,Week 8,,,,,278,2026-10-26T15:51:44Z
+football,2026-27,regular,2026-10-23,Kenwood,Parkville,26,27,Parkville,completed,,4A_3A,North,,Week 8,,,,,118,2026-10-24T15:27:36Z
+football,2026-27,regular,2026-10-23,Lake Clifton,Reginald Lewis,42,0,Lake Clifton,completed,,1A,South,,Week 8,,,,true,178,2026-10-25T13:59:43Z
+football,2026-27,regular,2026-10-23,Largo,Surrattsville,53,0,Largo,completed,,2A,East,,Week 8,,,,,288,2026-10-24T20:11:53Z
+football,2026-27,regular,2026-10-23,Liberty,South Hagerstown,35,15,Liberty,completed,,2A_1A,West,,Week 8,,,,,38,2026-10-26T11:40:10Z
+football,2026-27,regular,2026-10-23,Linganore,Gov. Thomas Johnson,49,20,Linganore,completed,,3A,West,,Week 8,,,,,8,2026-10-24T02:25:24Z
+football,2026-27,regular,2026-10-23,Manchester Valley,Century,7,48,Century,completed,,2A,North,,Week 8,,,,,118,2026-10-24T03:37:33Z
+football,2026-27,regular,2026-10-23,Mount Hebron,Reservoir,6,28,Reservoir,completed,,2A,West,,Week 8,,,,,38,2026-10-24T00:43:01Z
+football,2026-27,regular,2026-10-23,Mountain Ridge,Williamsport,21,7,Mountain Ridge,completed,,1A,West,,Week 8,,,,,28,2026-10-24T01:32:54Z
+football,2026-27,regular,2026-10-23,North Caroline,James M. Bennett,40,13,North Caroline,completed,,2A,East,,Week 8,,,,,238,2026-10-24T02:42:37Z
+football,2026-27,regular,2026-10-23,North County,Severna Park,7,42,Severna Park,completed,,4A,East,,Week 8,,,,,268,2026-10-24T13:36:36Z
+football,2026-27,regular,2026-10-23,North East-C,Rising Sun,0,40,Rising Sun,completed,,2A_1A,North,,Week 8,,,,,108,2026-10-26T02:36:27Z
+football,2026-27,regular,2026-10-23,North Harford,Edgewood,0,35,Edgewood,completed,,2A,North,,Week 9,,,,,159,2026-10-31T01:38:23Z
+football,2026-27,regular,2026-10-23,Northeast-AA,Southern-AA,42,0,Northeast-AA,completed,,2A,South,,Week 8,,,,,168,2026-10-24T12:55:10Z
+football,2026-27,regular,2026-10-23,Northwest,Quince Orchard,0,28,Quince Orchard,completed,,4A,West,,Week 8,,,,,28,2026-10-24T00:44:57Z
+football,2026-27,regular,2026-10-23,Northwood,Centennial,16,19,Centennial,completed,,3A,West,,Week 8,,,,,38,2026-10-24T01:42:18Z
+football,2026-27,regular,2026-10-23,Oakdale,Frederick,49,7,Oakdale,completed,,3A,West,,Week 8,,,,,18,2026-10-24T01:17:44Z
+football,2026-27,regular,2026-10-23,Oakland Mills,Atholton,43,7,Oakland Mills,completed,,2A,West,,Week 8,,,,,48,2026-10-24T11:38:58Z
+football,2026-27,regular,2026-10-23,Owings Mills,Overlea,20,22,Overlea,completed,,2A_1A,West,,Week 8,,,,,8,2026-10-24T01:52:48Z
+football,2026-27,regular,2026-10-23,Patterson Mill,Perryville,14,49,Perryville,completed,,1A,South,,Week 8,,,,true,208,2026-10-24T18:31:14Z
+football,2026-27,regular,2026-10-23,Paul Laurence Dunbar,Digital Harbor,44,6,Paul Laurence Dunbar,completed,,2A_1A,South,,Week 8,,,,,178,2026-10-23T22:46:37Z
+football,2026-27,regular,2026-10-23,Pikesville,Towson,6,45,Towson,completed,,1A,North,,Week 8,,,,,78,2026-10-24T18:00:40Z
+football,2026-27,regular,2026-10-23,Randallstown,Milford Mill Academy,24,35,Milford Mill Academy,completed,,2A_1A,West,,Week 8,,,,true,18,2026-10-24T15:36:00Z
+football,2026-27,regular,2026-10-23,River Hill,Marriotts Ridge,21,28,Marriotts Ridge,completed,,2A,West,,Week 8,,,,,58,2026-10-24T13:17:01Z
+football,2026-27,regular,2026-10-23,SEED School,Elkton,6,15,Elkton,completed,,1A,North,,Week 8,,,,,148,2026-10-26T02:45:33Z
+football,2026-27,regular,2026-10-23,Seneca Valley,Montgomery Blair,60,21,Seneca Valley,completed,,4A,West,,Week 8,,,,,58,2026-10-24T01:44:50Z
+football,2026-27,regular,2026-10-23,Snow Hill,VA- Northampton,35,14,Snow Hill,completed,,1A,East,,Week 8,,,,,288,2026-10-24T10:18:18Z
+football,2026-27,regular,2026-10-23,Southern-G,WV- Oak Glen,42,30,Southern-G,completed,,1A,West,,Week 8,,,,,48,2026-10-24T01:27:06Z
+football,2026-27,regular,2026-10-23,Thomas Stone,St. Charles,0,56,St. Charles,completed,,2A,South,,Week 8,,,,,218,2026-10-26T11:42:56Z
+football,2026-27,regular,2026-10-23,Tuscarora,Urbana,21,41,Urbana,completed,,4A_3A,West,,Week 8,,,,,28,2026-10-24T16:00:01Z
+football,2026-27,regular,2026-10-23,Walter Johnson,Walt Whitman,21,27,Walt Whitman,completed,,4A,West,,Week 8,,,,,68,2026-10-25T20:26:09Z
+football,2026-27,regular,2026-10-23,Watkins Mill,Clarksburg,0,66,Clarksburg,completed,,3A,West,,Week 8,,,,,58,2026-10-24T00:45:40Z
+football,2026-27,regular,2026-10-23,Westlake,North Point,6,7,North Point,completed,,2A,South,,Week 8,,,,,228,2026-10-24T00:49:58Z
+football,2026-27,regular,2026-10-23,Wheaton,John F. Kennedy,43,0,Wheaton,completed,,4A,North,,Week 8,,,,,128,2026-10-25T18:34:11Z
+football,2026-27,regular,2026-10-23,Wicomico,Easton,7,42,Easton,completed,,2A,East,,Week 8,,,,,308,2026-10-24T01:50:56Z
+football,2026-27,regular,2026-10-23,Winston Churchill,Thomas S. Wootton,41,0,Winston Churchill,completed,,4A,West,,Week 8,,,,true,78,2026-10-24T13:03:36Z
+football,2026-27,regular,2026-10-23,Winters Mill,South Carroll,21,33,South Carroll,completed,,2A,North,,Week 8,,,,,128,2026-10-26T02:49:50Z
+football,2026-27,regular,2026-10-24,Bladensburg,Oxon Hill,0,56,Oxon Hill,completed,,4A,South,,Week 8,,,,true,158,2026-10-26T17:54:37Z
+football,2026-27,regular,2026-10-24,Crossland,Central,38,18,Crossland,completed,,2A,East,,Week 8,,,,,248,2026-10-25T00:19:07Z
+football,2026-27,regular,2026-10-24,Laurel,Eleanor Roosevelt,20,13,Laurel,completed,,4A,North,,Week 8,,,,,138,2026-10-24T21:19:41Z
+football,2026-27,regular,2026-10-24,Loch Raven,Lansdowne,28,36,Lansdowne,completed,,1A,North,,Week 8,,,,,98,2026-10-24T19:50:08Z
+football,2026-27,regular,2026-10-24,Northwestern,Duval,12,35,Duval,completed,,4A,North,,Week 8,,,,,148,2026-10-24T22:24:53Z
+football,2026-27,regular,2026-10-24,Parkdale,Bowie,30,8,Parkdale,completed,,4A,South,,Week 8,,,,,208,2026-10-24T21:26:02Z
+football,2026-27,regular,2026-10-24,Parkside,Queen Anne's,40,19,Parkside,completed,,2A,East,,Week 8,,,,,298,2026-10-24T18:59:47Z
+football,2026-27,regular,2026-10-24,Patuxent,Calvert,31,24,Patuxent,completed,,1A,East,,Week 8,,,,,218,2026-10-24T18:32:05Z
+football,2026-27,regular,2026-10-24,Suitland,Dr. Henry A. Wise,7,14,Dr. Henry A. Wise,completed,,,,,Week 8,,,,,1438,2026-10-25T21:36:42Z
+football,2026-27,regular,2026-10-24,Wilde Lake,Hammond,39,0,Wilde Lake,completed,,2A,West,,Week 8,,,,,68,2026-10-26T00:55:37Z
+football,2026-27,regular,2026-10-29,Gaithersburg,Quince Orchard,0,55,Quince Orchard,completed,,4A,West,,Week 9,,,,,19,2026-10-30T13:00:28Z
+football,2026-27,regular,2026-10-29,Loch Raven,Patapsco,24,16,Loch Raven,completed,,1A,North,,Week 9,,,,true,99,2026-10-30T12:33:12Z
+football,2026-27,regular,2026-10-29,Owings Mills,Milford Mill Academy,0,49,Milford Mill Academy,completed,,2A_1A,West,,Week 9,,,,,9,2026-10-30T13:12:17Z
+football,2026-27,regular,2026-10-29,Pikesville,Lansdowne,32,31,Pikesville,completed,,1A,North,,Week 9,,,,true,79,2026-10-30T12:29:50Z
+football,2026-27,regular,2026-10-29,Randallstown,Franklin,0,27,Franklin,completed,,2A_1A,West,,Week 9,,,,,19,2026-10-30T13:39:53Z
+football,2026-27,regular,2026-10-29,Sherwood,Richard Montgomery,48,14,Sherwood,completed,,,,,Week 9,,,,,1672,2026-10-31T00:28:57Z
+football,2026-27,regular,2026-10-29,St. Charles,North Point,7,6,St. Charles,completed,,3A,South,,Week 9,,,,,169,2026-10-30T14:22:12Z
+football,2026-27,regular,2026-10-29,Westlake,Henry E. Lackey,16,15,Westlake,completed,,2A,South,,Week 9,,,,,229,2026-10-30T12:13:03Z
+football,2026-27,regular,2026-10-29,Wheaton,Albert Einstein,48,0,Wheaton,completed,,4A,North,,Week 9,,,,,129,2026-10-30T14:11:51Z
+football,2026-27,regular,2026-10-29,Wicomico,James M. Bennett,35,0,Wicomico,completed,,2A,East,,Week 9,,,,,309,2026-10-30T12:34:13Z
+football,2026-27,regular,2026-10-30,Annapolis,Crofton,28,0,Annapolis,completed,,4A,East,,Week 9,,,,,229,2026-10-31T11:41:38Z
+football,2026-27,regular,2026-10-30,Baltimore City College,Baltimore Polytechnic,20,0,Baltimore City College,completed,,3A,East,,Week 9,,,,,229,2026-10-31T22:48:29Z
+football,2026-27,regular,2026-10-30,Bel Air,Harford Tech,38,0,Bel Air,completed,,2A,North,,Week 9,,,,,139,2026-10-31T11:55:40Z
+football,2026-27,regular,2026-10-30,Bethesda-CC,Walt Whitman,49,10,Bethesda-CC,completed,,4A,North,,Week 9,,,,,89,2026-10-30T13:19:50Z
+football,2026-27,regular,2026-10-30,Bladensburg,Potomac,6,36,Potomac,completed,,4A,South,,Week 9,,,,,159,2026-10-31T01:49:06Z
+football,2026-27,regular,2026-10-30,Bohemia Manor,Fallston,13,27,Fallston,completed,,1A,East,,Week 9,,,,,229,2026-10-31T02:45:18Z
+football,2026-27,regular,2026-10-30,Broadneck,Severna Park,28,7,Broadneck,completed,,4A,East,,Week 9,,,,,239,2026-10-31T01:24:15Z
+football,2026-27,regular,2026-10-30,Brunswick,Catoctin,35,26,Brunswick,completed,,1A,North,,Week 9,,,,,119,2026-10-31T01:05:15Z
+football,2026-27,regular,2026-10-30,C. Milton Wright,Elkton,0,36,Elkton,completed,,2A,North,,Week 9,,,,,149,2026-10-31T01:06:26Z
+football,2026-27,regular,2026-10-30,Cambridge-South Dorchester,Easton,0,40,Easton,completed,,1A,East,,Week 9,,,,,259,2026-10-31T15:32:39Z
+football,2026-27,regular,2026-10-30,Century,Liberty,20,6,Century,completed,,2A_1A,West,,Week 9,,,,,29,2026-10-31T02:14:15Z
+football,2026-27,regular,2026-10-30,Charles H. Flowers,Suitland,7,6,Charles H. Flowers,completed,,4A,South,,Week 9,,,,,169,2026-10-30T23:36:10Z
+football,2026-27,regular,2026-10-30,Clarksburg,Thomas S. Wootton,31,14,Clarksburg,completed,,4A,West,,Week 9,,,,,9,2026-10-31T01:53:13Z
+football,2026-27,regular,2026-10-30,Clear Spring,PA- Southern Huntingdon,8,51,PA- Southern Huntingdon,completed,,1A,West,,Week 9,,,,,59,2026-10-31T22:25:43Z
+football,2026-27,regular,2026-10-30,Colonel Richardson,North Caroline,6,32,North Caroline,completed,,1A,East,,Week 9,,,,,249,2026-10-31T00:57:29Z
+football,2026-27,regular,2026-10-30,Crossland,Surrattsville,44,12,Crossland,completed,,2A,East,,Week 9,,,,,249,2026-10-31T01:29:26Z
+football,2026-27,regular,2026-10-30,Damascus,Col. Zadok Magruder,42,0,Damascus,completed,,3A,West,,Week 9,,,,,29,2026-10-31T11:55:40Z
+football,2026-27,regular,2026-10-30,Digital Harbor,Mergenthaler,0,46,Mergenthaler,completed,,4A_3A,North,,Week 9,,,,true,89,2026-10-30T22:00:57Z
+football,2026-27,regular,2026-10-30,Edmondson-Westside,Forest Park,6,32,Forest Park,completed,,2A_1A,South,,Week 9,,,,,159,2026-10-31T13:11:33Z
+football,2026-27,regular,2026-10-30,Fairmont Heights,Central,6,9,Central,completed,,2A,East,,Week 9,,,,,259,2026-10-31T22:37:18Z
+football,2026-27,regular,2026-10-30,Francis Scott Key,South Carroll,33,16,South Carroll,completed,,1A,North,,Week 9,,,,true,109,2026-10-31T01:53:50Z
+football,2026-27,regular,2026-10-30,Frederick,Gov. Thomas Johnson,16,18,Gov. Thomas Johnson,completed,,4A_3A,West,,Week 9,,,,,9,2026-10-31T03:39:17Z
+football,2026-27,regular,2026-10-30,Frederick Douglass-B,Carver Vocational-Technical,22,14,Frederick Douglass-B,completed,,,,,Week 9,,,,,1804,2026-10-30T14:17:16Z
+football,2026-27,regular,2026-10-30,Frederick Douglass-PG,Gwynn Park,9,34,Gwynn Park,completed,,2A,East,,Week 9,,,,,269,2026-10-31T00:57:29Z
+football,2026-27,regular,2026-10-30,Glen Burnie,Old Mill,0,44,Old Mill,completed,,4A,East,,Week 9,,,,,249,2026-10-31T10:29:21Z
+football,2026-27,regular,2026-10-30,Glenelg,Atholton,42,0,Glenelg,completed,,2A,West,,Week 9,,,,,9,2026-10-31T00:07:17Z
+football,2026-27,regular,2026-10-30,Green Street Academy,Lake Clifton,6,12,Lake Clifton,completed,,1A,South,,Week 9,,,,,169,2026-10-31T00:27:06Z
+football,2026-27,regular,2026-10-30,Hammond,Marriotts Ridge,20,47,Marriotts Ridge,completed,,2A_1A,East,,Week 9,,,,,269,2026-10-31T00:34:36Z
+football,2026-27,regular,2026-10-30,Havre de Grace,Joppatowne,27,6,Havre de Grace,completed,,1A,South,,Week 9,,,,,199,2026-10-31T02:26:23Z
+football,2026-27,regular,2026-10-30,Hereford,Dundalk,17,31,Dundalk,completed,,2A_1A,North,,Week 9,,,,,89,2026-10-31T02:28:19Z
+football,2026-27,regular,2026-10-30,Howard,Oakland Mills,12,13,Oakland Mills,completed,,2A,West,,Week 9,,,,,19,2026-10-31T12:01:51Z
+football,2026-27,regular,2026-10-30,Huntingtown,Calvert,30,14,Huntingtown,completed,,2A,South,,Week 9,,,,,179,2026-10-31T00:26:20Z
+football,2026-27,regular,2026-10-30,Kent County,Snow Hill,8,48,Snow Hill,completed,,1A,East,,Week 9,,,,,269,2026-10-31T01:47:56Z
+football,2026-27,regular,2026-10-30,Kent Island,Queen Anne's,28,14,Kent Island,completed,,2A_1A,East,,Week 9,,,,,279,2026-10-31T00:47:48Z
+football,2026-27,regular,2026-10-30,La Plata,Chopticon,0,48,Chopticon,completed,,2A,South,,Week 9,,,,true,199,2026-10-31T22:45:13Z
+football,2026-27,regular,2026-10-30,Largo,Friendly,63,0,Largo,completed,,2A,East,,Week 9,,,,,289,2026-10-31T22:45:13Z
+football,2026-27,regular,2026-10-30,Linganore,Urbana,42,10,Linganore,completed,,3A,West,,Week 9,,,,,9,2026-10-31T01:47:54Z
+football,2026-27,regular,2026-10-30,Long Reach,Guilford Park,0,63,Guilford Park,completed,,2A,West,,Week 9,,,,,29,2026-10-31T01:33:39Z
+football,2026-27,regular,2026-10-30,Manchester Valley,Centennial,42,6,Manchester Valley,completed,,2A,North,,Week 9,,,,,119,2026-10-31T00:40:32Z
+football,2026-27,regular,2026-10-30,McDonough,Thomas Stone,24,28,Thomas Stone,completed,,2A,South,,Week 9,,,,,209,2026-10-31T11:39:04Z
+football,2026-27,regular,2026-10-30,Meade,Arundel,34,14,Meade,completed,,4A,East,,Week 9,,,,true,259,2026-10-31T01:35:45Z
+football,2026-27,regular,2026-10-30,Middletown,Walkersville,20,22,Walkersville,completed,,2A_1A,West,,Week 9,,,,,59,2026-10-31T00:44:53Z
+football,2026-27,regular,2026-10-30,Mount Hebron,River Hill,0,57,River Hill,completed,,2A,West,,Week 9,,,,true,39,2026-10-30T23:45:44Z
+football,2026-27,regular,2026-10-30,Mountain Ridge,WV- Keyser,42,33,Mountain Ridge,completed,,1A,West,,Week 9,,,,,29,2026-10-31T01:52:08Z
+football,2026-27,regular,2026-10-30,North County,Severn Run,0,35,Severn Run,completed,,4A,East,,Week 9,,,,,269,2026-10-31T03:34:42Z
+football,2026-27,regular,2026-10-30,North Hagerstown,South Hagerstown,49,13,North Hagerstown,completed,,3A,West,,Week 9,,,,,69,2026-10-31T00:39:45Z
+football,2026-27,regular,2026-10-30,North Harford,Edgewood,0,35,Edgewood,completed,,,,,Week 9,,,,,1750,2026-10-31T01:37:59Z
+football,2026-27,regular,2026-10-30,Northeast-AA,South River,42,21,Northeast-AA,completed,,2A,South,,Week 9,,,,,169,2026-10-31T11:56:32Z
+football,2026-27,regular,2026-10-30,Northern-C,Leonardtown,35,0,Northern-C,completed,,2A,South,,Week 9,,,,,189,2026-10-31T00:52:01Z
+football,2026-27,regular,2026-10-30,Northern-G,Southern-G,7,19,Southern-G,completed,,1A,West,,Week 9,,,,,39,2026-10-31T01:43:17Z
+football,2026-27,regular,2026-10-30,Northwest,Montgomery Blair,46,10,Northwest,completed,,4A,West,,Week 9,,,,,29,2026-10-31T01:45:11Z
+football,2026-27,regular,2026-10-30,Northwestern,Dr. Henry A. Wise,0,77,Dr. Henry A. Wise,completed,,4A,North,,Week 9,,,,,149,2026-10-31T02:18:53Z
+football,2026-27,regular,2026-10-30,Northwood,Springbrook,22,14,Northwood,completed,,3A,West,,Week 9,,,,,39,2026-10-31T03:11:26Z
+football,2026-27,regular,2026-10-30,Oakdale,Tuscarora,56,0,Oakdale,completed,,3A,West,,Week 9,,,,,19,2026-10-31T00:52:43Z
+football,2026-27,regular,2026-10-30,Overlea,Perry Hall,6,26,Perry Hall,completed,,3A,East,,Week 9,,,,,259,2026-10-31T14:08:15Z
+football,2026-27,regular,2026-10-30,Parkside,Stephen Decatur,12,42,Stephen Decatur,completed,,2A,East,,Week 9,,,,,299,2026-10-31T00:25:16Z
+football,2026-27,regular,2026-10-30,Patterson Mill,Aberdeen,26,30,Aberdeen,completed,,1A,South,,Week 9,,,,,209,2026-10-31T14:28:24Z
+football,2026-27,regular,2026-10-30,Patuxent,Great Mills,14,22,Great Mills,completed,,1A,East,,Week 9,,,,,219,2026-10-31T00:26:20Z
+football,2026-27,regular,2026-10-30,Paul Laurence Dunbar,Patterson,2,0,Paul Laurence Dunbar,completed,,2A_1A,South,,Week 9,,,,true,179,2026-10-30T12:31:21Z
+football,2026-27,regular,2026-10-30,Perryville,North East-C,56,6,Perryville,completed,,1A,East,,Week 9,,,,,239,2026-10-31T22:45:13Z
+football,2026-27,regular,2026-10-30,Poolesville,John F. Kennedy,9,46,John F. Kennedy,completed,,2A,West,,Week 9,,,,,79,2026-10-31T01:08:15Z
+football,2026-27,regular,2026-10-30,Richard Montgomery,Sherwood,14,48,Sherwood,completed,,4A,West,,Week 9,,,,true,49,2026-10-30T15:03:46Z
+football,2026-27,regular,2026-10-30,Rockville,Seneca Valley,0,56,Seneca Valley,completed,,3A,West,,Week 9,,,,,49,2026-10-31T11:13:22Z
+football,2026-27,regular,2026-10-30,Smithsburg,Boonsboro,0,35,Boonsboro,completed,,1A,West,,Week 9,,,,,69,2026-10-31T01:43:17Z
+football,2026-27,regular,2026-10-30,Southern-AA,Chesapeake-AA,6,39,Chesapeake-AA,completed,,2A_1A,East,,Week 9,,,,,239,2026-10-31T04:32:47Z
+football,2026-27,regular,2026-10-30,Sparrows Point,Towson,0,15,Towson,completed,,2A_1A,South,,Week 9,,,,,199,2026-10-31T01:58:41Z
+football,2026-27,regular,2026-10-30,Walter Johnson,James Hubert Blake,0,28,James Hubert Blake,completed,,4A,West,,Week 9,,,,,69,2026-10-31T03:28:07Z
+football,2026-27,regular,2026-10-30,Washington,DE- Seaford,0,35,DE- Seaford,completed,,1A,East,,Week 9,,,,,279,2026-10-31T11:41:38Z
+football,2026-27,regular,2026-10-30,Western Tech,Rising Sun,20,42,Rising Sun,completed,,1A,North,,Week 9,,,,,89,2026-10-30T13:26:10Z
+football,2026-27,regular,2026-10-30,Wilde Lake,Reservoir,17,10,Wilde Lake,completed,,2A,West,,Week 9,,,,,69,2026-10-31T03:05:27Z
+football,2026-27,regular,2026-10-30,Williamsport,Watkins Mill,57,6,Williamsport,completed,,2A_1A,South,,Week 9,,,,,79,2026-10-31T01:03:19Z
+football,2026-27,regular,2026-10-30,Winston Churchill,Paint Branch,28,13,Winston Churchill,completed,,4A,West,,Week 9,,,,,79,2026-10-31T00:50:23Z
+football,2026-27,regular,2026-10-30,Winters Mill,Westminster,7,3,Winters Mill,completed,,2A,North,,Week 9,,,,,129,2026-10-31T10:58:58Z
+football,2026-27,regular,2026-10-31,Allegany,Fort Hill,3,42,Fort Hill,completed,,1A,West,,Week 9,,,,,9,2026-10-31T19:21:06Z
+football,2026-27,regular,2026-10-31,Baltimore Polytechnic,Baltimore City College,0,20,Baltimore City College,completed,,,,,Week 9,,,,,1720,2026-10-31T22:47:52Z
+football,2026-27,regular,2026-10-31,Catonsville,Parkville,31,32,Parkville,completed,,3A,North,,Week 9,,,,,79,2026-10-31T19:11:52Z
+football,2026-27,regular,2026-10-31,Central,Fairmont Heights,9,6,Central,completed,,,,,Week 9,,,,,1771,2026-10-31T22:44:49Z
+football,2026-27,regular,2026-10-31,Dulaney,Kenwood,16,36,Kenwood,completed,,4A_3A,North,,Week 9,,,,,109,2026-10-31T18:54:43Z
+football,2026-27,regular,2026-10-31,Duval,Parkdale,12,56,Parkdale,completed,,4A,South,,Week 9,,,,,189,2026-10-31T22:10:00Z
+football,2026-27,regular,2026-10-31,Eastern Tech,Chesapeake-B,15,6,Eastern Tech,completed,,2A,North,,Week 9,,,,,89,2026-10-31T19:17:02Z
+football,2026-27,regular,2026-10-31,Eleanor Roosevelt,Oxon Hill,0,49,Oxon Hill,completed,,4A,South,,Week 9,,,,,199,2026-10-31T22:20:48Z
+football,2026-27,regular,2026-10-31,Frederick Douglass-B,Carver Vocational-Technical,22,14,Frederick Douglass-B,completed,,1A,South,,Week 9,,,,,159,2026-10-30T14:17:40Z
+football,2026-27,regular,2026-10-31,Laurel,Bowie,26,29,Bowie,completed,,4A,North,,Week 9,,,,,139,2026-10-31T21:03:37Z
+football,2026-27,regular,2026-10-31,New Town,Woodlawn,14,0,New Town,completed,,3A,North,,Week 9,,,,,109,2026-10-31T21:58:52Z
+football,2026-27,postseason,2026-11-05,Boonsboro,Brunswick,35,0,Boonsboro,completed,,1A North,North,Region RD 1,,2,7,Boonsboro,,231,2026-11-06T02:07:50Z
+football,2026-27,postseason,2026-11-05,Cambridge-South Dorchester,Bohemia Manor,22,39,Bohemia Manor,completed,,1A East,East,Region RD 1,,3,6,Cambridge-South Dorchester,,248,2026-11-06T01:36:22Z
+football,2026-27,postseason,2026-11-05,Central,Chesapeake-B,0,14,Chesapeake-B,completed,,2A-1A South,South,Region RD 1,,4,5,Fairmont Heights,,209,2026-11-06T01:22:20Z
+football,2026-27,postseason,2026-11-05,Col. Zadok Magruder,Gov. Thomas Johnson,0,20,Gov. Thomas Johnson,completed,,4A/3A West,West,Region RD 1,,3,6,Col. Zadok Magruder,,96,2026-11-06T01:50:47Z
+football,2026-27,postseason,2026-11-05,Harford Tech,North East-C,55,0,Harford Tech,completed,,2A-1A North,North,Region RD 1,,2,7,Harford Tech,,199,2026-11-06T11:58:00Z
+football,2026-27,postseason,2026-11-05,Henry E. Lackey,Hammond,35,0,Henry E. Lackey,completed,,2A-1A East,East,Region RD 1,,2,7,Henry E. Lackey,,215,2026-11-06T00:53:46Z
+football,2026-27,postseason,2026-11-05,Howard,Long Reach,46,0,Howard,completed,,2A West,West,Region RD 1,,2,7,Howard,,159,2026-11-06T01:09:23Z
+football,2026-27,postseason,2026-11-05,John F. Kennedy,Potomac,6,41,Potomac,completed,,4A/3A South,South,Region RD 1,,4,5,John F. Kennedy,,113,2026-11-06T02:21:41Z
+football,2026-27,postseason,2026-11-05,Kenwood,Digital Harbor,36,26,Kenwood,completed,,4A/3A North,North,Region RD 1,,2,7,Kenwood,,103,2026-11-06T00:47:55Z
+football,2026-27,postseason,2026-11-05,Lake Clifton,Green Street Academy,0,8,Green Street Academy,completed,,1A South,South,Region RD 1,,3,6,UA Field,,240,2026-11-06T00:29:36Z
+football,2026-27,postseason,2026-11-05,North Hagerstown,Northwood,48,0,North Hagerstown,completed,,3A West,West,Region RD 1,,4,5,North Hagerstown,,129,2026-11-06T01:51:50Z
+football,2026-27,postseason,2026-11-05,Northwest,Clarksburg,14,20,Clarksburg,completed,,4A West,West,Region RD 1,,4,5,Northwest,,65,2026-11-06T02:21:32Z
+football,2026-27,postseason,2026-11-05,Oakland Mills,Mount Hebron,43,6,Oakland Mills,completed,,2A West,West,Region RD 1,,1,8,Oakland Mills,,158,2026-11-06T00:46:15Z
+football,2026-27,postseason,2026-11-05,Patterson Mill,Reginald Lewis,49,6,Patterson Mill,completed,,1A South,South,Region RD 1,,4,5,Patterson Mill,,241,2026-11-06T00:50:09Z
+football,2026-27,postseason,2026-11-05,River Hill,Poolesville,63,0,River Hill,completed,,2A West,West,Region RD 1,,3,6,River Hill,,160,2026-11-06T01:57:01Z
+football,2026-27,postseason,2026-11-05,Seneca Valley,Gaithersburg,35,0,Seneca Valley,completed,,4A West,West,Region RD 1,,3,6,Seneca Valley,,64,2026-11-06T02:26:37Z
+football,2026-27,postseason,2026-11-05,Sparrows Point,Surrattsville,36,0,Sparrows Point,completed,,2A-1A South,South,Region RD 1,,2,7,Sparrows Point,,207,2026-11-10T15:12:25Z
+football,2026-27,postseason,2026-11-05,St. Charles,Chopticon,38,7,St. Charles,completed,,3A South,South,Region RD 1,,3,6,St. Charles,,144,2026-11-06T01:19:42Z
+football,2026-27,postseason,2026-11-05,Suitland,Bladensburg,70,0,Suitland,completed,,4A South,South,Region RD 1,,2,7,Bladensburg,,79,2026-11-06T14:58:29Z
+football,2026-27,postseason,2026-11-05,Urbana,South Hagerstown,35,0,Urbana,completed,,4A/3A West,West,Region RD 1,,2,7,Urbana,,95,2026-11-06T02:08:26Z
+football,2026-27,postseason,2026-11-05,Walt Whitman,Springbrook,49,0,Walt Whitman,completed,,4A/3A South,South,Region RD 1,,3,6,Walt Whitman,,112,2026-11-06T01:34:42Z
+football,2026-27,postseason,2026-11-05,Westlake,La Plata,59,6,Westlake,completed,,2A South,South,Region RD 1,,2,7,Westlake,,175,2026-11-06T01:08:52Z
+football,2026-27,postseason,2026-11-05,Winston Churchill,Walter Johnson,42,13,Winston Churchill,completed,,4A West,West,Region RD 1,,2,7,Winston Churchill,,63,2026-11-06T02:08:19Z
+football,2026-27,postseason,2026-11-06,Aberdeen,Patapsco,43,0,Aberdeen,completed,,3A East,East,Region RD 1,,2,7,Aberdeen,,151,2026-11-07T01:52:06Z
+football,2026-27,postseason,2026-11-06,Allegany,Southern-G,42,7,Allegany,completed,,1A West,West,Region RD 1,,4,5,Allegany,,225,2026-11-06T22:53:12Z
+football,2026-27,postseason,2026-11-06,Annapolis,North County,53,0,Annapolis,completed,,4A East,East,Region RD 1,,2,7,Annapolis,,87,2026-11-07T01:57:50Z
+football,2026-27,postseason,2026-11-06,Baltimore City College,Overlea,40,0,Baltimore City College,completed,,3A East,East,Region RD 1,,3,6,Under Armour,,152,2026-11-07T02:11:13Z
+football,2026-27,postseason,2026-11-06,Bel Air,Lansdowne,43,0,Bel Air,completed,,2A North,North,Region RD 1,,1,8,Bel Air,,166,2026-12-03T18:59:25Z
+football,2026-27,postseason,2026-11-06,Bowie,Meade,22,59,Meade,completed,,4A East,East,Region RD 1,,4,5,Bowie,,89,2026-11-07T01:24:34Z
+football,2026-27,postseason,2026-11-06,Calvert,Queen Anne's,37,7,Calvert,completed,,2A-1A East,East,Region RD 1,,4,5,Calvert,,217,2026-11-07T01:02:40Z
+football,2026-27,postseason,2026-11-06,Century,Owings Mills,56,20,Century,completed,,2A-1A West,West,Region RD 1,,1,8,Century,,190,2026-11-07T01:29:19Z
+football,2026-27,postseason,2026-11-06,Chesapeake-AA,Reservoir,30,7,Chesapeake-AA,completed,,3A South,South,Region RD 1,,4,5,Chesapeake-AA,,145,2026-11-07T01:55:21Z
+football,2026-27,postseason,2026-11-06,Crofton,Leonardtown,43,20,Crofton,completed,,4A/3A East,East,Region RD 1,,2,7,Crofton,,119,2026-11-07T12:51:37Z
+football,2026-27,postseason,2026-11-06,Dr. Henry A. Wise,Eleanor Roosevelt,38,0,Dr. Henry A. Wise,completed,,4A South,South,Region RD 1,,4,5,Dr. Henry A. Wise,,81,2026-11-07T02:22:02Z
+football,2026-27,postseason,2026-11-06,Dundalk,Glen Burnie,25,0,Dundalk,completed,,4A East,East,Region RD 1,,3,6,Dundalk,,88,2026-11-07T02:09:47Z
+football,2026-27,postseason,2026-11-06,Eastern Tech,North Harford,43,32,Eastern Tech,completed,,2A North,North,Region RD 1,,2,7,Eastern Tech- CCBC Essex Stadium,,167,2026-11-07T01:42:02Z
+football,2026-27,postseason,2026-11-06,Edgewood,Baltimore Polytechnic,16,20,Baltimore Polytechnic,completed,,3A East,East,Region RD 1,,4,5,Edgewood,,153,2026-11-07T02:40:16Z
+football,2026-27,postseason,2026-11-06,Fallston,Rising Sun,14,19,Rising Sun,completed,,2A-1A North,North,Region RD 1,,4,5,Fallston,,201,2026-11-07T02:26:30Z
+football,2026-27,postseason,2026-11-06,Forest Park,Edmondson-Westside,14,0,Forest Park,completed,,2A-1A South,South,Region RD 1,,3,6,UA House,,208,2026-11-07T00:44:51Z
+football,2026-27,postseason,2026-11-06,Frederick,Tuscarora,31,21,Frederick,completed,,4A/3A West,West,Region RD 1,,4,5,Frederick,,97,2026-11-07T01:33:04Z
+football,2026-27,postseason,2026-11-06,Frederick Douglass-PG,Parkside,37,7,Frederick Douglass-PG,completed,,2A East,East,Region RD 1,,4,5,Frederick Douglass-PG,,185,2026-11-07T01:56:09Z
+football,2026-27,postseason,2026-11-06,Great Mills,North Point,21,22,North Point,completed,,4A/3A East,East,Region RD 1,,4,5,Great Mills,,121,2026-11-07T01:37:03Z
+football,2026-27,postseason,2026-11-06,Guilford Park,James M. Bennett,69,0,Guilford Park,completed,,3A South,South,Region RD 1,,1,8,Guilford Park,,142,2026-11-07T01:09:37Z
+football,2026-27,postseason,2026-11-06,Hereford,Joppatowne,36,0,Hereford,completed,,2A-1A North,North,Region RD 1,,3,6,Hereford,,200,2026-11-07T13:20:48Z
+football,2026-27,postseason,2026-11-06,Kent Island,Southern-AA,56,0,Kent Island,completed,,2A-1A East,East,Region RD 1,,3,6,Kent Island,,216,2026-11-07T01:49:06Z
+football,2026-27,postseason,2026-11-06,Largo,North Caroline,36,14,Largo,completed,,2A East,East,Region RD 1,,1,8,Largo,,182,2026-11-07T02:15:39Z
+football,2026-27,postseason,2026-11-06,Laurel,James Hubert Blake,0,48,James Hubert Blake,completed,,4A North,North,Region RD 1,,3,6,Laurel,,72,2026-11-07T01:20:49Z
+football,2026-27,postseason,2026-11-06,Loch Raven,Western Tech,8,6,Loch Raven,completed,,1A North,North,Region RD 1,,3,6,Loch Raven,,232,2026-11-07T02:16:13Z
+football,2026-27,postseason,2026-11-06,Marriotts Ridge,Thomas S. Wootton,58,0,Marriotts Ridge,completed,,4A/3A West,West,Region RD 1,,1,8,Marriotts Ridge,,94,2026-11-07T01:45:03Z
+football,2026-27,postseason,2026-11-06,Mountain Ridge,Northern-G,62,6,Mountain Ridge,completed,,1A West,West,Region RD 1,,3,6,Mountain Ridge,,224,2026-11-07T02:18:29Z
+football,2026-27,postseason,2026-11-06,Northeast-AA,Thomas Stone,20,0,Northeast-AA,completed,,2A South,South,Region RD 1,,3,6,Northeast-AA,,176,2026-11-07T01:11:46Z
+football,2026-27,postseason,2026-11-06,Northern-C,McDonough,49,6,Northern-C,completed,,2A South,South,Region RD 1,,4,5,Northern-C,,177,2026-12-07T18:38:29Z
+football,2026-27,postseason,2026-11-06,Old Mill,Arundel,35,13,Old Mill,completed,,4A/3A East,East,Region RD 1,,1,8,North County,,118,2026-11-07T01:10:14Z
+football,2026-27,postseason,2026-11-06,Paint Branch,Montgomery Blair,48,7,Paint Branch,completed,,4A North,North,Region RD 1,,4,5,Paint Branch,,73,2026-11-07T02:15:37Z
+football,2026-27,postseason,2026-11-06,Patuxent,Kent County,70,0,Patuxent,completed,,1A East,East,Region RD 1,,4,5,Patuxent,,249,2026-11-07T02:36:37Z
+football,2026-27,postseason,2026-11-06,Perryville,Washington,58,8,Perryville,completed,,1A East,East,Region RD 1,,1,8,Perryville,,246,2026-11-07T01:53:38Z
+football,2026-27,postseason,2026-11-06,Pikesville,Francis Scott Key,0,39,Francis Scott Key,completed,,1A North,North,Region RD 1,,4,5,Pikesville,,233,2026-11-07T00:48:55Z
+football,2026-27,postseason,2026-11-06,Quince Orchard,Richard Montgomery,72,0,Quince Orchard,completed,,4A West,West,Region RD 1,,1,8,Quince Orchard,,62,2026-11-07T02:19:09Z
+football,2026-27,postseason,2026-11-06,SEED School,Catoctin,59,0,SEED School,completed,,1A North,North,Region RD 1,,1,8,CCBC Dundalk,,230,2026-11-06T23:45:15Z
+football,2026-27,postseason,2026-11-06,Severn Run,Severna Park,14,0,Severn Run,completed,,4A/3A East,East,Region RD 1,,3,6,Severn Run,,120,2026-11-07T01:30:03Z
+football,2026-27,postseason,2026-11-06,Sherwood,Bye,,,Sherwood,scheduled,,4A/3A South,South,Region RD 1,,1,8,,,110,2026-11-02T15:51:35Z
+football,2026-27,postseason,2026-11-06,Snow Hill,Colonel Richardson,44,0,Snow Hill,completed,,1A East,East,Region RD 1,,2,7,Snow Hill,,247,2026-11-07T02:43:03Z
+football,2026-27,postseason,2026-11-06,South Carroll,Middletown,9,21,Middletown,completed,,2A-1A West,West,Region RD 1,,4,5,South Carroll,,193,2026-11-07T02:03:28Z
+football,2026-27,postseason,2026-11-06,Stephen Decatur,South River,16,6,Stephen Decatur,completed,,3A South,South,Region RD 1,,2,7,Stephen Decatur,,143,2026-11-07T02:01:19Z
+football,2026-27,postseason,2026-11-06,Walkersville,Randallstown,48,6,Walkersville,completed,,2A-1A West,West,Region RD 1,,2,7,Walkersville,,191,2026-11-07T01:16:56Z
+football,2026-27,postseason,2026-11-06,Westminster,Centennial,49,0,Westminster,completed,,3A North,North,Region RD 1,,3,6,Westminster,,136,2026-11-07T01:44:47Z
+football,2026-27,postseason,2026-11-06,Wicomico,Crossland,30,0,Wicomico,completed,,2A East,East,Region RD 1,,3,6,Wicomico,,184,2026-11-07T01:51:12Z
+football,2026-27,postseason,2026-11-06,Wilde Lake,Glenelg,7,14,Glenelg,completed,,2A West,West,Region RD 1,,4,5,Wilde Lake,,161,2026-11-07T01:23:17Z
+football,2026-27,postseason,2026-11-06,Williamsport,Liberty,46,30,Williamsport,completed,,2A-1A West,West,Region RD 1,,3,6,Williamsport,,192,2026-11-07T01:42:05Z
+football,2026-27,postseason,2026-11-06,Winters Mill,C. Milton Wright,30,13,Winters Mill,completed,,2A North,North,Region RD 1,,3,6,Winters Mill,,168,2026-11-07T02:08:14Z
+football,2026-27,postseason,2026-11-06,Woodlawn,Perry Hall,38,6,Woodlawn,completed,,4A/3A North,North,Region RD 1,,3,6,Woodlawn,,104,2026-11-06T23:33:21Z
+football,2026-27,postseason,2026-11-07,Carver Vocational-Technical,Manchester Valley,6,16,Manchester Valley,completed,,2A North,North,Region RD 1,,4,5,Paul Laurence Dunbar,,169,2026-11-07T20:32:31Z
+football,2026-27,postseason,2026-11-07,Gwynn Park,Fairmont Heights,43,0,Gwynn Park,completed,,2A East,East,Region RD 1,,2,7,Gwynn Park,,183,2026-11-08T01:05:44Z
+football,2026-27,postseason,2026-11-07,New Town,Atholton,40,22,New Town,completed,,3A North,North,Region RD 1,,4,5,New Town,,137,2026-11-07T23:12:24Z
+football,2026-27,postseason,2026-11-07,Oxon Hill,Albert Einstein,68,0,Oxon Hill,completed,,4A/3A South,South,Region RD 1,,2,7,Oxon Hill,,111,2026-11-07T21:32:19Z
+football,2026-27,postseason,2026-11-07,Parkdale,Duval,47,0,Parkdale,completed,,4A South,South,Region RD 1,,3,6,Parkdale,,80,2026-11-07T20:50:08Z
+football,2026-27,postseason,2026-11-07,Parkville,Dulaney,14,7,Parkville,completed,,4A/3A North,North,Region RD 1,,4,5,Parkville,,105,2026-11-07T20:18:36Z
+football,2026-27,postseason,2026-11-12,Easton,Calvert,34,27,Easton,completed,,2A-1A East,East,Region RD 2,,1,4,Easton,,219,2026-11-13T01:43:14Z
+football,2026-27,postseason,2026-11-12,Frederick Douglass-B,Green Street Academy,30,28,Frederick Douglass-B,completed,,1A South,South,Region RD 2,,2,6,Baltimore Polytechnic,,244,2026-11-13T12:14:03Z
+football,2026-27,postseason,2026-11-12,Henry E. Lackey,Kent Island,42,18,Henry E. Lackey,completed,,2A-1A East,East,Region RD 2,,2,3,Henry E. Lackey,,220,2026-11-13T02:59:07Z
+football,2026-27,postseason,2026-11-12,SEED School,Francis Scott Key,20,0,SEED School,completed,,1A North,North,Region RD 2,,1,5,Under Armour Staduim,,235,2026-11-13T11:56:50Z
+football,2026-27,postseason,2026-11-12,Sherwood,Potomac,31,7,Sherwood,completed,,4A/3A South,South,Region RD 2,,1,5,Sherwood HS,,115,2026-11-13T02:17:56Z
+football,2026-27,postseason,2026-11-12,Wheaton,James Hubert Blake,7,34,James Hubert Blake,completed,,4A North,North,Region RD 2,,2,6,Wheaton,,76,2026-11-13T13:33:30Z
+football,2026-27,postseason,2026-11-13,Aberdeen,Baltimore City College,0,14,Baltimore City College,completed,,3A East,East,Region RD 2,,2,3,Aberdeen,,156,2026-11-14T01:20:37Z
+football,2026-27,postseason,2026-11-13,Annapolis,Dundalk,17,0,Annapolis,completed,,4A East,East,Region RD 2,,2,3,Annapolis,,92,2026-11-14T02:41:20Z
+football,2026-27,postseason,2026-11-13,Bel Air,Manchester Valley,55,7,Bel Air,completed,,2A North,North,Region RD 2,,1,5,Bel Air,,171,2026-11-14T01:45:35Z
+football,2026-27,postseason,2026-11-13,Bethesda-CC,Paint Branch,19,34,Paint Branch,completed,,4A North,North,Region RD 2,,1,4,Bethesda-CC,,75,2026-11-14T01:45:20Z
+football,2026-27,postseason,2026-11-13,Boonsboro,Loch Raven,42,0,Boonsboro,completed,,1A North,North,Region RD 2,,2,3,Boonsboro,,236,2026-11-14T03:26:11Z
+football,2026-27,postseason,2026-11-13,Broadneck,Meade,35,14,Broadneck,completed,,4A East,East,Region RD 2,,1,5,Broadneck,,91,2026-11-14T02:44:00Z
+football,2026-27,postseason,2026-11-13,Century,Middletown,6,42,Middletown,completed,,2A-1A West,West,Region RD 2,,1,5,Century,,195,2026-11-14T01:04:29Z
+football,2026-27,postseason,2026-11-13,Crofton,Severn Run,34,14,Crofton,completed,,4A/3A East,East,Region RD 2,,2,3,Crofton,,124,2026-11-14T01:27:43Z
+football,2026-27,postseason,2026-11-13,Eastern Tech,Winters Mill,14,35,Winters Mill,completed,,2A North,North,Region RD 2,,2,3,Eastern Tech- CCBC Essex,,172,2026-11-14T02:39:05Z
+football,2026-27,postseason,2026-11-13,Elkton,Rising Sun,36,0,Elkton,completed,,2A-1A North,North,Region RD 2,,1,5,Elkton HS,,203,2026-11-14T04:36:16Z
+football,2026-27,postseason,2026-11-13,Fort Hill,Allegany,10,0,Fort Hill,completed,,1A West,West,Region RD 2,,1,4,Fort Hill,,227,2026-11-14T02:00:19Z
+football,2026-27,postseason,2026-11-13,Franklin,Westminster,14,22,Westminster,completed,,3A North,North,Region RD 2,,2,3,Franklin,,140,2026-11-14T01:13:46Z
+football,2026-27,postseason,2026-11-13,Guilford Park,Chesapeake-AA,49,7,Guilford Park,completed,,3A South,South,Region RD 2,,1,4,Guilford Park,,147,2026-11-14T02:42:44Z
+football,2026-27,postseason,2026-11-13,Gwynn Park,Wicomico,14,20,Wicomico,completed,,2A East,East,Region RD 2,,2,3,Gwynn Park,,188,2026-11-14T01:55:01Z
+football,2026-27,postseason,2026-11-13,Harford Tech,Hereford,14,21,Hereford,completed,,2A-1A North,North,Region RD 2,,2,3,Harford Tech,,204,2026-11-14T01:21:46Z
+football,2026-27,postseason,2026-11-13,Havre de Grace,Patterson Mill,25,22,Havre de Grace,completed,,1A South,South,Region RD 2,,1,4,Havre de Grace,,243,2026-11-14T02:42:49Z
+football,2026-27,postseason,2026-11-13,Howard,River Hill,42,24,Howard,completed,,2A West,West,Region RD 2,,2,3,Howard,,164,2026-11-14T02:15:09Z
+football,2026-27,postseason,2026-11-13,Huntingtown,Northern-C,35,16,Huntingtown,completed,,2A South,South,Region RD 2,,1,4,Huntingtown,,179,2026-11-14T02:01:45Z
+football,2026-27,postseason,2026-11-13,Kenwood,Woodlawn,0,6,Woodlawn,completed,,4A/3A North,North,Region RD 2,,2,3,Kenwood,,108,2026-11-14T01:37:19Z
+football,2026-27,postseason,2026-11-13,Largo,Frederick Douglass-PG,28,24,Largo,completed,,2A East,East,Region RD 2,,1,4,Largo,,187,2026-11-14T02:31:46Z
+football,2026-27,postseason,2026-11-13,Linganore,Damascus,49,13,Linganore,completed,,3A West,West,Region RD 2,,2,3,Linganore,,132,2026-11-14T01:34:03Z
+football,2026-27,postseason,2026-11-13,Marriotts Ridge,Frederick,19,24,Frederick,completed,,4A/3A West,West,Region RD 2,,1,4,Marriotts Ridge,,99,2026-11-14T03:49:26Z
+football,2026-27,postseason,2026-11-13,Mergenthaler,Parkville,47,0,Mergenthaler,completed,,4A/3A North,North,Region RD 2,,1,4,Mergenthaler,,107,2026-11-14T03:19:08Z
+football,2026-27,postseason,2026-11-13,Milford Mill Academy,New Town,20,6,Milford Mill Academy,completed,,3A North,North,Region RD 2,,1,4,Milford Mill Academy,,139,2026-11-14T03:19:08Z
+football,2026-27,postseason,2026-11-13,Oakdale,North Hagerstown,42,0,Oakdale,completed,,3A West,West,Region RD 2,,1,4,Oakdale,,131,2026-11-14T01:50:08Z
+football,2026-27,postseason,2026-11-13,Oakland Mills,Glenelg,20,7,Oakland Mills,completed,,2A West,West,Region RD 2,,1,5,Oakland Mills,,163,2026-11-14T01:25:07Z
+football,2026-27,postseason,2026-11-13,Old Mill,North Point,3,0,Old Mill,completed,,4A/3A East,East,Region RD 2,,1,5,Severn Run,,123,2026-11-14T01:20:50Z
+football,2026-27,postseason,2026-11-13,Paul Laurence Dunbar,Chesapeake-B,71,0,Paul Laurence Dunbar,completed,,2A-1A South,South,Region RD 2,,1,5,Paul Laurence Dunbar,,211,2026-11-14T00:10:08Z
+football,2026-27,postseason,2026-11-13,Perryville,Patuxent,7,28,Patuxent,completed,,1A East,East,Region RD 2,,1,4,Perryville,,251,2026-11-14T01:33:11Z
+football,2026-27,postseason,2026-11-13,Quince Orchard,Clarksburg,42,0,Quince Orchard,completed,,4A West,West,Region RD 2,,1,5,Quince Orchard,,67,2026-11-14T02:29:22Z
+football,2026-27,postseason,2026-11-13,Smithsburg,Mountain Ridge,10,7,Smithsburg,completed,,1A West,West,Region RD 2,,2,3,Smithsburg,,228,2026-11-14T02:31:15Z
+football,2026-27,postseason,2026-11-13,Snow Hill,Bohemia Manor,54,23,Snow Hill,completed,,1A East,East,Region RD 2,,2,6,Snow Hill,,252,2026-11-14T02:15:51Z
+football,2026-27,postseason,2026-11-13,Sparrows Point,Forest Park,7,34,Forest Park,completed,,2A-1A South,South,Region RD 2,,2,3,Sparrows Point,,212,2026-11-14T01:28:02Z
+football,2026-27,postseason,2026-11-13,Stephen Decatur,St. Charles,0,42,St. Charles,completed,,3A South,South,Region RD 2,,2,3,Stephen Decatur,,148,2026-11-14T00:58:03Z
+football,2026-27,postseason,2026-11-13,Urbana,Gov. Thomas Johnson,49,18,Urbana,completed,,4A/3A West,West,Region RD 2,,2,6,Urbana High School,,100,2026-11-14T03:19:19Z
+football,2026-27,postseason,2026-11-13,Walkersville,Williamsport,52,16,Walkersville,completed,,2A-1A West,West,Region RD 2,,2,3,Walkersville,,196,2026-11-14T01:20:45Z
+football,2026-27,postseason,2026-11-13,Westlake,Northeast-AA,26,0,Westlake,completed,,2A South,South,Region RD 2,,2,3,Westlake,,180,2026-11-14T01:42:57Z
+football,2026-27,postseason,2026-11-13,Winston Churchill,Seneca Valley,29,14,Winston Churchill,completed,,4A West,West,Region RD 2,,2,3,Winston Churchill,,68,2026-11-14T03:50:10Z
+football,2026-27,postseason,2026-11-14,Charles H. Flowers,Dr. Henry A. Wise,17,10,Charles H. Flowers,completed,,4A South,South,Region RD 2,,1,4,Charles H. Flowers,,83,2026-11-14T21:50:34Z
+football,2026-27,postseason,2026-11-14,Oxon Hill,Walt Whitman,46,14,Oxon Hill,completed,,4A/3A South,South,Region RD 2,,2,3,Oxon Hill,,116,2026-11-14T20:49:26Z
+football,2026-27,postseason,2026-11-14,Suitland,Parkdale,43,6,Suitland,completed,,4A South,South,Region RD 2,,2,3,Forestville HS,,84,2026-11-14T22:06:02Z
+football,2026-27,postseason,2026-11-14,Towson,Baltimore Polytechnic,14,21,Baltimore Polytechnic,completed,,3A East,East,Region RD 2,,1,5,Towson,,155,2026-11-14T19:08:05Z
+football,2026-27,postseason,2026-11-20,Bel Air,Wicomico,56,33,Bel Air,completed,,2A,,State QF,,4,5,Bel Air,,34,2026-11-21T02:37:53Z
+football,2026-27,postseason,2026-11-20,Boonsboro,Snow Hill,47,14,Boonsboro,completed,,1A,,State QF,,4,5,Boonsboro,,54,2026-11-21T02:20:28Z
+football,2026-27,postseason,2026-11-20,Crofton,Oxon Hill,35,21,Crofton,completed,,4A/3A,,State QF,,4,5,Crofton,,14,2026-11-21T01:47:33Z
+football,2026-27,postseason,2026-11-20,Easton,Forest Park,49,14,Easton,completed,,2A-1A,,State QF,,1,8,Easton,,41,2026-11-21T02:06:11Z
+football,2026-27,postseason,2026-11-20,Elkton,Hereford,64,23,Elkton,completed,,2A-1A,,State QF,,2,7,Elkton,,42,2026-11-21T05:38:25Z
+football,2026-27,postseason,2026-11-20,Fort Hill,Patuxent,41,7,Fort Hill,completed,,1A,,State QF,,1,8,Fort Hill,,51,2026-11-21T02:13:51Z
+football,2026-27,postseason,2026-11-20,Guilford Park,Westminster,38,6,Guilford Park,completed,,3A,,State QF,,2,7,Guilford Park,,22,2026-11-21T01:24:57Z
+football,2026-27,postseason,2026-11-20,Huntingtown,Winters Mill,49,7,Huntingtown,completed,,2A,,State QF,,1,8,Huntingtown,,31,2026-11-21T02:07:34Z
+football,2026-27,postseason,2026-11-20,Largo,Westlake,6,7,Westlake,completed,,2A,,State QF,,2,7,Largo,,32,2026-11-21T01:39:50Z
+football,2026-27,postseason,2026-11-20,Linganore,Baltimore City College,21,20,Linganore,completed,,3A,,State QF,,3,6,Linganore,,23,2026-11-21T02:05:40Z
+football,2026-27,postseason,2026-11-20,Mergenthaler,Woodlawn,54,8,Mergenthaler,completed,,4A/3A,,State QF,,2,7,Mergenthaler,,12,2026-11-21T11:43:52Z
+football,2026-27,postseason,2026-11-20,Milford Mill Academy,St. Charles,6,35,St. Charles,completed,,3A,,State QF,,4,5,Milford Mill Academy,,24,2026-11-21T02:10:28Z
+football,2026-27,postseason,2026-11-20,Oakdale,Baltimore Polytechnic,56,16,Oakdale,completed,,3A,,State QF,,1,8,Oakdale,,21,2026-11-21T01:40:36Z
+football,2026-27,postseason,2026-11-20,Oakland Mills,Howard,7,15,Howard,completed,,2A,,State QF,,3,6,Oakland Mills,,33,2026-11-21T02:00:42Z
+football,2026-27,postseason,2026-11-20,Old Mill,Frederick,58,22,Old Mill,completed,,4A/3A,,State QF,,1,8,Severn Run,,11,2026-11-21T02:29:49Z
+football,2026-27,postseason,2026-11-20,Paul Laurence Dunbar,Henry E. Lackey,43,6,Paul Laurence Dunbar,completed,,2A-1A,,State QF,,3,6,Paul Laurence Dunbar,,43,2026-11-21T01:34:45Z
+football,2026-27,postseason,2026-11-20,Quince Orchard,James Hubert Blake,48,10,Quince Orchard,completed,,4A,,State QF,,1,8,Quince Orchard,,1,2026-11-21T02:08:16Z
+football,2026-27,postseason,2026-11-20,SEED School,Frederick Douglass-B,62,6,SEED School,completed,,1A,,State QF,,2,7,Under Armour Staidum,,52,2026-11-21T02:03:57Z
+football,2026-27,postseason,2026-11-20,Sherwood,Urbana,31,17,Sherwood,completed,,4A/3A,,State QF,,3,6,Sherwood HS,,13,2026-11-21T02:40:21Z
+football,2026-27,postseason,2026-11-20,Smithsburg,Havre de Grace,14,9,Smithsburg,completed,,1A,,State QF,,3,6,Smithsburg,,53,2026-11-21T01:51:59Z
+football,2026-27,postseason,2026-11-20,Walkersville,Middletown,9,28,Middletown,completed,,2A-1A,,State QF,,4,5,Walkersville,,44,2026-11-21T01:28:11Z
+football,2026-27,postseason,2026-11-20,Winston Churchill,Annapolis,34,13,Winston Churchill,completed,,4A,,State QF,,3,6,Charles W. Woodward HS,,3,2026-11-21T02:42:20Z
+football,2026-27,postseason,2026-11-21,Charles H. Flowers,Paint Branch,34,20,Charles H. Flowers,completed,,4A,,State QF,,2,7,Charles H. Flowers,,2,2026-11-21T21:46:04Z
+football,2026-27,postseason,2026-11-21,Suitland,Broadneck,32,29,Suitland,completed,,4A,,State QF,,4,5,Friendly,,4,2026-11-21T23:45:20Z
+football,2026-27,postseason,2026-11-27,Charles H. Flowers,Winston Churchill,13,10,Charles H. Flowers,completed,,4A,,State SF,,2,3,Charles H. Flowers,,7,2026-11-27T22:25:00Z
+football,2026-27,postseason,2026-11-27,Easton,Middletown,30,16,Easton,completed,,2A-1A,,State SF,,1,5,Kent Island,,46,2026-11-28T01:39:16Z
+football,2026-27,postseason,2026-11-27,Elkton,Paul Laurence Dunbar,0,14,Paul Laurence Dunbar,completed,,2A-1A,,State SF,,2,3,Elkton,,47,2026-11-28T01:38:59Z
+football,2026-27,postseason,2026-11-27,Fort Hill,Boonsboro,41,22,Fort Hill,completed,,1A,,State SF,,1,4,Fort Hill,,56,2026-11-28T02:14:11Z
+football,2026-27,postseason,2026-11-27,Guilford Park,Linganore,26,29,Linganore,completed,,3A,,State SF,,2,3,Guilford Park,,27,2026-11-28T01:57:14Z
+football,2026-27,postseason,2026-11-27,Howard,Westlake,14,0,Howard,completed,,2A,,State SF,,6,7,Howard,,37,2026-11-28T01:55:53Z
+football,2026-27,postseason,2026-11-27,Huntingtown,Bel Air,21,7,Huntingtown,completed,,2A,,State SF,,1,4,Huntingtown,,36,2026-11-28T02:39:16Z
+football,2026-27,postseason,2026-11-27,Mergenthaler,Sherwood,50,37,Mergenthaler,completed,,4A/3A,,State SF,,2,3,Mergenthaler,,17,2026-11-28T02:39:16Z
+football,2026-27,postseason,2026-11-27,Oakdale,St. Charles,2,0,St. Charles,completed,,3A,,State SF,,1,5,Oakdale,,26,2026-12-02T17:05:25Z
+football,2026-27,postseason,2026-11-27,Old Mill,Crofton,47,28,Old Mill,completed,,4A/3A,,State SF,,1,4,Severn Run,,16,2026-11-28T02:14:32Z
+football,2026-27,postseason,2026-11-27,Quince Orchard,Suitland,41,6,Quince Orchard,completed,,4A,,State SF,,1,4,Quince Orchard,,6,2026-11-27T22:48:43Z
+football,2026-27,postseason,2026-11-27,SEED School,Smithsburg,28,22,SEED School,completed,,1A,,State SF,,2,3,SEED School,,57,2026-11-27T21:15:43Z
+football,2026-27,postseason,2026-12-03,Old Mill,Mergenthaler,14,6,Old Mill,completed,,4A/3A,,State Finals,,1,2,Navy Marine Corps Memorial Stadium,,19,2026-12-04T03:00:06Z
+football,2026-27,postseason,2026-12-04,Huntingtown,Howard,33,0,Huntingtown,completed,,2A,,State Finals,,1,6,Navy Marine Corps Memorial Stadium,,39,2026-12-05T03:11:02Z
+football,2026-27,postseason,2026-12-04,Quince Orchard,Charles H. Flowers,10,0,Quince Orchard,completed,,4A,,State Finals,,1,2,Navy Marine Corps Memorial Stadium,,9,2026-12-04T23:50:07Z
+football,2026-27,postseason,2026-12-05,Easton,Paul Laurence Dunbar,8,44,Paul Laurence Dunbar,completed,,2A-1A,,State Finals,,1,3,Navy Marine Corps Memorial Stadium,,49,2026-12-05T23:19:06Z
+football,2026-27,postseason,2026-12-05,Fort Hill,SEED School,23,19,Fort Hill,completed,,1A,,State Finals,,1,2,Navy Marine Corps Memorial Stadium,,59,2026-12-05T19:54:04Z
+football,2026-27,postseason,2026-12-05,Linganore,Oakdale,35,21,Linganore,completed,,3A,,State Finals,,3,5,Navy Marine Corps Memorial Stadium,,29,2026-12-06T02:51:30Z

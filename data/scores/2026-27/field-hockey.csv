@@ -1,0 +1,829 @@
+sport,school_year,stage,game_date,home_team,away_team,home_score,away_score,winner,status,result_note,classification,region,round,week,home_seed,away_seed,game_site,mismatch,source_row,modified_at
+field-hockey,2026-27,regular,2026-09-04,Chopticon,Great Mills,1,0,Chopticon,completed,,3A,South II,,,,,,,286,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-04,Dulaney,MD-Garrison Forest,0,3,MD-Garrison Forest,completed,,4A,North I,,,,,,,136,2026-10-27T13:09:37Z
+field-hockey,2026-27,regular,2026-09-04,Easton,Parkside,4,3,Easton,completed,,2A,East II,,,,,,,361,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-04,Harford Tech,Elkton,1,4,Elkton,completed,,1A,North II,,,,,,,181,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-04,Patterson Mill,Edgewood,4,0,Patterson Mill,completed,,1A,North II,,,,,,,196,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-04,River Hill,Fallston,,,,scheduled,Cancelled,2A,West II,,,,,,,119,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-04,River Hill,South River,,,,scheduled,Cancelled,2A,West II,,,,,,,118,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-04,Southern-AA,Huntingtown,1,3,Huntingtown,completed,,1A,East I,,,,,,,316,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-04,Towson,Roland Park Country,7,1,Towson,completed,,3A,North I,,,,,,,136,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-09-04,Walt Whitman,MD- Holton-Arms,1,2,MD- Holton-Arms,completed,,4A,South I,,,,,,,241,2026-10-27T13:09:37Z
+field-hockey,2026-27,regular,2026-09-05,Century,Easton,0,1,Easton,completed,,1A,West I,,,,,,,14,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-05,Century,Southern-AA,1,2,Southern-AA,completed,,1A,West I,,,,,,,13,2026-10-21T17:17:00Z
+field-hockey,2026-27,regular,2026-09-05,Damascus,Sherwood,5,4,Damascus,completed,,3A,North II,,,,,,,181,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-05,Easton,MD Our Lady Good Council,1,2,MD Our Lady Good Council,completed,,2A,East II,,,,,,,373,2026-10-27T13:11:18Z
+field-hockey,2026-27,regular,2026-09-05,Glen Burnie,St. Mary's Ryken,1,7,St. Mary's Ryken,completed,,4A,North I,,,,,,,119,2026-10-27T13:09:37Z
+field-hockey,2026-27,regular,2026-09-05,Liberty,Walkersville,7,0,Liberty,completed,,1A,West I,,,,,,,31,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-05,North Point,St. Mary's Ryken,0,14,St. Mary's Ryken,completed,,4A,East II,,,,,,,403,2026-10-27T13:09:37Z
+field-hockey,2026-27,regular,2026-09-05,Northwood,Seneca Valley,0,9,Seneca Valley,completed,,3A,West II,,,,,,,106,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-05,Poolesville,Walter Johnson,2,4,Walter Johnson,completed,,2A,West I,,,,,,,31,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-05,Richard Montgomery,Bethesda-CC,0,8,Bethesda-CC,completed,,4A,North II,,,,,,,181,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-05,Southern-AA,Our Lady Good Counsel,0,5,,completed,Tie,1A,East I,,,,,,,328,2026-10-27T13:09:42Z
+field-hockey,2026-27,regular,2026-09-05,Wilde Lake,Glen Burnie,0,2,Glen Burnie,completed,,2A,South I,,,,,,,283,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-05,Wilde Lake,North Point,11,1,Wilde Lake,completed,,2A,South I,,,,,,,284,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-08,Albert Einstein,Springbrook,1,0,Albert Einstein,completed,,4A,South II,,,,,,,271,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-08,Atholton,Arundel,2,1,Atholton,completed,,3A,South I,,,,,,,226,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-08,Carver A&T,Sparrows Point,0,8,Sparrows Point,completed,,1A,North I,,,,,,,121,2026-10-26T14:30:16Z
+field-hockey,2026-27,regular,2026-09-08,Catoctin,MD Private- Saint James,14,0,Catoctin,completed,,1A,West II,,,,,,,76,2026-10-20T18:52:32Z
+field-hockey,2026-27,regular,2026-09-08,Catonsville,Crofton,0,7,Crofton,completed,,3A,North I,,,,,,,151,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-08,Centennial,Chesapeake-AA,1,3,Chesapeake-AA,completed,,2A,West II,,,,,,,61,2026-10-27T13:26:56Z
+field-hockey,2026-27,regular,2026-09-08,Eastern Tech,Franklin,2,0,Eastern Tech,completed,,2A,North I,,,,,,,121,2026-10-21T20:12:56Z
+field-hockey,2026-27,regular,2026-09-08,Glenelg,Broadneck,1,2,Broadneck,completed,,2A,West II,,,,,,,76,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-08,Guilford Park,Meade,5,0,Guilford Park,completed,,3A,South I,,,,,,,241,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-08,Hammond,James Hubert Blake,7,1,Hammond,completed,,1A,West II,,,,,,true,106,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-08,Kent County,James M. Bennett,1,6,James M. Bennett,completed,,1A,South I,,,,,,,256,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-08,La Plata,Huntingtown,,,Huntingtown,completed,,2A,South II,,,,,,true,286,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-08,Liberty,Frederick,12,0,Liberty,completed,,1A,West I,,,,,,,32,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-08,Long Reach,South River,1,7,South River,completed,,2A,South I,,,,,,,241,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-08,Manchester Valley,Linganore,2,1,Manchester Valley,completed,,2A,West I,,,,,,,46,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-08,Marriotts Ridge,Annapolis,2,3,Annapolis,completed,,3A,South I,,,,,,true,256,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-08,North Harford,Maryvale,1,5,Maryvale,completed,,2A,North II,,,,,,,196,2026-10-27T13:11:18Z
+field-hockey,2026-27,regular,2026-09-08,Oakland Mills,North County,0,1,North County,completed,,2A,South I,,,,,,,256,2026-10-27T13:11:18Z
+field-hockey,2026-27,regular,2026-09-08,Patterson Mill,Elkton,3,1,Patterson Mill,completed,,1A,North II,,,,,,,197,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-08,Pikesville,St. Timothys,2,3,St. Timothys,completed,,1A,North I,,,,,,,136,2026-10-20T18:52:32Z
+field-hockey,2026-27,regular,2026-09-08,River Hill,Severna Park,0,3,Severna Park,completed,,2A,West II,,,,,,true,106,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-08,Southern-AA,Reservoir,3,0,Southern-AA,completed,,1A,East I,,,,,,,317,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-08,St. Michael's,Pocomoke,0,8,Pocomoke,completed,,1A,East II,,,,,,,361,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-08,Thomas S. Wootton,Clarksburg,2,1,Thomas S. Wootton,completed,,3A,West II,,,,,,,91,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-08,Towson,Notre Dame Prep,1,4,Notre Dame Prep,completed,,3A,North I,,,,,,,137,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-09-08,Urbana,Richard Montgomery,4,0,Urbana,completed,,4A,West I,,,,,,,16,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-08,Westminster,Mount De Sales Academy (MD),0,2,Mount De Sales Academy (MD),completed,,3A,North II,,,,,,,211,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-09-08,Winston Churchill,James Madison(VA),4,0,Winston Churchill,completed,,4A,South I,,,,,,,226,2026-10-27T13:09:37Z
+field-hockey,2026-27,regular,2026-09-09,Bohemia Manor,Elkton,5,0,Bohemia Manor,completed,,1A,South I,,,,,,,211,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-09,Calvert,Chopticon,0,10,Chopticon,completed,,2A,East I,,,,,,,301,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-09,Catoctin,Gov. Thomas Johnson,15,0,Catoctin,completed,,1A,West II,,,,,,,77,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-09,Col. Zadok Magruder,Sherwood,0,10,Sherwood,completed,,3A,West II,,,,,,,61,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-09,Damascus,Quince Orchard,2,1,Damascus,completed,,3A,North II,,,,,,,182,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-09,Dulaney,MD-St. Paul's School for Girls,2,3,MD-St. Paul's School for Girls,completed,,4A,North I,,,,,,,137,2026-10-27T13:09:37Z
+field-hockey,2026-27,regular,2026-09-09,Fallston,Bel Air,2,1,Fallston,completed,,1A,North II,,,,,,,166,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-09,Francis Scott Key,Middletown,2,3,Middletown,completed,,1A,West I,,,,,,,16,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-09,Gaithersburg,Northwest,0,8,Northwest,completed,,4A,West II,,,,,,,46,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-09,Glenelg,Reservoir,9,0,Glenelg,completed,,2A,West II,,,,,,,77,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-09,Great Mills,North Point,9,0,Great Mills,completed,,3A,South II,,,,,,,302,2026-10-22T16:38:47Z
+field-hockey,2026-27,regular,2026-09-09,Hammond,Northeast-AA,1,0,Hammond,completed,,1A,West II,,,,,,,107,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-09,Harford Tech,Edgewood,10,0,Harford Tech,completed,,1A,North II,,,,,,,182,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-09,Havre de Grace,C. Milton Wright,0,15,C. Milton Wright,completed,,1A,South II,,,,,,,301,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-09,Howard,Marriotts Ridge,0,4,Marriotts Ridge,completed,,2A,South I,,,,,,true,227,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-09,Kent Island,Severna Park,3,4,Severna Park,completed,,2A,East I,,,,,,,316,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-09,Mount Hebron,Crofton,0,7,Crofton,completed,,2A,West II,,,,,,,91,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-09,Northern-C,Leonardtown,0,16,Leonardtown,completed,,2A,East I,,,,,,,346,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-09,Northwood,Clarksburg,0,7,Clarksburg,completed,,3A,West II,,,,,,,107,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-09,Oakland Mills,Guilford Park,1,0,Oakland Mills,completed,,2A,South I,,,,,,,257,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-09,Perryville,Rising Sun,0,1,Rising Sun,completed,,1A,South II,,,,,,,271,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-09,Poolesville,Rockville,0,2,Rockville,completed,,2A,West I,,,,,,,32,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-09,Seneca Valley,John F. Kennedy,7,1,Seneca Valley,completed,,4A,West II,,,,,,,92,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-09,St. Michael's,North Caroline,5,0,St. Michael's,completed,,1A,East II,,,,,,,362,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-09,Stephen Decatur,Saints Peter & Paul,2,3,Saints Peter & Paul,completed,,3A,East II,,,,,,,391,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-09-09,Walter Johnson,Montgomery Blair,2,1,Walter Johnson,completed,,4A,South I,,,,,,,257,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-09,Wheaton,Paint Branch,1,3,Paint Branch,completed,,4A,North II,,,,,,,196,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-09,Wilde Lake,Severn Run,3,2,Wilde Lake,completed,,2A,South I,,,,,,,271,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-09,Winters Mill,Oakdale,0,3,Oakdale,completed,,2A,West I,,,,,,,16,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-10,Calvert,Huntingtown,0,7,Huntingtown,completed,,2A,East I,,,,,,,302,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-10,Carver A&T,Pikesville,1,2,Pikesville,completed,,1A,North I,,,,,,,122,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-10,Eastern Tech,Patapsco,,,Eastern Tech,completed,,2A,North I,,,,,,true,122,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-10,Easton,James M. Bennett,0,1,James M. Bennett,completed,,2A,East II,,,,,,,362,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-10,Francis Scott Key,Walkersville,0,3,Walkersville,completed,,1A,West I,,,,,,,17,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-10,Liberty,Broadneck,2,1,Liberty,completed,,1A,West I,,,,,,,33,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-10,Linganore,Westminster,1,0,Linganore,completed,,3A,West I,,,,,,,17,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-10,Long Reach,Annapolis,4,2,Long Reach,completed,,2A,South I,,,,,,,242,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-10,Patuxent,La Plata,10,0,Patuxent,completed,,1A,East I,,,,,,,331,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-10,South Carroll,Towson,4,2,South Carroll,completed,,1A,West I,,,,,,,46,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-10,South River,Winston Churchill,4,0,South River,completed,,3A,East II,,,,,,,362,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-10,Southern-AA,Severn Run,9,0,Southern-AA,completed,,1A,East I,,,,,,true,318,2026-10-21T17:17:00Z
+field-hockey,2026-27,regular,2026-09-10,Winters Mill,Tuscarora,5,0,Winters Mill,completed,,2A,West I,,,,,,,17,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-11,Brunswick,Gov. Thomas Johnson,1,0,Brunswick,completed,,1A,West II,,,,,,,61,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-11,Chopticon,North Point,18,0,Chopticon,completed,,3A,South II,,,,,,,288,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-11,Col. Zadok Magruder,Walt Whitman,0,10,Walt Whitman,completed,,3A,West II,,,,,,true,62,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-11,Crisfield,North Caroline,15,0,Crisfield,completed,,1A,East II,,,,,,,349,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-11,Huntingtown,Great Mills,7,0,Huntingtown,completed,,2A,East I,,,,,,,336,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-11,James Hubert Blake,Wheaton,5,0,James Hubert Blake,completed,,4A,North II,,,,,,,152,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-11,North East-C,C. Milton Wright,,,C. Milton Wright,completed,,1A,South I,,,,,,true,241,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-11,Northeast-AA,Glen Burnie,3,2,Northeast-AA,completed,,2A,North I,,,,,,,167,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-11,Oakdale,Damascus,2,1,Oakdale,completed,,3A,West I,,,,,,,32,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-11,Parkside,Stephen Decatur,3,2,Parkside,completed,,2A,East II,,,,,,,393,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-11,Poolesville,Seneca Valley,2,0,Poolesville,completed,,2A,West I,,,,,,,34,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-11,Queen Anne's,DE-Delmar,1,0,Queen Anne's,completed,,2A,East II,,,,,,,388,2026-10-27T13:11:18Z
+field-hockey,2026-27,regular,2026-09-12,Patterson Mill,Mount Hebron,2,1,Patterson Mill,completed,,1A,North II,,,,,,,208,2026-10-20T18:52:32Z
+field-hockey,2026-27,regular,2026-09-12,Patterson Mill,TBD,0,4,TBD,completed,,1A,North II,,,,,,,209,2026-10-20T18:52:32Z
+field-hockey,2026-27,regular,2026-09-12,Queen Anne's,DE-Cape Henlopen,0,4,DE-Cape Henlopen,completed,,2A,East II,,,,,,,389,2026-10-27T13:11:18Z
+field-hockey,2026-27,regular,2026-09-14,Albert Einstein,Paint Branch,5,0,Albert Einstein,completed,,4A,South II,,,,,,,272,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-14,Carver A&T,Baltimore City College,0,4,Baltimore City College,completed,,1A,North I,,,,,,,123,2026-10-20T19:17:06Z
+field-hockey,2026-27,regular,2026-09-14,Catoctin,Walkersville,2,9,Walkersville,completed,,1A,West II,,,,,,,78,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-14,Century,Hereford,0,7,Hereford,completed,,1A,West I,,,,,,,12,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-14,Clarksburg,Gaithersburg,,,Clarksburg,completed,,4A,West I,,,,,,true,32,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-14,Col. Zadok Magruder,Wheaton,3,0,Col. Zadok Magruder,completed,,3A,West II,,,,,,,72,2026-10-20T20:56:40Z
+field-hockey,2026-27,regular,2026-09-14,Elkton,Rising Sun,3,4,Rising Sun,completed,,1A,South I,,,,,,,229,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-14,Fallston,John Carroll,0,2,John Carroll,completed,,1A,North II,,,,,,,167,2026-10-20T18:52:32Z
+field-hockey,2026-27,regular,2026-09-14,Frederick,Gov. Thomas Johnson,4,0,Frederick,completed,,3A,West I,,,,,,,2,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-14,Glenelg,Good Counsel,1,2,Good Counsel,completed,,2A,West II,,,,,,,78,2026-10-27T13:11:18Z
+field-hockey,2026-27,regular,2026-09-14,Hammond,Oakland Mills,2,0,Hammond,completed,,1A,West II,,,,,,,108,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-14,Harford Tech,Bel Air,0,3,Bel Air,completed,,1A,North II,,,,,,,183,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-14,Havre de Grace,Edgewood,2,1,Havre de Grace,completed,,1A,South II,,,,,,,302,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-14,Kent County,Stephen Decatur,1,4,Stephen Decatur,completed,,1A,South I,,,,,,,257,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-14,Long Reach,Wilde Lake,13,0,Long Reach,completed,,2A,South I,,,,,,,243,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-14,Manchester Valley,Severna Park,2,1,Manchester Valley,completed,,2A,West I,,,,,,,47,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-14,Middletown,Poolesville,,,Middletown,completed,,1A,West II,,,,,,true,92,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-14,Mount Hebron,Reservoir,0,1,Reservoir,completed,,2A,West II,,,,,,,92,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-14,North East-C,Perryville,0,2,Perryville,completed,,1A,South I,,,,,,,242,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-14,North Harford,C. Milton Wright,0,3,C. Milton Wright,completed,,2A,North II,,,,,,,197,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-14,Northeast-AA,Great Mills,4,2,Northeast-AA,completed,,2A,North I,,,,,,,168,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-14,Oakdale,Urbana,0,1,Urbana,completed,,3A,West I,,,,,,,33,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-14,Parkside,DE-Sussex Central,5,0,Parkside,completed,,2A,East II,,,,,,,394,2026-10-27T13:11:18Z
+field-hockey,2026-27,regular,2026-09-14,Queen Anne's,North Caroline,6,0,Queen Anne's,completed,,2A,East II,,,,,,,377,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-14,South Carroll,Catonsville,2,0,South Carroll,completed,,1A,West I,,,,,,,47,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-14,Southern-AA,Easton,0,3,Easton,completed,,1A,East I,,,,,,,319,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-14,Sparrows Point,Eastern Tech,4,1,Sparrows Point,completed,,1A,North I,,,,,,,152,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-14,St. Michael's,James M. Bennett,0,7,James M. Bennett,completed,,1A,East II,,,,,,,363,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-15,Baltimore City College,Meade,3,0,Baltimore City College,completed,,3A,North I,,,,,,,122,2026-10-27T13:40:22Z
+field-hockey,2026-27,regular,2026-09-15,Brunswick,MD: St. James,2,0,Brunswick,completed,,1A,West II,,,,,,,62,2026-10-20T18:52:32Z
+field-hockey,2026-27,regular,2026-09-15,Century,Linganore,1,5,Linganore,completed,,1A,West I,,,,,,,1,2026-10-20T17:18:24Z
+field-hockey,2026-27,regular,2026-09-15,Crisfield,Parkside,5,0,Crisfield,completed,,1A,East II,,,,,,,346,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-15,Fallston,Dulaney,0,1,Dulaney,completed,,1A,North II,,,,,,,168,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-15,Huntingtown,Chesapeake-AA,0,1,Chesapeake-AA,completed,,2A,East I,,,,,,,342,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-15,James Hubert Blake,John F. Kennedy,7,0,James Hubert Blake,completed,,4A,North II,,,,,,,153,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-15,Northwest,Bethesda-CC,1,9,Bethesda-CC,completed,,4A,West II,,,,,,,62,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-15,Patuxent,La Plata,9,0,Patuxent,completed,,1A,East I,,,,,,,332,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-15,Pikesville,Patapsco,5,0,Pikesville,completed,,1A,North I,,,,,,,138,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-15,Quince Orchard,Seneca Valley,3,0,Quince Orchard,completed,,4A,West II,,,,,,,77,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-15,Sherwood,Walter Johnson,0,4,Walter Johnson,completed,,3A,North II,,,,,,,198,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-15,South River,John Carroll,2,1,South River,completed,,3A,East II,,,,,,,363,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-09-15,Thomas S. Wootton,Northwood,9,0,Thomas S. Wootton,completed,,3A,West II,,,,,,,92,2026-10-22T17:12:59Z
+field-hockey,2026-27,regular,2026-09-15,Towson,Franklin,8,0,Towson,completed,,3A,North I,,,,,,,139,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-15,Winters Mill,Crofton,0,7,Crofton,completed,,2A,West I,,,,,,,18,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-16,Bohemia Manor,Rising Sun,0,1,Rising Sun,completed,,1A,South I,,,,,,,212,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-16,Brunswick,Tuscarora,5,1,Brunswick,completed,,1A,West II,,,,,,,63,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-16,Catoctin,Frederick,4,1,Catoctin,completed,,1A,West II,,,,,,,79,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-16,Catonsville,Dulaney,2,7,Dulaney,completed,,3A,North I,,,,,,,153,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-16,Centennial,Howard,,,Centennial,completed,,2A,West II,,,,,,true,62,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-16,Chopticon,Leonardtown,0,7,Leonardtown,completed,,3A,South II,,,,,,,289,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-16,Clarksburg,Springbrook,4,1,Clarksburg,completed,,4A,West I,,,,,,,33,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-16,Col. Zadok Magruder,Gaithersburg,2,1,Col. Zadok Magruder,completed,,3A,West II,,,,,,,63,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-16,Crisfield,Easton,1,2,Easton,completed,,1A,East II,,,,,,,350,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-16,Elkton,North East-C,3,2,Elkton,completed,,1A,South I,,,,,,,230,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-16,Glen Burnie,Catholic,1,2,Catholic,completed,,4A,North I,,,,,,,107,2026-10-27T13:09:37Z
+field-hockey,2026-27,regular,2026-09-16,Glenelg,Mt De Sales,4,2,Glenelg,completed,,2A,West II,,,,,,,79,2026-10-27T13:11:18Z
+field-hockey,2026-27,regular,2026-09-16,Guilford Park,Reservoir,0,9,Reservoir,completed,,3A,South I,,,,,,,243,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-16,Hammond,Marriotts Ridge,0,8,Marriotts Ridge,completed,,1A,West II,,,,,,,109,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-16,Harford Tech,Havre de Grace,11,0,Harford Tech,completed,,1A,North II,,,,,,,184,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-16,Kent Island,Broadneck,1,4,Broadneck,completed,,2A,East I,,,,,,true,317,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-16,La Plata,North Point,4,0,La Plata,completed,,2A,South II,,,,,,,288,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-16,Long Reach,Atholton,5,0,Long Reach,completed,,2A,South I,,,,,,,244,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-16,Montgomery Blair,Paint Branch,6,0,Montgomery Blair,completed,,4A,South II,,,,,,,287,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-16,Mount Hebron,River Hill,1,0,Mount Hebron,completed,,2A,West II,,,,,,,93,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-16,North Harford,Edgewood,9,0,North Harford,completed,,2A,North II,,,,,,,198,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-16,Oakland Mills,Baltimore City College,0,1,Baltimore City College,completed,,2A,South I,,,,,,,259,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-16,Patterson Mill,Bel Air,3,4,Bel Air,completed,,1A,North II,,,,,,,198,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-16,Pocomoke,North Caroline,10,0,Pocomoke,completed,,1A,East II,,,,,,,378,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-16,Queen Anne's,Stephen Decatur,2,0,Queen Anne's,completed,,2A,East II,,,,,,,378,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-16,Richard Montgomery,Wheaton,6,0,Richard Montgomery,completed,,4A,North II,,,,,,,183,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-16,Sparrows Point,Hereford,0,4,Hereford,completed,,1A,North I,,,,,,,153,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-16,Walkersville,Linganore,4,2,Walkersville,completed,,2A,West I,,,,,,,4,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-16,Walt Whitman,Albert Einstein,9,0,Walt Whitman,completed,,4A,South I,,,,,,,243,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-16,Wilde Lake,North County,5,0,Wilde Lake,completed,,2A,South I,,,,,,,273,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-17,Arundel,Severn Run,7,0,Arundel,completed,,3A,East II,,,,,,,347,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-17,Bethesda-CC,Winston Churchill,1,2,Winston Churchill,completed,,4A,South I,,,,,,,213,2026-10-22T16:42:25Z
+field-hockey,2026-27,regular,2026-09-17,Century,Westminster,0,6,Westminster,completed,,1A,West I,,,,,,,2,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-17,Middletown,Urbana,1,3,Urbana,completed,,1A,West II,,,,,,,93,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-17,Patuxent,Annapolis,4,1,Patuxent,completed,,1A,East I,,,,,,,333,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-17,Pikesville,Eastern Tech,1,9,Eastern Tech,completed,,1A,North I,,,,,,,139,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-17,Rockville,John F. Kennedy,8,0,Rockville,completed,,3A,West II,,,,,,true,77,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-17,Thomas S. Wootton,Seneca Valley,3,2,Thomas S. Wootton,completed,,3A,West II,,,,,,,93,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-17,Winters Mill,Glen Burnie,6,0,Winters Mill,completed,,2A,West I,,,,,,,19,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-18,Bel Air,C. Milton Wright,0,3,C. Milton Wright,completed,,2A,North II,,,,,,,184,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-18,Crisfield,Holly Grove Christian School,7,0,Crisfield,completed,,1A,East II,,,,,,,351,2026-10-20T18:52:32Z
+field-hockey,2026-27,regular,2026-09-18,Damascus,Walt Whitman,0,8,Walt Whitman,completed,,3A,North II,,,,,,,184,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-18,Fallston,Hereford,4,1,Fallston,completed,,1A,North II,,,,,,,169,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-18,Francis Scott Key,Manchester Valley,0,9,Manchester Valley,completed,,1A,West I,,,,,,,18,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-18,Howard,Atholton,1,2,Atholton,completed,,2A,South I,,,,,,,229,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-18,James Hubert Blake,Springbrook,3,4,Springbrook,completed,,4A,North II,,,,,,,154,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-18,Leonardtown,NY - Mamaroneck High School,4,3,Leonardtown,completed,,4A,East II,,,,,,,419,2026-10-27T13:09:37Z
+field-hockey,2026-27,regular,2026-09-18,Poolesville,Northwest,2,1,Poolesville,completed,,2A,West I,,,,,,,35,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-18,Quince Orchard,Walter Johnson,1,2,Walter Johnson,completed,,4A,West II,,,,,,,78,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-18,River Hill,Marriotts Ridge,1,3,Marriotts Ridge,completed,,2A,West II,,,,,,,108,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-19,Arundel,St. Michael's,4,0,Arundel,completed,,3A,East II,,,,,,,359,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-09-19,Broadneck,Spalding Invitational,4,0,Broadneck,completed,,4A,East II,,,,,,,433,2026-10-27T13:09:37Z
+field-hockey,2026-27,regular,2026-09-19,Broadneck,Spalding Invitational,1,1,,completed,Tie,4A,East II,,,,,,,434,2026-10-27T13:09:37Z
+field-hockey,2026-27,regular,2026-09-19,Catonsville,Arundel,1,3,Arundel,completed,,3A,North I,,,,,,,163,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-19,Catonsville,Frederick,1,0,Catonsville,completed,,3A,North I,,,,,,,164,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-09-19,Centennial,Urbana,1,2,Urbana,completed,,2A,West II,,,,,,,73,2026-10-23T13:14:37Z
+field-hockey,2026-27,regular,2026-09-19,Col. Zadok Magruder,Rockville,0,8,Rockville,completed,,3A,West II,,,,,,,64,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-19,Leonardtown,RI - Moses Brown High School,4,0,Leonardtown,completed,,4A,East II,,,,,,,418,2026-10-27T13:09:37Z
+field-hockey,2026-27,regular,2026-09-19,Linganore,Centennial,4,1,Linganore,completed,,3A,West I,,,,,,,29,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-09-19,Linganore,Liberty,0,4,Liberty,completed,,3A,West I,,,,,,,28,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-09-19,Marriotts Ridge,Reservoir,1,0,Marriotts Ridge,completed,,3A,South I,,,,,,,268,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-19,Marriotts Ridge,South Carroll,1,0,Marriotts Ridge,completed,,3A,South I,,,,,,,269,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-09-19,Parkside,Middletown,1,2,Middletown,completed,,2A,East II,,,,,,,403,2026-10-27T13:11:18Z
+field-hockey,2026-27,regular,2026-09-19,Parkside,Oakdale,1,2,Oakdale,completed,,2A,East II,,,,,,,404,2026-10-27T13:11:18Z
+field-hockey,2026-27,regular,2026-09-19,Patuxent,Archbishop Spalding,0,6,Archbishop Spalding,completed,,1A,East I,,,,,,,343,2026-10-20T18:52:32Z
+field-hockey,2026-27,regular,2026-09-19,Patuxent,Westminster,0,2,Westminster,completed,,1A,East I,,,,,,,344,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-19,Reservoir,South Carroll,0,2,South Carroll,completed,,3A,South I,,,,,,,284,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-09-19,South River,Max Field Hockey,3,5,Max Field Hockey,completed,,3A,East II,,,,,,,373,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-09-19,South River,Max Field Hockey,1,2,Max Field Hockey,completed,,3A,East II,,,,,,,374,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-09-19,St. Michael's,Frederick,0,3,Frederick,completed,,1A,East II,,,,,,,373,2026-10-22T16:20:43Z
+field-hockey,2026-27,regular,2026-09-19,St. Michael's,Towson,0,0,,completed,Tie,1A,East II,,,,,,,374,2026-10-27T13:09:42Z
+field-hockey,2026-27,regular,2026-09-19,Towson,Arundel Tournament,5,2,Towson,completed,,3A,North I,,,,,,,148,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-09-19,Urbana,Liberty,0,7,Liberty,completed,,4A,West I,,,,,,,29,2026-10-27T13:09:37Z
+field-hockey,2026-27,regular,2026-09-19,Westminster,Broadneck,0,4,Broadneck,completed,,3A,North II,,,,,,,223,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-09-21,Bel Air,North Harford,1,0,Bel Air,completed,,2A,North II,,,,,,,185,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-21,Easton,North Caroline,12,0,Easton,completed,,2A,East II,,,,,,,365,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-21,Elkton,Havre de Grace,13,0,Elkton,completed,,1A,South I,,,,,,,231,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-21,Fallston,Perryville,4,0,Fallston,completed,,1A,North II,,,,,,,170,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-21,Kent County,Queen Anne's,0,8,Queen Anne's,completed,,1A,South I,,,,,,,258,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-21,Kent Island,James M. Bennett,0,3,James M. Bennett,completed,,2A,East I,,,,,,,318,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-21,Patterson Mill,Bohemia Manor,0,2,Bohemia Manor,completed,,1A,North II,,,,,,,199,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-21,Rising Sun,C. Milton Wright,0,4,C. Milton Wright,completed,,1A,South II,,,,,,,289,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-22,Centennial,River Hill,2,3,River Hill,completed,,2A,West II,,,,,,,63,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-22,Crofton,Broadneck,2,3,Broadneck,completed,,4A,East I,,,,,,,334,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-22,Gaithersburg,Wheaton,6,0,Gaithersburg,completed,,4A,West II,,,,,,,49,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-22,Hammond,Mount Hebron,0,9,Mount Hebron,completed,,1A,West II,,,,,,,110,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-22,Hereford,Catonsville,4,1,Hereford,completed,,2A,North I,,,,,,,139,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-22,North County,Meade,6,0,North County,completed,,4A,North I,,,,,,,123,2026-10-26T14:21:51Z
+field-hockey,2026-27,regular,2026-09-22,Northwood,John F. Kennedy,0,5,John F. Kennedy,completed,,3A,West II,,,,,,,109,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-22,Pikesville,Baltimore City College,0,7,Baltimore City College,completed,,1A,North I,,,,,,,140,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-22,Sherwood,Paint Branch,9,0,Sherwood,completed,,3A,North II,,,,,,,199,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-22,South River,Severna Park,6,0,South River,completed,,3A,East II,,,,,,,364,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-22,St. Michael's,Parkside,0,7,Parkside,completed,,1A,East II,,,,,,,365,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-22,Thomas S. Wootton,Walt Whitman,0,9,Walt Whitman,completed,,3A,West II,,,,,,,94,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-22,Westminster,Notre Dame Prep (MD),1,0,Westminster,completed,,3A,North II,,,,,,,214,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-09-22,Winters Mill,Franklin,3,1,Winters Mill,completed,,2A,West I,,,,,,,20,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-23,Albert Einstein,Montgomery Blair,0,2,Montgomery Blair,completed,,4A,South II,,,,,,,274,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-23,Atholton,Marriotts Ridge,1,4,Marriotts Ridge,completed,,3A,South I,,,,,,,229,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-23,Bohemia Manor,North East-C,6,0,Bohemia Manor,completed,,1A,South I,,,,,,,214,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-23,C. Milton Wright,Edgewood,13,0,C. Milton Wright,completed,,2A,North II,,,,,,,216,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-23,Carver A&T,Catonsville,1,8,Catonsville,completed,,1A,North I,,,,,,true,124,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-23,Centennial,Long Reach,1,2,Long Reach,completed,,2A,West II,,,,,,,64,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-23,Chesapeake-AA,Annapolis,3,0,Chesapeake-AA,completed,,3A,East I,,,,,,,318,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-23,Eastern Tech,Bel Air,,,Bel Air,completed,,2A,North I,,,,,,true,125,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-23,Easton,Stephen Decatur,3,2,Easton,completed,,2A,East II,,,,,,true,366,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-23,Elkton,Perryville,1,2,Perryville,completed,,1A,South I,,,,,,,232,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-23,Glenelg,Howard,10,0,Glenelg,completed,,2A,West II,,,,,,,80,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-23,Hammond,Guilford Park,3,0,Hammond,completed,,1A,West II,,,,,,,116,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-23,Harford Tech,North Harford,1,2,North Harford,completed,,1A,North II,,,,,,,185,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-23,Huntingtown,Northern-C,3,1,Huntingtown,completed,,2A,East I,,,,,,,335,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-23,Kent County,Pocomoke,0,7,Pocomoke,completed,,1A,South I,,,,,,,259,2026-10-27T13:34:35Z
+field-hockey,2026-27,regular,2026-09-23,Leonardtown,VA-Stafford High School,4,1,Leonardtown,completed,,4A,East II,,,,,,,408,2026-10-27T13:25:04Z
+field-hockey,2026-27,regular,2026-09-23,Manchester Valley,Bryn Mawr School for Girls,1,2,Bryn Mawr School for Girls,completed,,2A,West I,,,,,,,49,2026-10-27T13:11:18Z
+field-hockey,2026-27,regular,2026-09-23,Middletown,Frederick,5,0,Middletown,completed,,1A,West II,,,,,,,94,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-23,Northwest,Seneca Valley,1,2,Seneca Valley,completed,,4A,West II,,,,,,,64,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-23,Patuxent,Chopticon,4,1,Patuxent,completed,,1A,East I,,,,,,,334,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-23,Queen Anne's,James M. Bennett,2,1,Queen Anne's,completed,,2A,East II,,,,,,,380,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-23,Rising Sun,Havre de Grace,12,0,Rising Sun,completed,,1A,South II,,,,,,,290,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-23,Rockville,Richard Montgomery,1,2,Richard Montgomery,completed,,3A,West II,,,,,,,79,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-23,South River,Severn Run,9,0,South River,completed,,3A,East II,,,,,,,365,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-23,Walkersville,Urbana,3,4,Urbana,completed,,2A,West I,,,,,,,5,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-23,Wilde Lake,Reservoir,0,5,Reservoir,completed,,2A,South I,,,,,,,274,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-24,Broadneck,Private - Severn,3,2,Broadneck,completed,,4A,East II,,,,,,,425,2026-10-27T13:09:37Z
+field-hockey,2026-27,regular,2026-09-24,Catoctin,Tuscarora,8,0,Catoctin,completed,,1A,West II,,,,,,,80,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-24,Century,South Carroll,2,3,South Carroll,completed,,1A,West I,,,,,,,3,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-24,Col. Zadok Magruder,John F. Kennedy,1,0,Col. Zadok Magruder,completed,,3A,West II,,,,,,,65,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-24,Francis Scott Key,Mount Hebron,0,1,Mount Hebron,completed,,1A,West I,,,,,,,19,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-24,Franklin,Dulaney,0,11,Dulaney,completed,,3A,North I,,,,,,,169,2026-10-26T19:31:09Z
+field-hockey,2026-27,regular,2026-09-24,Gaithersburg,James Hubert Blake,0,4,James Hubert Blake,completed,,4A,West II,,,,,,,50,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-24,Kent County,Crisfield,1,5,Crisfield,completed,,1A,South I,,,,,,,260,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-24,La Plata,Great Mills,1,4,Great Mills,completed,,2A,South II,,,,,,,290,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-24,Liberty,Westminster,1,0,Liberty,completed,,1A,West I,,,,,,,34,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-24,Meade,Severn Run,0,4,Severn Run,completed,,4A,East I,,,,,,,349,2026-10-27T13:39:49Z
+field-hockey,2026-27,regular,2026-09-24,Northeast-AA,North County,3,0,Northeast-AA,completed,,2A,North I,,,,,,,169,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-24,Northern-C,Arundel,1,3,Arundel,completed,,2A,East I,,,,,,,348,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-24,Parkside,Private-Holly Grove,8,0,Parkside,completed,,2A,East II,,,,,,,396,2026-10-27T13:11:18Z
+field-hockey,2026-27,regular,2026-09-24,Patapsco,Baltimore City College,0,6,Baltimore City College,completed,,2A,North I,,,,,,,153,2026-10-27T13:26:56Z
+field-hockey,2026-27,regular,2026-09-24,Severna Park,Notre Dame Prep,2,2,,completed,Tie,4A,East I,,,,,,,380,2026-10-27T13:09:37Z
+field-hockey,2026-27,regular,2026-09-24,Sherwood,Springbrook,7,1,Sherwood,completed,,3A,North II,,,,,,,200,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-24,Southern-AA,Chesapeake-AA,0,6,Chesapeake-AA,completed,,1A,East I,,,,,,,320,2026-10-27T13:26:54Z
+field-hockey,2026-27,regular,2026-09-24,Thomas S. Wootton,Bethesda-CC,0,4,Bethesda-CC,completed,,3A,West II,,,,,,,95,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-24,Winters Mill,Manchester Valley,0,6,Manchester Valley,completed,,2A,West I,,,,,,,21,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-25,Brunswick,Linganore,0,5,Linganore,completed,,1A,West II,,,,,,,64,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-25,Calvert,Northern-C,0,4,Northern-C,completed,,2A,East I,,,,,,,305,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-25,Carver A&T,Eastern Tech,0,7,Eastern Tech,completed,,1A,North I,,,,,,,125,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-25,Chopticon,Annapolis,0,7,Annapolis,completed,,3A,South II,,,,,,,291,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-25,Crisfield,St. Michael's,7,0,Crisfield,completed,,1A,East II,,,,,,,348,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-25,Fallston,North East-C,6,0,Fallston,completed,,1A,North II,,,,,,,171,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-25,Kent Island,Easton,4,0,Kent Island,completed,,2A,East I,,,,,,,319,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-25,Northwood,Albert Einstein,0,7,Albert Einstein,completed,,3A,West II,,,,,,true,110,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-25,Oakland Mills,Meade,7,0,Oakland Mills,completed,,2A,South I,,,,,,,260,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-25,Patuxent,Leonardtown,0,3,Leonardtown,completed,,1A,East I,,,,,,,335,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-25,Quince Orchard,Richard Montgomery,1,0,Quince Orchard,completed,,4A,West II,,,,,,,80,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-25,Walkersville,Gov. Thomas Johnson,13,0,Walkersville,completed,,2A,West I,,,,,,,6,2026-10-27T13:11:18Z
+field-hockey,2026-27,regular,2026-09-25,Walt Whitman,Walter Johnson,8,2,Walt Whitman,completed,,4A,South I,,,,,,,246,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-26,Gaithersburg,Springbrook,0,5,Springbrook,completed,,4A,West II,,,,,,,51,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-26,John F. Kennedy,Montgomery Blair,0,6,Montgomery Blair,completed,,4A,North II,,,,,,,171,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-28,Bohemia Manor,Perryville,3,0,Bohemia Manor,completed,,1A,South I,,,,,,,215,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-28,Brunswick,Catoctin,1,3,Catoctin,completed,,1A,West II,,,,,,,66,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-28,Clarksburg,Northwest,0,1,Northwest,completed,,4A,West I,,,,,,,36,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-28,Crisfield,Stephen Decatur,2,1,Crisfield,completed,,1A,East II,,,,,,,353,2026-10-27T13:28:35Z
+field-hockey,2026-27,regular,2026-09-28,Eastern Tech,Franklin,3,2,Eastern Tech,completed,,2A,North I,,,,,,,127,2026-10-21T20:12:56Z
+field-hockey,2026-27,regular,2026-09-28,Elkton,Edgewood,9,1,Elkton,completed,,1A,South I,,,,,,,233,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-28,Fallston,Patterson Mill,5,1,Fallston,completed,,1A,North II,,,,,,,172,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-28,Frederick,Urbana,0,4,Urbana,completed,,3A,West I,,,,,,,5,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-28,Glenelg,Long Reach,8,0,Glenelg,completed,,2A,West II,,,,,,,81,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-28,Harford Tech,C. Milton Wright,1,7,C. Milton Wright,completed,,1A,North II,,,,,,,186,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-28,Havre de Grace,North Harford,0,7,North Harford,completed,,1A,South II,,,,,,,306,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-28,Howard,Guilford Park,8,0,Howard,completed,,2A,South I,,,,,,,231,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-28,Kent County,Parkside,1,9,Parkside,completed,,1A,South I,,,,,,,261,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-28,La Plata,Chopticon,0,3,Chopticon,completed,,2A,South II,,,,,,,291,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-28,Leonardtown,DC - St. Johns College High School,2,0,Leonardtown,completed,,4A,East II,,,,,,,410,2026-10-27T13:25:04Z
+field-hockey,2026-27,regular,2026-09-28,Linganore,Oakdale,5,2,Linganore,completed,,3A,West I,,,,,,,21,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-28,Middletown,Walkersville,1,3,Walkersville,completed,,1A,West II,,,,,,,95,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-28,North Caroline,DE-Seaford,1,0,North Caroline,completed,,2A,East II,,,,,,,411,2026-10-27T13:11:18Z
+field-hockey,2026-27,regular,2026-09-28,North East-C,Rising Sun,1,3,Rising Sun,completed,,1A,South I,,,,,,,246,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-28,Oakland Mills,Wilde Lake,0,5,Wilde Lake,completed,,2A,South I,,,,,,,261,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-28,Patuxent,North Point,12,0,Patuxent,completed,,1A,East I,,,,,,,336,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-28,Poolesville,Damascus,2,3,Damascus,completed,,2A,West I,,,,,,,36,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-28,Quince Orchard,Winston Churchill,0,5,Winston Churchill,completed,,4A,West II,,,,,,,79,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-28,River Hill,Atholton,2,0,River Hill,completed,,2A,West II,,,,,,,110,2026-10-27T13:18:06Z
+field-hockey,2026-27,regular,2026-09-28,Rockville,Northwood,5,0,Rockville,completed,,3A,West II,,,,,,,80,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-28,Thomas S. Wootton,Walter Johnson,0,1,Walter Johnson,completed,,3A,West II,,,,,,,96,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-28,Towson,Catonsville,4,1,Towson,completed,,3A,North I,,,,,,,140,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-28,Tuscarora,Gov. Thomas Johnson,1,2,Gov. Thomas Johnson,completed,,3A,West I,,,,,,true,50,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-28,Wheaton,Montgomery Blair,0,6,Montgomery Blair,completed,,4A,North II,,,,,,,201,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-29,Carver A&T,Patapsco,4,0,Carver A&T,completed,,1A,North I,,,,,,,126,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-29,Col. Zadok Magruder,James Hubert Blake,2,1,Col. Zadok Magruder,completed,,3A,West II,,,,,,,66,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-29,Francis Scott Key,Winters Mill,2,0,Francis Scott Key,completed,,1A,West I,,,,,,,20,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-29,Glen Burnie,Severn Run,1,2,Severn Run,completed,,4A,North I,,,,,,,109,2026-10-26T14:14:14Z
+field-hockey,2026-27,regular,2026-09-29,Hereford,MD - McDonogh,0,0,,completed,Tie,2A,North I,,,,,,,140,2026-10-27T13:35:53Z
+field-hockey,2026-27,regular,2026-09-29,Liberty,Manchester Valley,2,1,Liberty,completed,,1A,West I,,,,,,,35,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-29,Northeast-AA,Arundel,0,3,Arundel,completed,,2A,North I,,,,,,,170,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-29,Paint Branch,Springbrook,0,5,Springbrook,completed,,4A,South II,,,,,,,305,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-29,Pikesville,Franklin,1,7,Franklin,completed,,1A,North I,,,,,,,141,2026-10-20T19:17:43Z
+field-hockey,2026-27,regular,2026-09-29,Quince Orchard,Bethesda-CC,0,1,Bethesda-CC,completed,,4A,West II,,,,,,,81,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-29,Severna Park,Annapolis,5,0,Severna Park,completed,,4A,East I,,,,,,,381,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-29,Sherwood,Gaithersburg,6,0,Sherwood,completed,,3A,North II,,,,,,,201,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-29,South Carroll,Westminster,1,3,Westminster,completed,,1A,West I,,,,,,,49,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-29,Southern-AA,Crofton,0,3,Crofton,completed,,1A,East I,,,,,,,321,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-29,Sparrows Point,North County,7,0,Sparrows Point,completed,,1A,North I,,,,,,,154,2026-10-26T14:24:48Z
+field-hockey,2026-27,regular,2026-09-29,Winston Churchill,Walt Whitman,2,1,Winston Churchill,completed,,4A,South I,,,,,,,230,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-30,Atholton,Guilford Park,,,Atholton,completed,,3A,South I,,,,,,true,231,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-30,Bohemia Manor,North Harford,2,1,Bohemia Manor,completed,,1A,South I,,,,,,,216,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-30,Brunswick,Gov. Thomas Johnson,4,0,Brunswick,completed,,1A,West II,,,,,,,67,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-30,Calvert,Great Mills,0,6,Great Mills,completed,,2A,East I,,,,,,,306,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-30,Carver A&T,Catholic High,0,2,Catholic High,completed,,1A,North I,,,,,,,127,2026-10-20T18:52:32Z
+field-hockey,2026-27,regular,2026-09-30,Catoctin,Linganore,1,8,Linganore,completed,,1A,West II,,,,,,,82,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-30,Centennial,Glenelg,0,7,Glenelg,completed,,2A,West II,,,,,,,65,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-30,Crisfield,James M. Bennett,1,0,Crisfield,completed,,1A,East II,,,,,,,354,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-30,Damascus,Seneca Valley,3,0,Damascus,completed,,3A,North II,,,,,,,187,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-30,Easton,Queen Anne's,1,0,Easton,completed,,2A,East II,,,,,,,368,2026-10-21T12:36:31Z
+field-hockey,2026-27,regular,2026-09-30,Fallston,C. Milton Wright,1,0,Fallston,completed,,1A,North II,,,,,,,173,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-30,Frederick,Oakdale,1,6,Oakdale,completed,,3A,West I,,,,,,,6,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-30,Hammond,Wilde Lake,1,2,Wilde Lake,completed,,1A,West II,,,,,,,111,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-30,Harford Tech,Patterson Mill,2,3,Patterson Mill,completed,,1A,North II,,,,,,,187,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-30,Hereford,Dulaney,0,3,Dulaney,completed,,2A,North I,,,,,,,141,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-30,John F. Kennedy,Wheaton,3,0,John F. Kennedy,completed,,4A,North II,,,,,,,172,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-09-30,La Plata,Chesapeake-AA,0,8,Chesapeake-AA,completed,,2A,South II,,,,,,,296,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-30,Long Reach,Reservoir,3,0,Long Reach,completed,,2A,South I,,,,,,,247,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-30,Middletown,Tuscarora,5,0,Middletown,completed,,1A,West II,,,,,,,96,2026-10-20T19:17:15Z
+field-hockey,2026-27,regular,2026-09-30,Northern-C,Chopticon,1,3,Chopticon,completed,,2A,East I,,,,,,,350,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-30,Northwood,Richard Montgomery,0,1,Richard Montgomery,completed,,3A,West II,,,,,,,112,2026-10-27T13:53:38Z
+field-hockey,2026-27,regular,2026-09-30,Oakland Mills,Marriotts Ridge,0,9,Marriotts Ridge,completed,,2A,South I,,,,,,,262,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-30,Perryville,Havre de Grace,9,0,Perryville,completed,,1A,South II,,,,,,,276,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-30,Pocomoke,Parkside,3,2,Pocomoke,completed,,1A,East II,,,,,,,381,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-30,Rising Sun,Bel Air,3,2,Rising Sun,completed,,1A,South II,,,,,,,292,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-30,River Hill,Howard,1,0,River Hill,completed,,2A,West II,,,,,,,111,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-09-30,Rockville,Albert Einstein,1,0,Rockville,completed,,3A,West II,,,,,,,81,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-30,Sherwood,Northwest,6,1,Sherwood,completed,,3A,North II,,,,,,,202,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-09-30,St. Michael's,Kent Island,0,7,Kent Island,completed,,1A,East II,,,,,,,367,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-01,Bethesda-CC,Walter Johnson,5,2,Bethesda-CC,completed,,4A,South I,,,,,,,216,2026-10-22T16:42:25Z
+field-hockey,2026-27,regular,2026-10-01,Calvert,Leonardtown,0,13,Leonardtown,completed,,2A,East I,,,,,,,303,2026-10-27T13:12:49Z
+field-hockey,2026-27,regular,2026-10-01,Century,Winters Mill,2,0,Century,completed,,1A,West I,,,,,,,4,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-01,Chesapeake-AA,Arundel,4,0,Chesapeake-AA,completed,,3A,East I,,,,,,,321,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-01,Col. Zadok Magruder,Paint Branch,2,0,Col. Zadok Magruder,completed,,3A,West II,,,,,,,67,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-01,Crofton,Severna Park,0,4,Severna Park,completed,,4A,East I,,,,,,,336,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-01,Eastern Tech,Baltimore City College,4,0,Eastern Tech,completed,,2A,North I,,,,,,,128,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-01,Francis Scott Key,Liberty,0,4,Liberty,completed,,1A,West I,,,,,,,21,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-01,Glen Burnie,Meade,9,1,Glen Burnie,completed,,4A,North I,,,,,,,110,2026-10-26T14:14:14Z
+field-hockey,2026-27,regular,2026-10-01,Northeast-AA,Severn Run,3,1,Northeast-AA,completed,,2A,North I,,,,,,,171,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-01,Pikesville,Patapsco,8,0,Pikesville,completed,,1A,North I,,,,,,,142,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-01,Poolesville,Clarksburg,3,0,Poolesville,completed,,2A,West I,,,,,,,37,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-01,Quince Orchard,Walt Whitman,1,3,Walt Whitman,completed,,4A,West II,,,,,,,82,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-01,Sherwood,James Hubert Blake,9,0,Sherwood,completed,,3A,North II,,,,,,,203,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-01,South Carroll,Manchester Valley,0,3,Manchester Valley,completed,,1A,West I,,,,,,,50,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-01,South River,Broadneck,3,1,South River,completed,,3A,East II,,,,,,,366,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-01,St. Michael's,North Caroline,1,0,St. Michael's,completed,,1A,East II,,,,,,,368,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-01,Thomas S. Wootton,Winston Churchill,0,5,Winston Churchill,completed,,3A,West II,,,,,,,97,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-01,Westminster,St. Marys Annapolis (MD),0,3,St. Marys Annapolis (MD),completed,,3A,North II,,,,,,,217,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-10-02,Centennial,Marriotts Ridge,0,2,Marriotts Ridge,completed,,2A,West II,,,,,,,66,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-02,Dulaney,MD-Maryvale,4,1,Dulaney,completed,,4A,North I,,,,,,,142,2026-10-27T13:09:37Z
+field-hockey,2026-27,regular,2026-10-02,Great Mills,North Point,9,0,Great Mills,completed,,3A,South II,,,,,,,307,2026-10-22T16:38:47Z
+field-hockey,2026-27,regular,2026-10-02,Howard,Wilde Lake,3,1,Howard,completed,,2A,South I,,,,,,,226,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-02,Huntingtown,Leonardtown,0,5,Leonardtown,completed,,2A,East I,,,,,,,337,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-02,John F. Kennedy,Richard Montgomery,0,9,Richard Montgomery,completed,,4A,North II,,,,,,,173,2026-10-21T20:26:19Z
+field-hockey,2026-27,regular,2026-10-02,Liberty,MD - Bryn Mawr School for Girls,4,3,Liberty,completed,,1A,West I,,,,,,,37,2026-10-20T18:52:32Z
+field-hockey,2026-27,regular,2026-10-02,Pocomoke,James M. Bennett,2,0,Pocomoke,completed,,1A,East II,,,,,,,380,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-02,Queen Anne's,Severn,2,3,Severn,completed,,2A,East II,,,,,,,383,2026-10-27T13:11:18Z
+field-hockey,2026-27,regular,2026-10-02,Sparrows Point,Towson,2,4,Towson,completed,,1A,North I,,,,,,,155,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-03,Damascus,Clarksburg,6,1,Damascus,completed,,3A,North II,,,,,,true,185,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-05,Arundel,North County,9,0,Arundel,completed,,3A,East II,,,,,,,348,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-05,Bel Air,Tome-Private,2,0,Bel Air,completed,,2A,North II,,,,,,,189,2026-10-27T13:11:18Z
+field-hockey,2026-27,regular,2026-10-05,Brunswick,Urbana,1,4,Urbana,completed,,1A,West II,,,,,,,68,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-05,Catoctin,Oakdale,4,3,Catoctin,completed,,1A,West II,,,,,,,83,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-05,Century,Middletown,0,4,Middletown,completed,,1A,West I,,,,,,,5,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-05,Clarksburg,Seneca Valley,2,1,Clarksburg,completed,,4A,West I,,,,,,,38,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-05,Col. Zadok Magruder,Springbrook,4,0,Springbrook,completed,,3A,West II,,,,,,true,68,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-05,Crisfield,Kent Island,1,2,Kent Island,completed,,1A,East II,,,,,,,347,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-05,Elkton,Patapsco,9,0,Elkton,completed,,1A,South I,,,,,,,235,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-05,Gaithersburg,Paint Branch,0,1,Paint Branch,completed,,4A,West II,,,,,,,53,2026-10-26T03:22:44Z
+field-hockey,2026-27,regular,2026-10-05,Hammond,River Hill,0,7,River Hill,completed,,1A,West II,,,,,,,112,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-05,Harford Tech,Bohemia Manor,,,Bohemia Manor,completed,,1A,North II,,,,,,true,188,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-05,Hereford,Franklin,4,1,Hereford,completed,,2A,North I,,,,,,,142,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-05,Howard,Reservoir,1,4,Reservoir,completed,,2A,South I,,,,,,,233,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-05,James M. Bennett,DE - Sussex Central,4,0,James M. Bennett,completed,,3A,East II,,,,,,,383,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-10-05,Linganore,Gov. Thomas Johnson,10,0,Linganore,completed,,3A,West I,,,,,,,23,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-05,Mount Hebron,Marriotts Ridge,0,5,Marriotts Ridge,completed,,2A,West II,,,,,,,96,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-05,North East-C,Edgewood,6,0,North East-C,completed,,1A,South I,,,,,,,247,2026-10-21T17:23:24Z
+field-hockey,2026-27,regular,2026-10-05,Oakland Mills,Glen Burnie,0,2,Glen Burnie,completed,,2A,South I,,,,,,,263,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-05,Parkside,North Caroline,7,0,Parkside,completed,,2A,East II,,,,,,,399,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-05,Perryville,C. Milton Wright,0,6,C. Milton Wright,completed,,1A,South II,,,,,,,277,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-05,Pocomoke,Queen Anne's,1,0,Pocomoke,completed,,1A,East II,,,,,,,382,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-05,Rising Sun,North Harford,0,2,North Harford,completed,,1A,South II,,,,,,,293,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-05,Sparrows Point,Catonsville,0,1,Catonsville,completed,,1A,North I,,,,,,true,156,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-05,St. Michael's,Stephen Decatur,0,2,Stephen Decatur,completed,,1A,East II,,,,,,,369,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-05,Towson,Garrison Forest,0,6,Garrison Forest,completed,,3A,North I,,,,,,,142,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-10-05,Walkersville,Frederick,7,0,Walkersville,completed,,2A,West I,,,,,,,8,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-05,Wilde Lake,Guilford Park,4,0,Wilde Lake,completed,,2A,South I,,,,,,,278,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-06,Arundel,Broadneck,0,3,Broadneck,completed,,3A,East II,,,,,,,352,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-06,Bel Air,Dulaney,1,6,Dulaney,completed,,2A,North II,,,,,,,187,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-06,Bethesda-CC,Walt Whitman,1,2,Walt Whitman,completed,,4A,South I,,,,,,,217,2026-10-22T16:42:25Z
+field-hockey,2026-27,regular,2026-10-06,Century,Francis Scott Key,2,1,Century,completed,,1A,West I,,,,,,,6,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-06,Damascus,Northwest,4,0,Damascus,completed,,3A,North II,,,,,,,188,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-06,John F. Kennedy,Albert Einstein,0,7,Albert Einstein,completed,,4A,North II,,,,,,,174,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-06,Liberty,Winters Mill,,,Liberty,completed,,1A,West I,,,,,,true,38,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-06,Manchester Valley,Westminster,3,0,Manchester Valley,completed,,2A,West I,,,,,,,53,2026-10-21T11:42:37Z
+field-hockey,2026-27,regular,2026-10-06,North Point,Leonardtown,0,15,Leonardtown,completed,,4A,East II,,,,,,,397,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-06,Northeast-AA,Crofton,0,7,Crofton,completed,,2A,North I,,,,,,,172,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-06,Northwood,Wheaton,1,0,Northwood,completed,,3A,West II,,,,,,,113,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-06,Richard Montgomery,Montgomery Blair,1,2,Montgomery Blair,completed,,4A,North II,,,,,,,188,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-06,Rockville,James Hubert Blake,6,0,Rockville,completed,,3A,West II,,,,,,,83,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-06,South Carroll,Long Reach,3,0,South Carroll,completed,,1A,West I,,,,,,,51,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-06,Southern-AA,Annapolis,1,2,Annapolis,completed,,1A,East I,,,,,,,322,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-06,Thomas S. Wootton,Quince Orchard,2,0,Thomas S. Wootton,completed,,3A,West II,,,,,,,98,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-06,Winston Churchill,Walter Johnson,6,0,Winston Churchill,completed,,4A,South I,,,,,,,232,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-07,Brunswick,Middletown,0,3,Middletown,completed,,1A,West II,,,,,,,69,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-07,Centennial,Mount Hebron,1,0,Centennial,completed,,2A,West II,,,,,,,67,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-07,Chesapeake-AA,North County,7,0,Chesapeake-AA,completed,,3A,East I,,,,,,,322,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-07,Chopticon,North Point,8,0,Chopticon,completed,,3A,South II,,,,,,true,294,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-07,Crisfield,Queen Anne's,1,2,Queen Anne's,completed,,1A,East II,,,,,,,355,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-07,Fallston,Elkton,7,0,Fallston,completed,,1A,North II,,,,,,,174,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-07,Frederick,Tuscarora,,,Frederick,completed,,3A,West I,,,,,,true,8,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-07,Glenelg,Marriotts Ridge,3,0,Glenelg,completed,,2A,West II,,,,,,,83,2026-10-22T16:30:24Z
+field-hockey,2026-27,regular,2026-10-07,Guilford Park,Glen Burnie,0,1,Glen Burnie,completed,,3A,South I,,,,,,,248,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-07,Hammond,Howard,0,7,Howard,completed,,1A,West II,,,,,,,113,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-07,Hereford,C. Milton Wright,0,2,C. Milton Wright,completed,,2A,North I,,,,,,,143,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-07,Huntingtown,Great Mills,8,0,Huntingtown,completed,,2A,East I,,,,,,,338,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-07,James M. Bennett,Stephen Decatur,3,2,James M. Bennett,completed,,3A,East II,,,,,,,384,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-07,La Plata,Leonardtown,0,14,Leonardtown,completed,,2A,South II,,,,,,,292,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-07,Oakland Mills,Atholton,0,9,Atholton,completed,,2A,South I,,,,,,,264,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-07,Patterson Mill,North East-C,3,0,Patterson Mill,completed,,1A,North II,,,,,,,202,2026-10-27T13:49:24Z
+field-hockey,2026-27,regular,2026-10-07,Patuxent,Northern-C,5,0,Patuxent,completed,,1A,East I,,,,,,,337,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-07,Perryville,Private- Tome School,7,1,Perryville,completed,,1A,South II,,,,,,,278,2026-10-20T18:52:32Z
+field-hockey,2026-27,regular,2026-10-07,Pikesville,Eastern Tech,0,7,Eastern Tech,completed,,1A,North I,,,,,,,143,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-07,Pocomoke,Easton,3,4,Easton,completed,,1A,East II,,,,,,,383,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-07,River Hill,Reservoir,3,5,Reservoir,completed,,2A,West II,,,,,,,113,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-07,Southern-AA,Broadneck,0,5,Broadneck,completed,,1A,East I,,,,,,,323,2026-10-21T17:17:00Z
+field-hockey,2026-27,regular,2026-10-07,Sparrows Point,Edgewood,9,0,Sparrows Point,completed,,1A,North I,,,,,,,157,2026-10-26T14:34:52Z
+field-hockey,2026-27,regular,2026-10-07,St. Michael's,holly grove,1,4,holly grove,completed,,1A,East II,,,,,,,370,2026-10-20T18:52:32Z
+field-hockey,2026-27,regular,2026-10-07,Urbana,MD - Good Counsel,3,2,Urbana,completed,,4A,West I,,,,,,,24,2026-10-27T14:43:20Z
+field-hockey,2026-27,regular,2026-10-08,Arundel,Annapolis,1,4,Annapolis,completed,,3A,East II,,,,,,,353,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-08,Baltimore City College,MD- Catholic High,3,1,Baltimore City College,completed,,3A,North I,,,,,,,127,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-10-08,Bethesda-CC,Springbrook,9,0,Bethesda-CC,completed,,4A,South I,,,,,,,218,2026-10-22T16:42:25Z
+field-hockey,2026-27,regular,2026-10-08,Catonsville,Franklin,2,0,Catonsville,completed,,3A,North I,,,,,,,158,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-08,Century,Manchester Valley,,,Manchester Valley,completed,,1A,West I,,,,,,true,7,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-08,Chesapeake-AA,Severna Park,1,4,Severna Park,completed,,3A,East I,,,,,,,323,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-08,Francis Scott Key,Westminster,1,3,Westminster,completed,,1A,West I,,,,,,true,23,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-08,Hereford,Towson,0,2,Towson,completed,,2A,North I,,,,,,,144,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-08,Kent County,Easton,1,4,Easton,completed,,1A,South I,,,,,,,262,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-08,Kent Island,North Caroline,10,0,Kent Island,completed,,2A,East I,,,,,,,322,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-08,La Plata,Calvert,1,0,La Plata,completed,,2A,South II,,,,,,,293,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-08,Liberty,MD - The McDonogh School,4,1,Liberty,completed,,1A,West I,,,,,,,39,2026-10-20T18:52:32Z
+field-hockey,2026-27,regular,2026-10-08,Meade,Severn Run,0,3,Severn Run,completed,,4A,East I,,,,,,,352,2026-10-27T13:39:49Z
+field-hockey,2026-27,regular,2026-10-08,Middletown,Gov. Thomas Johnson,6,0,Middletown,completed,,1A,West II,,,,,,,99,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-08,Northern-C,Great Mills,5,0,Northern-C,completed,,2A,East I,,,,,,,352,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-08,Northwest,Winston Churchill,0,6,Winston Churchill,completed,,4A,West II,,,,,,,68,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-08,Northwood,Montgomery Blair,0,6,Montgomery Blair,completed,,3A,West II,,,,,,,114,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-08,Poolesville,Seneca Valley,3,0,Poolesville,completed,,2A,West I,,,,,,,38,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-08,Richard Montgomery,Albert Einstein,1,0,Richard Montgomery,completed,,4A,North II,,,,,,,189,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-08,South Carroll,Winters Mill,5,0,South Carroll,completed,,1A,West I,,,,,,,52,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-08,South River,Crofton,5,2,South River,completed,,3A,East II,,,,,,,368,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-08,Walter Johnson,Paint Branch,7,0,Walter Johnson,completed,,4A,South I,,,,,,,264,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-09,Baltimore City College,Guilford Park,2,0,Baltimore City College,completed,,3A,North I,,,,,,,128,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-09,Eastern Tech,Patapsco,,,Eastern Tech,completed,,2A,North I,,,,,,true,130,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-09,Gaithersburg,Quince Orchard,0,8,Quince Orchard,completed,,4A,West II,,,,,,,54,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-09,Kent Island,Stephen Decatur,2,1,Kent Island,completed,,2A,East I,,,,,,,323,2026-10-22T13:37:34Z
+field-hockey,2026-27,regular,2026-10-09,Mount Hebron,Atholton,1,0,Mount Hebron,completed,,2A,West II,,,,,,,98,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-09,North Harford,Mercy,1,2,Mercy,completed,,2A,North II,,,,,,,204,2026-10-27T13:11:18Z
+field-hockey,2026-27,regular,2026-10-09,Patuxent,Huntingtown,5,3,Patuxent,completed,,1A,East I,,,,,,,338,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-09,Pocomoke,James M. Bennett,0,1,James M. Bennett,completed,,1A,East II,,,,,,,384,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-09,Rockville,Wheaton,8,0,Rockville,completed,,3A,West II,,,,,,,84,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-09,Thomas S. Wootton,James Hubert Blake,8,0,Thomas S. Wootton,completed,,3A,West II,,,,,,,99,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-09,Walkersville,Oakdale,4,0,Walkersville,completed,,2A,West I,,,,,,,10,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-10,Catoctin,Gov. Thomas Johnson,9,0,Catoctin,completed,,1A,West II,,,,,,,84,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-10,Linganore,Tuscarora,9,0,Linganore,completed,,3A,West I,,,,,,,24,2026-10-27T13:17:03Z
+field-hockey,2026-27,regular,2026-10-12,Atholton,Reservoir,1,2,Reservoir,completed,,3A,South I,,,,,,,234,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-12,Baltimore City College,Edgewood,7,0,Baltimore City College,completed,,3A,North I,,,,,,,129,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-12,Bohemia Manor,C. Milton Wright,1,3,C. Milton Wright,completed,,1A,South I,,,,,,,219,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-12,Brunswick,Frederick,0,2,Frederick,completed,,1A,West II,,,,,,,70,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-12,Calvert,North Point,2,0,Calvert,completed,,2A,East I,,,,,,,304,2026-10-27T13:12:21Z
+field-hockey,2026-27,regular,2026-10-12,Catoctin,Urbana,2,6,Urbana,completed,,1A,West II,,,,,,,85,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-12,Centennial,Archbishop Spalding,0,8,Archbishop Spalding,completed,,2A,West II,,,,,,,68,2026-10-27T13:11:18Z
+field-hockey,2026-27,regular,2026-10-12,Damascus,John F. Kennedy,8,1,Damascus,completed,,3A,North II,,,,,,,192,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-12,Glenelg,Mount Hebron,4,0,Glenelg,completed,,2A,West II,,,,,,,84,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-12,Great Mills,Leonardtown,0,13,Leonardtown,completed,,3A,South II,,,,,,,310,2026-10-22T16:38:47Z
+field-hockey,2026-27,regular,2026-10-12,Harford Tech,North East-C,2,3,North East-C,completed,,1A,North II,,,,,,,189,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-12,Kent County,Kent Island,1,6,Kent Island,completed,,1A,South I,,,,,,,263,2026-10-27T13:34:35Z
+field-hockey,2026-27,regular,2026-10-12,Middletown,Linganore,0,4,Linganore,completed,,1A,West II,,,,,,,100,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-12,Northeast-AA,Meade,6,0,Northeast-AA,completed,,2A,North I,,,,,,,175,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-12,Oakdale,Gov. Thomas Johnson,8,0,Oakdale,completed,,3A,West I,,,,,,,39,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-12,Patterson Mill,Havre de Grace,6,0,Patterson Mill,completed,,1A,North II,,,,,,,203,2026-10-27T13:49:24Z
+field-hockey,2026-27,regular,2026-10-12,Perryville,Bel Air,0,2,Bel Air,completed,,1A,South II,,,,,,,279,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-12,Poolesville,Gaithersburg,5,0,Poolesville,completed,,2A,West I,,,,,,,39,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-12,Richard Montgomery,Walter Johnson,1,2,Walter Johnson,completed,,4A,North II,,,,,,,190,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-12,River Hill,Wilde Lake,5,0,River Hill,completed,,2A,West II,,,,,,,114,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-12,Rockville,Winston Churchill,0,6,Winston Churchill,completed,,3A,West II,,,,,,,85,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-12,Seneca Valley,Paint Branch,6,0,Seneca Valley,completed,,4A,West II,,,,,,,100,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-12,South River,McDonogh School,3,0,South River,completed,,3A,East II,,,,,,,367,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-10-12,St. Michael's,Queen Anne's,0,8,Queen Anne's,completed,,1A,East II,,,,,,,371,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-12,Walkersville,Tuscarora,11,0,Walkersville,completed,,2A,West I,,,,,,true,9,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-13,Carver A&T,Patapsco,,,Carver A&T,completed,,1A,North I,,,,,,true,128,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-13,Century,Liberty,,,Liberty,completed,,1A,West I,,,,,,true,8,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-13,Chesapeake-AA,Crofton,1,2,Crofton,completed,,3A,East I,,,,,,,324,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-13,Clarksburg,Quince Orchard,0,3,Quince Orchard,completed,,4A,West I,,,,,,,39,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-13,Easton,MD- Sts. Peter & Paul,0,7,MD- Sts. Peter & Paul,completed,,2A,East II,,,,,,,371,2026-10-27T13:11:18Z
+field-hockey,2026-27,regular,2026-10-13,Fallston,North Harford,2,1,Fallston,completed,,1A,North II,,,,,,,175,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-13,Francis Scott Key,South Carroll,2,1,Francis Scott Key,completed,,1A,West I,,,,,,,24,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-13,Glen Burnie,North County,2,0,Glen Burnie,completed,,4A,North I,,,,,,,113,2026-10-26T14:14:14Z
+field-hockey,2026-27,regular,2026-10-13,Gov. Thomas Johnson,Urbana,0,7,Urbana,completed,,4A,West I,,,,,,,11,2026-10-21T14:23:24Z
+field-hockey,2026-27,regular,2026-10-13,James Hubert Blake,Bethesda-CC,0,9,Bethesda-CC,completed,,4A,North II,,,,,,,160,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-13,Kent Island,Queen Anne's,1,0,Kent Island,completed,,2A,East I,,,,,,,325,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-13,La Plata,Northern-C,0,7,Northern-C,completed,,2A,South II,,,,,,,294,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-13,Manchester Valley,Mount De Sales Academy,4,1,Manchester Valley,completed,,2A,West I,,,,,,,55,2026-10-27T13:11:18Z
+field-hockey,2026-27,regular,2026-10-13,Northeast-AA,Severn Run,2,0,Northeast-AA,completed,,2A,North I,,,,,,,173,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-13,Rising Sun,Private - Tome,5,0,Rising Sun,completed,,1A,South II,,,,,,,294,2026-10-20T18:52:32Z
+field-hockey,2026-27,regular,2026-10-13,Severna Park,Broadneck,2,1,Severna Park,completed,,4A,East I,,,,,,,384,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-13,Sherwood,Montgomery Blair,3,4,Montgomery Blair,completed,,3A,North II,,,,,,,204,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-13,South River,Annapolis,7,0,South River,completed,,3A,East II,,,,,,,369,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-13,Southern-AA,Arundel,1,2,Arundel,completed,,1A,East I,,,,,,,324,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-13,Sparrows Point,Franklin,3,0,Sparrows Point,completed,,1A,North I,,,,,,,158,2026-10-26T14:34:52Z
+field-hockey,2026-27,regular,2026-10-13,Thomas S. Wootton,Northwest,6,0,Thomas S. Wootton,completed,,3A,West II,,,,,,true,100,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-13,Towson,Dulaney,0,3,Dulaney,completed,,3A,North I,,,,,,,144,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-13,Walt Whitman,Springbrook,9,0,Walt Whitman,completed,,4A,South I,,,,,,,250,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-13,Wheaton,Albert Einstein,0,10,Albert Einstein,completed,,4A,North II,,,,,,,205,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-13,Winters Mill,Westminster,0,8,Westminster,completed,,2A,West I,,,,,,,26,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-14,Brunswick,Walkersville,1,5,Walkersville,completed,,1A,West II,,,,,,,71,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-14,Calvert,Huntingtown,0,7,Huntingtown,completed,,2A,East I,,,,,,,308,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-14,Carver A&T,Eastern Tech,,,Eastern Tech,completed,,1A,North I,,,,,,true,129,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-14,Catoctin,Middletown,1,4,Middletown,completed,,1A,West II,,,,,,,86,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-14,Centennial,Atholton,3,1,Centennial,completed,,2A,West II,,,,,,,69,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-14,Col. Zadok Magruder,Northwood,2,0,Col. Zadok Magruder,completed,,3A,West II,,,,,,,69,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-14,Damascus,Walter Johnson,2,3,Walter Johnson,completed,,3A,North II,,,,,,,189,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-14,Gaithersburg,Winston Churchill,0,6,Winston Churchill,completed,,4A,West II,,,,,,,56,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-14,Glenelg,Wilde Lake,,,Glenelg,completed,,2A,West II,,,,,,true,85,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-14,Hammond,Reservoir,0,5,Reservoir,completed,,1A,West II,,,,,,,114,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-14,Havre de Grace,Edgewood,1,2,Edgewood,completed,,1A,South II,,,,,,,309,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-14,Howard,Oakland Mills,7,0,Howard,completed,,2A,South I,,,,,,,235,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-14,Kent County,North Caroline,9,2,Kent County,completed,,1A,South I,,,,,,,264,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-14,Manchester Valley,Catonsville,6,0,Manchester Valley,completed,,2A,West I,,,,,,,56,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-14,Mount Hebron,Long Reach,3,2,Mount Hebron,completed,,2A,West II,,,,,,,100,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-14,Northern-C,North Point,10,0,Northern-C,completed,,2A,East I,,,,,,true,354,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-14,Oakdale,Tuscarora,,,Oakdale,completed,,3A,West I,,,,,,true,40,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-14,Parkside,James M. Bennett,0,2,James M. Bennett,completed,,2A,East II,,,,,,,401,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-14,Patterson Mill,Rising Sun,0,1,Rising Sun,completed,,1A,North II,,,,,,,204,2026-10-27T13:49:24Z
+field-hockey,2026-27,regular,2026-10-14,Patuxent,Great Mills,11,0,Patuxent,completed,,1A,East I,,,,,,true,339,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-14,Pikesville,Franklin,2,6,Franklin,completed,,1A,North I,,,,,,true,144,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-14,Pocomoke,Stephen Decatur,2,1,Pocomoke,completed,,1A,East II,,,,,,,385,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-14,River Hill,Guilford Park,6,0,River Hill,completed,,2A,West II,,,,,,true,115,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-14,Sparrows Point,Hereford,0,1,Hereford,completed,,1A,North I,,,,,,,159,2026-10-26T14:34:52Z
+field-hockey,2026-27,regular,2026-10-15,Arundel,South River,0,6,South River,completed,,3A,East II,,,,,,,355,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-15,Bethesda-CC,Albert Einstein,6,0,Bethesda-CC,completed,,4A,South I,,,,,,,220,2026-10-22T16:42:25Z
+field-hockey,2026-27,regular,2026-10-15,Chesapeake-AA,Broadneck,1,5,Broadneck,completed,,3A,East I,,,,,,,325,2026-10-24T00:50:19Z
+field-hockey,2026-27,regular,2026-10-15,Frederick,St. James,5,0,Frederick,completed,,3A,West I,,,,,,,10,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-10-15,Glen Burnie,Meade,9,1,Glen Burnie,completed,,4A,North I,,,,,,,114,2026-10-26T14:14:14Z
+field-hockey,2026-27,regular,2026-10-15,Huntingtown,Chopticon,1,0,Huntingtown,completed,,2A,East I,,,,,,,340,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-15,James Hubert Blake,Paint Branch,10,0,James Hubert Blake,completed,,4A,North II,,,,,,,161,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-15,North County,Annapolis,0,7,Annapolis,completed,,4A,North I,,,,,,,129,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-15,North Harford,Towson,0,9,Towson,completed,,2A,North II,,,,,,,206,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-15,Northeast-AA,Franklin,0,2,Franklin,completed,,2A,North I,,,,,,,174,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-15,Patapsco,Baltimore City College,1,10,Baltimore City College,completed,,2A,North I,,,,,,,159,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-15,Seneca Valley,Wheaton,5,0,Seneca Valley,completed,,4A,West II,,,,,,,101,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-15,Sherwood,Clarksburg,7,1,Sherwood,completed,,3A,North II,,,,,,,205,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-15,Southern-AA,Severna Park,0,5,Severna Park,completed,,1A,East I,,,,,,,325,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-15,Walt Whitman,Montgomery Blair,4,2,Walt Whitman,completed,,4A,South I,,,,,,,251,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-16,Bohemia Manor,Kent County,4,0,Bohemia Manor,completed,,1A,South I,,,,,,,220,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-16,Huntingtown,North Point,9,0,Huntingtown,completed,,2A,East I,,,,,,,334,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-16,Marriotts Ridge,Friends,7,0,Marriotts Ridge,completed,,3A,South I,,,,,,,265,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-10-16,Northwest,John F. Kennedy,8,0,Northwest,completed,,4A,West II,,,,,,,70,2026-10-20T18:45:45Z
+field-hockey,2026-27,regular,2026-10-16,Poolesville,Thomas S. Wootton,0,2,Thomas S. Wootton,completed,,2A,West I,,,,,,,40,2026-10-27T13:23:49Z
+field-hockey,2026-27,regular,2026-10-16,Rockville,Springbrook,3,0,Rockville,completed,,3A,West II,,,,,,,86,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-16,South Carroll,Walkersville,3,4,Walkersville,completed,,1A,West I,,,,,,,54,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-16,St. Michael's,Easton,0,7,Easton,completed,,1A,East II,,,,,,,372,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-16,Tuscarora,Urbana,2,7,Urbana,completed,,3A,West I,,,,,,,51,2026-10-22T12:38:33Z
+field-hockey,2026-27,regular,2026-10-19,Brunswick,Catoctin,0,3,Catoctin,completed,,1A,West II,,,,,,,72,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-19,Carver A&T,Pikesville,2,3,Pikesville,completed,,1A,North I,,,,,,,130,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-19,Centennial,Reservoir,1,0,Centennial,completed,,2A,West II,,,,,,true,70,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-19,Century,Towson,3,1,Century,completed,,1A,West I,,,,,,,9,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-19,Crisfield,Parkside,3,0,Crisfield,completed,,1A,East II,,,,,,,356,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-19,Damascus,Richard Montgomery,4,0,Damascus,completed,,3A,North II,,,,,,,190,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-19,Fallston,Rising Sun,3,0,Fallston,completed,,1A,North II,,,,,,,176,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-19,Francis Scott Key,Tuscarora,12,0,Francis Scott Key,completed,,1A,West I,,,,,,true,25,2026-10-27T13:23:35Z
+field-hockey,2026-27,regular,2026-10-19,Glenelg,Catonsville,10,0,Glenelg,completed,,2A,West II,,,,,,true,86,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-19,Howard,Long Reach,1,3,Long Reach,completed,,2A,South I,,,,,,,236,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-19,La Plata,Chopticon,0,7,Chopticon,completed,,2A,South II,,,,,,,297,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-19,Liberty,Oakdale,5,0,Liberty,completed,,1A,West I,,,,,,true,41,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-19,Linganore,Urbana,0,2,Urbana,completed,,3A,West I,,,,,,,26,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-19,Marriotts Ridge,Good Counsel,1,5,Good Counsel,completed,,3A,South I,,,,,,,266,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-10-19,North East-C,MD- Tome School,2,0,North East-C,completed,,1A,South I,,,,,,,250,2026-10-21T17:23:24Z
+field-hockey,2026-27,regular,2026-10-19,Perryville,Edgewood,10,0,Perryville,completed,,1A,South II,,,,,,,280,2026-10-22T13:04:23Z
+field-hockey,2026-27,regular,2026-10-19,Queen Anne's,MD-Holly Grove,,,,scheduled,Forfeit-Win,2A,East II,,,,,,,381,2026-10-20T17:52:35Z
+field-hockey,2026-27,regular,2026-10-19,Rockville,Montgomery Blair,0,1,Montgomery Blair,completed,,3A,West II,,,,,,,82,2026-10-27T13:12:46Z
+field-hockey,2026-27,regular,2026-10-19,Sherwood,Quince Orchard,2,1,Sherwood,completed,,3A,North II,,,,,,,206,2026-10-20T19:16:51Z
+field-hockey,2026-27,regular,2026-10-19,Southern-AA,Meade,11,0,Southern-AA,completed,,1A,East I,,,,,,,326,2026-10-21T01:37:20Z
+field-hockey,2026-27,regular,2026-10-19,Sparrows Point,Dulaney,1,6,Dulaney,completed,,1A,North I,,,,,,,160,2026-10-26T14:34:52Z
+field-hockey,2026-27,regular,2026-10-19,Stephen Decatur,Delmar (DE),1,0,Stephen Decatur,completed,,3A,East II,,,,,,,401,2026-10-27T13:10:13Z
+field-hockey,2026-27,regular,2026-10-20,Arundel,Crofton,0,2,Crofton,completed,,3A,East II,,,,,,,356,2026-10-21T02:21:13Z
+field-hockey,2026-27,regular,2026-10-20,Bohemia Manor,North East-C,6,1,Bohemia Manor,completed,,1A,South I,,,,,,,218,2026-10-21T17:23:24Z
+field-hockey,2026-27,regular,2026-10-20,Broadneck,Annapolis,6,1,Broadneck,completed,,4A,East II,,,,,,,431,2026-10-21T00:15:33Z
+field-hockey,2026-27,regular,2026-10-20,Brunswick,Oakdale,2,6,Oakdale,completed,,1A,West II,,,,,,,65,2026-10-23T13:38:51Z
+field-hockey,2026-27,regular,2026-10-20,Calvert,North Point,5,4,Calvert,completed,,2A,East I,,,,,,,309,2026-10-27T14:32:42Z
+field-hockey,2026-27,regular,2026-10-20,Carver A&T,Franklin,0,4,Franklin,completed,,1A,North I,,,,,,,131,2026-10-21T20:12:57Z
+field-hockey,2026-27,regular,2026-10-20,Carver A&T,Franklin,2,3,Franklin,completed,,1A,North I,,,,,,,132,2026-10-26T11:22:53Z
+field-hockey,2026-27,regular,2026-10-20,Chesapeake-AA,South River,0,2,South River,completed,,3A,East I,,,,,,,326,2026-10-21T12:32:13Z
+field-hockey,2026-27,regular,2026-10-20,Clarksburg,Walter Johnson,1,6,Walter Johnson,completed,,4A,West I,,,,,,,41,2026-10-21T11:33:23Z
+field-hockey,2026-27,regular,2026-10-20,Col. Zadok Magruder,Thomas S. Wootton,,,Thomas S. Wootton,completed,,3A,West II,,,,,,true,70,2026-10-21T13:20:06Z
+field-hockey,2026-27,regular,2026-10-20,Glen Burnie,Severna Park,0,12,Severna Park,completed,,4A,North I,,,,,,,115,2026-10-26T14:14:14Z
+field-hockey,2026-27,regular,2026-10-20,Harford Tech,Baltimore City College,1,2,Baltimore City College,completed,,1A,North II,,,,,,,190,2026-10-27T13:54:44Z
+field-hockey,2026-27,regular,2026-10-20,North Caroline,James M. Bennett,0,6,James M. Bennett,completed,,2A,East II,,,,,,,415,2026-10-21T11:24:41Z
+field-hockey,2026-27,regular,2026-10-20,North County,Severn Run,0,1,Severn Run,completed,,4A,North I,,,,,,,130,2026-10-21T11:31:00Z
+field-hockey,2026-27,regular,2026-10-20,Northwest,Springbrook,6,0,Northwest,completed,,4A,West II,,,,,,,71,2026-10-21T10:31:03Z
+field-hockey,2026-27,regular,2026-10-20,Northwood,Gaithersburg,2,0,Northwood,completed,,3A,West II,,,,,,,116,2026-10-21T12:34:27Z
+field-hockey,2026-27,regular,2026-10-20,Patuxent,Northern-C,4,0,Patuxent,completed,,1A,East I,,,,,,,341,2026-10-21T01:16:47Z
+field-hockey,2026-27,regular,2026-10-20,Poolesville,John F. Kennedy,6,0,Poolesville,completed,,2A,West I,,,,,,,41,2026-10-21T01:07:58Z
+field-hockey,2026-27,regular,2026-10-20,Seneca Valley,Albert Einstein,0,1,Albert Einstein,completed,,4A,West II,,,,,,,102,2026-10-21T12:37:57Z
+field-hockey,2026-27,regular,2026-10-20,South Carroll,Hereford,2,0,South Carroll,completed,,1A,West I,,,,,,,55,2026-10-21T19:19:33Z
+field-hockey,2026-27,regular,2026-10-20,Sparrows Point,Eastern Tech,1,4,Eastern Tech,completed,,1A,North I,,,,,,,161,2026-10-26T14:34:52Z
+field-hockey,2026-27,regular,2026-10-20,Winters Mill,Bel Air,2,1,Winters Mill,completed,,2A,West I,,,,,,,27,2026-10-21T13:18:24Z
+field-hockey,2026-27,regular,2026-10-21,Bethesda-CC,Montgomery Blair,2,0,Bethesda-CC,completed,,4A,South I,,,,,,,221,2026-10-22T16:42:25Z
+field-hockey,2026-27,regular,2026-10-21,Centennial,Wilde Lake,8,1,Centennial,completed,,2A,West II,,,,,,,71,2026-10-22T03:20:06Z
+field-hockey,2026-27,regular,2026-10-21,Century,Catonsville,2,0,Century,completed,,1A,West I,,,,,,,10,2026-10-21T23:14:54Z
+field-hockey,2026-27,regular,2026-10-21,Elkton,Private - Tome,0,1,Private - Tome,completed,,1A,South I,,,,,,,236,2026-10-22T00:07:43Z
+field-hockey,2026-27,regular,2026-10-21,Glenelg,River Hill,6,1,Glenelg,completed,,2A,West II,,,,,,,87,2026-10-22T13:42:03Z
+field-hockey,2026-27,regular,2026-10-21,Gov. Thomas Johnson,MD St. James,3,0,Gov. Thomas Johnson,completed,,4A,West I,,,,,,,12,2026-10-27T13:09:37Z
+field-hockey,2026-27,regular,2026-10-21,Hammond,Atholton,2,3,Atholton,completed,,1A,West II,,,,,,,115,2026-10-22T11:48:22Z
+field-hockey,2026-27,regular,2026-10-21,James Hubert Blake,Paint Branch,3,2,James Hubert Blake,completed,,4A,North II,,,,,,,162,2026-10-23T13:15:01Z
+field-hockey,2026-27,regular,2026-10-21,La Plata,North Point,6,0,La Plata,completed,,2A,South II,,,,,,,289,2026-10-22T13:15:09Z
+field-hockey,2026-27,regular,2026-10-21,Long Reach,Marriotts Ridge,1,3,Marriotts Ridge,completed,,2A,South I,,,,,,,251,2026-10-22T15:33:53Z
+field-hockey,2026-27,regular,2026-10-21,Mount Hebron,Howard,3,2,Mount Hebron,completed,,2A,West II,,,,,,,101,2026-10-22T13:57:50Z
+field-hockey,2026-27,regular,2026-10-21,North Caroline,Stephen Decatur,0,6,Stephen Decatur,completed,,2A,East II,,,,,,,417,2026-10-22T10:26:30Z
+field-hockey,2026-27,regular,2026-10-21,Oakland Mills,Reservoir,0,8,Reservoir,completed,,2A,South I,,,,,,,266,2026-10-22T12:52:26Z
+field-hockey,2026-27,regular,2026-10-21,Patterson Mill,Perryville,0,2,Perryville,completed,,1A,North II,,,,,,,205,2026-10-27T14:07:03Z
+field-hockey,2026-27,regular,2026-10-21,Pikesville,Baltimore City College,1,4,Baltimore City College,completed,,1A,North I,,,,,,,146,2026-10-22T10:05:11Z
+field-hockey,2026-27,regular,2026-10-21,Pocomoke,Kent Island,1,2,Kent Island,completed,,1A,East II,,,,,,,377,2026-10-22T12:07:19Z
+field-hockey,2026-27,regular,2026-10-21,Queen Anne's,Parkside,3,1,Queen Anne's,completed,,2A,East II,,,,,,,376,2026-10-22T23:57:19Z
+field-hockey,2026-27,regular,2026-10-21,Rockville,Sherwood,0,1,Sherwood,completed,,3A,West II,,,,,,,87,2026-10-22T13:25:19Z
+field-hockey,2026-27,regular,2026-10-21,Wheaton,Winston Churchill,,,Winston Churchill,completed,,4A,North II,,,,,,true,207,2026-10-23T14:54:06Z
+field-hockey,2026-27,regular,2026-10-22,Arundel,Severna Park,0,6,Severna Park,completed,,3A,East II,,,,,,,357,2026-10-23T13:40:30Z
+field-hockey,2026-27,regular,2026-10-22,Calvert,Northern-C,1,7,Northern-C,completed,,2A,East I,,,,,,,311,2026-10-27T14:32:42Z
+field-hockey,2026-27,regular,2026-10-22,Col. Zadok Magruder,Clarksburg,1,7,Clarksburg,completed,,3A,West II,,,,,,,71,2026-10-23T12:33:54Z
+field-hockey,2026-27,regular,2026-10-22,Crofton,Annapolis,2,1,Crofton,completed,,4A,East I,,,,,,,342,2026-10-23T11:19:18Z
+field-hockey,2026-27,regular,2026-10-22,Fallston,Bohemia Manor,2,0,Fallston,completed,,1A,North II,,,,,,,177,2026-10-27T13:39:02Z
+field-hockey,2026-27,regular,2026-10-22,Francis Scott Key,Hereford,1,2,Hereford,completed,,1A,West I,,,,,,true,27,2026-10-23T14:30:09Z
+field-hockey,2026-27,regular,2026-10-22,Frederick,Linganore,0,5,Linganore,completed,,3A,West I,,,,,,,12,2026-10-27T13:17:03Z
+field-hockey,2026-27,regular,2026-10-22,Glen Burnie,Severn Run,1,0,Glen Burnie,completed,,4A,North I,,,,,,,116,2026-10-26T14:14:14Z
+field-hockey,2026-27,regular,2026-10-22,Harford Tech,Havre de Grace,6,0,Harford Tech,completed,,1A,North II,,,,,,,191,2026-10-27T13:54:44Z
+field-hockey,2026-27,regular,2026-10-22,Liberty,South Carroll,5,0,Liberty,completed,,1A,West I,,,,,,,42,2026-10-27T13:35:30Z
+field-hockey,2026-27,regular,2026-10-22,Manchester Valley,Dulaney,3,0,Manchester Valley,completed,,2A,West I,,,,,,,57,2026-10-22T22:43:00Z
+field-hockey,2026-27,regular,2026-10-22,North County,Broadneck,0,9,Broadneck,completed,,4A,North I,,,,,,,131,2026-10-23T01:36:20Z
+field-hockey,2026-27,regular,2026-10-22,North East-C,North Harford,1,4,North Harford,completed,,1A,South I,,,,,,,252,2026-10-23T12:40:04Z
+field-hockey,2026-27,regular,2026-10-22,Northeast-AA,Meade,6,0,Northeast-AA,completed,,2A,North I,,,,,,,176,2026-10-23T11:49:35Z
+field-hockey,2026-27,regular,2026-10-22,Northwest,Quince Orchard,0,1,Quince Orchard,completed,,4A,West II,,,,,,,72,2026-10-23T03:43:34Z
+field-hockey,2026-27,regular,2026-10-22,Northwood,Paint Branch,0,2,Paint Branch,completed,,3A,West II,,,,,,,117,2026-10-24T01:42:58Z
+field-hockey,2026-27,regular,2026-10-22,Patapsco,MD-Catholic High,0,8,MD-Catholic High,completed,,2A,North I,,,,,,,160,2026-10-27T13:11:18Z
+field-hockey,2026-27,regular,2026-10-22,Patterson Mill,Bel Air,1,2,Bel Air,completed,,1A,North II,,,,,,,206,2026-10-27T13:54:06Z
+field-hockey,2026-27,regular,2026-10-22,Patuxent,MD - St. Mary's Ryken,3,0,Patuxent,completed,,1A,East I,,,,,,,342,2026-10-23T12:43:06Z
+field-hockey,2026-27,regular,2026-10-22,Poolesville,Walt Whitman,0,2,Walt Whitman,completed,,2A,West I,,,,,,,42,2026-10-22T23:53:34Z
+field-hockey,2026-27,regular,2026-10-22,Rising Sun,C. Milton Wright,1,4,C. Milton Wright,completed,,1A,South II,,,,,,,297,2026-10-23T12:55:17Z
+field-hockey,2026-27,regular,2026-10-22,Southern-AA,South River,1,6,South River,completed,,1A,East I,,,,,,,327,2026-10-23T01:21:32Z
+field-hockey,2026-27,regular,2026-10-22,Urbana,Bethesda-CC,3,0,Urbana,completed,,4A,West I,,,,,,,17,2026-10-23T00:45:10Z
+field-hockey,2026-27,regular,2026-10-23,Century,Chopticon,5,0,Century,completed,,1A,West I,,,,,,,11,2026-10-24T01:10:36Z
+field-hockey,2026-27,regular,2026-10-23,Chesapeake-AA,Severn Run,8,0,Chesapeake-AA,completed,,3A,East I,,,,,,,327,2026-10-27T14:04:17Z
+field-hockey,2026-27,regular,2026-10-23,Crisfield,Pocomoke,1,4,Pocomoke,completed,,1A,East II,,,,,,,357,2026-10-25T11:57:38Z
+field-hockey,2026-27,regular,2026-10-23,Damascus,Albert Einstein,3,0,Damascus,completed,,3A,North II,,,,,,,191,2026-10-25T14:01:51Z
+field-hockey,2026-27,regular,2026-10-23,Elkton,Perryville,0,2,Perryville,completed,,1A,South I,,,,,,,237,2026-10-27T13:42:02Z
+field-hockey,2026-27,regular,2026-10-23,Kent Island,Notre Dame Prep,0,2,Notre Dame Prep,completed,,2A,East I,,,,,,,327,2026-10-27T13:11:18Z
+field-hockey,2026-27,regular,2026-10-23,Middletown,Oakdale,2,1,Middletown,completed,,1A,West II,,,,,,,102,2026-10-26T12:40:41Z
+field-hockey,2026-27,regular,2026-10-23,Montgomery Blair,Springbrook,6,0,Montgomery Blair,completed,,4A,South II,,,,,,,297,2026-10-24T12:47:26Z
+field-hockey,2026-27,regular,2026-10-23,Patuxent,Calvert,9,0,Patuxent,completed,,1A,East I,,,,,,,340,2026-10-27T13:39:27Z
+field-hockey,2026-27,regular,2026-10-23,Richard Montgomery,Winston Churchill,0,6,Winston Churchill,completed,,4A,North II,,,,,,,192,2026-10-24T13:02:11Z
+field-hockey,2026-27,regular,2026-10-23,Westminster,Dulaney,2,0,Westminster,completed,,3A,North II,,,,,,,221,2026-10-23T21:59:43Z
+field-hockey,2026-27,regular,2026-10-23,Wilde Lake,Atholton,0,5,Atholton,completed,,2A,South I,,,,,,,282,2026-10-26T14:42:27Z
+field-hockey,2026-27,regular,2026-10-26,Francis Scott Key,Crofton,0,3,Crofton,completed,,1A,West I,,,,,,,26,2026-10-26T20:48:56Z
+field-hockey,2026-27,regular,2026-10-26,Hammond,Guilford Park,3,1,Hammond,completed,,1A,West II,,,,,,,117,2026-10-26T22:20:55Z
+field-hockey,2026-27,regular,2026-10-26,Kent County,St. Michael's,1,0,Kent County,completed,,1A,South I,,,,,,,266,2026-10-27T13:39:02Z
+field-hockey,2026-27,regular,2026-10-26,Mount Hebron,Oakland Mills,9,0,Mount Hebron,completed,,2A,West II,,,,,,,102,2026-10-27T13:14:33Z
+field-hockey,2026-27,regular,2026-10-26,Northern-C,Great Mills,1,3,Great Mills,completed,,2A,East I,,,,,,,357,2026-10-27T11:33:20Z
+field-hockey,2026-27,regular,2026-10-26,River Hill,Long Reach,0,3,Long Reach,completed,,2A,West II,,,,,,,117,2026-10-27T14:25:49Z
+field-hockey,2026-27,regular,2026-10-26,South Carroll,Centennial,2,0,South Carroll,completed,,1A,West I,,,,,,,57,2026-10-27T12:42:44Z
+field-hockey,2026-27,regular,2026-10-26,Sparrows Point,Northeast-AA,4,0,Sparrows Point,completed,,1A,North I,,,,,,,162,2026-10-27T11:33:25Z
+field-hockey,2026-27,regular,2026-10-26,Towson,Catonsville,5,0,Towson,completed,,3A,North I,,,,,,,147,2026-10-27T11:14:07Z
+field-hockey,2026-27,postseason,2026-10-29,Baltimore City College,Catonsville,0,3,Catonsville,completed,,3A North I,North I,Region SF,,1,4,KIPP - Baltimore,,92,2026-10-29T20:55:53Z
+field-hockey,2026-27,postseason,2026-10-29,Bel Air,North Harford,0,1,North Harford,completed,,2A North II,North II,Region SF,,2,3,Bel Air,,138,2026-10-30T09:44:08Z
+field-hockey,2026-27,postseason,2026-10-29,Bohemia Manor,Kent County,1,2,Kent County,completed,,1A South I,South I,Region SF,,1,4,Bohemia Manor,,182,2026-10-29T23:32:19Z
+field-hockey,2026-27,postseason,2026-10-29,Broadneck,Annapolis,3,0,Broadneck,completed,,4A East II,East II,Region SF,,2,3,Broadneck,,78,2026-10-30T00:28:16Z
+field-hockey,2026-27,postseason,2026-10-29,Catoctin,Hammond,13,0,Catoctin,completed,,1A West II,West II,Region SF,,2,3,Catoctin,,168,2026-10-29T22:49:22Z
+field-hockey,2026-27,postseason,2026-10-29,Clarksburg,Gov. Thomas Johnson,5,0,Clarksburg,completed,,4A West I,West I,Region SF,,2,3,Clarksburg,,43,2026-10-29T23:51:41Z
+field-hockey,2026-27,postseason,2026-10-29,Crofton,Severn Run,10,0,Crofton,completed,,4A East I,East I,Region SF,,2,3,Crofton,,73,2026-10-30T00:05:06Z
+field-hockey,2026-27,postseason,2026-10-29,Easton,North Caroline,12,0,Easton,completed,,2A East II,East II,Region SF,,1,4,Easton,,157,2026-10-29T22:27:18Z
+field-hockey,2026-27,postseason,2026-10-29,Elkton,North East-C,0,1,North East-C,completed,,1A South I,South I,Region SF,,2,3,Elkton,,183,2026-10-30T00:19:52Z
+field-hockey,2026-27,postseason,2026-10-29,Glenelg,Centennial,10,1,Glenelg,completed,,2A West II,West II,Region SF,,1,4,Glenelg,,127,2026-10-29T23:21:13Z
+field-hockey,2026-27,postseason,2026-10-29,James M. Bennett,Arundel,5,0,James M. Bennett,completed,,3A East II,East II,Region SF,,2,3,James M. Bennett,,118,2026-10-29T21:49:25Z
+field-hockey,2026-27,postseason,2026-10-29,Kent Island,Northern-C,8,0,Kent Island,completed,,2A East I,East I,Region SF,,2,3,Kent Island,,153,2026-10-29T22:25:44Z
+field-hockey,2026-27,postseason,2026-10-29,Leonardtown,North Point,18,0,Leonardtown,completed,,4A East II,East II,Region SF,,1,4,Leonardtown,,77,2026-10-29T22:46:32Z
+field-hockey,2026-27,postseason,2026-10-29,Liberty,Francis Scott Key,6,0,Liberty,completed,,1A West I,West I,Region SF,,1,4,Western Regional Field 5,,162,2026-10-29T20:45:58Z
+field-hockey,2026-27,postseason,2026-10-29,Linganore,Tuscarora,11,0,Linganore,completed,,3A West I,West I,Region SF,,1,4,Linganore,,82,2026-10-30T00:17:25Z
+field-hockey,2026-27,postseason,2026-10-29,Long Reach,Oakland Mills,12,0,Long Reach,completed,,2A South I,South I,Region SF,,1,4,Long Reach,,142,2026-10-29T23:09:09Z
+field-hockey,2026-27,postseason,2026-10-29,Manchester Valley,Poolesville,13,0,Manchester Valley,completed,,2A West I,West I,Region SF,,2,3,Coppermine 4 Seasons,,123,2026-10-30T12:50:50Z
+field-hockey,2026-27,postseason,2026-10-29,Marriotts Ridge,Guilford Park,9,0,Marriotts Ridge,completed,,3A South I,South I,Region SF,,1,4,Marriotts Ridge,,102,2026-10-29T22:46:55Z
+field-hockey,2026-27,postseason,2026-10-29,Middletown,Brunswick,6,1,Middletown,completed,,1A West II,West II,Region SF,,1,4,Middletown,,167,2026-10-29T23:21:39Z
+field-hockey,2026-27,postseason,2026-10-29,Montgomery Blair,Paint Branch,6,0,Montgomery Blair,completed,,4A South II,South II,Region SF,,1,4,Montgomery Blair,,67,2026-10-29T22:06:04Z
+field-hockey,2026-27,postseason,2026-10-29,Mount Hebron,River Hill,2,0,Mount Hebron,completed,,2A West II,West II,Region SF,,2,3,Mount Hebron,,128,2026-10-30T01:04:43Z
+field-hockey,2026-27,postseason,2026-10-29,Northeast-AA,Hereford,1,3,Hereford,completed,,2A North I,North I,Region SF,,2,3,Northeast-AA,,133,2026-10-29T23:14:53Z
+field-hockey,2026-27,postseason,2026-10-29,Oakdale,Frederick,4,1,Oakdale,completed,,3A West I,West I,Region SF,,2,3,Oakdale,,83,2026-10-29T23:33:48Z
+field-hockey,2026-27,postseason,2026-10-29,Patterson Mill,Harford Tech,4,0,Patterson Mill,completed,,1A North II,North II,Region SF,,2,3,Patterson Mill,,178,2026-10-30T00:41:36Z
+field-hockey,2026-27,postseason,2026-10-29,Queen Anne's,Parkside,4,1,Queen Anne's,completed,,2A East II,East II,Region SF,,2,3,Queen Anne's,,158,2026-10-29T21:28:37Z
+field-hockey,2026-27,postseason,2026-10-29,Reservoir,Atholton,2,1,Reservoir,completed,,3A South I,South I,Region SF,,2,3,Reservoir,,103,2026-10-29T22:11:01Z
+field-hockey,2026-27,postseason,2026-10-29,Richard Montgomery,John F. Kennedy,7,0,Richard Montgomery,completed,,4A North II,North II,Region SF,,2,3,Richard Montgomery,,58,2026-10-30T00:52:42Z
+field-hockey,2026-27,postseason,2026-10-29,Rockville,Northwood,3,0,Rockville,completed,,3A West II,West II,Region SF,,1,4,Rockville,,87,2026-10-30T01:04:44Z
+field-hockey,2026-27,postseason,2026-10-29,Seneca Valley,Northwest,3,2,Seneca Valley,completed,,4A West II,West II,Region SF,,2,3,Seneca Valley,,48,2026-10-29T23:25:05Z
+field-hockey,2026-27,postseason,2026-10-29,Severna Park,Meade,15,0,Severna Park,completed,,4A East I,East I,Region SF,,1,4,Severna Park,,72,2026-10-29T22:52:50Z
+field-hockey,2026-27,postseason,2026-10-29,South River,Stephen Decatur,3,0,South River,completed,,3A East II,East II,Region SF,,1,4,South River,,117,2026-10-29T23:19:27Z
+field-hockey,2026-27,postseason,2026-10-29,Towson,Franklin,11,2,Towson,completed,,3A North I,North I,Region SF,,2,3,Towson,,93,2026-10-29T22:21:43Z
+field-hockey,2026-27,postseason,2026-10-29,Walkersville,Winters Mill,5,0,Walkersville,completed,,2A West I,West I,Region SF,,1,4,Walkersville,,122,2026-10-29T22:34:04Z
+field-hockey,2026-27,postseason,2026-10-29,Walt Whitman,Bethesda-CC,1,2,Bethesda-CC,completed,,4A South I,South I,Region SF,,2,3,Walt Whitman,,63,2026-10-30T00:47:54Z
+field-hockey,2026-27,postseason,2026-10-29,Wilde Lake,Howard,0,5,Howard,completed,,2A South I,South I,Region SF,,2,3,Wilde Lake,,143,2026-10-29T22:51:22Z
+field-hockey,2026-27,postseason,2026-10-29,Winston Churchill,Walter Johnson,6,0,Winston Churchill,completed,,4A South I,South I,Region SF,,1,4,Winston Churchill,,62,2026-10-29T23:21:57Z
+field-hockey,2026-27,postseason,2026-10-30,Albert Einstein,Springbrook,5,0,Albert Einstein,completed,,4A South II,South II,Region SF,,2,3,Albert Einstein,,68,2026-10-30T22:51:10Z
+field-hockey,2026-27,postseason,2026-10-30,Crisfield,St. Michael's,4,0,Crisfield,completed,,1A East II,East II,Region SF,,2,3,Crisfield,,198,2026-10-30T23:49:01Z
+field-hockey,2026-27,postseason,2026-10-30,James Hubert Blake,Wheaton,8,0,James Hubert Blake,completed,,4A North II,North II,Region SF,,1,4,James Hubert Blake,,57,2026-10-30T21:17:14Z
+field-hockey,2026-27,postseason,2026-10-30,Pikesville,Carver A&T,7,5,Pikesville,completed,,1A North I,North I,Region SF,,2,3,Pikesville,,173,2026-10-30T23:22:01Z
+field-hockey,2026-27,postseason,2026-10-30,Quince Orchard,Gaithersburg,5,0,Quince Orchard,completed,,4A West II,West II,Region SF,,1,4,Quince Orchard,,47,2026-10-30T23:44:58Z
+field-hockey,2026-27,postseason,2026-10-30,Sherwood,Westminster,0,7,Westminster,completed,,3A North II,North II,Region SF,,2,3,Sherwood,,98,2026-10-30T23:05:49Z
+field-hockey,2026-27,postseason,2026-10-30,South Carroll,Century,3,2,South Carroll,completed,,1A West I,West I,Region SF,,2,3,South Carroll,,163,2026-10-30T21:44:01Z
+field-hockey,2026-27,postseason,2026-10-30,Thomas S. Wootton,Col. Zadok Magruder,10,0,Thomas S. Wootton,completed,,3A West II,West II,Region SF,,2,3,Thomas S. Wootton,,88,2026-10-30T23:00:45Z
+field-hockey,2026-27,postseason,2026-11-02,C. Milton Wright,North Harford,1,1,C. Milton Wright,completed,,2A North II,North II,Region Finals,,1,3,C. Milton Wright,,140,2026-11-03T15:09:08Z
+field-hockey,2026-27,postseason,2026-11-03,Chopticon,Great Mills,3,0,Chopticon,completed,,3A South II,South II,Region Finals,,1,2,Chopticon,,110,2026-11-03T22:13:30Z
+field-hockey,2026-27,postseason,2026-11-03,Dulaney,Glen Burnie,10,0,Dulaney,completed,,4A North I,North I,Region Finals,,1,2,AT County Home Park,,55,2026-11-03T21:14:46Z
+field-hockey,2026-27,postseason,2026-11-03,Glen Burnie,North County,1,0,Glen Burnie,completed,,4A North I,North I,Region SF,,2,3,Glen Burnie,,53,2026-10-29T22:56:02Z
+field-hockey,2026-27,postseason,2026-11-03,Glenelg,Mount Hebron,7,0,Glenelg,completed,,2A West II,West II,Region Finals,,1,2,glenelg hs,,130,2026-11-04T01:26:28Z
+field-hockey,2026-27,postseason,2026-11-03,Huntingtown,Kent Island,0,5,Kent Island,completed,,2A East I,East I,Region Finals,,1,2,Huntingtown,,155,2026-11-03T21:24:40Z
+field-hockey,2026-27,postseason,2026-11-03,Linganore,Oakdale,4,0,Linganore,completed,,3A West I,West I,Region Finals,,1,2,Linganore,,85,2026-11-03T23:53:00Z
+field-hockey,2026-27,postseason,2026-11-03,Middletown,Catoctin,5,1,Middletown,completed,,1A West II,West II,Region Finals,,1,2,Middletown,,170,2026-11-04T00:17:10Z
+field-hockey,2026-27,postseason,2026-11-03,Patuxent,Southern-AA,3,0,Patuxent,completed,,1A East I,East I,Region Finals,,1,2,Patuxent,,195,2026-11-04T00:21:43Z
+field-hockey,2026-27,postseason,2026-11-03,Urbana,Clarksburg,8,0,Urbana,completed,,4A West I,West I,Region Finals,,1,2,Urbana,,45,2026-11-04T00:17:22Z
+field-hockey,2026-27,postseason,2026-11-04,Chesapeake-AA,Edgewood,9,0,Chesapeake-AA,completed,,3A East I,East I,Region Finals,,1,2,Chesapeake-AA,,115,2026-11-05T02:57:32Z
+field-hockey,2026-27,postseason,2026-11-04,Damascus,Westminster,2,6,Westminster,completed,,3A North II,North II,Region Finals,,1,3,Damascus,,100,2026-11-05T00:18:43Z
+field-hockey,2026-27,postseason,2026-11-04,Eastern Tech,Hereford,0,4,Hereford,completed,,2A North I,North I,Region Finals,,1,3,Eastern Tech,,135,2026-11-04T22:06:24Z
+field-hockey,2026-27,postseason,2026-11-04,Easton,Queen Anne's,0,1,Queen Anne's,completed,,2A East II,East II,Region Finals,,1,2,Easton,,160,2026-11-04T22:04:43Z
+field-hockey,2026-27,postseason,2026-11-04,Fallston,Patterson Mill,4,0,Fallston,completed,,1A North II,North II,Region Finals,,1,2,Fallston,,180,2026-11-05T01:40:47Z
+field-hockey,2026-27,postseason,2026-11-04,James Hubert Blake,Richard Montgomery,1,7,Richard Montgomery,completed,,4A North II,North II,Region Finals,,1,2,James Hubert Blake,,60,2026-11-05T01:36:18Z
+field-hockey,2026-27,postseason,2026-11-04,Leonardtown,Broadneck,2,0,Leonardtown,completed,,4A East II,East II,Region Finals,,1,2,Leonardtown High School (Stadium Field),,80,2026-11-04T22:56:05Z
+field-hockey,2026-27,postseason,2026-11-04,Liberty,South Carroll,2,0,Liberty,completed,,1A West I,West I,Region Finals,,1,2,Western Regional Field 5,,165,2026-11-04T21:52:41Z
+field-hockey,2026-27,postseason,2026-11-04,Long Reach,Howard,4,0,Long Reach,completed,,2A South I,South I,Region Finals,,1,3,Long Reach,,145,2026-11-05T02:47:00Z
+field-hockey,2026-27,postseason,2026-11-04,Marriotts Ridge,Reservoir,1,2,Reservoir,completed,,3A South I,South I,Region Finals,,1,2,Marriotts Ridge,,105,2026-11-04T22:28:49Z
+field-hockey,2026-27,postseason,2026-11-04,Montgomery Blair,Albert Einstein,1,0,Montgomery Blair,completed,,4A South II,South II,Region Finals,,1,2,Montgomery Blair,,70,2026-11-05T00:07:32Z
+field-hockey,2026-27,postseason,2026-11-04,North East-C,Kent County,1,2,Kent County,completed,,1A South I,South I,Region Finals,,3,4,North East- C (Stadium Turf),,185,2026-11-05T02:38:22Z
+field-hockey,2026-27,postseason,2026-11-04,Perryville,Havre de Grace,8,0,Perryville,completed,,1A South II,South II,Region SF,,2,3,Perryville,,188,2026-10-29T20:54:52Z
+field-hockey,2026-27,postseason,2026-11-04,Pocomoke,Crisfield,2,1,Pocomoke,completed,,1A East II,East II,Region Finals,,1,2,Pocomoke High School,,200,2026-11-05T14:47:17Z
+field-hockey,2026-27,postseason,2026-11-04,Quince Orchard,Seneca Valley,3,0,Quince Orchard,completed,,4A West II,West II,Region Finals,,1,2,Quince Orchard HS,,50,2026-11-05T00:41:45Z
+field-hockey,2026-27,postseason,2026-11-04,Rising Sun,Perryville,4,2,Rising Sun,completed,,1A South II,South II,Region Finals,,1,2,Rising Sun,,190,2026-11-04T22:45:09Z
+field-hockey,2026-27,postseason,2026-11-04,Rockville,Thomas S. Wootton,1,2,Thomas S. Wootton,completed,,3A West II,West II,Region Finals,,1,2,Rockville HS,,90,2026-11-05T01:09:25Z
+field-hockey,2026-27,postseason,2026-11-04,Severna Park,Crofton,1,0,Severna Park,completed,,4A East I,East I,Region Finals,,1,2,Severna Park High School,,75,2026-11-04T23:22:10Z
+field-hockey,2026-27,postseason,2026-11-04,South River,James M. Bennett,6,0,South River,completed,,3A East II,East II,Region Finals,,1,2,South River,,120,2026-11-05T00:21:51Z
+field-hockey,2026-27,postseason,2026-11-04,Sparrows Point,Pikesville,6,0,Sparrows Point,completed,,1A North I,North I,Region Finals,,1,2,Sparrows Point,,175,2026-11-05T00:54:30Z
+field-hockey,2026-27,postseason,2026-11-04,Towson,Catonsville,8,1,Towson,completed,,3A North I,North I,Region Finals,,2,4,Towson HS Randy Dase Field,,95,2026-11-04T21:38:59Z
+field-hockey,2026-27,postseason,2026-11-04,Walkersville,Manchester Valley,0,5,Manchester Valley,completed,,2A West I,West I,Region Finals,,1,2,Walkersville,,125,2026-11-04T22:23:19Z
+field-hockey,2026-27,postseason,2026-11-04,Winston Churchill,Bethesda-CC,4,0,Winston Churchill,completed,,4A South I,South I,Region Finals,,1,3,Winston Churchill HS,,65,2026-11-05T00:17:56Z
+field-hockey,2026-27,postseason,2026-11-06,C. Milton Wright,La Plata,11,0,C. Milton Wright,completed,,2A,,State QF,,1,8,C. Milton Wright,,21,2026-11-07T01:41:36Z
+field-hockey,2026-27,postseason,2026-11-06,Fallston,Rising Sun,1,0,Fallston,completed,,1A,,State QF,,3,6,Fallston High School,,33,2026-11-07T02:34:45Z
+field-hockey,2026-27,postseason,2026-11-06,Glenelg,Long Reach,5,1,Glenelg,completed,,2A,,State QF,,3,6,Glenelg HS,,23,2026-11-07T14:29:16Z
+field-hockey,2026-27,postseason,2026-11-06,Leonardtown,Quince Orchard,5,0,Leonardtown,completed,,4A,,State QF,,2,7,Leonardtown High School (Stadium Field),,2,2026-11-07T02:26:19Z
+field-hockey,2026-27,postseason,2026-11-06,Liberty,Kent County,8,0,Liberty,completed,,1A,,State QF,,1,8,Western Regional Field 5,,31,2026-11-07T02:34:45Z
+field-hockey,2026-27,postseason,2026-11-06,Linganore,Towson,5,0,Linganore,completed,,3A,,State QF,,2,7,Linganore,,12,2026-11-07T00:17:43Z
+field-hockey,2026-27,postseason,2026-11-06,Manchester Valley,Hereford,4,0,Manchester Valley,completed,,2A,,State QF,,2,7,Coppermine 4 Seasons,,22,2026-11-06T22:45:34Z
+field-hockey,2026-27,postseason,2026-11-06,Middletown,Pocomoke,1,0,Middletown,completed,,1A,,State QF,,4,5,Middletown HS,,34,2026-11-07T02:34:45Z
+field-hockey,2026-27,postseason,2026-11-06,Severna Park,Montgomery Blair,7,0,Severna Park,completed,,4A,,State QF,,4,5,Severna Park,,4,2026-11-07T02:26:19Z
+field-hockey,2026-27,postseason,2026-11-06,South River,Westminster,3,1,South River,completed,,3A,,State QF,,1,8,South River,,11,2026-11-07T01:04:57Z
+field-hockey,2026-27,postseason,2026-11-06,Thomas S. Wootton,Reservoir,0,3,Reservoir,completed,,3A,,State QF,,4,5,Thomas S. Wootton High School,,14,2026-11-07T00:52:30Z
+field-hockey,2026-27,postseason,2026-11-06,Urbana,Richard Montgomery,5,0,Urbana,completed,,4A,,State QF,,1,8,Urbana High School,,1,2026-11-07T02:26:19Z
+field-hockey,2026-27,postseason,2026-11-06,Winston Churchill,Dulaney,3,2,Winston Churchill,completed,,4A,,State QF,,3,6,Northwood HS,,3,2026-11-07T02:26:19Z
+field-hockey,2026-27,postseason,2026-11-07,Chesapeake-AA,Chopticon,1,0,Chesapeake-AA,completed,,3A,,State QF,,3,6,CHS stadium,,13,2026-11-07T21:09:00Z
+field-hockey,2026-27,postseason,2026-11-07,Kent Island,Queen Anne's,0,1,Queen Anne's,completed,,2A,,State QF,,4,5,Kent Island High School,,24,2026-11-08T01:22:37Z
+field-hockey,2026-27,postseason,2026-11-09,Patuxent,Sparrows Point,4,0,Patuxent,completed,,1A,,State QF,,2,7,Patuxent HS,,32,2026-11-09T23:39:25Z
+field-hockey,2026-27,postseason,2026-11-11,C. Milton Wright,Queen Anne's,0,1,Queen Anne's,completed,,2A,,State SF,,1,5,Glen Burnie,,26,2026-11-11T23:38:15Z
+field-hockey,2026-27,postseason,2026-11-11,Linganore,Chesapeake-AA,3,0,Linganore,completed,,3A,,State SF,,2,3,Crofton,,17,2026-11-11T23:38:36Z
+field-hockey,2026-27,postseason,2026-11-11,Manchester Valley,Glenelg,2,1,Manchester Valley,completed,,2A,,State SF,,2,3,Glen Burnie,,27,2026-11-12T01:39:15Z
+field-hockey,2026-27,postseason,2026-11-11,South River,Reservoir,5,1,South River,completed,,3A,,State SF,,1,5,Crofton,,16,2026-11-12T01:39:15Z
+field-hockey,2026-27,postseason,2026-11-12,Leonardtown,Winston Churchill,3,0,Leonardtown,completed,,4A,,State SF,,2,3,Crofton,,7,2026-11-12T23:32:04Z
+field-hockey,2026-27,postseason,2026-11-12,Liberty,Middletown,5,0,Liberty,completed,,1A,,State SF,,1,4,Glen Burnie,,36,2026-11-12T23:32:04Z
+field-hockey,2026-27,postseason,2026-11-12,Patuxent,Fallston,2,3,Fallston,completed,,1A,,State SF,,2,3,Glen Burnie,,37,2026-11-13T01:38:18Z
+field-hockey,2026-27,postseason,2026-11-12,Urbana,Severna Park,0,1,Severna Park,completed,,4A,,State SF,,1,4,Crofton,,6,2026-11-13T01:37:48Z
+field-hockey,2026-27,postseason,2026-11-14,Leonardtown,Severna Park,1,2,Severna Park,completed,,4A,,State Finals,,2,4,Paint Branch HS,,9,2026-11-14T17:57:09Z
+field-hockey,2026-27,postseason,2026-11-14,Liberty,Fallston,3,1,Liberty,completed,,1A,,State Finals,,1,3,Paint Branch HS,,39,2026-11-14T21:46:55Z
+field-hockey,2026-27,postseason,2026-11-14,Manchester Valley,Queen Anne's,2,0,Manchester Valley,completed,,2A,,State Finals,,2,5,Paint Branch HS,,29,2026-11-14T21:46:35Z
+field-hockey,2026-27,postseason,2026-11-14,South River,Linganore,3,1,South River,completed,,3A,,State Finals,,1,2,Paint Branch HS,,19,2026-11-19T18:35:20Z

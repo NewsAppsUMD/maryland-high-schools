@@ -1,0 +1,1297 @@
+sport,school_year,stage,game_date,home_team,away_team,home_score,away_score,winner,status,result_note,classification,region,round,week,home_seed,away_seed,game_site,mismatch,source_row,modified_at
+girls-soccer,2026-27,regular,,River Hill,North Point,1,0,River Hill,completed,,2A,West II,,,,,,,134,2026-10-22T09:39:16Z
+girls-soccer,2026-27,regular,2026-09-04,Aberdeen,Edgewood,1,0,Aberdeen,completed,,3A,North I,,,,,,,226,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-04,Bohemia Manor,Kennett-PA,0,2,Kennett-PA,completed,,1A,East I,,,,,,,466,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-04,Calvert,MD- Archbishop Spalding,1,3,MD- Archbishop Spalding,completed,,2A,South II,,,,,,,421,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-04,Duval,Potomac,0,0,,completed,Cancelled,4A,South II,,,,,,,496,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-04,Eastern Tech,Private- Concordia Prep,1,0,Eastern Tech,completed,,2A,North II,,,,,,,286,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-04,Glenelg,River Hill,2,0,Glenelg,completed,,2A,West I,,,,,,,16,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-04,Hammond,Atholton,0,5,Atholton,completed,,2A,West II,,,,,,,136,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-04,Harford Tech,North East-C,7,1,Harford Tech,completed,,1A,North I,,,,,,,196,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-04,Joppatowne,Elkton,0,7,Elkton,completed,,1A,North I,,,,,,,226,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-04,Kent County,Cambridge-South Dorchester,0,10,Cambridge-South Dorchester,completed,,1A,East I,,,,,,,496,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-04,Mardela,Snow Hill,1,3,Snow Hill,completed,,1A,East II,,,,,,,541,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-04,Northern-C,Chopticon,6,0,Northern-C,completed,,3A,South II,,,,,,,436,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-04,Overlea,MD- Mount Carmel,1,10,MD- Mount Carmel,completed,,3A,North I,,,,,,,196,2026-10-21T20:10:21Z
+girls-soccer,2026-27,regular,2026-09-04,Parkside,James M. Bennett,0,5,James M. Bennett,completed,,2A,East II,,,,,,,646,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-04,Perryville,Bel Air,1,2,Bel Air,completed,,1A,East I,,,,,,,481,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-04,Rockville,Walter Johnson,0,6,Walter Johnson,completed,,3A,West II,,,,,,,136,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-04,Sherwood,Clarksburg,7,1,Sherwood,completed,,3A,South I,,,,,,true,406,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-04,Southern-AA,Huntingtown,,,Huntingtown,completed,,2A,West II,,,,,,true,91,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-04,Wicomico,Stephen Decatur,0,8,Stephen Decatur,completed,,2A,East II,,,,,,,661,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-04,Wilde Lake,Guilford Park,5,1,Wilde Lake,completed,,2A,West II,,,,,,,151,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-04,Winston Churchill,Richard Montgomery,5,1,Winston Churchill,completed,,4A,West II,,,,,,,166,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-05,Allegany,Brunswick,3,0,Allegany,completed,,1A,West I,,,,,,,13,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-09-05,Allegany,Francis Scott Key,7,1,Allegany,completed,,1A,West I,,,,,,,14,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-09-05,Arundel,Dulaney,2,2,,completed,Tie,3A,East II,,,,,,,613,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-05,Arundel,North Point,4,0,Arundel,completed,,3A,East II,,,,,,,614,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-05,Atholton,Montgomery Blair,1,0,Atholton,completed,,3A,South I,,,,,,,358,2026-10-21T20:10:21Z
+girls-soccer,2026-27,regular,2026-09-05,Atholton,Northern-C,1,4,Northern-C,completed,,3A,South I,,,,,,,359,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-05,Broadneck,Bowie,,,Broadneck,completed,,4A,East II,,,,,,true,644,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-05,Brunswick,Francis Scott Key,,,,scheduled,,1A,West II,,,,,,,104,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-05,C. Milton Wright,MD Maryvale,0,5,MD Maryvale,completed,,2A,East I,,,,,,,553,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-05,Catonsville,Marriotts Ridge,2,0,Catonsville,completed,,3A,North II,,,,,,,283,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-05,Catonsville,Southern-AA,5,0,Catonsville,completed,,3A,North II,,,,,,,284,2026-10-21T20:10:21Z
+girls-soccer,2026-27,regular,2026-09-05,Century,C. Milton Wright,0,0,,completed,Tie,2A,West I,,,,,,,13,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-05,Century,Fallston,0,1,Fallston,completed,,2A,West I,,,,,,,14,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-05,Fort Hill,Boonsboro,6,0,Fort Hill,completed,,1A,West I,,,,,,,28,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-09-05,Fort Hill,Mountain Ridge,1,6,Mountain Ridge,completed,,1A,West I,,,,,,,29,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-09-05,Havre de Grace,Glen Burnie,4,0,Havre de Grace,completed,,1A,North I,,,,,,,223,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-05,Havre de Grace,Sparrows Point,1,9,Sparrows Point,completed,,1A,North I,,,,,,true,224,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-05,Hereford,Glenelg,0,2,Glenelg,completed,,2A,North I,,,,,,,238,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-05,Hereford,South Carroll,0,2,,completed,Forfeit-Loss,2A,North I,,,,,,,239,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-05,Howard,Broadneck,0,3,Broadneck,completed,,3A,North II,,,,,,,328,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-05,Howard,South River,0,1,South River,completed,,3A,North II,,,,,,,329,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-05,La Plata,Marriotts Ridge,1,1,,completed,Tie,2A,South II,,,,,,,463,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-05,La Plata,Southern-AA,1,1,,completed,Tie,2A,South II,,,,,,,464,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-05,Marriotts Ridge,South River,0,1,South River,completed,,3A,North II,,,,,,,344,2026-10-21T22:00:53Z
+girls-soccer,2026-27,regular,2026-09-05,Mountain Ridge,Boonsboro,5,1,Mountain Ridge,completed,,1A,West I,,,,,,,43,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-05,North Point,River Hill,0,1,River Hill,completed,,4A,East II,,,,,,,658,2026-10-21T20:08:21Z
+girls-soccer,2026-27,regular,2026-09-05,Northern-C,Montgomery Blair,2,3,Montgomery Blair,completed,,3A,South II,,,,,,,449,2026-10-21T20:10:21Z
+girls-soccer,2026-27,regular,2026-09-05,Northern-G,WV-Petersburg,10,1,Northern-G,completed,,1A,West I,,,,,,,46,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-05,River Hill,Dulaney,2,3,Dulaney,completed,,2A,West II,,,,,,,133,2026-10-22T09:39:16Z
+girls-soccer,2026-27,regular,2026-09-05,South River,Bowie,8,0,South River,completed,,3A,East II,,,,,,,658,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-05,Southern-G,WV-Elkins,6,1,Southern-G,completed,,1A,West I,,,,,,,61,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-05,Winters Mill,Glen Burnie,6,0,Winters Mill,completed,,2A,North I,,,,,,,253,2026-10-23T17:29:13Z
+girls-soccer,2026-27,regular,2026-09-05,Winters Mill,Sparrows Point,0,1,Sparrows Point,completed,,2A,North I,,,,,,,254,2026-10-23T17:29:13Z
+girls-soccer,2026-27,regular,2026-09-08,Allegany,Fort Hill,8,0,Allegany,completed,,1A,West I,,,,,,,1,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-09-08,Arundel,Annapolis,9,1,Arundel,completed,,3A,East II,,,,,,,601,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-08,Baltimore Polytechnic,Park,4,0,Baltimore Polytechnic,completed,,3A,East I,,,,,,,556,2026-10-21T20:10:21Z
+girls-soccer,2026-27,regular,2026-09-08,Bel Air,North Harford,,,Bel Air,completed,,2A,East I,,,,,,true,557,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-08,Boonsboro,North Hagerstown,1,4,North Hagerstown,completed,,1A,West II,,,,,,,121,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-08,Brunswick,Frederick,5,0,Brunswick,completed,,1A,West II,,,,,,,91,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-08,C. Milton Wright,MD-John Carroll,2,3,MD-John Carroll,completed,,2A,East I,,,,,,,541,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-08,Calvert,North Point,1,0,Calvert,completed,,2A,South II,,,,,,,422,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-08,Carver A&T,Hereford,0,5,Hereford,completed,,1A,South I,,,,,,,361,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-08,Catoctin,South Hagerstown,13,1,Catoctin,completed,,1A,West II,,,,,,,106,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-08,Century,Thomas S. Wootton,5,1,Century,completed,,2A,West I,,,,,,,1,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-08,Col. Zadok Magruder,Seneca Valley,6,0,Col. Zadok Magruder,completed,,3A,West II,,,,,,,91,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-08,Colonel Richardson,Snow Hill,0,5,Snow Hill,completed,,1A,East I,,,,,,,451,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-08,Crossland,Dr. Henry A. Wise,0,8,Dr. Henry A. Wise,completed,,2A,South I,,,,,,,346,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-08,Damascus,Rockville,1,2,Rockville,completed,,3A,West II,,,,,,,106,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-08,Easton,James M. Bennett,0,4,James M. Bennett,completed,,2A,East II,,,,,,,631,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-08,Eleanor Roosevelt,Seton,0,3,Seton,completed,,4A,South I,,,,,,,436,2026-10-21T20:08:21Z
+girls-soccer,2026-27,regular,2026-09-08,Elkton,PA - Kennett,5,1,Elkton,completed,,2A,East I,,,,,,,497,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-08,Fallston,Perry Hall,3,2,Fallston,completed,,2A,North II,,,,,,,316,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-08,Franklin,Parkville,8,0,Franklin,completed,,3A,North II,,,,,,,286,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-08,Glen Burnie,North County,0,1,North County,completed,,4A,East I,,,,,,,556,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-08,Havre de Grace,Rising Sun,0,2,Rising Sun,completed,,1A,North I,,,,,,,211,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-08,Henry E. Lackey,McDonough,0,13,McDonough,completed,,1A,South II,,,,,,,421,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-08,Joppatowne,Woodlawn,8,0,Joppatowne,completed,,1A,North I,,,,,,,227,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-08,Kent Island,Wicomico,8,0,Kent Island,completed,,2A,East II,,,,,,,601,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-08,La Plata,Chopticon,4,1,La Plata,completed,,2A,South II,,,,,,true,451,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-08,Lansdowne,Milford Mill Academy,11,2,Lansdowne,completed,,2A,North I,,,,,,,211,2026-10-26T11:31:28Z
+girls-soccer,2026-27,regular,2026-09-08,Liberty,Walkersville,3,0,Liberty,completed,,1A,North II,,,,,,,286,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-08,Loch Raven,Chesapeake-B,12,0,Loch Raven,completed,,1A,North I,,,,,,,181,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-08,Manchester Valley,Linganore,3,0,Manchester Valley,completed,,2A,North I,,,,,,,181,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-08,Mardela,Cambridge-South Dorchester,0,1,Cambridge-South Dorchester,completed,,1A,East II,,,,,,,542,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-08,North Caroline,Parkside,0,8,Parkside,completed,,2A,East II,,,,,,,586,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-08,Northern-C,Leonardtown,0,3,Leonardtown,completed,,3A,South II,,,,,,,437,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-08,Northwest,Bethesda-CC,0,4,Bethesda-CC,completed,,4A,West I,,,,,,,31,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-08,Northwood,Paint Branch,,,Paint Branch,completed,,3A,West II,,,,,,true,121,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-08,Owings Mills,Patapsco,0,8,Patapsco,completed,,2A,North I,,,,,,,196,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-08,Oxon Hill,Charles H. Flowers,2,1,Oxon Hill,completed,,3A,South II,,,,,,,466,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-08,Patuxent,St. Charles,9,1,Patuxent,completed,,1A,South II,,,,,,,391,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-08,Pikesville,Western Tech,3,0,Pikesville,completed,,1A,South I,,,,,,,346,2026-10-26T13:44:51Z
+girls-soccer,2026-27,regular,2026-09-08,Queen Anne's,Stephen Decatur,1,1,,completed,Tie,2A,East II,,,,,,,616,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-08,Quince Orchard,Wheaton,8,0,Quince Orchard,completed,,4A,West II,,,,,,,121,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-08,Severn Run,St. Timothys,5,0,Severn Run,completed,,4A,East I,,,,,,,541,2026-10-21T20:08:21Z
+girls-soccer,2026-27,regular,2026-09-08,Smithsburg,Francis Scott Key,8,0,Smithsburg,completed,,1A,West II,,,,,,,151,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-08,Sparrows Point,St. Mary's,0,0,,completed,Tie,2A,North II,,,,,,,301,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-08,Urbana,Winston Churchill,2,6,Winston Churchill,completed,,4A,West I,,,,,,,61,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-08,Walt Whitman,DC- Georgetown Visitation,0,2,DC- Georgetown Visitation,completed,,4A,West II,,,,,,,136,2026-10-21T20:08:21Z
+girls-soccer,2026-27,regular,2026-09-08,Watkins Mill,Gaithersburg,1,8,Gaithersburg,completed,,3A,West II,,,,,,,166,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-08,Westlake,Great Mills,1,9,Great Mills,completed,,2A,South II,,,,,,,482,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-08,Westminster,Gov. Thomas Johnson,5,0,Westminster,completed,,3A,West I,,,,,,,16,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-08,Wilde Lake,Centennial,0,1,Centennial,completed,,2A,West II,,,,,,,152,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-08,Winters Mill,Severna Park,1,2,Severna Park,completed,,2A,North I,,,,,,,241,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-09,Albert Einstein,James Hubert Blake,4,1,Albert Einstein,completed,,4A,North II,,,,,,,271,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-09,Catonsville,Crofton,3,2,Catonsville,completed,,3A,North II,,,,,,,271,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-09,Clarksburg,Montgomery Blair,0,6,Montgomery Blair,completed,,4A,West I,,,,,,,2,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-09,Digital Harbor,Patterson,0,1,Patterson,completed,,3A,East I,,,,,,,571,2026-10-26T14:00:07Z
+girls-soccer,2026-27,regular,2026-09-09,Dulaney,MD-Catholic High,0,1,MD-Catholic High,completed,,4A,North I,,,,,,,241,2026-10-21T20:08:21Z
+girls-soccer,2026-27,regular,2026-09-09,Eastern Tech,Private- Bryn Mawr,3,1,Eastern Tech,completed,,2A,North II,,,,,,,287,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-09,Glenelg,Atholton,1,1,,completed,Tie,2A,West I,,,,,,,17,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-09,Mountain Ridge,Clear Spring,10,0,Mountain Ridge,completed,,1A,West I,,,,,,,31,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-09,National Academy Foundation (NAF),Edmondson-Westside,9,0,National Academy Foundation (NAF),completed,,1A,North II,,,,,,,256,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-09,Paul Laurence Dunbar,Baltimore City College,0,9,Baltimore City College,completed,,2A,North II,,,,,,true,256,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-09,Poolesville,Springbrook,11,0,Poolesville,completed,,2A,West I,,,,,,,76,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-09,Sherwood,Richard Montgomery,1,3,Richard Montgomery,completed,,3A,South I,,,,,,,407,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-09,South Carroll,Northeast-AA,3,0,South Carroll,completed,,1A,West II,,,,,,,136,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-09,Southern-AA,Old Mill,3,2,Southern-AA,completed,,2A,West II,,,,,,,92,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-09,Western-B,Benjamin Franklin,,,,scheduled,Cancelled,4A,East I,,,,,,,601,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-10,Bohemia Manor,North East-C,1,8,North East-C,completed,,1A,East I,,,,,,,468,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-10,Boonsboro,Francis Scott Key,2,0,Boonsboro,completed,,1A,West II,,,,,,,122,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-10,Brunswick,Tuscarora,2,1,Brunswick,completed,,1A,West II,,,,,,,92,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-10,CMIT - North,Gwynn Park,7,0,CMIT - North,completed,,1A,South I,,,,,,,316,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-10,Calvert,St. Charles,10,1,Calvert,completed,,2A,South II,,,,,,true,423,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-10,Century,MD- Roland Park,2,2,,completed,Tie,2A,West I,,,,,,,2,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-10,Charles H. Flowers,Suitland,10,0,Charles H. Flowers,completed,,4A,South II,,,,,,,467,2026-10-26T12:16:15Z
+girls-soccer,2026-27,regular,2026-09-10,Col. Zadok Magruder,Walter Johnson,0,2,Walter Johnson,completed,,3A,West II,,,,,,,92,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-10,College Park Academy,Surrattsville,9,4,College Park Academy,completed,,1A,South I,,,,,,,332,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-10,Colonel Richardson,Cambridge-South Dorchester,5,2,Colonel Richardson,completed,,1A,East I,,,,,,,452,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-10,Crisfield,Snow Hill,0,10,Snow Hill,completed,,1A,East II,,,,,,,526,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-10,Crossland,Potomac,,,,scheduled,Cancelled,2A,South I,,,,,,,347,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-10,Damascus,Thomas S. Wootton,1,4,Thomas S. Wootton,completed,,3A,West II,,,,,,,107,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-10,Dr. Henry A. Wise,Parkdale,3,2,Dr. Henry A. Wise,completed,,4A,South II,,,,,,,482,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-10,Dulaney,MD-St. Timothy's,5,2,Dulaney,completed,,4A,North I,,,,,,,242,2026-10-21T20:08:21Z
+girls-soccer,2026-27,regular,2026-09-10,Dundalk,Kenwood,0,5,Kenwood,completed,,4A,North I,,,,,,,181,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-10,Eleanor Roosevelt,Bowie,3,1,Eleanor Roosevelt,completed,,4A,South I,,,,,,,437,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-10,Elkton,Rising Sun,0,2,Rising Sun,completed,,2A,East I,,,,,,,498,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-10,Fairmont Heights,Oxon Hill,0,8,Oxon Hill,completed,,2A,South I,,,,,,,361,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-10,Fallston,Bel Air,,,Bel Air,completed,,2A,North II,,,,,,true,317,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-10,Guilford Park,Reservoir,1,6,Reservoir,completed,,3A,South I,,,,,,,362,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-10,Hammond,Oakland Mills,0,0,,completed,Tie,2A,West II,,,,,,,137,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-10,Havre de Grace,C. Milton Wright,1,2,C. Milton Wright,completed,,1A,North I,,,,,,,212,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-10,Henry E. Lackey,Huntingtown,0,11,Huntingtown,completed,,1A,South II,,,,,,,422,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-10,High Point,Northwestern,,,Northwestern,completed,,4A,South I,,,,,,true,391,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-10,International HS at Langley Park,Friendly,0,5,Friendly,completed,,1A,South II,,,,,,,436,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-10,International HS at Largo,Frederick Douglass-PG,3,4,Frederick Douglass-PG,completed,,1A,South II,,,,,,,406,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-10,Joppatowne,Aberdeen,0,1,Aberdeen,completed,,1A,North I,,,,,,,228,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-10,Kent County,North Dorchester,6,3,Kent County,completed,,1A,East I,,,,,,,497,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-10,La Plata,Leonardtown,1,4,Leonardtown,completed,,2A,South II,,,,,,,452,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-10,Largo,Central,,,,scheduled,Cancelled,3A,South I,,,,,,,421,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-10,Laurel,Bladensburg,0,2,Bladensburg,completed,,4A,South I,,,,,,,406,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-10,Liberty,Great Mills,10,2,Liberty,completed,,1A,North II,,,,,,,287,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-10,Loch Raven,MD - Park School,1,9,MD - Park School,completed,,1A,North I,,,,,,,182,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-10,Middletown,Catonsville,0,3,Catonsville,completed,,2A,West I,,,,,,,31,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-10,North Caroline,Easton,0,2,Easton,completed,,2A,East II,,,,,,,587,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-10,Northwest,Quince Orchard,0,4,Quince Orchard,completed,,4A,West I,,,,,,,32,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-10,Northwood,Watkins Mill,5,1,Northwood,completed,,3A,West II,,,,,,,122,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-10,Oakdale,MD - John Carroll,0,3,MD - John Carroll,completed,,3A,West I,,,,,,,46,2026-10-21T20:32:27Z
+girls-soccer,2026-27,regular,2026-09-10,Parkside,Stephen Decatur,0,6,Stephen Decatur,completed,,2A,East II,,,,,,,648,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-10,Patuxent,Chopticon,2,7,Chopticon,completed,,1A,South II,,,,,,,392,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-10,Smithsburg,Gov. Thomas Johnson,5,0,Smithsburg,completed,,1A,West II,,,,,,,152,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-10,Sparrows Point,Severn Run,3,1,Sparrows Point,completed,,2A,North II,,,,,,,302,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-10,Walkersville,Linganore,0,1,Linganore,completed,,2A,West I,,,,,,,47,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-10,Western Tech,Woodlawn,9,1,Western Tech,completed,,1A,South I,,,,,,,376,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-10,Westminster,Urbana,3,2,Westminster,completed,,3A,West I,,,,,,,17,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-10,Wheaton,Paint Branch,0,1,Paint Branch,completed,,4A,North II,,,,,,,332,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-10,Wicomico,James M. Bennett,0,8,James M. Bennett,completed,,2A,East II,,,,,,,663,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-11,Arundel,MD- Severn School,7,1,Arundel,completed,,3A,East II,,,,,,,602,2026-10-21T20:10:21Z
+girls-soccer,2026-27,regular,2026-09-11,Baltimore Polytechnic,Mount De Sales,2,4,Mount De Sales,completed,,3A,East I,,,,,,,557,2026-10-21T20:10:21Z
+girls-soccer,2026-27,regular,2026-09-11,Crisfield,Mardela,0,8,Mardela,completed,,1A,East II,,,,,,,527,2026-10-22T16:22:56Z
+girls-soccer,2026-27,regular,2026-09-11,Crofton,Notre Dame Prep,1,4,Notre Dame Prep,completed,,4A,East II,,,,,,,677,2026-10-21T20:08:21Z
+girls-soccer,2026-27,regular,2026-09-11,Glenelg,Wilde Lake,7,0,Glenelg,completed,,2A,West I,,,,,,,18,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-11,James Hubert Blake,Montgomery Blair,0,8,Montgomery Blair,completed,,4A,North II,,,,,,,287,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-11,Long Reach,Marriotts Ridge,1,0,Long Reach,completed,,2A,West II,,,,,,,106,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-11,McDonough,North Point,0,1,North Point,completed,,2A,South II,,,,,,,467,2026-12-07T18:38:21Z
+girls-soccer,2026-27,regular,2026-09-11,Mount Hebron,Howard,0,0,,completed,Tie,2A,West II,,,,,,,166,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-11,Northeast-AA,MD-St Marys,1,1,,completed,Tie,3A,East I,,,,,,,527,2026-10-21T20:10:21Z
+girls-soccer,2026-27,regular,2026-09-11,River Hill,Hammond,4,0,River Hill,completed,,2A,West II,,,,,,,122,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-11,Seneca Valley,John F. Kennedy,6,0,Seneca Valley,completed,,4A,West I,,,,,,,47,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-12,Fort Hill,WV- Hampshire,4,3,Fort Hill,completed,,1A,West I,,,,,,,17,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-09-12,Northern-G,North Hagerstown,,,,scheduled,Cancelled,1A,West I,,,,,,,59,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-14,Allegany,WV - Jefferson,1,1,,completed,Tie,1A,West I,,,,,,,2,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-09-14,Bladensburg,Bowie,0,2,Bowie,completed,,4A,South II,,,,,,,452,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-14,CMIT - North,Frederick Douglass-PG,6,1,CMIT - North,completed,,1A,South I,,,,,,,317,2026-10-22T16:39:34Z
+girls-soccer,2026-27,regular,2026-09-14,College Park Academy,International HS at Langley Park,9,0,College Park Academy,completed,,1A,South I,,,,,,,333,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-14,Crossland,Gwynn Park,1,4,Gwynn Park,completed,,2A,South I,,,,,,,348,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-14,Dr. Henry A. Wise,Duval,5,1,Dr. Henry A. Wise,completed,,4A,South II,,,,,,,483,2026-10-26T12:12:39Z
+girls-soccer,2026-27,regular,2026-09-14,Friendly,Fairmont Heights,0,1,Fairmont Heights,completed,,2A,South I,,,,,,,332,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-14,Gaithersburg,James Hubert Blake,5,1,Gaithersburg,completed,,4A,West II,,,,,,,107,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-14,Harford Tech,C. Milton Wright,1,0,Harford Tech,completed,,1A,North I,,,,,,,197,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-14,High Point,Charles H. Flowers,0,8,Charles H. Flowers,completed,,4A,South I,,,,,,,392,2026-11-02T02:43:19Z
+girls-soccer,2026-27,regular,2026-09-14,Joppatowne,Bel Air,0,9,Bel Air,completed,,1A,North I,,,,,,,229,2026-10-22T16:40:46Z
+girls-soccer,2026-27,regular,2026-09-14,La Plata,Oxon Hill,7,1,La Plata,completed,,2A,South II,,,,,,true,453,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-14,Laurel,Northwestern,2,1,Laurel,completed,,4A,South I,,,,,,,407,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-14,Loch Raven,MD - Catholic High,0,1,MD - Catholic High,completed,,1A,North I,,,,,,,183,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-14,Manchester Valley,Mount De Sales Academy,3,0,Manchester Valley,completed,,2A,North I,,,,,,,182,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-14,Northwest,Seneca Valley,3,0,Northwest,completed,,4A,West I,,,,,,,33,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-14,Northwood,Rockville,3,4,Rockville,completed,,3A,West II,,,,,,,123,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-14,Overlea,Kenwood,,,Kenwood,completed,,3A,North I,,,,,,true,197,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-14,Parkdale,Suitland,6,0,Parkdale,completed,,4A,South II,,,,,,,512,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-14,Paul Laurence Dunbar,Western-B,1,4,Western-B,completed,,2A,North II,,,,,,true,257,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-14,Quince Orchard,Winston Churchill,1,3,Winston Churchill,completed,,4A,West II,,,,,,,123,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-14,Richard Montgomery,John F. Kennedy,13,0,Richard Montgomery,completed,,4A,North II,,,,,,,303,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-14,Surrattsville,Largo,4,2,Surrattsville,completed,,2A,South I,,,,,,,407,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-14,Thomas S. Wootton,Bethesda-CC,0,1,Bethesda-CC,completed,,3A,West II,,,,,,,153,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-14,Towson,Notre Dame Prep,1,2,Notre Dame Prep,completed,,3A,North I,,,,,,,256,2026-10-21T20:10:21Z
+girls-soccer,2026-27,regular,2026-09-14,Walt Whitman,Walter Johnson,0,1,Walter Johnson,completed,,4A,West II,,,,,,,137,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-14,Watkins Mill,Clarksburg,1,5,Clarksburg,completed,,3A,West II,,,,,,,168,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-14,Williamsport,North Hagerstown,0,6,North Hagerstown,completed,,2A,West I,,,,,,,61,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-14,Winters Mill,Baltimore City College,7,0,Winters Mill,completed,,2A,North I,,,,,,,242,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-15,Bohemia Manor,Elkton,1,7,Elkton,completed,,1A,East I,,,,,,,469,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-15,Brunswick,Gov. Thomas Johnson,5,0,Brunswick,completed,,1A,West II,,,,,,,93,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-15,Carver A&T,Parkville,8,0,Carver A&T,completed,,1A,South I,,,,,,,362,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-15,Catoctin,Tuscarora,1,0,Catoctin,completed,,1A,West II,,,,,,,107,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-15,Centennial,Guilford Park,8,1,Centennial,completed,,3A,North II,,,,,,,302,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-15,Century,Catonsville,1,0,Century,completed,,2A,West I,,,,,,,3,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-15,Chesapeake Science Point,Northeast-AA,0,10,Northeast-AA,completed,,1A,South I,,,,,,,301,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-15,Chesapeake-AA,North County,4,0,Chesapeake-AA,completed,,3A,East I,,,,,,,511,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-15,Chesapeake-B,Woodlawn,1,7,Woodlawn,completed,,2A,North II,,,,,,,272,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-15,Clear Spring,North Hagerstown,0,6,North Hagerstown,completed,,1A,West I,,,,,,true,77,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-15,Col. Zadok Magruder,Paint Branch,7,0,Col. Zadok Magruder,completed,,3A,West II,,,,,,,93,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-15,Dulaney,MD-St. Paul's School for Girls,0,2,MD-St. Paul's School for Girls,completed,,4A,North I,,,,,,,243,2026-10-21T20:08:21Z
+girls-soccer,2026-27,regular,2026-09-15,Easton,Wicomico,1,3,Wicomico,completed,,2A,East II,,,,,,,633,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-15,Francis Scott Key,Walkersville,0,4,Walkersville,completed,,1A,West II,,,,,,,168,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-15,Franklin,Dundalk,2,0,Franklin,completed,,3A,North II,,,,,,,287,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-15,Frederick,St. John's Catholic Prep,9,1,Frederick,completed,,3A,West I,,,,,,,2,2026-10-21T20:10:21Z
+girls-soccer,2026-27,regular,2026-09-15,Havre de Grace,Edgewood,3,1,Havre de Grace,completed,,1A,North I,,,,,,,213,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-15,Henry E. Lackey,La Plata,1,6,La Plata,completed,,1A,South II,,,,,,,423,2026-10-23T20:23:28Z
+girls-soccer,2026-27,regular,2026-09-15,Hereford,Perry Hall,2,1,Hereford,completed,,2A,North I,,,,,,,227,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-15,Huntingtown,Great Mills,4,0,Huntingtown,completed,,2A,South II,,,,,,,439,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-15,Kent Island,James M. Bennett,1,1,,completed,Tie,2A,East II,,,,,,,602,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-15,Lansdowne,New Town,,,,scheduled,Cancelled,2A,North I,,,,,,,212,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-15,Long Reach,River Hill,0,2,River Hill,completed,,2A,West II,,,,,,,107,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-15,Manchester Valley,Eastern Tech,3,0,Manchester Valley,completed,,2A,North I,,,,,,,183,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-15,Marriotts Ridge,Reservoir,1,3,Reservoir,completed,,3A,North II,,,,,,,332,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-15,McDonough,Chopticon,9,1,McDonough,completed,,2A,South II,,,,,,,468,2026-12-07T18:38:21Z
+girls-soccer,2026-27,regular,2026-09-15,Mount Hebron,Oakland Mills,3,0,Mount Hebron,completed,,2A,West II,,,,,,,167,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-15,North Caroline,Stephen Decatur,0,8,Stephen Decatur,completed,,2A,East II,,,,,,,588,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-15,North Dorchester,Mardela,0,8,Mardela,completed,,1A,East I,,,,,,,512,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-15,North Harford,Aberdeen,12,0,North Harford,completed,,2A,East I,,,,,,,573,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-15,Northern-C,St. Charles,14,0,Northern-C,completed,,3A,South II,,,,,,,438,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-15,Old Mill,Annapolis,1,4,Annapolis,completed,,3A,East II,,,,,,,617,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-15,Patterson Mill,Fallston,2,3,Fallston,completed,,1A,North I,,,,,,,242,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-15,Patuxent,North Point,1,5,North Point,completed,,1A,South II,,,,,,true,393,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-15,Perryville,Rising Sun,0,2,Rising Sun,completed,,1A,East I,,,,,,,483,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-15,Pikesville,Milford Mill Academy,10,0,Pikesville,completed,,1A,South I,,,,,,true,347,2026-10-26T13:44:51Z
+girls-soccer,2026-27,regular,2026-09-15,Poolesville,Damascus,5,1,Poolesville,completed,,2A,West I,,,,,,,77,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-15,Queen Anne's,Parkside,6,0,Queen Anne's,completed,,2A,East II,,,,,,,617,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-15,Severn Run,Glen Burnie,3,0,Severn Run,completed,,4A,East I,,,,,,,543,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-15,Severna Park,Broadneck,0,4,Broadneck,completed,,3A,East II,,,,,,,632,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-15,Sherwood,Springbrook,9,1,Sherwood,completed,,3A,South I,,,,,,,408,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-15,Snow Hill,Cambridge-South Dorchester,4,3,Snow Hill,completed,,1A,East II,,,,,,,559,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-15,South Carroll,Smithsburg,8,1,South Carroll,completed,,1A,West II,,,,,,,137,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-15,South River,Meade,8,0,South River,completed,,3A,East II,,,,,,,646,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-15,Southern-AA,Arundel,1,8,Arundel,completed,,2A,West II,,,,,,,93,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-15,Urbana,Private,0,3,Private,completed,,4A,West I,,,,,,,63,2026-10-21T20:08:21Z
+girls-soccer,2026-27,regular,2026-09-15,Western Tech,Patapsco,0,4,Patapsco,completed,,1A,South I,,,,,,,377,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-15,Westlake,Leonardtown,0,11,Leonardtown,completed,,2A,South II,,,,,,,483,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-15,Wheaton,Montgomery Blair,0,8,Montgomery Blair,completed,,4A,North II,,,,,,,333,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-15,Wilde Lake,Howard,1,2,Howard,completed,,2A,West II,,,,,,,154,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-15,Williamsport,South Hagerstown,4,0,Williamsport,completed,,2A,West I,,,,,,,62,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-16,Baltimore City College,Digital Harbor,4,1,Baltimore City College,completed,,3A,East I,,,,,,,543,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-16,Bethesda-CC,Winston Churchill,0,0,,completed,Tie,4A,West II,,,,,,,93,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-16,Carver A&T,Dundalk,6,0,Carver A&T,completed,,1A,South I,,,,,,,363,2026-10-23T18:16:43Z
+girls-soccer,2026-27,regular,2026-09-16,Edmondson-Westside,Baltimore Polytechnic,0,13,Baltimore Polytechnic,completed,,1A,North II,,,,,,true,272,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-16,Fort Hill,Southern-G,1,7,Southern-G,completed,,1A,West I,,,,,,,18,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-09-16,Franklin,Kenwood,0,1,Kenwood,completed,,3A,North II,,,,,,,288,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-16,National Academy Foundation (NAF),Western-B,6,0,National Academy Foundation (NAF),completed,,1A,North II,,,,,,,257,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-16,Quince Orchard,Walter Johnson,0,3,Walter Johnson,completed,,4A,West II,,,,,,,124,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-16,Thomas S. Wootton,Walt Whitman,0,1,Walt Whitman,completed,,3A,West II,,,,,,,154,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-16,Watkins Mill,Seneca Valley,0,8,Seneca Valley,completed,,3A,West II,,,,,,,169,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-17,Bladensburg,Suitland,6,0,Bladensburg,completed,,4A,South II,,,,,,,453,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-17,Bohemia Manor,Aberdeen,5,2,Bohemia Manor,completed,,1A,East I,,,,,,,470,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-17,Brunswick,Boonsboro,5,2,Brunswick,completed,,1A,West II,,,,,,,94,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-17,C. Milton Wright,Bel Air,1,1,,completed,Tie,2A,East I,,,,,,,544,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-17,CMIT - North,Surrattsville,7,0,CMIT - North,completed,,1A,South I,,,,,,,318,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-17,Calvert,Northern-C,1,1,,completed,Tie,2A,South II,,,,,,,424,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-17,Catoctin,Middletown,1,5,Middletown,completed,,1A,West II,,,,,,,108,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-17,Century,Westminster,3,2,Century,completed,,2A,West I,,,,,,,4,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-17,Charles H. Flowers,Duval,8,0,Charles H. Flowers,completed,,4A,South II,,,,,,,469,2026-10-26T12:12:39Z
+girls-soccer,2026-27,regular,2026-09-17,Chesapeake Science Point,Chesapeake-AA,0,10,Chesapeake-AA,completed,,1A,South I,,,,,,,302,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-17,Chesapeake-B,New Town,,,,scheduled,Cancelled,2A,North II,,,,,,,273,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-17,Chopticon,North Point,2,5,North Point,completed,,3A,South II,,,,,,,484,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-17,Clear Spring,Walkersville,0,6,Walkersville,completed,,1A,West I,,,,,,,78,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-17,Col. Zadok Magruder,Gaithersburg,1,0,Col. Zadok Magruder,completed,,3A,West II,,,,,,,94,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-17,College Park Academy,Gwynn Park,2,0,College Park Academy,completed,,1A,South I,,,,,,,334,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-17,Colonel Richardson,Cambridge-South Dorchester,1,2,Cambridge-South Dorchester,completed,,1A,East I,,,,,,,453,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-17,Crisfield,James M. Bennett,0,8,James M. Bennett,completed,,1A,East II,,,,,,,528,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-17,Fairmont Heights,Frederick Douglass-PG,0,3,Frederick Douglass-PG,completed,,2A,South I,,,,,,,363,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-17,Fort Hill,WV- Keyser,7,0,Fort Hill,completed,,1A,West I,,,,,,,19,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-09-17,Francis Scott Key,Manchester Valley,0,8,Manchester Valley,completed,,1A,West II,,,,,,,169,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-17,Frederick,Linganore,0,5,Linganore,completed,,3A,West I,,,,,,,3,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-17,Friendly,Crossland,,,Friendly,completed,,2A,South I,,,,,,true,333,2026-10-22T16:27:58Z
+girls-soccer,2026-27,regular,2026-09-17,Hammond,Centennial,0,5,Centennial,completed,,2A,West II,,,,,,,139,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-17,Harford Tech,Fallston,1,4,Fallston,completed,,1A,North I,,,,,,,198,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-17,Henry E. Lackey,Westlake,3,1,Henry E. Lackey,completed,,1A,South II,,,,,,,424,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-09-17,High Point,Parkdale,,,Parkdale,completed,,4A,South I,,,,,,true,393,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-17,Howard,Atholton,1,0,Howard,completed,,3A,North II,,,,,,,318,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-17,Huntingtown,McDonough,0,1,McDonough,completed,,2A,South II,,,,,,true,440,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-17,Kent County,Queen Anne's,0,10,Queen Anne's,completed,,1A,East I,,,,,,,498,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-17,Kent Island,Easton,1,0,Kent Island,completed,,2A,East II,,,,,,,603,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-17,Largo,Potomac,,,,scheduled,Cancelled,3A,South I,,,,,,,423,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-17,Laurel,Dr. Henry A. Wise,1,2,Dr. Henry A. Wise,completed,,4A,South I,,,,,,,408,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-17,Long Reach,Wilde Lake,1,0,Long Reach,completed,,2A,West II,,,,,,,108,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-17,Mardela,Stephen Decatur,1,5,Stephen Decatur,completed,,1A,East II,,,,,,,545,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-17,Mount Hebron,Reservoir,2,1,Mount Hebron,completed,,2A,West II,,,,,,,168,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-17,Mountain Ridge,Northern-G,1,0,Mountain Ridge,completed,,1A,West I,,,,,,,32,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-17,North County,Annapolis,4,1,North County,completed,,4A,East I,,,,,,,588,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-17,North Dorchester,North Caroline,0,8,North Caroline,completed,,1A,East I,,,,,,,513,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-17,North Hagerstown,Gov. Thomas Johnson,5,0,North Hagerstown,completed,,3A,West I,,,,,,,79,2026-10-26T12:08:50Z
+girls-soccer,2026-27,regular,2026-09-17,Northwestern,Eleanor Roosevelt,0,4,Eleanor Roosevelt,completed,,4A,South I,,,,,,,423,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-17,Oakdale,Urbana,2,1,Oakdale,completed,,3A,West I,,,,,,,47,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-17,Overlea,Parkville,0,8,Parkville,completed,,3A,North I,,,,,,,198,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-17,Owings Mills,Milford Mill Academy,2,3,Milford Mill Academy,completed,,2A,North I,,,,,,,197,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-17,Parkside,Wicomico,6,1,Parkside,completed,,2A,East II,,,,,,,650,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-17,Patapsco,Woodlawn,8,0,Patapsco,completed,,3A,North I,,,,,,,213,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-17,Patterson Mill,Elkton,3,1,Patterson Mill,completed,,1A,North I,,,,,,,243,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-17,Patuxent,La Plata,0,6,La Plata,completed,,1A,South II,,,,,,,394,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-17,Perry Hall,Dulaney,1,4,Dulaney,completed,,4A,North I,,,,,,,228,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-17,Perryville,Edgewood,9,1,Perryville,completed,,1A,East I,,,,,,,484,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-17,Pikesville,Lansdowne,2,3,Lansdowne,completed,,1A,South I,,,,,,,348,2026-10-26T13:44:51Z
+girls-soccer,2026-27,regular,2026-09-17,Richard Montgomery,Wheaton,5,0,Richard Montgomery,completed,,4A,North II,,,,,,,304,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-17,River Hill,Marriotts Ridge,3,1,River Hill,completed,,2A,West II,,,,,,,124,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-17,Rockville,Albert Einstein,0,5,Albert Einstein,completed,,3A,West II,,,,,,,139,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-17,Sherwood,Paint Branch,8,0,Sherwood,completed,,3A,South I,,,,,,,409,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-17,Smithsburg,Williamsport,3,1,Smithsburg,completed,,1A,West II,,,,,,,154,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-17,South River,John Carroll,2,3,John Carroll,completed,,3A,East II,,,,,,,647,2026-10-21T20:10:21Z
+girls-soccer,2026-27,regular,2026-09-17,Sparrows Point,Catonsville,0,1,Catonsville,completed,,2A,North II,,,,,,,303,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-17,St. Charles,Leonardtown,0,11,Leonardtown,completed,,3A,South II,,,,,,,454,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-17,Towson,St. Timothy's,5,1,Towson,completed,,3A,North I,,,,,,,257,2026-10-21T20:10:21Z
+girls-soccer,2026-27,regular,2026-09-17,Tuscarora,South Hagerstown,,,Tuscarora,completed,,3A,West I,,,,,,true,63,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-17,Winters Mill,Rising Sun,1,0,Winters Mill,completed,,2A,North I,,,,,,,243,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-18,Broadneck,Private - St. Mary's,2,1,Broadneck,completed,,4A,East II,,,,,,,632,2026-10-21T20:08:21Z
+girls-soccer,2026-27,regular,2026-09-18,Chesapeake-B,Kenwood,1,11,Kenwood,completed,,2A,North II,,,,,,,274,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-18,Hereford,Eastern Tech,0,0,,completed,Tie,2A,North I,,,,,,,228,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-18,James Hubert Blake,Springbrook,2,1,James Hubert Blake,completed,,4A,North II,,,,,,,289,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-18,North East-C,North Harford,2,1,North East-C,completed,,2A,East I,,,,,,,513,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-18,Poolesville,Northwest,3,0,Poolesville,completed,,2A,West I,,,,,,,78,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-19,Allegany,WV - Hampshire,10,0,Allegany,completed,,1A,West I,,,,,,,3,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-09-19,Baltimore Polytechnic,Crofton,0,0,,completed,Postponed,3A,East I,,,,,,,569,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-19,Baltimore Polytechnic,Spalding,0,0,,completed,Postponed,3A,East I,,,,,,,568,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-19,Bel Air,Chesapeake-AA,0,3,Chesapeake-AA,completed,,2A,East I,,,,,,,569,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-19,Bel Air,Mt. Hebron,0,1,Mt. Hebron,completed,,2A,East I,,,,,,,568,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-19,Fort Hill,Northern-G,1,4,Northern-G,completed,,1A,West I,,,,,,,20,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-09-19,Guilford Park,Bishop McNamara,0,3,Bishop McNamara,completed,,3A,South I,,,,,,,373,2026-10-21T20:10:21Z
+girls-soccer,2026-27,regular,2026-09-19,Guilford Park,Eleanor Roosevelt,0,3,Eleanor Roosevelt,completed,,3A,South I,,,,,,,374,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-19,Harford Tech,Liberty,2,1,Harford Tech,completed,,1A,North I,,,,,,,208,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-19,Harford Tech,Mount Hebron,7,1,Harford Tech,completed,,1A,North I,,,,,,,209,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-19,Leonardtown,Queen Anne's,2,1,Leonardtown,completed,,4A,East II,,,,,,,704,2026-10-22T13:15:04Z
+girls-soccer,2026-27,regular,2026-09-19,Mount Hebron,Bel Air,1,0,Mount Hebron,completed,,2A,West II,,,,,,,178,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-19,Mount Hebron,Bel Air,1,7,Bel Air,completed,,2A,West II,,,,,,,179,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-19,North Hagerstown,Northern-G,,,,scheduled,Cancelled,3A,West I,,,,,,,88,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-19,North Hagerstown,Southern-G,,,,scheduled,Cancelled,3A,West I,,,,,,,89,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-19,Patterson Mill,Liberty,1,0,Patterson Mill,completed,,1A,North I,,,,,,,254,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-19,Patterson Mill,Westminster,6,0,Patterson Mill,completed,,1A,North I,,,,,,,253,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-19,Severn Run,Leonardtown,1,2,Leonardtown,completed,,4A,East I,,,,,,,553,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-19,Severn Run,Rolland Park,2,3,Rolland Park,completed,,4A,East I,,,,,,,554,2026-10-21T20:08:21Z
+girls-soccer,2026-27,regular,2026-09-19,Westminster,Chesapeake-AA,0,4,Chesapeake-AA,completed,,3A,West I,,,,,,,29,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-21,Allegany,Northern-G,3,2,Allegany,completed,,1A,West I,,,,,,,4,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-09-21,Bel Air,Aberdeen,11,0,Bel Air,completed,,2A,East I,,,,,,,561,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-21,Bohemia Manor,Oxford-PA,8,0,Bohemia Manor,completed,,1A,East I,,,,,,,467,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-21,Havre de Grace,North Harford,1,5,North Harford,completed,,1A,North I,,,,,,,214,2026-10-22T16:40:46Z
+girls-soccer,2026-27,regular,2026-09-21,Kent County,Crisfield,7,0,Kent County,completed,,1A,East I,,,,,,,499,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-21,Kent Island,Private - Notre Dame Prep,1,6,Private - Notre Dame Prep,completed,,2A,East II,,,,,,,604,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-21,Patterson Mill,Perryville,4,1,Patterson Mill,completed,,1A,North I,,,,,,,241,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-22,Albert Einstein,John F. Kennedy,12,0,Albert Einstein,completed,,4A,North II,,,,,,,273,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-22,Bohemia Manor,Perryville,0,5,Perryville,completed,,1A,East I,,,,,,,471,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-22,Brunswick,Williamsport,2,0,Brunswick,completed,,1A,West II,,,,,,,95,2026-10-22T16:47:08Z
+girls-soccer,2026-27,regular,2026-09-22,Calvert,Bowie,7,0,Calvert,completed,,2A,South II,,,,,,,425,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-22,Cambridge-South Dorchester,Queen Anne's,0,10,Queen Anne's,completed,,1A,East II,,,,,,,576,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-22,Catoctin,Smithsburg,3,4,Smithsburg,completed,,1A,West II,,,,,,,109,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-22,Clear Spring,Boonsboro,,,,scheduled,,1A,West I,,,,,,,79,2026-10-21T15:04:38Z
+girls-soccer,2026-27,regular,2026-09-22,Colonel Richardson,North Caroline,3,1,Colonel Richardson,completed,,1A,East I,,,,,,,454,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-22,Elkton,North East-C,0,2,North East-C,completed,,2A,East I,,,,,,,501,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-22,Fallston,C. Milton Wright,4,2,Fallston,completed,,2A,North II,,,,,,,320,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-22,Frederick,Urbana,0,6,Urbana,completed,,3A,West I,,,,,,,4,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-22,Hereford,John Carroll,0,3,John Carroll,completed,,2A,North I,,,,,,,229,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-22,Huntingtown,Chopticon,6,0,Huntingtown,completed,,2A,South II,,,,,,,441,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-22,International HS at Langley Park,Frederick Douglass-PG,0,8,Frederick Douglass-PG,completed,,1A,South II,,,,,,,438,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-22,Joppatowne,Patterson Mill,0,10,Patterson Mill,completed,,1A,North I,,,,,,,230,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-22,Kent County,Kent Island,0,14,Kent Island,completed,,1A,East I,,,,,,,500,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-22,Laurel,Charles H. Flowers,0,3,Charles H. Flowers,completed,,4A,South I,,,,,,,409,2026-10-26T12:16:15Z
+girls-soccer,2026-27,regular,2026-09-22,Liberty,MD - McDonogh School,1,7,MD - McDonogh School,completed,,1A,North II,,,,,,,289,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-22,Linganore,Tuscarora,7,2,Linganore,completed,,3A,West I,,,,,,,34,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-22,Mardela,Parkside,1,2,Parkside,completed,,1A,East II,,,,,,,546,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-22,Meade,Broadneck,0,8,Broadneck,completed,,4A,East I,,,,,,,572,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-22,Middletown,Walkersville,1,1,,completed,Tie,2A,West I,,,,,,,33,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-22,Milford Mill Academy,Parkville,6,9,Parkville,completed,,3A,North I,,,,,,,184,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-22,Mountain Ridge,Hampshire WV,8,0,Mountain Ridge,completed,,1A,West I,,,,,,,33,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-22,Northeast-AA,Arundel,1,2,Arundel,completed,,3A,East I,,,,,,,529,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-22,Northern-C,Archbishop Spalding,0,8,Archbishop Spalding,completed,,3A,South II,,,,,,,440,2026-10-21T20:10:21Z
+girls-soccer,2026-27,regular,2026-09-22,Northern-G,WV-Frankfort,6,0,Northern-G,completed,,1A,West I,,,,,,,47,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-22,Oakdale,North Hagerstown,3,0,Oakdale,completed,,3A,West I,,,,,,,48,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-22,Old Mill,Glen Burnie,0,2,Glen Burnie,completed,,3A,East II,,,,,,,618,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-22,Overlea,Franklin,0,9,Franklin,completed,,3A,North I,,,,,,,199,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-22,Patapsco,Dundalk,3,2,Patapsco,completed,,3A,North I,,,,,,,214,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-22,Patuxent,Great Mills,1,6,Great Mills,completed,,1A,South II,,,,,,true,395,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-22,Poolesville,Seneca Valley,4,0,Poolesville,completed,,2A,West I,,,,,,,79,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-22,Richard Montgomery,Montgomery Blair,1,4,Montgomery Blair,completed,,4A,North II,,,,,,,305,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-22,Severna Park,Severn Run,3,1,Severna Park,completed,,3A,East II,,,,,,,633,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-22,Snow Hill,Stephen Decatur,2,5,Stephen Decatur,completed,,1A,East II,,,,,,,560,2026-10-22T16:22:56Z
+girls-soccer,2026-27,regular,2026-09-22,South River,Annapolis,3,0,South River,completed,,3A,East II,,,,,,,648,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-22,Southern-AA,Crofton,0,5,Crofton,completed,,2A,West II,,,,,,,94,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-22,Southern-G,WV-Keyser,11,0,Southern-G,completed,,1A,West I,,,,,,,63,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-22,Sparrows Point,Perry Hall,0,3,Perry Hall,completed,,2A,North II,,,,,,,304,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-22,Springbrook,Paint Branch,1,4,Paint Branch,completed,,4A,North II,,,,,,,319,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-22,Thomas S. Wootton,Walter Johnson,1,0,Thomas S. Wootton,completed,,3A,West II,,,,,,,155,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-22,Towson,Roland Park Country,3,2,Towson,completed,,3A,North I,,,,,,,258,2026-10-21T20:10:21Z
+girls-soccer,2026-27,regular,2026-09-23,Baltimore Polytechnic,Western-B,15,0,Baltimore Polytechnic,completed,,3A,East I,,,,,,,559,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-23,Catonsville,Dulaney,2,2,,completed,Tie,3A,North II,,,,,,,275,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-23,Clarksburg,Northwest,1,5,Northwest,completed,,4A,West I,,,,,,,5,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-23,Damascus,Watkins Mill,8,0,Damascus,completed,,3A,West II,,,,,,,109,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-23,Fort Hill,WV- Spring Mills,4,3,Fort Hill,completed,,1A,West I,,,,,,,21,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-09-23,Howard,Reservoir,1,4,Reservoir,completed,,3A,North II,,,,,,,319,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-23,Huntingtown,Westlake,9,0,Huntingtown,completed,,2A,South II,,,,,,,442,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-23,Kent County,Easton,1,7,Easton,completed,,1A,East I,,,,,,,501,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-23,Loch Raven,Western Tech,11,1,Loch Raven,completed,,1A,North I,,,,,,,184,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-23,Long Reach,Oakland Mills,1,0,Long Reach,completed,,2A,West II,,,,,,,109,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-23,Mount Hebron,Marriotts Ridge,3,0,Mount Hebron,completed,,2A,West II,,,,,,,169,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-23,National Academy Foundation (NAF),Patterson,4,1,National Academy Foundation (NAF),completed,,1A,North II,,,,,,,258,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-23,Northwood,Wheaton,5,6,Wheaton,completed,,3A,West II,,,,,,,125,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-23,Paul Laurence Dunbar,Digital Harbor,1,0,Paul Laurence Dunbar,completed,,2A,North II,,,,,,,258,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-23,Sherwood,Gaithersburg,4,0,Sherwood,completed,,3A,South I,,,,,,,410,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-23,Walt Whitman,Winston Churchill,0,2,Winston Churchill,completed,,4A,West II,,,,,,,139,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-24,Allegany,Mountain Ridge,0,2,Mountain Ridge,completed,,1A,West I,,,,,,,5,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-09-24,Arundel,North County,1,0,Arundel,completed,,3A,East II,,,,,,,605,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-24,Bethesda-CC,Walter Johnson,1,0,Bethesda-CC,completed,,4A,West II,,,,,,,95,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-24,Boonsboro,Middletown,0,3,Middletown,completed,,1A,West II,,,,,,,124,2026-10-23T17:26:50Z
+girls-soccer,2026-27,regular,2026-09-24,Brunswick,Catoctin,3,1,Brunswick,completed,,1A,West II,,,,,,,96,2026-10-23T16:45:07Z
+girls-soccer,2026-27,regular,2026-09-24,C. Milton Wright,North Harford,,,C. Milton Wright,completed,,2A,East I,,,,,,true,546,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-24,CMIT - North,Crossland,8,0,CMIT - North,completed,,1A,South I,,,,,,,319,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-24,Calvert,Chopticon,5,0,Calvert,completed,,2A,South II,,,,,,true,426,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-24,Cambridge-South Dorchester,Kent Island,0,8,Kent Island,completed,,1A,East II,,,,,,,577,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-24,Carver A&T,Kenwood,3,2,Carver A&T,completed,,1A,South I,,,,,,,364,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-24,Centennial,Howard,0,0,,completed,Tie,3A,North II,,,,,,,304,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-24,Chesapeake Science Point,Annapolis,0,11,Annapolis,completed,,1A,South I,,,,,,true,303,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-24,Chesapeake-AA,Crofton,1,2,Crofton,completed,,3A,East I,,,,,,,515,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-24,Clear Spring,Williamsport,3,0,Clear Spring,completed,,1A,West I,,,,,,,80,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-24,College Park Academy,Fairmont Heights,5,0,College Park Academy,completed,,1A,South I,,,,,,,335,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-24,Colonel Richardson,North Dorchester,11,0,Colonel Richardson,completed,,1A,East I,,,,,,,455,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-24,Crisfield,Mardela,,,Mardela,completed,,1A,East II,,,,,,true,531,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-24,Dundalk,Parkville,2,1,Dundalk,completed,,4A,North I,,,,,,,185,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-24,Duval,Parkdale,0,3,Parkdale,completed,,4A,South II,,,,,,,499,2026-10-26T12:12:39Z
+girls-soccer,2026-27,regular,2026-09-24,Eastern Tech,Towson,2,1,Eastern Tech,completed,,2A,North II,,,,,,,290,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-24,Eleanor Roosevelt,Dr. Henry A. Wise,7,0,Eleanor Roosevelt,completed,,4A,South I,,,,,,,439,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-24,Fallston,Aberdeen,12,0,Fallston,completed,,2A,North II,,,,,,,321,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-24,Frederick,North Hagerstown,0,3,North Hagerstown,completed,,3A,West I,,,,,,,5,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-24,Glen Burnie,Broadneck,0,5,Broadneck,completed,,4A,East I,,,,,,,559,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-24,Glenelg,Hammond,6,0,Glenelg,completed,,2A,West I,,,,,,,19,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-24,Gwynn Park,Bladensburg,0,8,Bladensburg,completed,,2A,South I,,,,,,true,394,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-24,Harford Tech,Havre de Grace,4,0,Harford Tech,completed,,1A,North I,,,,,,,200,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-24,Henry E. Lackey,Great Mills,0,8,Great Mills,completed,,1A,South II,,,,,,,425,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-09-24,Hereford,Sparrows Point,0,1,Sparrows Point,completed,,2A,North I,,,,,,,230,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-24,High Point,Suitland,,,High Point,completed,,4A,South I,,,,,,true,394,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-24,International HS at Largo,Surrattsville,7,3,International HS at Largo,completed,,1A,South II,,,,,,true,407,2026-10-23T20:23:28Z
+girls-soccer,2026-27,regular,2026-09-24,James Hubert Blake,Paint Branch,3,4,Paint Branch,completed,,4A,North II,,,,,,,290,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-24,Joppatowne,Edgewood,1,2,Edgewood,completed,,1A,North I,,,,,,,231,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-24,La Plata,Northern-C,0,7,Northern-C,completed,,2A,South II,,,,,,,456,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-24,Lansdowne,Chesapeake-B,,,Lansdowne,completed,,2A,North I,,,,,,true,214,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-24,Liberty,Westminster,1,0,Liberty,completed,,1A,North II,,,,,,,290,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-24,Linganore,Gov. Thomas Johnson,8,0,Linganore,completed,,3A,West I,,,,,,,35,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-24,Long Reach,Atholton,0,3,Atholton,completed,,2A,West II,,,,,,,110,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-24,Manchester Valley,Winters Mill,5,1,Manchester Valley,completed,,2A,North I,,,,,,,185,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-24,North Caroline,Queen Anne's,0,8,Queen Anne's,completed,,2A,East II,,,,,,,591,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-24,North East-C,Rising Sun,0,1,Rising Sun,completed,,2A,East I,,,,,,,515,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-24,North Point,Leonardtown,0,8,Leonardtown,completed,,4A,East II,,,,,,,651,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-24,Northeast-AA,Severn Run,1,6,Severn Run,completed,,3A,East I,,,,,,,530,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-24,Northern-G,Southern-G,0,2,Southern-G,completed,,1A,West I,,,,,,,51,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-24,Northwestern,Bowie,0,5,Bowie,completed,,4A,South I,,,,,,,424,2026-10-26T12:09:01Z
+girls-soccer,2026-27,regular,2026-09-24,Oakland Mills,Reservoir,0,5,Reservoir,completed,,3A,South I,,,,,,,379,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-24,Old Mill,Meade,0,0,,completed,Tie,3A,East II,,,,,,,619,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-24,Patterson Mill,Bel Air,2,0,Patterson Mill,completed,,1A,North I,,,,,,,245,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-24,Patuxent,McDonough,1,9,McDonough,completed,,1A,South II,,,,,,,396,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-24,Perryville,Elkton,3,4,Elkton,completed,,1A,East I,,,,,,,486,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-24,Pikesville,Patapsco,3,1,Pikesville,completed,,1A,South I,,,,,,,350,2026-10-26T13:44:51Z
+girls-soccer,2026-27,regular,2026-09-24,River Hill,Mount Hebron,0,2,Mount Hebron,completed,,2A,West II,,,,,,,125,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-24,Rockville,John F. Kennedy,8,0,Rockville,completed,,3A,West II,,,,,,,140,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-24,Severna Park,South River,3,1,Severna Park,completed,,3A,East II,,,,,,,634,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-24,Smithsburg,Walkersville,0,3,Walkersville,completed,,1A,West II,,,,,,,156,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-24,Snow Hill,Parkside,3,2,Snow Hill,completed,,1A,East II,,,,,,,561,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-24,South Carroll,Century,0,0,,completed,Tie,1A,West II,,,,,,,138,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-24,Tuscarora,Urbana,1,2,Urbana,completed,,3A,West I,,,,,,,65,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-24,Wicomico,James M. Bennett,1,8,James M. Bennett,completed,,2A,East II,,,,,,,666,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-24,Wilde Lake,Marriotts Ridge,1,2,Marriotts Ridge,completed,,2A,West II,,,,,,,156,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-25,Albert Einstein,Wheaton,7,0,Albert Einstein,completed,,4A,North II,,,,,,,274,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-25,Col. Zadok Magruder,Sherwood,0,1,Sherwood,completed,,3A,West II,,,,,,,95,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-25,Damascus,Seneca Valley,2,4,Seneca Valley,completed,,3A,West II,,,,,,,110,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-25,Gaithersburg,Springbrook,2,0,Gaithersburg,completed,,4A,West II,,,,,,,110,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-25,Joppatowne,Patapsco,2,4,Patapsco,completed,,1A,North I,,,,,,,232,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-25,Northern-C,Great Mills,7,1,Northern-C,completed,,3A,South II,,,,,,,442,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-25,Northwood,Montgomery Blair,0,8,Montgomery Blair,completed,,3A,West II,,,,,,,126,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-25,Owings Mills,New Town,,,,scheduled,Cancelled,2A,North I,,,,,,,199,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-25,Perry Hall,St. Pauls,0,2,St. Pauls,completed,,4A,North I,,,,,,,230,2026-10-21T20:08:21Z
+girls-soccer,2026-27,regular,2026-09-25,Quince Orchard,Walt Whitman,0,1,Walt Whitman,completed,,4A,West II,,,,,,,126,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-25,Thomas S. Wootton,Winston Churchill,0,1,Winston Churchill,completed,,3A,West II,,,,,,,156,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-25,Watkins Mill,Northwest,0,6,Northwest,completed,,3A,West II,,,,,,,171,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-26,Allegany,Southern-G,4,2,Allegany,completed,,1A,West I,,,,,,,6,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-09-26,Baltimore Polytechnic,Friends,2,2,,completed,Tie,3A,East I,,,,,,,560,2026-10-21T20:10:21Z
+girls-soccer,2026-27,regular,2026-09-26,Brunswick,South Carroll,0,4,South Carroll,completed,,1A,West II,,,,,,,97,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-26,Calvert,Leonardtown,2,3,Leonardtown,completed,,2A,South II,,,,,,,432,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-26,Damascus,Clarksburg,2,1,Damascus,completed,,3A,West II,,,,,,,111,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-28,Bethesda-CC,Walt Whitman,4,0,Bethesda-CC,completed,,4A,West II,,,,,,,96,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-28,Bladensburg,Dr. Henry A. Wise,6,0,Bladensburg,completed,,4A,South II,,,,,,,455,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-28,CMIT - North,International HS at Langley Park,6,1,CMIT - North,completed,,1A,South I,,,,,,,320,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-28,Charles H. Flowers,Bowie,1,2,Bowie,completed,,4A,South II,,,,,,,471,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-28,Col. Zadok Magruder,James Hubert Blake,2,0,Col. Zadok Magruder,completed,,3A,West II,,,,,,,96,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-28,College Park Academy,Northwestern,0,8,Northwestern,completed,,1A,South I,,,,,,,336,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-28,Crossland,Largo,4,1,Crossland,completed,,2A,South I,,,,,,,351,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-28,Duval,Suitland,,,Duval,completed,,4A,South II,,,,,,true,500,2026-10-26T12:12:39Z
+girls-soccer,2026-27,regular,2026-09-28,Eastern Tech,Sparrows Point,5,2,Eastern Tech,completed,,2A,North II,,,,,,,291,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-28,Eleanor Roosevelt,Parkdale,8,0,Eleanor Roosevelt,completed,,4A,South I,,,,,,,440,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-28,Elkton,Aberdeen,8,0,Elkton,completed,,2A,East I,,,,,,,503,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-28,Fairmont Heights,Surrattsville,7,2,Fairmont Heights,completed,,2A,South I,,,,,,,365,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-28,Frederick Douglass-PG,Potomac,,,,scheduled,Cancelled,2A,South I,,,,,,,380,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-28,Friendly,Oxon Hill,0,11,Oxon Hill,completed,,2A,South I,,,,,,,334,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-28,Glenelg,Catonsville,0,0,,completed,Tie,2A,West I,,,,,,,20,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-28,Guilford Park,St. Vincent Pallotti,8,0,Guilford Park,completed,,3A,South I,,,,,,,364,2026-10-21T20:10:21Z
+girls-soccer,2026-27,regular,2026-09-28,High Point,Laurel,,,Laurel,completed,,4A,South I,,,,,,true,395,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-28,International HS at Largo,Gwynn Park,4,1,International HS at Largo,completed,,1A,South II,,,,,,,408,2026-10-23T20:23:28Z
+girls-soccer,2026-27,regular,2026-09-28,Joppatowne,Edgewood,1,2,Edgewood,completed,,1A,North I,,,,,,,233,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-28,Kenwood,Parkville,8,0,Kenwood,completed,,4A,North I,,,,,,,201,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-28,Middletown,Williamsport,7,0,Middletown,completed,,2A,West I,,,,,,,35,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-28,Mountain Ridge,Southern-G,1,0,Mountain Ridge,completed,,1A,West I,,,,,,,35,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-28,North East-C,MD- John Carroll,0,1,MD- John Carroll,completed,,2A,East I,,,,,,,516,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-28,Paul Laurence Dunbar,Milford Mill Academy,1,0,Paul Laurence Dunbar,completed,,2A,North II,,,,,,,259,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-28,Perry Hall,Catholic,1,0,Perry Hall,completed,,4A,North I,,,,,,,231,2026-10-21T20:08:21Z
+girls-soccer,2026-27,regular,2026-09-28,Pikesville,Chesapeake-B,6,0,Pikesville,completed,,1A,South I,,,,,,,351,2026-10-26T13:44:51Z
+girls-soccer,2026-27,regular,2026-09-28,Poolesville,Clarksburg,7,0,Poolesville,completed,,2A,West I,,,,,,,80,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-28,South Carroll,MD-Private,1,3,MD-Private,completed,,1A,West II,,,,,,,140,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-28,Thomas S. Wootton,Quince Orchard,0,2,Quince Orchard,completed,,3A,West II,,,,,,,157,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-28,Western Tech,Digital Harbor,1,0,Western Tech,completed,,1A,South I,,,,,,,379,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-29,Albert Einstein,Montgomery Blair,1,3,Montgomery Blair,completed,,4A,North II,,,,,,,275,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-29,Annapolis,Broadneck,0,3,Broadneck,completed,,4A,East II,,,,,,,621,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-29,Arundel,Old Mill,6,1,Arundel,completed,,3A,East II,,,,,,,606,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-29,Baltimore City College,Milford Mill Academy,14,1,Baltimore City College,completed,,3A,East I,,,,,,,544,2026-10-26T12:38:27Z
+girls-soccer,2026-27,regular,2026-09-29,Boonsboro,Smithsburg,1,8,Smithsburg,completed,,1A,West II,,,,,,,125,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-09-29,Brunswick,Walkersville,0,1,Walkersville,completed,,1A,West II,,,,,,,98,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-29,Calvert,Huntingtown,4,1,Calvert,completed,,2A,South II,,,,,,,427,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-29,Carver A&T,Franklin,1,2,Franklin,completed,,1A,South I,,,,,,,365,2026-10-26T11:32:28Z
+girls-soccer,2026-27,regular,2026-09-29,Chesapeake Science Point,South River,0,9,South River,completed,,1A,South I,,,,,,,304,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-29,Chesapeake-AA,Meade,,,Chesapeake-AA,completed,,3A,East I,,,,,,true,516,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-29,Clear Spring,Catoctin,2,6,Catoctin,completed,,1A,West I,,,,,,,81,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-29,Colonel Richardson,Crisfield,9,0,Colonel Richardson,completed,,1A,East I,,,,,,,456,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-29,Damascus,Northwest,,,Northwest,completed,,3A,West II,,,,,,true,112,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-29,Easton,Stephen Decatur,0,6,Stephen Decatur,completed,,2A,East II,,,,,,,637,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-29,Fort Hill,Northern-G,0,5,Northern-G,completed,,1A,West I,,,,,,,22,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-09-29,Francis Scott Key,Winters Mill,0,8,Winters Mill,completed,,1A,West II,,,,,,,171,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-29,Frederick,South Hagerstown,,,Frederick,completed,,3A,West I,,,,,,true,6,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-29,Glenelg,Howard,2,0,Glenelg,completed,,2A,West I,,,,,,,21,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-29,Gov. Thomas Johnson,Urbana,0,3,Urbana,completed,,4A,West I,,,,,,,22,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-29,Great Mills,North Point,1,4,North Point,completed,,3A,South II,,,,,,,502,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-29,Hammond,Guilford Park,5,4,Hammond,completed,,2A,West II,,,,,,,141,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-29,Havre de Grace,Bohemia Manor,3,2,Havre de Grace,completed,,1A,North I,,,,,,,216,2026-10-22T16:23:54Z
+girls-soccer,2026-27,regular,2026-09-29,Henry E. Lackey,Leonardtown,0,11,Leonardtown,completed,,1A,South II,,,,,,,426,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-09-29,Hereford,Concordia Prep,5,2,Hereford,completed,,2A,North I,,,,,,,231,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-29,Kent Island,Parkside,6,0,Kent Island,completed,,2A,East II,,,,,,,607,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-29,La Plata,McDonough,0,8,McDonough,completed,,2A,South II,,,,,,,457,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-29,Liberty,Manchester Valley,0,1,Manchester Valley,completed,,1A,North II,,,,,,,291,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-29,Linganore,Oakdale,1,0,Linganore,completed,,3A,West I,,,,,,,36,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-29,Loch Raven,Owings Mills,5,0,Loch Raven,completed,,1A,North I,,,,,,,186,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-29,Long Reach,Centennial,0,2,Centennial,completed,,2A,West II,,,,,,,111,2026-10-22T14:20:09Z
+girls-soccer,2026-27,regular,2026-09-29,Marriotts Ridge,Atholton,2,3,Atholton,completed,,3A,North II,,,,,,,336,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-29,North Caroline,Wicomico,2,7,Wicomico,completed,,2A,East II,,,,,,,592,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-29,North County,Crofton,2,4,Crofton,completed,,4A,East I,,,,,,,590,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-29,North Dorchester,Snow Hill,1,11,Snow Hill,completed,,1A,East I,,,,,,,516,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-29,Northeast-AA,Severna Park,0,1,Severna Park,completed,,3A,East I,,,,,,,531,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-29,Northwood,Richard Montgomery,,,Richard Montgomery,completed,,3A,West II,,,,,,true,127,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-29,Overlea,Dundalk,0,7,Dundalk,completed,,3A,North I,,,,,,,200,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-29,Patapsco,New Town,,,,scheduled,Cancelled,3A,North I,,,,,,,217,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-29,Patterson Mill,C. Milton Wright,3,0,Patterson Mill,completed,,1A,North I,,,,,,,246,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-29,Patuxent,Westlake,4,0,Patuxent,completed,,1A,South II,,,,,,,397,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-29,Pikesville,Woodlawn,9,0,Pikesville,completed,,1A,South I,,,,,,,352,2026-10-26T13:44:51Z
+girls-soccer,2026-27,regular,2026-09-29,Queen Anne's,James M. Bennett,2,0,Queen Anne's,completed,,2A,East II,,,,,,,621,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-29,Rising Sun,Bel Air,2,0,Rising Sun,completed,,2A,East I,,,,,,,531,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-29,River Hill,Oakland Mills,4,0,River Hill,completed,,2A,West II,,,,,,,126,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-29,Rockville,Wheaton,3,2,Rockville,completed,,3A,West II,,,,,,,141,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-29,South Carroll,Westminster,1,0,South Carroll,completed,,1A,West II,,,,,,,141,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-29,Southern-AA,Glen Burnie,3,2,Southern-AA,completed,,2A,West II,,,,,,,95,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-29,St. Charles,Chopticon,,,Chopticon,completed,,3A,South II,,,,,,true,455,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-29,Towson,Dulaney,2,1,Towson,completed,,3A,North I,,,,,,,260,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-29,Tuscarora,North Hagerstown,2,3,North Hagerstown,completed,,3A,West I,,,,,,,66,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-29,Western Tech,Chesapeake-B,6,1,Western Tech,completed,,1A,South I,,,,,,,380,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-29,Wilde Lake,Mount Hebron,0,3,Mount Hebron,completed,,2A,West II,,,,,,,157,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-30,Baltimore Polytechnic,Patterson,10,0,Baltimore Polytechnic,completed,,3A,East I,,,,,,,561,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-30,Clarksburg,Walt Whitman,0,8,Walt Whitman,completed,,4A,West I,,,,,,,7,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-30,Col. Zadok Magruder,Springbrook,10,0,Col. Zadok Magruder,completed,,3A,West II,,,,,,,97,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-30,Edmondson-Westside,Western-B,2,5,Western-B,completed,,1A,North II,,,,,,true,273,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-30,Fairmont Heights,Gwynn Park,1,0,Fairmont Heights,completed,,2A,South I,,,,,,,366,2026-10-26T11:42:42Z
+girls-soccer,2026-27,regular,2026-09-30,Gaithersburg,Paint Branch,,,Gaithersburg,completed,,4A,West II,,,,,,true,111,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-30,National Academy Foundation (NAF),Baltimore City College,0,7,Baltimore City College,completed,,1A,North II,,,,,,,259,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-30,Oakdale,South Hagerstown,10,0,Oakdale,completed,,3A,West I,,,,,,,49,2026-10-21T20:32:27Z
+girls-soccer,2026-27,regular,2026-09-30,Perryville,North East-C,2,0,Perryville,completed,,1A,East I,,,,,,,488,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-09-30,Poolesville,Watkins Mill,8,0,Poolesville,completed,,2A,West I,,,,,,,81,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-09-30,Seneca Valley,Quince Orchard,0,1,Quince Orchard,completed,,4A,West I,,,,,,,52,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-30,Sherwood,James Hubert Blake,8,0,Sherwood,completed,,3A,South I,,,,,,,412,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-30,Walter Johnson,Winston Churchill,1,2,Winston Churchill,completed,,4A,West II,,,,,,,157,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-09-30,Williamsport,WV-Spring Mills,2,3,WV-Spring Mills,completed,,2A,West I,,,,,,,68,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-01,Albert Einstein,Richard Montgomery,1,4,Richard Montgomery,completed,,4A,North II,,,,,,,276,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-01,Allegany,Fort Hill,6,1,Allegany,completed,,1A,West I,,,,,,,7,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-01,Bohemia Manor,Rising Sun,0,7,Rising Sun,completed,,1A,East I,,,,,,,473,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-01,C. Milton Wright,Edgewood,10,1,C. Milton Wright,completed,,2A,East I,,,,,,,548,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-01,CMIT - North,Fairmont Heights,8,0,CMIT - North,completed,,1A,South I,,,,,,,321,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-01,Carver A&T,Overlea,12,0,Carver A&T,completed,,1A,South I,,,,,,true,366,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-01,Catoctin,North Hagerstown,1,0,Catoctin,completed,,1A,West II,,,,,,,112,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-01,Catonsville,Perry Hall,0,0,,completed,Tie,3A,North II,,,,,,,277,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-01,Centennial,Marriotts Ridge,2,3,Marriotts Ridge,completed,,3A,North II,,,,,,,306,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-01,Century,Winters Mill,2,3,Winters Mill,completed,,2A,West I,,,,,,,6,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-01,Charles H. Flowers,Parkdale,1,0,Charles H. Flowers,completed,,4A,South II,,,,,,,472,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-01,Chesapeake Science Point,Old Mill,1,5,Old Mill,completed,,1A,South I,,,,,,,305,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-01,Chesapeake-AA,Arundel,2,2,,completed,Tie,3A,East I,,,,,,,517,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-01,Chesapeake-B,Milford Mill Academy,5,4,Chesapeake-B,completed,,2A,North II,,,,,,,278,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-01,College Park Academy,Friendly,5,1,College Park Academy,completed,,1A,South I,,,,,,,337,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-01,Colonel Richardson,Easton,1,3,Easton,completed,,1A,East I,,,,,,,457,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-01,Crisfield,Snow Hill,0,12,Snow Hill,completed,,1A,East II,,,,,,,533,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-01,Crossland,Frederick Douglass-PG,0,8,Frederick Douglass-PG,completed,,2A,South I,,,,,,,352,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-01,Dundalk,Kenwood,2,6,Kenwood,completed,,4A,North I,,,,,,,187,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-01,Eleanor Roosevelt,Bladensburg,3,0,Eleanor Roosevelt,completed,,4A,South I,,,,,,,441,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-01,Francis Scott Key,Liberty,0,5,Liberty,completed,,1A,West II,,,,,,,172,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-01,Franklin,Parkville,,,Franklin,completed,,3A,North II,,,,,,true,291,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-01,Glen Burnie,Meade,1,0,Glen Burnie,completed,,4A,East I,,,,,,,561,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-01,Glenelg,Long Reach,6,0,Glenelg,completed,,2A,West I,,,,,,,22,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-01,Harford Tech,North Harford,6,1,Harford Tech,completed,,1A,North I,,,,,,true,201,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-01,High Point,Dr. Henry A. Wise,,,Dr. Henry A. Wise,completed,,4A,South I,,,,,,true,396,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-01,Howard,Guilford Park,4,0,Howard,completed,,3A,North II,,,,,,,322,2026-10-23T16:04:10Z
+girls-soccer,2026-27,regular,2026-10-01,International HS at Largo,Laurel,1,3,Laurel,completed,,1A,South II,,,,,,true,409,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-01,Joppatowne,Fallston,0,14,Fallston,completed,,1A,North I,,,,,,true,234,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-01,Kent County,Cambridge-South Dorchester,1,5,Cambridge-South Dorchester,completed,,1A,East I,,,,,,,502,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-01,La Plata,Northern-C,3,7,Northern-C,completed,,2A,South II,,,,,,,458,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-01,Lansdowne,Woodlawn,8,1,Lansdowne,completed,,2A,North I,,,,,,,215,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-01,Largo,Oxon Hill,0,12,Oxon Hill,completed,,3A,South I,,,,,,true,426,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-01,Loch Raven,Patapsco,3,2,Loch Raven,completed,,1A,North I,,,,,,,187,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-01,Mardela,James M. Bennett,1,9,James M. Bennett,completed,,1A,East II,,,,,,,548,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-01,McDonough,Great Mills,5,1,McDonough,completed,,2A,South II,,,,,,,472,2026-12-07T18:38:21Z
+girls-soccer,2026-27,regular,2026-10-01,Middletown,Urbana,2,0,Middletown,completed,,2A,West I,,,,,,,36,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-01,Mount Hebron,Atholton,3,0,Mount Hebron,completed,,2A,West II,,,,,,,172,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-01,Mountain Ridge,Hedgesville WV,2,0,Mountain Ridge,completed,,1A,West I,,,,,,,36,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-01,North Caroline,Kent Island,0,7,Kent Island,completed,,2A,East II,,,,,,,593,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-01,North Dorchester,Queen Anne's,1,11,Queen Anne's,completed,,1A,East I,,,,,,,517,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-01,Northwestern,Duval,0,0,,completed,Tie,4A,South I,,,,,,,426,2026-10-26T12:12:39Z
+girls-soccer,2026-27,regular,2026-10-01,Oakdale,WV - Jefferson,2,1,Oakdale,completed,,3A,West I,,,,,,,51,2026-10-21T20:10:21Z
+girls-soccer,2026-27,regular,2026-10-01,Parkside,Stephen Decatur,0,4,Stephen Decatur,completed,,2A,East II,,,,,,,654,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-01,Patterson Mill,Aberdeen,8,0,Patterson Mill,completed,,1A,North I,,,,,,true,247,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-01,River Hill,Reservoir,2,1,River Hill,completed,,2A,West II,,,,,,,127,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-01,Rockville,Montgomery Blair,,,Montgomery Blair,completed,,3A,West II,,,,,,true,142,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-01,Severn Run,Annapolis,3,2,Severn Run,completed,,4A,East I,,,,,,,546,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-01,Severna Park,Crofton,3,0,Severna Park,completed,,3A,East II,,,,,,,636,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-01,South Carroll,Manchester Valley,1,0,South Carroll,completed,,1A,West II,,,,,,,142,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-01,South River,Broadneck,2,4,Broadneck,completed,,3A,East II,,,,,,,651,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-01,Southern-AA,North County,0,1,North County,completed,,2A,West II,,,,,,,96,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-01,Suitland,Bowie,0,8,Bowie,completed,,4A,South II,,,,,,,531,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-01,Westminster,Linganore,0,2,Linganore,completed,,3A,West I,,,,,,,21,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-01,Wheaton,John F. Kennedy,2,0,Wheaton,completed,,4A,North II,,,,,,,338,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-01,Wilde Lake,Oakland Mills,1,0,Wilde Lake,completed,,2A,West II,,,,,,,158,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-02,Damascus,Gaithersburg,2,1,Damascus,completed,,3A,West II,,,,,,,113,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-02,Hereford,Dulaney,0,1,Dulaney,completed,,2A,North I,,,,,,,232,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-02,Kent County,Mardela,2,7,Mardela,completed,,1A,East I,,,,,,,503,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-02,Leonardtown,Mercy - MD,1,3,Mercy - MD,completed,,4A,East II,,,,,,,701,2026-10-21T20:08:21Z
+girls-soccer,2026-27,regular,2026-10-02,North Point,Bowie,8,0,North Point,completed,,4A,East II,,,,,,,653,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-02,Pikesville,Western Tech,6,0,Pikesville,completed,,1A,South I,,,,,,,353,2026-10-26T13:44:51Z
+girls-soccer,2026-27,regular,2026-10-02,Sparrows Point,Towson,2,1,Sparrows Point,completed,,2A,North II,,,,,,,307,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-03,Allegany,WV - Frankfort,10,1,Allegany,completed,,1A,West I,,,,,,,8,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-03,Northern-G,Catoctin,,,,scheduled,Cancelled,1A,West I,,,,,,,58,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-03,Poolesville,John F. Kennedy,10,0,Poolesville,completed,,2A,West I,,,,,,,82,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-03,Smithsburg,North Hagerstown,2,1,Smithsburg,completed,,1A,West II,,,,,,,158,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-05,Baltimore City College,Baltimore Polytechnic,0,2,Baltimore Polytechnic,completed,,3A,East I,,,,,,,546,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-05,Bethesda-CC,Quince Orchard,0,1,Quince Orchard,completed,,4A,West II,,,,,,,94,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-05,Bladensburg,Duval,7,0,Bladensburg,completed,,4A,South II,,,,,,,457,2026-10-26T12:12:39Z
+girls-soccer,2026-27,regular,2026-10-05,CMIT - North,College Park Academy,,,CMIT - North,completed,,1A,South I,,,,,,true,322,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-05,Charles H. Flowers,Dr. Henry A. Wise,4,0,Charles H. Flowers,completed,,4A,South II,,,,,,,473,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-05,Clarksburg,Paint Branch,6,5,Clarksburg,completed,,4A,West I,,,,,,,8,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-05,Col. Zadok Magruder,Thomas S. Wootton,2,0,Col. Zadok Magruder,completed,,3A,West II,,,,,,,98,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-05,Damascus,Winston Churchill,0,8,Winston Churchill,completed,,3A,West II,,,,,,,114,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-05,Eastern Tech,Dulaney,1,2,Dulaney,completed,,2A,North II,,,,,,,292,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-05,Edmondson-Westside,Patterson,0,4,Patterson,completed,,1A,North II,,,,,,true,274,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-05,Eleanor Roosevelt,Suitland,8,0,Eleanor Roosevelt,completed,,4A,South I,,,,,,,442,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-05,Fairmont Heights,CMIT - South,,,,scheduled,Cancelled,2A,South I,,,,,,,368,2026-10-26T11:42:42Z
+girls-soccer,2026-27,regular,2026-10-05,Fallston,John Carroll,0,3,John Carroll,completed,,2A,North II,,,,,,,324,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-05,Gov. Thomas Johnson,South Hagerstown,8,0,Gov. Thomas Johnson,completed,,4A,West I,,,,,,,20,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-05,Gwynn Park,Surrattsville,3,0,Gwynn Park,completed,,2A,South I,,,,,,,397,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-05,Harford Tech,Aberdeen,12,0,Harford Tech,completed,,1A,North I,,,,,,,202,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-05,Hereford,Franklin,4,1,Hereford,completed,,2A,North I,,,,,,,233,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-05,International HS at Langley Park,Crossland,1,3,Crossland,completed,,1A,South II,,,,,,,440,2026-10-22T16:27:08Z
+girls-soccer,2026-27,regular,2026-10-05,International HS at Largo,Oxon Hill,0,9,Oxon Hill,completed,,1A,South II,,,,,,,410,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-05,John F. Kennedy,Montgomery Blair,0,8,Montgomery Blair,completed,,4A,North II,,,,,,,353,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-05,Laurel,Bowie,0,4,Bowie,completed,,4A,South I,,,,,,,412,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-05,National Academy Foundation (NAF),Paul Laurence Dunbar,4,0,National Academy Foundation (NAF),completed,,1A,North II,,,,,,,260,2026-10-22T16:39:34Z
+girls-soccer,2026-27,regular,2026-10-05,North East-C,C. Milton Wright,2,3,C. Milton Wright,completed,,2A,East I,,,,,,,518,2026-10-26T11:44:14Z
+girls-soccer,2026-27,regular,2026-10-05,Northern-G,Southern-G,0,0,,completed,Tie,1A,West I,,,,,,,53,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-05,Northwestern,Parkdale,0,1,Parkdale,completed,,4A,South I,,,,,,,427,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-05,Northwood,Albert Einstein,1,6,Albert Einstein,completed,,3A,West II,,,,,,,128,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-05,Overlea,Kenwood,,,Kenwood,completed,,3A,North I,,,,,,true,202,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-05,Patuxent,St. Charles,6,0,Patuxent,completed,,1A,South II,,,,,,,398,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-05,Rockville,Richard Montgomery,0,2,Richard Montgomery,completed,,3A,West II,,,,,,,143,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-05,Sparrows Point,Catholic - Private,1,0,Sparrows Point,completed,,2A,North II,,,,,,,308,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-05,Walter Johnson,James Hubert Blake,8,0,Walter Johnson,completed,,4A,West II,,,,,,,158,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-06,Arundel,Broadneck,1,0,Arundel,completed,,3A,East II,,,,,,,608,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-06,Atholton,Guilford Park,7,1,Atholton,completed,,3A,South I,,,,,,,352,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-06,Bohemia Manor,Edgewood,5,1,Bohemia Manor,completed,,1A,East I,,,,,,,474,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-06,Boonsboro,Williamsport,7,2,Boonsboro,completed,,1A,West II,,,,,,,126,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-06,Calvert,Westlake,12,0,Calvert,completed,,2A,South II,,,,,,,428,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-06,Cambridge-South Dorchester,Easton,7,2,Cambridge-South Dorchester,completed,,1A,East II,,,,,,,579,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-06,Carver A&T,Parkville,5,0,Carver A&T,completed,,1A,South I,,,,,,,367,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-06,Catoctin,Walkersville,0,2,Walkersville,completed,,1A,West II,,,,,,,113,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-06,Chesapeake Science Point,Severn Run,0,11,Severn Run,completed,,1A,South I,,,,,,,306,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-06,Chesapeake-AA,Glen Burnie,7,1,Chesapeake-AA,completed,,3A,East I,,,,,,,518,2026-10-26T12:38:27Z
+girls-soccer,2026-27,regular,2026-10-06,Chopticon,Great Mills,1,0,Chopticon,completed,,3A,South II,,,,,,,488,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-06,Clear Spring,Brunswick,0,4,Brunswick,completed,,1A,West I,,,,,,,82,2026-10-23T17:25:54Z
+girls-soccer,2026-27,regular,2026-10-06,Colonel Richardson,Queen Anne's,0,8,Queen Anne's,completed,,1A,East I,,,,,,,458,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-06,Crisfield,Stephen Decatur,0,9,Stephen Decatur,completed,,1A,East II,,,,,,,534,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-06,Fort Hill,Mountain Ridge,0,4,Mountain Ridge,completed,,1A,West I,,,,,,,24,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-06,Francis Scott Key,Century,0,6,Century,completed,,1A,West II,,,,,,,173,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-06,Frederick,Tuscarora,0,2,Tuscarora,completed,,3A,West I,,,,,,,7,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-06,Glenelg,Centennial,4,1,Glenelg,completed,,2A,West I,,,,,,,23,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-06,Hammond,Wilde Lake,0,5,Wilde Lake,completed,,2A,West II,,,,,,,142,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-06,Harford Tech,Rising Sun,1,0,Harford Tech,completed,,1A,North I,,,,,,,203,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-06,Havre de Grace,Elkton,0,3,Elkton,completed,,1A,North I,,,,,,,217,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-06,Henry E. Lackey,St. Charles,9,0,Henry E. Lackey,completed,,1A,South II,,,,,,true,427,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-06,Hereford,Catonsville,1,0,Hereford,completed,,2A,North I,,,,,,,234,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-06,Kent County,North Caroline,0,4,North Caroline,completed,,1A,East I,,,,,,,504,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-06,La Plata,North Point,0,3,North Point,completed,,2A,South II,,,,,,,459,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-06,Liberty,Winters Mill,2,1,Liberty,completed,,1A,North II,,,,,,,293,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-06,Linganore,Urbana,2,1,Linganore,completed,,3A,West I,,,,,,,38,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-06,Loch Raven,New Town,,,,scheduled,Cancelled,1A,North I,,,,,,,188,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-06,Long Reach,Reservoir,1,2,Reservoir,completed,,2A,West II,,,,,,,113,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-06,Manchester Valley,Westminster,8,0,Manchester Valley,completed,,2A,North I,,,,,,,188,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-06,Mardela,Wicomico,4,3,Mardela,completed,,1A,East II,,,,,,,550,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-06,Marriotts Ridge,Oakland Mills,3,0,Marriotts Ridge,completed,,3A,North II,,,,,,,338,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-06,McDonough,Northern-C,1,2,Northern-C,completed,,2A,South II,,,,,,,473,2026-12-07T18:38:21Z
+girls-soccer,2026-27,regular,2026-10-06,Milford Mill Academy,Patapsco,2,10,Patapsco,completed,,3A,North I,,,,,,,187,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-06,North Dorchester,Kent Island,0,10,Kent Island,completed,,1A,East I,,,,,,,518,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-06,North Hagerstown,South Hagerstown,12,0,North Hagerstown,completed,,3A,West I,,,,,,,85,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-06,Northeast-AA,Crofton,1,2,Crofton,completed,,3A,East I,,,,,,,532,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-06,Oakdale,Gov. Thomas Johnson,8,0,Oakdale,completed,,3A,West I,,,,,,,52,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-06,Old Mill,South River,0,4,South River,completed,,3A,East II,,,,,,,622,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-06,Owings Mills,Woodlawn,0,1,Woodlawn,completed,,2A,North I,,,,,,,201,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-06,Patterson Mill,Mercy,0,3,Mercy,completed,,1A,North I,,,,,,,248,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-06,Patuxent,Huntingtown,0,10,Huntingtown,completed,,1A,South II,,,,,,,399,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-06,Perryville,North Harford,1,4,North Harford,completed,,1A,East I,,,,,,,489,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-06,River Hill,Howard,0,1,Howard,completed,,2A,West II,,,,,,,128,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-06,Seneca Valley,Springbrook,,,Seneca Valley,completed,,4A,West I,,,,,,true,53,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-06,Severna Park,North County,4,0,Severna Park,completed,,3A,East II,,,,,,,637,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-06,Smithsburg,Middletown,1,3,Middletown,completed,,1A,West II,,,,,,,159,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-06,Snow Hill,James M. Bennett,0,8,James M. Bennett,completed,,1A,East II,,,,,,,564,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-06,Southern-AA,Annapolis,1,2,Annapolis,completed,,2A,West II,,,,,,,97,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-06,Southern-G,WV-Hampshire,8,2,Southern-G,completed,,1A,West I,,,,,,,68,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-06,Towson,Perry Hall,0,1,Perry Hall,completed,,3A,North I,,,,,,,262,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-06,Watkins Mill,Bethesda-CC,0,8,Bethesda-CC,completed,,3A,West II,,,,,,,173,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-06,Western Tech,Lansdowne,1,5,Lansdowne,completed,,1A,South I,,,,,,,382,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-07,Allegany,Northern-G,1,0,Allegany,completed,,1A,West I,,,,,,,9,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-07,Catonsville,MD-Saint James School,,,,scheduled,Cancelled,3A,North II,,,,,,,279,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-07,Col. Zadok Magruder,Rockville,9,1,Col. Zadok Magruder,completed,,3A,West II,,,,,,,99,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-07,Edmondson-Westside,Baltimore City College,0,11,Baltimore City College,completed,,1A,North II,,,,,,true,275,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-07,Franklin,Dundalk,8,0,Franklin,completed,,3A,North II,,,,,,,293,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-07,Gaithersburg,Walter Johnson,1,3,Walter Johnson,completed,,4A,West II,,,,,,,113,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-07,National Academy Foundation (NAF),Digital Harbor,1,0,National Academy Foundation (NAF),completed,,1A,North II,,,,,,,261,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-07,Northwest,Montgomery Blair,0,1,Montgomery Blair,completed,,4A,West I,,,,,,,38,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-07,Northwestern,Bladensburg,0,3,Bladensburg,completed,,4A,South I,,,,,,,428,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-07,Patterson,Western-B,2,1,Patterson,completed,,3A,East I,,,,,,,590,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-07,Paul Laurence Dunbar,Baltimore Polytechnic,0,9,Baltimore Polytechnic,completed,,2A,North II,,,,,,,261,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-07,Poolesville,Richard Montgomery,1,2,Richard Montgomery,completed,,2A,West I,,,,,,,83,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-07,Sherwood,Quince Orchard,4,3,Sherwood,completed,,3A,South I,,,,,,,413,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-07,Walt Whitman,Albert Einstein,3,1,Walt Whitman,completed,,4A,West II,,,,,,,143,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-07,Winston Churchill,Paint Branch,10,1,Winston Churchill,completed,,4A,West II,,,,,,,174,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Atholton,Oakland Mills,,,Atholton,completed,,3A,South I,,,,,,true,353,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Boonsboro,Walkersville,1,2,Walkersville,completed,,1A,West II,,,,,,,127,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-08,Brunswick,Smithsburg,1,2,Smithsburg,completed,,1A,West II,,,,,,,100,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-08,Calvert,McDonough,0,0,,completed,Tie,2A,South II,,,,,,,429,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-08,Cambridge-South Dorchester,North Caroline,6,2,Cambridge-South Dorchester,completed,,1A,East II,,,,,,,580,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-08,Carver A&T,Dundalk,8,0,Carver A&T,completed,,1A,South I,,,,,,,368,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-08,Catoctin,Williamsport,3,0,Catoctin,completed,,1A,West II,,,,,,,114,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-08,Century,Manchester Valley,0,2,Manchester Valley,completed,,2A,West I,,,,,,,8,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-08,Chesapeake Science Point,Broadneck,0,12,Broadneck,completed,,1A,South I,,,,,,,307,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-08,Chesapeake-AA,Severna Park,0,1,Severna Park,completed,,3A,East I,,,,,,,519,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Chesapeake-B,Patapsco,0,8,Patapsco,completed,,2A,North II,,,,,,,279,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-08,Chopticon,Leonardtown,0,8,Leonardtown,completed,,3A,South II,,,,,,,489,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Clarksburg,Seneca Valley,1,4,Seneca Valley,completed,,4A,West I,,,,,,,9,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Clear Spring,Middletown,0,3,Middletown,completed,,1A,West I,,,,,,,83,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-08,College Park Academy,Largo,7,1,College Park Academy,completed,,1A,South I,,,,,,true,339,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-08,Crisfield,Parkside,0,11,Parkside,completed,,1A,East II,,,,,,true,535,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-08,Crossland,Surrattsville,2,3,Surrattsville,completed,,2A,South I,,,,,,,354,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-08,Damascus,John F. Kennedy,9,0,Damascus,completed,,3A,West II,,,,,,,115,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Dr. Henry A. Wise,Bowie,0,7,Bowie,completed,,4A,South II,,,,,,,489,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Eastern Tech,Catonsville,2,0,Eastern Tech,completed,,2A,North II,,,,,,,293,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-08,Eleanor Roosevelt,Charles H. Flowers,2,0,Eleanor Roosevelt,completed,,4A,South I,,,,,,,443,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Elkton,Edgewood,6,0,Elkton,completed,,2A,East I,,,,,,,505,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-08,Fairmont Heights,Potomac,,,,scheduled,Cancelled,2A,South I,,,,,,,369,2026-10-26T11:42:42Z
+girls-soccer,2026-27,regular,2026-10-08,Fallston,North Harford,1,1,,completed,Tie,2A,North II,,,,,,,325,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-08,Fort Hill,WV- Moorefield,11,0,Fort Hill,completed,,1A,West I,,,,,,,25,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-08,Francis Scott Key,Westminster,0,7,Westminster,completed,,1A,West II,,,,,,true,174,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-08,Franklin,Kenwood,3,1,Franklin,completed,,3A,North II,,,,,,,294,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Frederick,Oakdale,0,7,Oakdale,completed,,3A,West I,,,,,,,8,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Frederick Douglass-PG,Oxon Hill,0,4,Oxon Hill,completed,,2A,South I,,,,,,,383,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-08,Glen Burnie,Annapolis,1,4,Annapolis,completed,,4A,East I,,,,,,,563,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Hammond,Howard,0,8,Howard,completed,,2A,West II,,,,,,,143,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-08,Harford Tech,Bel Air,5,0,Harford Tech,completed,,1A,North I,,,,,,,204,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-08,Havre de Grace,Aberdeen,8,0,Havre de Grace,completed,,1A,North I,,,,,,,218,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-08,Hereford,Towson,2,3,Towson,completed,,2A,North I,,,,,,,235,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-08,High Point,Duval,,,Duval,completed,,4A,South I,,,,,,true,397,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Huntingtown,La Plata,3,0,Huntingtown,completed,,2A,South II,,,,,,,445,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-08,International HS at Langley Park,Gwynn Park,0,3,Gwynn Park,completed,,1A,South II,,,,,,,441,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-08,International HS at Largo,Friendly,7,0,International HS at Largo,completed,,1A,South II,,,,,,true,411,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-08,James Hubert Blake,Wheaton,3,2,James Hubert Blake,completed,,4A,North II,,,,,,,294,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,James M. Bennett,Stephen Decatur,0,0,,completed,Tie,3A,East II,,,,,,,670,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Joppatowne,Bohemia Manor,0,9,Bohemia Manor,completed,,1A,North I,,,,,,,235,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-08,Kent County,North Dorchester,2,0,Kent County,completed,,1A,East I,,,,,,,505,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-08,Lansdowne,Randallstown,,,,scheduled,Cancelled,2A,North I,,,,,,,217,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-08,Laurel,Parkdale,3,5,Parkdale,completed,,4A,South I,,,,,,,413,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Linganore,South Hagerstown,8,0,Linganore,completed,,3A,West I,,,,,,,39,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Loch Raven,Pikesville,3,1,Loch Raven,completed,,1A,North I,,,,,,,189,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-08,Long Reach,Guilford Park,3,0,Long Reach,completed,,2A,West II,,,,,,,114,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-08,Milford Mill Academy,Woodlawn,5,6,Woodlawn,completed,,3A,North I,,,,,,,188,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Mount Hebron,Centennial,3,2,Mount Hebron,completed,,2A,West II,,,,,,,173,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-08,North Hagerstown,Urbana,0,3,Urbana,completed,,3A,West I,,,,,,,86,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Northwood,Springbrook,2,6,Springbrook,completed,,3A,West II,,,,,,,129,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Old Mill,North County,0,1,North County,completed,,3A,East II,,,,,,,623,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Overlea,Parkville,,,Parkville,completed,,3A,North I,,,,,,true,203,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Patuxent,Great Mills,6,2,Patuxent,completed,,1A,South II,,,,,,,400,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-08,Queen Anne's,Easton,5,0,Queen Anne's,completed,,2A,East II,,,,,,,624,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-08,Rising Sun,C. Milton Wright,0,2,C. Milton Wright,completed,,2A,East I,,,,,,,534,2026-10-26T11:46:35Z
+girls-soccer,2026-27,regular,2026-10-08,Severn Run,Meade,3,0,Severn Run,completed,,4A,East I,,,,,,,548,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Snow Hill,Wicomico,6,0,Snow Hill,completed,,1A,East II,,,,,,,565,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-08,South Carroll,Liberty,3,1,South Carroll,completed,,1A,West II,,,,,,,143,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-08,South River,Crofton,0,1,Crofton,completed,,3A,East II,,,,,,,653,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Southern-AA,Northeast-AA,1,3,Northeast-AA,completed,,2A,West II,,,,,,true,98,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-08,St. Charles,North Point,,,North Point,completed,,3A,South II,,,,,,true,458,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Thomas S. Wootton,Watkins Mill,8,0,Thomas S. Wootton,completed,,3A,West II,,,,,,,159,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Tuscarora,Gov. Thomas Johnson,6,0,Tuscarora,completed,,3A,West I,,,,,,,69,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-08,Western Tech,Owings Mills,7,0,Western Tech,completed,,1A,South I,,,,,,,383,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-08,Westlake,Northern-C,0,14,Northern-C,completed,,2A,South II,,,,,,true,488,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-08,Wilde Lake,Reservoir,0,3,Reservoir,completed,,2A,West II,,,,,,,160,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-09,Baltimore City College,MD- Roland Park Country,0,3,MD- Roland Park Country,completed,,3A,East I,,,,,,,548,2026-10-21T20:10:21Z
+girls-soccer,2026-27,regular,2026-10-09,Bethesda-CC,Gaithersburg,4,0,Bethesda-CC,completed,,4A,West II,,,,,,,98,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-09,Colonel Richardson,Kent Island,0,8,Kent Island,completed,,1A,East I,,,,,,,459,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-09,Dulaney,MD-Bryn Mawr,3,1,Dulaney,completed,,4A,North I,,,,,,,249,2026-10-21T20:08:21Z
+girls-soccer,2026-27,regular,2026-10-09,Eastern Tech,Private- Catholic High,3,3,,completed,Tie,2A,North II,,,,,,,294,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-09,Severna Park,Severn School,4,0,Severna Park,completed,,3A,East II,,,,,,,639,2026-10-21T20:10:21Z
+girls-soccer,2026-27,regular,2026-10-09,Winters Mill,Perry Hall,0,1,Perry Hall,completed,,2A,North I,,,,,,,248,2026-10-23T17:29:13Z
+girls-soccer,2026-27,regular,2026-10-10,Mountain Ridge,Boonsboro,3,0,Mountain Ridge,completed,,1A,West I,,,,,,,38,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-12,Allegany,Mountain Ridge,0,2,Mountain Ridge,completed,,1A,West I,,,,,,,10,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-12,Baltimore Polytechnic,Digital Harbor,6,0,Baltimore Polytechnic,completed,,3A,East I,,,,,,,564,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-12,Bethesda-CC,Albert Einstein,3,2,Bethesda-CC,completed,,4A,West II,,,,,,,99,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-12,Bladensburg,Parkdale,1,2,Parkdale,completed,,4A,South II,,,,,,,459,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-12,CMIT - North,Potomac,,,,scheduled,Cancelled,1A,South I,,,,,,,323,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-12,Clarksburg,Quince Orchard,0,8,Quince Orchard,completed,,4A,West I,,,,,,,10,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-12,College Park Academy,Frederick Douglass-PG,0,2,Frederick Douglass-PG,completed,,1A,South I,,,,,,,340,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-12,Crossland,Fairmont Heights,1,1,,completed,Tie,2A,South I,,,,,,,355,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-12,Edmondson-Westside,Paul Laurence Dunbar,1,5,Paul Laurence Dunbar,completed,,1A,North II,,,,,,true,276,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-12,Eleanor Roosevelt,Duval,,,Eleanor Roosevelt,completed,,4A,South I,,,,,,true,444,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-12,Friendly,Central,,,,scheduled,Cancelled,2A,South I,,,,,,,338,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-12,Harford Tech,Edgewood,11,0,Harford Tech,completed,,1A,North I,,,,,,true,199,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-12,High Point,Bowie,,,Bowie,completed,,4A,South I,,,,,,true,398,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-12,International HS at Langley Park,Charles H. Flowers,0,11,Charles H. Flowers,completed,,1A,South II,,,,,,,442,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-12,International HS at Largo,Largo,8,1,International HS at Largo,completed,,1A,South II,,,,,,,412,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-12,Laurel,Suitland,5,0,Laurel,completed,,4A,South I,,,,,,,414,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-12,Middletown,Tuscarora,3,2,Middletown,completed,,2A,West I,,,,,,,39,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-12,North East-C,Aberdeen,9,0,North East-C,completed,,2A,East I,,,,,,,519,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-12,Northwestern,Dr. Henry A. Wise,2,1,Northwestern,completed,,4A,South I,,,,,,,429,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-12,Perryville,Fallston,0,5,Fallston,completed,,1A,East I,,,,,,,487,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-12,Rising Sun,North Harford,0,0,,completed,Tie,2A,East I,,,,,,,535,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-12,Sherwood,Wheaton,4,0,Sherwood,completed,,3A,South I,,,,,,,414,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-12,Walt Whitman,MD- Good Counsel,0,2,MD- Good Counsel,completed,,4A,West II,,,,,,,144,2026-10-21T20:08:21Z
+girls-soccer,2026-27,regular,2026-10-13,Arundel,Severna Park,0,2,Severna Park,completed,,3A,East II,,,,,,,609,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-13,Atholton,Reservoir,1,2,Reservoir,completed,,3A,South I,,,,,,,354,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-13,Baltimore City College,Western-B,8,0,Baltimore City College,completed,,3A,East I,,,,,,,549,2026-10-26T12:06:38Z
+girls-soccer,2026-27,regular,2026-10-13,Brunswick,Middletown,0,1,Middletown,completed,,1A,West II,,,,,,,101,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-13,Carver A&T,Kenwood,4,1,Carver A&T,completed,,1A,South I,,,,,,,369,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-13,Catoctin,Boonsboro,2,2,,completed,Tie,1A,West II,,,,,,,115,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-13,Centennial,Oakland Mills,5,0,Centennial,completed,,3A,North II,,,,,,,309,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-13,Chesapeake Science Point,Friendly,6,0,Chesapeake Science Point,completed,,1A,South I,,,,,,,308,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-13,Chesapeake-AA,Old Mill,8,0,Chesapeake-AA,completed,,3A,East I,,,,,,,520,2026-10-26T12:38:27Z
+girls-soccer,2026-27,regular,2026-10-13,Clear Spring,Smithsburg,,,Smithsburg,completed,,1A,West I,,,,,,true,84,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-13,Colonel Richardson,Mardela,2,1,Colonel Richardson,completed,,1A,East I,,,,,,,460,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-13,Crisfield,Cambridge-South Dorchester,0,11,Cambridge-South Dorchester,completed,,1A,East II,,,,,,,536,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-13,Dundalk,Parkville,2,1,Dundalk,completed,,4A,North I,,,,,,,190,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-13,Eastern Tech,Perry Hall,1,2,Perry Hall,completed,,2A,North II,,,,,,,295,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-13,Easton,Parkside,2,1,Easton,completed,,2A,East II,,,,,,,641,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-13,Frederick,Gov. Thomas Johnson,1,0,Frederick,completed,,3A,West I,,,,,,,9,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-13,Frederick Douglass-PG,Gwynn Park,3,0,Frederick Douglass-PG,completed,,2A,South I,,,,,,,382,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-13,Glenelg,Mount Hebron,0,0,,completed,Tie,2A,West I,,,,,,,25,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-13,Harford Tech,Bohemia Manor,9,0,Harford Tech,completed,,1A,North I,,,,,,,205,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-13,Havre de Grace,Perryville,2,1,Havre de Grace,completed,,1A,North I,,,,,,,219,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-13,Henry E. Lackey,North Point,0,3,North Point,completed,,1A,South II,,,,,,,428,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-13,Huntingtown,Northern-C,1,2,Northern-C,completed,,2A,South II,,,,,,,446,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-13,Kent County,Snow Hill,0,7,Snow Hill,completed,,1A,East I,,,,,,,506,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-13,Kent Island,Stephen Decatur,0,4,Stephen Decatur,completed,,2A,East II,,,,,,,611,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-13,La Plata,Westlake,10,0,La Plata,completed,,2A,South II,,,,,,,461,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-13,Lansdowne,Patapsco,3,5,Patapsco,completed,,2A,North I,,,,,,,218,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-13,Liberty,Century,1,0,Liberty,completed,,1A,North II,,,,,,,294,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-13,Loch Raven,Woodlawn,10,0,Loch Raven,completed,,1A,North I,,,,,,,190,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-13,Long Reach,Hammond,4,0,Long Reach,completed,,2A,West II,,,,,,,115,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-13,Marriotts Ridge,Guilford Park,5,1,Marriotts Ridge,completed,,3A,North II,,,,,,,340,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-13,McDonough,Leonardtown,0,2,Leonardtown,completed,,2A,South II,,,,,,true,475,2026-12-07T18:38:21Z
+girls-soccer,2026-27,regular,2026-10-13,North Caroline,James M. Bennett,0,7,James M. Bennett,completed,,2A,East II,,,,,,,596,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-13,North County,Broadneck,0,6,Broadneck,completed,,4A,East I,,,,,,,594,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-13,Northeast-AA,Annapolis,3,0,Northeast-AA,completed,,3A,East I,,,,,,,534,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-13,Northern-G,PA-Rockwood,9,1,Northern-G,completed,,1A,West I,,,,,,,55,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-13,Northwest,Springbrook,,,Northwest,completed,,4A,West I,,,,,,true,39,2026-10-26T12:12:39Z
+girls-soccer,2026-27,regular,2026-10-13,Northwood,Thomas S. Wootton,0,10,Thomas S. Wootton,completed,,3A,West II,,,,,,,130,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-13,Oakdale,Tuscarora,8,0,Oakdale,completed,,3A,West I,,,,,,,54,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-13,Overlea,Franklin,,,Franklin,completed,,3A,North I,,,,,,true,204,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-13,Owings Mills,Chesapeake-B,1,4,Chesapeake-B,completed,,2A,North I,,,,,,,203,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-13,Patterson Mill,North East-C,2,0,Patterson Mill,completed,,1A,North I,,,,,,,249,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-13,Patuxent,Calvert,0,12,Calvert,completed,,1A,South II,,,,,,,401,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-13,Pikesville,Patterson,1,0,Pikesville,completed,,1A,South I,,,,,,,355,2026-10-26T13:44:51Z
+girls-soccer,2026-27,regular,2026-10-13,Queen Anne's,Wicomico,,,Queen Anne's,completed,,2A,East II,,,,,,true,625,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-13,River Hill,Wilde Lake,3,0,River Hill,completed,,2A,West II,,,,,,,129,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-13,Rockville,James Hubert Blake,2,1,Rockville,completed,,3A,West II,,,,,,,145,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-13,Severn Run,Crofton,2,3,Crofton,completed,,4A,East I,,,,,,,549,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-13,South Carroll,Francis Scott Key,7,0,South Carroll,completed,,1A,West II,,,,,,,144,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-13,South River,Glen Burnie,3,1,South River,completed,,3A,East II,,,,,,,654,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-13,Southern-AA,Meade,2,0,Southern-AA,completed,,2A,West II,,,,,,,99,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-13,Southern-G,WV-Berkeley Springs,7,0,Southern-G,completed,,1A,West I,,,,,,,69,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-13,Sparrows Point,Dulaney,0,1,Dulaney,completed,,2A,North II,,,,,,,309,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-13,St. Charles,Great Mills,0,7,Great Mills,completed,,3A,South II,,,,,,,459,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-13,Towson,Catonsville,1,5,Catonsville,completed,,3A,North I,,,,,,,264,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-13,Walkersville,Williamsport,8,0,Walkersville,completed,,2A,West I,,,,,,,55,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-13,Walter Johnson,Richard Montgomery,2,1,Walter Johnson,completed,,4A,West II,,,,,,,160,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-13,Watkins Mill,John F. Kennedy,4,1,Watkins Mill,completed,,3A,West II,,,,,,,175,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-13,Winters Mill,Westminster,9,3,Winters Mill,completed,,2A,North I,,,,,,,249,2026-10-23T17:29:13Z
+girls-soccer,2026-27,regular,2026-10-14,Bethesda-CC,Montgomery Blair,2,2,,completed,Tie,4A,West II,,,,,,,100,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-14,Boonsboro,Frederick,0,2,Frederick,completed,,1A,West II,,,,,,,130,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-14,Col. Zadok Magruder,Albert Einstein,,,Col. Zadok Magruder,completed,,3A,West II,,,,,,true,100,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-14,Kent Island,Queen Anne's,0,7,Queen Anne's,completed,,2A,East II,,,,,,,612,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-14,Loch Raven,Milford Mill Academy,16,0,Loch Raven,completed,,1A,North I,,,,,,,185,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-14,North Harford,Edgewood,6,0,North Harford,completed,,2A,East I,,,,,,,572,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-14,Northern-G,WV-Frankfort,10,0,Northern-G,completed,,1A,West I,,,,,,,56,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-14,Northwest,Walt Whitman,0,1,Walt Whitman,completed,,4A,West I,,,,,,,40,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-14,Paul Laurence Dunbar,Patterson,0,5,Patterson,completed,,2A,North II,,,,,,true,263,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-14,Poolesville,Winston Churchill,1,2,Winston Churchill,completed,,2A,West I,,,,,,,84,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-14,Seneca Valley,Paint Branch,0,4,Paint Branch,completed,,4A,West I,,,,,,,55,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-15,Allegany,Southern-G,4,2,Allegany,completed,,1A,West I,,,,,,,11,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-15,Arundel,South River,0,2,South River,completed,,3A,East II,,,,,,,610,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-15,Baltimore Polytechnic,MD - Catholic High,3,1,Baltimore Polytechnic,completed,,3A,East I,,,,,,,565,2026-10-21T20:10:21Z
+girls-soccer,2026-27,regular,2026-10-15,Bladensburg,Charles H. Flowers,0,2,Charles H. Flowers,completed,,4A,South II,,,,,,,460,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-15,Brunswick,Linganore,2,4,Linganore,completed,,1A,West II,,,,,,,102,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-15,CMIT - North,Oxon Hill,3,2,CMIT - North,completed,,1A,South I,,,,,,true,324,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-15,Calvert,La Plata,6,0,Calvert,completed,,2A,South II,,,,,,,431,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-15,Carver A&T,Franklin,1,2,Franklin,completed,,1A,South I,,,,,,,370,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-15,Catoctin,Gov. Thomas Johnson,2,1,Catoctin,completed,,1A,West II,,,,,,,116,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-15,Century,Urbana,3,1,Century,completed,,2A,West I,,,,,,,10,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-15,Chesapeake Science Point,Meade,0,5,Meade,completed,,1A,South I,,,,,,,309,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-15,Chesapeake-AA,Broadneck,1,1,,completed,Tie,3A,East I,,,,,,,521,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-15,Clarksburg,Gaithersburg,2,3,Gaithersburg,completed,,4A,West I,,,,,,,11,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-15,College Park Academy,Crossland,3,2,College Park Academy,completed,,1A,South I,,,,,,,341,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-15,Colonel Richardson,Kent County,2,0,Colonel Richardson,completed,,1A,East I,,,,,,,461,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-15,Crisfield,Wicomico,0,1,Wicomico,completed,,1A,East II,,,,,,,537,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-15,Damascus,Sherwood,1,8,Sherwood,completed,,3A,West II,,,,,,,116,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-15,Fairmont Heights,Central,,,,scheduled,Cancelled,2A,South I,,,,,,,371,2026-10-26T11:42:42Z
+girls-soccer,2026-27,regular,2026-10-15,Fort Hill,WV- Musselman,4,3,Fort Hill,completed,,1A,West I,,,,,,,26,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-15,Glenelg,Marriotts Ridge,1,0,Glenelg,completed,,2A,West I,,,,,,,24,2026-10-21T22:01:15Z
+girls-soccer,2026-27,regular,2026-10-15,Great Mills,Leonardtown,0,8,Leonardtown,completed,,3A,South II,,,,,,,507,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-15,Gwynn Park,Largo,8,1,Gwynn Park,completed,,2A,South I,,,,,,,400,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-15,Hammond,Reservoir,0,5,Reservoir,completed,,2A,West II,,,,,,,145,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-15,Havre de Grace,Edgewood,5,0,Havre de Grace,completed,,1A,North I,,,,,,,220,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-15,Henry E. Lackey,Chopticon,0,8,Chopticon,completed,,1A,South II,,,,,,,429,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-15,High Point,Eleanor Roosevelt,0,8,Eleanor Roosevelt,completed,,4A,South I,,,,,,,399,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-15,Huntingtown,St. Charles,11,0,Huntingtown,completed,,2A,South II,,,,,,true,447,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-15,International HS at Langley Park,Surrattsville,0,4,Surrattsville,completed,,1A,South II,,,,,,,443,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-15,Kenwood,Parkville,8,0,Kenwood,completed,,4A,North I,,,,,,,206,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-15,Laurel,Duval,1,0,Laurel,completed,,4A,South I,,,,,,,415,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-15,Long Reach,Mount Hebron,0,1,Mount Hebron,completed,,2A,West II,,,,,,,116,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-15,Manchester Valley,Oakdale,2,3,Oakdale,completed,,2A,North I,,,,,,,190,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-15,Mardela,Snow Hill,2,4,Snow Hill,completed,,1A,East II,,,,,,,552,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-15,McDonough,Westlake,18,1,McDonough,completed,,2A,South II,,,,,,,476,2026-12-07T18:38:21Z
+girls-soccer,2026-27,regular,2026-10-15,North Dorchester,Cambridge-South Dorchester,,,Cambridge-South Dorchester,completed,,1A,East I,,,,,,true,520,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-15,Northeast-AA,Glen Burnie,8,0,Northeast-AA,completed,,3A,East I,,,,,,,535,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-15,Northwestern,Suitland,4,0,Northwestern,completed,,4A,South I,,,,,,,430,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-15,Old Mill,Crofton,,,Crofton,completed,,3A,East II,,,,,,true,625,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-15,Owings Mills,Lansdowne,0,5,Lansdowne,completed,,2A,North I,,,,,,,204,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-15,Parkdale,Bowie,1,3,Bowie,completed,,4A,South II,,,,,,,520,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-15,Parkside,James M. Bennett,0,5,James M. Bennett,completed,,2A,East II,,,,,,,657,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-15,Patterson Mill,Eastern Tech,3,2,Patterson Mill,completed,,1A,North I,,,,,,,250,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-15,Poolesville,Wheaton,8,0,Poolesville,completed,,2A,West I,,,,,,,85,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-15,Severn Run,North County,2,1,Severn Run,completed,,4A,East I,,,,,,,550,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-15,Smithsburg,Liberty,1,6,Liberty,completed,,1A,West II,,,,,,,162,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-15,South Carroll,Walkersville,2,1,South Carroll,completed,,1A,West II,,,,,,,145,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-15,Southern-AA,Severna Park,0,3,Severna Park,completed,,2A,West II,,,,,,,100,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-15,Sparrows Point,Rising Sun,2,0,Sparrows Point,completed,,2A,North II,,,,,,,310,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-15,Western Tech,Milford Mill Academy,11,4,Western Tech,completed,,1A,South I,,,,,,,385,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-15,Westminster,Tuscarora,,,Westminster,completed,,3A,West I,,,,,,true,25,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-15,Winters Mill,Guilford Park,12,0,Winters Mill,completed,,2A,North I,,,,,,,250,2026-10-23T17:29:13Z
+girls-soccer,2026-27,regular,2026-10-16,Centennial,Atholton,1,0,Centennial,completed,,3A,North II,,,,,,,310,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-16,Col. Zadok Magruder,Richard Montgomery,2,0,Col. Zadok Magruder,completed,,3A,West II,,,,,,,101,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-16,North Dorchester,Crisfield,9,1,North Dorchester,completed,,1A,East I,,,,,,,521,2026-10-22T16:22:56Z
+girls-soccer,2026-27,regular,2026-10-16,Northwood,John F. Kennedy,9,2,Northwood,completed,,3A,West II,,,,,,,124,2026-10-26T12:05:53Z
+girls-soccer,2026-27,regular,2026-10-16,Patterson,EL Haynes PCS,3,2,Patterson,completed,,3A,East I,,,,,,,593,2026-10-21T20:10:21Z
+girls-soccer,2026-27,regular,2026-10-16,Urbana,South Hagerstown,8,0,Urbana,completed,,4A,West I,,,,,,,71,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-16,Watkins Mill,Springbrook,1,4,Springbrook,completed,,3A,West II,,,,,,,176,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-17,Allegany,Clear Spring,10,1,Allegany,completed,,1A,West I,,,,,,,12,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-19,Albert Einstein,Paint Branch,9,1,Albert Einstein,completed,,4A,North II,,,,,,,281,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-19,Baltimore City College,Patterson,,,Baltimore City College,completed,,3A,East I,,,,,,true,550,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-19,Bel Air,Perry Hall,0,1,Perry Hall,completed,,2A,East I,,,,,,,565,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-19,CMIT - North,Central,,,,scheduled,Cancelled,1A,South I,,,,,,,325,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-19,College Park Academy,Parkdale,1,6,Parkdale,completed,,1A,South I,,,,,,,342,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-19,Colonel Richardson,North Dorchester,8,0,Colonel Richardson,completed,,1A,East I,,,,,,,462,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-19,Dr. Henry A. Wise,Suitland,4,0,Dr. Henry A. Wise,completed,,4A,South II,,,,,,,491,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-19,Duval,Bowie,0,4,Bowie,completed,,4A,South II,,,,,,,506,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-19,Edmondson-Westside,Digital Harbor,3,7,Digital Harbor,completed,,1A,North II,,,,,,,277,2026-10-26T11:36:36Z
+girls-soccer,2026-27,regular,2026-10-19,Elkton,North Harford,4,6,North Harford,completed,,2A,East I,,,,,,,506,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-19,Fairmont Heights,Largo,5,0,Fairmont Heights,completed,,2A,South I,,,,,,,372,2026-10-26T11:42:42Z
+girls-soccer,2026-27,regular,2026-10-19,Francis Scott Key,South Hagerstown,7,0,Francis Scott Key,completed,,1A,West II,,,,,,,176,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-19,Frederick Douglass-PG,Surrattsville,4,2,Frederick Douglass-PG,completed,,2A,South I,,,,,,,386,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-19,Friendly,Potomac,,,,scheduled,Cancelled,2A,South I,,,,,,,340,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-19,Gwynn Park,Oxon Hill,0,8,Oxon Hill,completed,,2A,South I,,,,,,,401,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-19,Havre de Grace,Patterson Mill,0,4,Patterson Mill,completed,,1A,North I,,,,,,,221,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-19,Henry E. Lackey,St. Charles,7,0,Henry E. Lackey,completed,,1A,South II,,,,,,,430,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-19,Hereford,Gerstell,1,0,Hereford,completed,,2A,North I,,,,,,,237,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-19,High Point,Bladensburg,,,Bladensburg,completed,,4A,South I,,,,,,true,400,2026-10-22T12:40:42Z
+girls-soccer,2026-27,regular,2026-10-19,Howard,Oakland Mills,7,0,Howard,completed,,3A,North II,,,,,,,325,2026-10-26T11:55:50Z
+girls-soccer,2026-27,regular,2026-10-19,International HS at Largo,International HS at Langley Park,5,0,International HS at Largo,completed,,1A,South II,,,,,,,413,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-19,Laurel,Eleanor Roosevelt,0,4,Eleanor Roosevelt,completed,,4A,South I,,,,,,,416,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-19,Mountain Ridge,Southern-G,2,1,Mountain Ridge,completed,,1A,West I,,,,,,,42,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-19,Northwest,Walter Johnson,0,1,Walter Johnson,completed,,4A,West I,,,,,,,41,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-19,Northwestern,Charles H. Flowers,1,2,Charles H. Flowers,completed,,4A,South I,,,,,,,431,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-19,Northwood,Bethesda-CC,,,Bethesda-CC,completed,,3A,West II,,,,,,true,131,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-19,Overlea,Dundalk,0,4,Dundalk,completed,,3A,North I,,,,,,,205,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-19,Patuxent,Northern-C,0,9,Northern-C,completed,,1A,South II,,,,,,,402,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-19,Perryville,C. Milton Wright,2,8,C. Milton Wright,completed,,1A,East I,,,,,,,491,2026-10-21T12:59:22Z
+girls-soccer,2026-27,regular,2026-10-19,Rockville,Thomas S. Wootton,0,5,Thomas S. Wootton,completed,,3A,West II,,,,,,,146,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-19,Seneca Valley,Winston Churchill,0,9,Winston Churchill,completed,,4A,West I,,,,,,,56,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-19,Walt Whitman,Montgomery Blair,1,1,,completed,Tie,4A,West II,,,,,,,146,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-19,Wicomico,Stephen Decatur,1,8,Stephen Decatur,completed,,2A,East II,,,,,,,672,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-19,Winters Mill,Woodlawn,1,0,Winters Mill,completed,,2A,North I,,,,,,,252,2026-10-23T17:29:13Z
+girls-soccer,2026-27,regular,2026-10-20,Arundel,Crofton,3,1,Arundel,completed,,3A,East II,,,,,,,611,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-20,Boonsboro,South Hagerstown,5,1,Boonsboro,completed,,1A,West II,,,,,,true,131,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-20,Centennial,Reservoir,3,1,Centennial,completed,,3A,North II,,,,,,,311,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-20,Century,Oakdale,1,2,Oakdale,completed,,2A,West I,,,,,,,11,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-20,Chesapeake Science Point,Glen Burnie,0,8,Glen Burnie,completed,,1A,South I,,,,,,,310,2026-10-21T13:02:20Z
+girls-soccer,2026-27,regular,2026-10-20,Chesapeake-AA,South River,1,0,Chesapeake-AA,completed,,3A,East I,,,,,,,522,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-20,Clear Spring,st james,,,,scheduled,,1A,West I,,,,,,,86,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-20,Col. Zadok Magruder,Quince Orchard,0,1,Quince Orchard,completed,,3A,West II,,,,,,,102,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-20,Damascus,Springbrook,4,0,Damascus,completed,,3A,West II,,,,,,,117,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-20,Francis Scott Key,Williamsport,4,0,Francis Scott Key,completed,,1A,West II,,,,,,,170,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-20,Glenelg,Oakland Mills,7,0,Glenelg,completed,,2A,West I,,,,,,,26,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-20,Guilford Park,Duval,7,0,Guilford Park,completed,,3A,South I,,,,,,,371,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-20,Hammond,Marriotts Ridge,0,3,Marriotts Ridge,completed,,2A,West II,,,,,,,146,2026-10-21T22:01:15Z
+girls-soccer,2026-27,regular,2026-10-20,Huntingtown,Chopticon,3,2,Huntingtown,completed,,2A,South II,,,,,,,437,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-20,Joppatowne,North East-C,0,10,North East-C,completed,,1A,North I,,,,,,,236,2026-10-21T20:16:14Z
+girls-soccer,2026-27,regular,2026-10-20,Lansdowne,Catonsville,1,6,Catonsville,completed,,2A,North I,,,,,,,220,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-20,Leonardtown,Good Counsel - MD,1,1,,completed,Tie,4A,East II,,,,,,,702,2026-10-21T20:08:21Z
+girls-soccer,2026-27,regular,2026-10-20,Liberty,Frederick,7,0,Liberty,completed,,1A,North II,,,,,,,296,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-20,Loch Raven,Overlea,9,1,Loch Raven,completed,,1A,North I,,,,,,,191,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-20,Long Reach,Howard,0,1,Howard,completed,,2A,West II,,,,,,,117,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-20,Manchester Valley,Dulaney,2,1,Manchester Valley,completed,,2A,North I,,,,,,,191,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-20,Meade,Annapolis,0,6,Annapolis,completed,,4A,East I,,,,,,,579,2026-10-22T02:15:03Z
+girls-soccer,2026-27,regular,2026-10-20,Middletown,Linganore,0,1,Linganore,completed,,2A,West I,,,,,,,41,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-20,North Dorchester,Easton,0,7,Easton,completed,,1A,East I,,,,,,,514,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-20,Northeast-AA,North County,0,2,North County,completed,,3A,East I,,,,,,,536,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-20,Old Mill,Broadneck,,,Broadneck,completed,,3A,East II,,,,,,true,626,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-20,Pikesville,Owings Mills,9,1,Pikesville,completed,,1A,South I,,,,,,true,356,2026-10-26T13:44:51Z
+girls-soccer,2026-27,regular,2026-10-20,River Hill,Atholton,4,0,River Hill,completed,,2A,West II,,,,,,,130,2026-10-21T14:40:21Z
+girls-soccer,2026-27,regular,2026-10-20,Sherwood,John F. Kennedy,8,0,Sherwood,completed,,3A,South I,,,,,,,416,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-20,South Carroll,Winters Mill,3,0,South Carroll,completed,,1A,West II,,,,,,,146,2026-10-21T12:47:59Z
+girls-soccer,2026-27,regular,2026-10-20,Southern-AA,Severn Run,1,3,Severn Run,completed,,2A,West II,,,,,,,101,2026-10-21T12:55:04Z
+girls-soccer,2026-27,regular,2026-10-20,Sparrows Point,Baltimore Polytechnic,3,0,Sparrows Point,completed,,2A,North II,,,,,,,311,2026-10-22T13:50:26Z
+girls-soccer,2026-27,regular,2026-10-20,Towson,Baltimore City College,8,1,Towson,completed,,3A,North I,,,,,,,265,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-20,Watkins Mill,James Hubert Blake,0,8,James Hubert Blake,completed,,3A,West II,,,,,,,177,2026-10-21T20:14:51Z
+girls-soccer,2026-27,regular,2026-10-20,Western Tech,Parkville,3,2,Western Tech,completed,,1A,South I,,,,,,,386,2026-10-21T13:27:39Z
+girls-soccer,2026-27,regular,2026-10-21,C. Milton Wright,North Harford,3,0,C. Milton Wright,completed,,2A,East I,,,,,,,552,2026-10-26T11:44:59Z
+girls-soccer,2026-27,regular,2026-10-21,CMIT - North,Laurel,3,0,CMIT - North,completed,,1A,South I,,,,,,,326,2026-10-22T00:18:31Z
+girls-soccer,2026-27,regular,2026-10-21,College Park Academy,Oxon Hill,0,9,Oxon Hill,completed,,1A,South I,,,,,,,331,2026-10-22T12:28:41Z
+girls-soccer,2026-27,regular,2026-10-21,Crossland,Suitland,0,2,Suitland,completed,,2A,South I,,,,,,,357,2026-10-22T19:36:14Z
+girls-soccer,2026-27,regular,2026-10-21,Eastern Tech,Glen Burnie,5,0,Eastern Tech,completed,,2A,North II,,,,,,,297,2026-10-22T03:04:30Z
+girls-soccer,2026-27,regular,2026-10-21,Fort Hill,Southern-G,0,3,Southern-G,completed,,1A,West I,,,,,,,27,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-21,Harford Tech,Perry Hall,2,1,Harford Tech,completed,,1A,North I,,,,,,,206,2026-10-22T11:01:04Z
+girls-soccer,2026-27,regular,2026-10-21,Henry E. Lackey,Gwynn Park,9,0,Henry E. Lackey,completed,,1A,South II,,,,,,,431,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-21,Hereford,Fallston,1,2,Fallston,completed,,2A,North I,,,,,,,236,2026-10-22T18:21:33Z
+girls-soccer,2026-27,regular,2026-10-21,International HS at Langley Park,Largo,3,3,,completed,Tie,1A,South II,,,,,,,445,2026-10-26T11:36:36Z
+girls-soccer,2026-27,regular,2026-10-21,Liberty,Bel Air,4,1,Liberty,completed,,1A,North II,,,,,,,297,2026-10-23T00:43:50Z
+girls-soccer,2026-27,regular,2026-10-21,Northwest,Gaithersburg,2,0,Northwest,completed,,4A,West I,,,,,,,42,2026-10-22T01:09:04Z
+girls-soccer,2026-27,regular,2026-10-21,Paul Laurence Dunbar,Western-B,2,1,Paul Laurence Dunbar,completed,,2A,North II,,,,,,,264,2026-10-26T11:42:42Z
+girls-soccer,2026-27,regular,2026-10-21,Poolesville,Albert Einstein,3,0,Poolesville,completed,,2A,West I,,,,,,,86,2026-10-22T00:07:50Z
+girls-soccer,2026-27,regular,2026-10-21,Thomas S. Wootton,Richard Montgomery,1,2,Richard Montgomery,completed,,3A,West II,,,,,,,162,2026-10-22T12:07:55Z
+girls-soccer,2026-27,regular,2026-10-21,Walt Whitman,Paint Branch,9,0,Walt Whitman,completed,,4A,West II,,,,,,,147,2026-10-22T01:24:21Z
+girls-soccer,2026-27,regular,2026-10-21,Westlake,North Point,0,8,North Point,completed,,2A,South II,,,,,,,481,2026-10-22T12:48:54Z
+girls-soccer,2026-27,regular,2026-10-22,Aberdeen,Edgewood,1,2,Edgewood,completed,,3A,North I,,,,,,,237,2026-10-23T01:35:53Z
+girls-soccer,2026-27,regular,2026-10-22,Arundel,Severn Run,2,1,Arundel,completed,,3A,East II,,,,,,,612,2026-10-23T12:46:25Z
+girls-soccer,2026-27,regular,2026-10-22,Bethesda-CC,Wheaton,5,0,Bethesda-CC,completed,,4A,West II,,,,,,,102,2026-10-23T14:53:05Z
+girls-soccer,2026-27,regular,2026-10-22,Bohemia Manor,Perryville,0,8,Perryville,completed,,1A,East I,,,,,,,477,2026-10-23T20:23:28Z
+girls-soccer,2026-27,regular,2026-10-22,Broadneck,Crofton,4,3,Broadneck,completed,,4A,East II,,,,,,,642,2026-10-23T02:05:35Z
+girls-soccer,2026-27,regular,2026-10-22,Carver A&T,Towson,1,4,Towson,completed,,1A,South I,,,,,,,371,2026-10-23T11:14:59Z
+girls-soccer,2026-27,regular,2026-10-22,Catoctin,MD Private- Saint James,1,0,Catoctin,completed,,1A,West II,,,,,,,117,2026-10-22T22:52:36Z
+girls-soccer,2026-27,regular,2026-10-22,Chesapeake Science Point,Southern-AA,0,7,,completed,,1A,South I,,,,,,,311,2026-10-22T23:25:55Z
+girls-soccer,2026-27,regular,2026-10-22,Chesapeake-AA,Annapolis,7,1,Chesapeake-AA,completed,,3A,East I,,,,,,,523,2026-10-23T11:55:50Z
+girls-soccer,2026-27,regular,2026-10-22,Clarksburg,Springbrook,9,4,Clarksburg,completed,,4A,West I,,,,,,,12,2026-10-23T02:58:18Z
+girls-soccer,2026-27,regular,2026-10-22,Clear Spring,South Hagerstown,5,2,Clear Spring,completed,,1A,West I,,,,,,true,87,2026-10-23T02:05:14Z
+girls-soccer,2026-27,regular,2026-10-22,Eleanor Roosevelt,MD - Bullis,1,2,MD - Bullis,completed,,4A,South I,,,,,,,447,2026-10-26T13:47:57Z
+girls-soccer,2026-27,regular,2026-10-22,Elkton,Bel Air,5,1,Elkton,completed,,2A,East I,,,,,,,507,2026-10-23T13:12:43Z
+girls-soccer,2026-27,regular,2026-10-22,Friendly,Largo,2,0,Friendly,completed,,2A,South I,,,,,,,336,2026-10-24T11:40:33Z
+girls-soccer,2026-27,regular,2026-10-22,Glenelg,Reservoir,2,0,Glenelg,completed,,2A,West I,,,,,,,27,2026-10-23T12:12:19Z
+girls-soccer,2026-27,regular,2026-10-22,Guilford Park,Oakland Mills,4,1,Guilford Park,completed,,3A,South I,,,,,,,372,2026-10-23T14:36:23Z
+girls-soccer,2026-27,regular,2026-10-22,Hammond,Mount Hebron,0,4,Mount Hebron,completed,,2A,West II,,,,,,,147,2026-10-23T00:26:19Z
+girls-soccer,2026-27,regular,2026-10-22,Havre de Grace,North East-C,0,2,North East-C,completed,,1A,North I,,,,,,,222,2026-10-23T12:29:32Z
+girls-soccer,2026-27,regular,2026-10-22,Howard,Marriotts Ridge,2,0,Howard,completed,,3A,North II,,,,,,,327,2026-10-23T11:42:24Z
+girls-soccer,2026-27,regular,2026-10-22,Linganore,North Hagerstown,3,0,Linganore,completed,,3A,West I,,,,,,,40,2026-10-23T02:54:29Z
+girls-soccer,2026-27,regular,2026-10-22,Loch Raven,Lansdowne,9,1,Loch Raven,completed,,1A,North I,,,,,,,192,2026-10-23T11:33:22Z
+girls-soccer,2026-27,regular,2026-10-22,Middletown,Gov. Thomas Johnson,4,0,Middletown,completed,,2A,West I,,,,,,,42,2026-10-23T01:24:15Z
+girls-soccer,2026-27,regular,2026-10-22,Mountain Ridge,Northern-G,1,0,Mountain Ridge,completed,,1A,West I,,,,,,,41,2026-10-23T01:47:45Z
+girls-soccer,2026-27,regular,2026-10-22,North Caroline,Easton,2,0,North Caroline,completed,,2A,East II,,,,,,,597,2026-10-23T02:10:53Z
+girls-soccer,2026-27,regular,2026-10-22,Northeast-AA,Meade,6,0,Northeast-AA,completed,,3A,East I,,,,,,true,537,2026-10-23T11:39:14Z
+girls-soccer,2026-27,regular,2026-10-22,Old Mill,Severna Park,0,5,Severna Park,completed,,3A,East II,,,,,,,627,2026-10-23T13:39:42Z
+girls-soccer,2026-27,regular,2026-10-22,Patterson Mill,Rising Sun,1,0,Patterson Mill,completed,,1A,North I,,,,,,,252,2026-10-25T17:12:10Z
+girls-soccer,2026-27,regular,2026-10-22,Pikesville,Owings Mills,8,0,Pikesville,completed,,1A,South I,,,,,,,349,2026-10-26T13:44:51Z
+girls-soccer,2026-27,regular,2026-10-22,Pikesville,Owings Mills,8,0,Pikesville,completed,,1A,South I,,,,,,,357,2026-10-26T13:44:51Z
+girls-soccer,2026-27,regular,2026-10-22,River Hill,Centennial,1,0,River Hill,completed,,2A,West II,,,,,,,131,2026-10-23T11:12:07Z
+girls-soccer,2026-27,regular,2026-10-22,Rockville,Seneca Valley,2,3,Seneca Valley,completed,,3A,West II,,,,,,,147,2026-10-23T12:52:38Z
+girls-soccer,2026-27,regular,2026-10-22,South Carroll,Oakdale,0,2,Oakdale,completed,,1A,West II,,,,,,,147,2026-10-23T02:30:31Z
+girls-soccer,2026-27,regular,2026-10-22,South River,North County,6,0,South River,completed,,3A,East II,,,,,,,657,2026-10-23T01:37:15Z
+girls-soccer,2026-27,regular,2026-10-22,Sparrows Point,Baltimore City College,2,0,Sparrows Point,completed,,2A,North II,,,,,,,312,2026-10-23T13:28:43Z
+girls-soccer,2026-27,regular,2026-10-22,Surrattsville,Oxon Hill,0,10,Oxon Hill,completed,,2A,South I,,,,,,,414,2026-10-23T00:34:19Z
+girls-soccer,2026-27,regular,2026-10-22,Walkersville,Manchester Valley,0,1,Manchester Valley,completed,,2A,West I,,,,,,,57,2026-10-23T11:46:42Z
+girls-soccer,2026-27,regular,2026-10-22,Walter Johnson,John F. Kennedy,9,0,Walter Johnson,completed,,4A,West II,,,,,,,162,2026-10-23T02:27:09Z
+girls-soccer,2026-27,regular,2026-10-22,Westminster,Dulaney,1,0,Westminster,completed,,3A,West I,,,,,,,26,2026-10-23T00:37:28Z
+girls-soccer,2026-27,regular,2026-10-22,Wilde Lake,Atholton,0,1,Atholton,completed,,2A,West II,,,,,,,162,2026-10-23T16:47:54Z
+girls-soccer,2026-27,regular,2026-10-22,Winston Churchill,Montgomery Blair,4,0,Winston Churchill,completed,,4A,West II,,,,,,,177,2026-10-23T14:20:55Z
+girls-soccer,2026-27,regular,2026-10-23,Carver A&T,Overlea,9,0,Carver A&T,completed,,1A,South I,,,,,,,372,2026-10-25T21:32:23Z
+girls-soccer,2026-27,regular,2026-10-23,Century,Towson,1,0,Century,completed,,2A,West I,,,,,,,12,2026-10-24T02:49:06Z
+girls-soccer,2026-27,regular,2026-10-23,Digital Harbor,Western-B,10,1,Digital Harbor,completed,,3A,East I,,,,,,,578,2026-10-26T14:00:07Z
+girls-soccer,2026-27,regular,2026-10-23,Francis Scott Key,Tuscarora,0,3,Tuscarora,completed,,1A,West II,,,,,,,177,2026-10-24T12:13:50Z
+girls-soccer,2026-27,regular,2026-10-23,Gaithersburg,Quince Orchard,0,6,Quince Orchard,completed,,4A,West II,,,,,,,117,2026-10-24T07:33:44Z
+girls-soccer,2026-27,regular,2026-10-23,Harford Tech,Fallston,1,0,Fallston,completed,,1A,North I,,,,,,true,207,2026-10-26T11:25:12Z
+girls-soccer,2026-27,regular,2026-10-23,National Academy Foundation (NAF),Baltimore Polytechnic,0,5,Baltimore Polytechnic,completed,,1A,North II,,,,,,,262,2026-10-24T00:55:41Z
+girls-soccer,2026-27,regular,2026-10-23,Northwood,James Hubert Blake,2,3,James Hubert Blake,completed,,3A,West II,,,,,,,132,2026-10-25T20:01:37Z
+girls-soccer,2026-27,regular,2026-10-23,Paul Laurence Dunbar,Patterson,1,2,Patterson,completed,,2A,North II,,,,,,,265,2026-10-23T21:57:24Z
+girls-soccer,2026-27,regular,2026-10-23,Poolesville,Sherwood,1,2,Sherwood,completed,,2A,West I,,,,,,,87,2026-10-24T16:25:50Z
+girls-soccer,2026-27,regular,2026-10-24,Mountain Ridge,Williamsport,6,0,Mountain Ridge,completed,,1A,West I,,,,,,,40,2026-10-25T11:51:42Z
+girls-soccer,2026-27,regular,2026-10-26,Boonsboro,Clear Spring,,,,scheduled,,1A,West II,,,,,,,132,2026-10-26T11:56:41Z
+girls-soccer,2026-27,regular,2026-10-28,Walter Johnson,Gaithersburg,,,,scheduled,,4A,West II,,,,,,,163,2026-10-26T19:09:14Z
+girls-soccer,2026-27,postseason,2026-10-28,Aberdeen,Milford Mill Academy,9,1,Aberdeen,completed,,3A North I,North I,Region QF,,4,5,Aberdeen,,145,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Arundel,South River,4,0,Arundel,completed,,3A East II,East II,Region QF,,4,5,Arundel,,195,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Atholton,Oakland Mills,4,0,Atholton,completed,,3A South I,South I,Region QF,,3,6,Atholton,,164,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Baltimore City College,Northeast-AA,0,2,Northeast-AA,completed,,3A East I,East I,Region QF,,4,5,KIPP - Baltimore,,185,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Bladensburg,Suitland,7,0,Bladensburg,completed,,4A South II,South II,Region QF,,3,6,Bladensburg,,94,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Bowie,Crofton,0,8,Crofton,completed,,4A East II,East II,Region QF,,4,5,Bowie,,115,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Brunswick,Boonsboro,7,0,Brunswick,completed,,1A West II,West II,Region QF,,4,5,Brunswick,,295,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Carver A&T,Chesapeake Science Point,6,0,Carver A&T,completed,,1A South I,South I,Region QF,,3,6,Carver A&T,,324,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Catoctin,Francis Scott Key,2,1,Catoctin,completed,,1A West II,West II,Region QF,,3,6,Catoctin,,294,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Catonsville,Marriotts Ridge,3,2,Catonsville,completed,,3A North II,North II,Region QF,,4,5,Catonsville,,155,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Clarksburg,Gov. Thomas Johnson,3,2,Clarksburg,completed,,4A West I,West I,Region QF,,4,5,Clarksburg,,45,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,College Park Academy,Western Tech,1,4,Western Tech,completed,,1A South I,South I,Region QF,,4,5,Bladensburg High School,,325,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Damascus,Northwood,4,1,Damascus,completed,,3A West II,West II,Region QF,,4,5,Damascus,,135,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Dr. Henry A. Wise,Duval,2,1,Dr. Henry A. Wise,completed,OT,4A South II,South II,Region QF,,4,5,Dr. Henry A. Wise,,95,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Dundalk,Woodlawn,9,2,Dundalk,completed,,4A North I,North I,Region QF,,4,5,Dundalk,,65,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Easton,North Caroline,1,4,North Caroline,completed,,2A East II,East II,Region QF,,3,6,Easton,,274,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Friendly,Crossland,3,1,Friendly,completed,,2A South I,South I,Region QF,,3,6,Friendly,,244,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Guilford Park,Largo,13,0,Guilford Park,completed,,3A South I,South I,Region QF,,4,5,Guilford Park,,165,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Gwynn Park,Surrattsville,2,1,Gwynn Park,completed,,2A South I,South I,Region QF,,4,5,Gwynn Park,,245,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Havre de Grace,Joppatowne,8,0,Havre de Grace,completed,,1A North I,North I,Region QF,,4,5,Havre de Grace,,305,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,James Hubert Blake,John F. Kennedy,5,1,James Hubert Blake,completed,,4A North II,North II,Region QF,,3,6,James Hubert Blake,,74,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,James M. Bennett,Old Mill,3,0,James M. Bennett,completed,,3A East II,East II,Region QF,,3,6,James M. Bennett,,194,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Kent County,North Dorchester,7,0,Kent County,completed,,1A East I,East I,Region QF,,4,5,Kent County,,345,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,La Plata,Westlake,9,1,La Plata,completed,,2A South II,South II,Region QF,,4,5,La Plata,,255,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Laurel,Northwestern,0,3,Northwestern,completed,,4A South I,South I,Region QF,,4,5,Laurel,,85,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Long Reach,Hammond,1,0,Long Reach,completed,,2A West II,West II,Region QF,,3,6,Long Reach,,214,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,North East-C,North Harford,1,0,North East-C,completed,OT,2A East I,East I,Region QF,,4,5,North East-C,,265,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,North Hagerstown,Tuscarora,1,0,North Hagerstown,completed,2OT,3A West I,West I,Region QF,,3,6,North Hagerstown,,124,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,North Point,Annapolis,1,2,Annapolis,completed,OT,4A East II,East II,Region QF,,3,6,North Point,,114,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Northern-G,Fort Hill,4,0,Northern-G,completed,,1A West I,West I,Region QF,,4,5,Northern-G,,285,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Paint Branch,High Point,9,0,Paint Branch,completed,,4A South I,South I,Region QF,,3,6,Paint Branch,,84,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Parkside,Wicomico,3,1,Parkside,completed,,2A East II,East II,Region QF,,4,5,Parkside,,275,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Patterson,Digital Harbor,0,4,Digital Harbor,completed,NA,3A East I,East I,Region QF,,3,6,Patterson,,184,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Poolesville,Williamsport,5,0,Poolesville,completed,,2A West I,West I,Region QF,,3,6,Poolesville,,204,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Quince Orchard,Walt Whitman,0,2,Walt Whitman,completed,,4A West II,West II,Region QF,,4,5,Quince Orchard,,55,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Rising Sun,Bel Air,0,1,Bel Air,completed,,2A East I,East I,Region QF,,3,6,Rising Sun,,264,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Rockville,Watkins Mill,5,0,Rockville,completed,,3A West II,West II,Region QF,,3,6,Rockville,,134,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Southern-AA,Wilde Lake,1,0,Southern-AA,completed,,2A West II,West II,Region QF,,4,5,Southern-AA,,215,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Southern-G,Clear Spring,7,0,Southern-G,completed,,1A West I,West I,Region QF,,3,6,Southern-G,,284,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Springbrook,Wheaton,1,5,Wheaton,completed,,4A North II,North II,Region QF,,4,5,Springbrook,,75,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Urbana,South Hagerstown,11,0,Urbana,completed,,4A West I,West I,Region QF,,3,6,Urbana,,44,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Walkersville,Century,1,1,Walkersville,completed,3-1 walkersville,2A West I,West I,Region QF,,4,5,Walkersville,,205,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Walter Johnson,Gaithersburg,5,1,Walter Johnson,completed,,4A West II,West II,Region QF,,3,6,Walter Johnson,,54,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-28,Westminster,Frederick,4,0,Westminster,completed,,3A West I,West I,Region QF,,4,5,Westminster,,125,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-29,Western-B,Meade,0,12,Meade,completed,,4A East I,East I,Region QF,,4,5,Meade,,105,2026-10-30T18:23:29Z
+girls-soccer,2026-27,postseason,2026-10-30,Albert Einstein,James Hubert Blake,2,0,Albert Einstein,completed,,4A North II,North II,Region SF,,2,3,Albert Einstein High School,,78,2026-10-31T00:58:20Z
+girls-soccer,2026-27,postseason,2026-10-30,Allegany,Southern-G,4,3,Allegany,completed,,1A West I,West I,Region SF,,2,3,Greenway Ave. Stadium,,288,2026-10-30T23:34:26Z
+girls-soccer,2026-27,postseason,2026-10-30,Baltimore Polytechnic,Northeast-AA,0,2,Northeast-AA,completed,,3A East I,East I,Region SF,,1,5,,,187,2026-10-31T04:40:31Z
+girls-soccer,2026-27,postseason,2026-10-30,Bethesda-CC,Walter Johnson,3,1,Bethesda-CC,completed,,4A West II,West II,Region SF,,2,3,BCC,,58,2026-10-30T23:47:44Z
+girls-soccer,2026-27,postseason,2026-10-30,Broadneck,Annapolis,5,1,Broadneck,completed,,4A East II,East II,Region SF,,2,6,Broadneck High School,,118,2026-10-31T01:18:48Z
+girls-soccer,2026-27,postseason,2026-10-30,C. Milton Wright,Bel Air,1,1,Bel Air,completed,4-3,2A East I,East I,Region SF,,2,6,C. Milton Wright,,268,2026-10-31T01:21:14Z
+girls-soccer,2026-27,postseason,2026-10-30,CMIT - North,Western Tech,7,1,CMIT - North,completed,,1A South I,South I,Region SF,,1,5,Laurel High School,,327,2026-10-30T21:39:40Z
+girls-soccer,2026-27,postseason,2026-10-30,Chesapeake-AA,Digital Harbor,8,0,Chesapeake-AA,completed,,3A East I,East I,Region SF,,2,6,Chesapeake,,188,2026-10-31T00:24:10Z
+girls-soccer,2026-27,postseason,2026-10-30,Col. Zadok Magruder,Damascus,5,0,Col. Zadok Magruder,completed,,3A West II,West II,Region SF,,1,4,Magruder,,137,2026-10-31T00:13:07Z
+girls-soccer,2026-27,postseason,2026-10-30,Colonel Richardson,Kent County,2,1,Colonel Richardson,completed,,1A East I,East I,Region SF,,1,4,Colonel Richardson HS,,347,2026-10-30T23:08:23Z
+girls-soccer,2026-27,postseason,2026-10-30,Dulaney,Perry Hall,1,0,Dulaney,completed,Dulaney wins on PK; 3-2,4A North I,North I,Region SF,,2,3,Seminary Park,,68,2026-10-30T22:54:21Z
+girls-soccer,2026-27,postseason,2026-10-30,Elkton,North East-C,2,3,North East-C,completed,,2A East I,East I,Region SF,,1,4,Elkton High School,,267,2026-10-31T03:41:46Z
+girls-soccer,2026-27,postseason,2026-10-30,Fairmont Heights,Friendly,2,1,Fairmont Heights,completed,,2A South I,South I,Region SF,,2,3,Fairmont Heights,,248,2026-10-31T00:38:51Z
+girls-soccer,2026-27,postseason,2026-10-30,Franklin,Catonsville,0,6,Catonsville,completed,,3A North II,North II,Region SF,,1,4,Franklin High School,,157,2026-10-30T21:27:08Z
+girls-soccer,2026-27,postseason,2026-10-30,Frederick Douglass-PG,Gwynn Park,4,3,Frederick Douglass-PG,completed,,2A South I,South I,Region SF,,1,4,Frederick Douglass HS,,247,2026-10-30T21:53:26Z
+girls-soccer,2026-27,postseason,2026-10-30,Henry E. Lackey,Patuxent,7,6,Henry E. Lackey,completed,PK,1A South II,South II,Region SF,,2,3,Henry E. Lackey,,338,2026-10-31T00:59:14Z
+girls-soccer,2026-27,postseason,2026-10-30,Howard,Centennial,3,2,Howard,completed,,3A North II,North II,Region SF,,2,3,Howard,,158,2026-10-30T23:24:13Z
+girls-soccer,2026-27,postseason,2026-10-30,Huntingtown,McDonough,2,3,McDonough,completed,,2A South II,South II,Region SF,,2,3,Huntingtown,,258,2026-12-07T18:38:20Z
+girls-soccer,2026-27,postseason,2026-10-30,International HS at Largo,International HS at Langley Park,4,1,International HS at Largo,completed,,1A South II,South II,Region SF,,1,4,International HS at Largo,,337,2026-10-30T20:51:53Z
+girls-soccer,2026-27,postseason,2026-10-30,Kenwood,Dundalk,8,1,Kenwood,completed,,4A North I,North I,Region SF,,1,4,Kenwood High School (Stadium Turf),,67,2026-10-31T00:27:57Z
+girls-soccer,2026-27,postseason,2026-10-30,Manchester Valley,Hereford,2,0,Manchester Valley,completed,,2A North I,North I,Region SF,,1,4,Manchester Valley,,227,2026-10-31T00:59:42Z
+girls-soccer,2026-27,postseason,2026-10-30,Mount Hebron,Southern-AA,4,0,Mount Hebron,completed,,2A West II,West II,Region SF,,1,4,Mt Hebron,,217,2026-10-30T23:01:54Z
+girls-soccer,2026-27,postseason,2026-10-30,Mountain Ridge,Northern-G,1,2,Northern-G,completed,,1A West I,West I,Region SF,,1,4,Mountain Ridge High School- Stadium,,287,2026-10-31T01:42:20Z
+girls-soccer,2026-27,postseason,2026-10-30,North County,Glen Burnie,1,0,North County,completed,,4A East I,East I,Region SF,,2,3,,,108,2026-10-31T18:06:25Z
+girls-soccer,2026-27,postseason,2026-10-30,Northern-C,Chopticon,5,1,Northern-C,completed,,3A South II,South II,Region SF,,2,3,Northern-C,,178,2026-10-30T23:18:16Z
+girls-soccer,2026-27,postseason,2026-10-30,Northwest,Clarksburg,2,1,Northwest,completed,,4A West I,West I,Region SF,,1,4,Northwest,,47,2026-10-30T23:56:43Z
+girls-soccer,2026-27,postseason,2026-10-30,Oakdale,North Hagerstown,6,0,Oakdale,completed,,3A West I,West I,Region SF,,2,3,Oakdale,,128,2026-10-30T21:15:53Z
+girls-soccer,2026-27,postseason,2026-10-30,Oxon Hill,Great Mills,0,1,Great Mills,completed,Overtime,3A South II,South II,Region SF,,1,4,Oxon Hill,,177,2026-10-30T23:49:23Z
+girls-soccer,2026-27,postseason,2026-10-30,Parkdale,Bladensburg,0,2,Bladensburg,completed,,4A South II,South II,Region SF,,2,3,Parkdale,,98,2026-10-30T20:00:40Z
+girls-soccer,2026-27,postseason,2026-10-30,Patapsco,Aberdeen,1,3,Aberdeen,completed,n/a,3A North I,North I,Region SF,,1,4,Patapsco,,147,2026-10-30T20:44:48Z
+girls-soccer,2026-27,postseason,2026-10-30,Patterson Mill,Havre de Grace,7,0,Patterson Mill,completed,,1A North I,North I,Region SF,,1,4,Patterson Mill,,307,2026-10-30T23:37:03Z
+girls-soccer,2026-27,postseason,2026-10-30,Perryville,Bohemia Manor,6,0,Perryville,completed,,1A East I,East I,Region SF,,2,3,Perryville High School,,348,2026-10-31T00:02:17Z
+girls-soccer,2026-27,postseason,2026-10-30,Pikesville,Carver A&T,0,4,Carver A&T,completed,,1A South I,South I,Region SF,,2,3,Pikesville,,328,2026-10-30T23:22:46Z
+girls-soccer,2026-27,postseason,2026-10-30,Queen Anne's,Parkside,8,0,Queen Anne's,completed,,2A East II,East II,Region SF,,1,4,Queen Anne's,,277,2026-10-30T20:31:17Z
+girls-soccer,2026-27,postseason,2026-10-30,Reservoir,Atholton,3,2,Reservoir,completed,PK’s 2-1 Reservoir,3A South I,South I,Region SF,,2,3,Reservoir HS,,168,2026-10-30T23:54:17Z
+girls-soccer,2026-27,postseason,2026-10-30,Richard Montgomery,Wheaton,6,0,Richard Montgomery,completed,,4A North II,North II,Region SF,,1,5,Richard Montgomery HS,,77,2026-10-30T22:43:18Z
+girls-soccer,2026-27,postseason,2026-10-30,Seneca Valley,Urbana,1,2,Urbana,completed,,4A West I,West I,Region SF,,2,3,Seneca Valley,,48,2026-10-31T02:10:31Z
+girls-soccer,2026-27,postseason,2026-10-30,Severn Run,Meade,8,1,Severn Run,completed,,4A East I,East I,Region SF,,1,5,Severn Run High School,,107,2026-10-31T01:07:09Z
+girls-soccer,2026-27,postseason,2026-10-30,Sherwood,Guilford Park,7,0,Sherwood,completed,,3A South I,South I,Region SF,,1,4,Sherwood HS,,167,2026-10-31T01:08:01Z
+girls-soccer,2026-27,postseason,2026-10-30,South Carroll,Brunswick,1,0,South Carroll,completed,,1A West II,West II,Region SF,,1,4,South Carroll High School,,297,2026-10-30T23:17:05Z
+girls-soccer,2026-27,postseason,2026-10-30,Sparrows Point,Eastern Tech,2,1,Sparrows Point,completed,,2A North II,North II,Region SF,,2,3,Sparrows Point,,238,2026-10-30T20:42:38Z
+girls-soccer,2026-27,postseason,2026-10-30,Thomas S. Wootton,Rockville,11,3,Thomas S. Wootton,completed,,3A West II,West II,Region SF,,2,3,Wootton High School,,138,2026-10-30T23:09:20Z
+girls-soccer,2026-27,postseason,2026-10-30,Towson,Edgewood,8,0,Towson,completed,,3A North I,North I,Region SF,,2,3,Towson HS,,148,2026-10-30T21:54:35Z
+girls-soccer,2026-27,postseason,2026-10-30,Winston Churchill,Walt Whitman,4,2,Winston Churchill,completed,,4A West II,West II,Region SF,,1,5,Winston Churchill HS,,57,2026-10-30T23:18:27Z
+girls-soccer,2026-27,postseason,2026-10-31,Calvert,La Plata,3,0,Calvert,completed,,2A South II,South II,Region SF,,1,4,Calvert,,257,2026-10-31T17:51:13Z
+girls-soccer,2026-27,postseason,2026-10-31,Cambridge-South Dorchester,Mardela,2,8,Mardela,completed,,1A East II,East II,Region SF,,2,3,Cambridge-South Dorchester,,358,2026-10-31T17:47:46Z
+girls-soccer,2026-27,postseason,2026-10-31,Charles H. Flowers,Dr. Henry A. Wise,2,0,Charles H. Flowers,completed,,4A South II,South II,Region SF,,1,4,Charles H Flowers,,97,2026-10-31T17:48:05Z
+girls-soccer,2026-27,postseason,2026-10-31,Eleanor Roosevelt,Paint Branch,7,0,Eleanor Roosevelt,completed,,4A South I,South I,Region SF,,2,3,,,88,2026-10-31T00:29:07Z
+girls-soccer,2026-27,postseason,2026-10-31,Fallston,Paul Laurence Dunbar,12,0,Fallston,completed,,2A North II,North II,Region SF,,1,4,Fallston,,237,2026-11-01T16:40:37Z
+girls-soccer,2026-27,postseason,2026-10-31,Glenelg,Walkersville,1,0,Glenelg,completed,,2A West I,West I,Region SF,,1,4,Glenelg HS,,207,2026-10-31T16:00:16Z
+girls-soccer,2026-27,postseason,2026-10-31,Harford Tech,Loch Raven,12,0,Harford Tech,completed,,1A North I,North I,Region SF,,2,3,Harford Technical High School,,308,2026-10-31T18:09:10Z
+girls-soccer,2026-27,postseason,2026-10-31,Kent Island,North Caroline,2,0,Kent Island,completed,,2A East II,East II,Region SF,,2,6,Kent Island,,278,2026-10-31T18:46:32Z
+girls-soccer,2026-27,postseason,2026-10-31,Lansdowne,Winters Mill,0,11,Winters Mill,completed,,2A North I,North I,Region SF,,2,3,Winters Mill,,228,2026-10-31T18:17:31Z
+girls-soccer,2026-27,postseason,2026-10-31,Leonardtown,Crofton,1,1,Leonardtown,completed,5-3,4A East II,East II,Region SF,,1,5,Leonardtown High School (Stadium Field),,117,2026-10-31T21:16:43Z
+girls-soccer,2026-27,postseason,2026-10-31,Linganore,Westminster,2,0,Linganore,completed,,3A West I,West I,Region SF,,1,4,Linganore,,127,2026-10-31T23:14:47Z
+girls-soccer,2026-27,postseason,2026-10-31,Middletown,Poolesville,0,3,Poolesville,completed,,2A West I,West I,Region SF,,2,3,Middletown,,208,2026-10-31T23:42:37Z
+girls-soccer,2026-27,postseason,2026-10-31,Montgomery Blair,Northwestern,8,0,Montgomery Blair,completed,,4A South I,South I,Region SF,,1,5,Montgomery Blair,,87,2026-10-31T19:39:39Z
+girls-soccer,2026-27,postseason,2026-10-31,River Hill,Long Reach,,,River Hill,scheduled,5-4 Penalty kicks,2A West II,West II,Region SF,,2,3,River Hill HS,,218,2026-10-31T20:15:10Z
+girls-soccer,2026-27,postseason,2026-10-31,Severna Park,James M. Bennett,3,0,Severna Park,completed,,3A East II,East II,Region SF,,2,3,Severna Park High School,,198,2026-10-31T16:50:54Z
+girls-soccer,2026-27,postseason,2026-10-31,Smithsburg,Catoctin,5,1,Smithsburg,completed,,1A West II,West II,Region SF,,2,3,Smithsburg High School,,298,2026-10-31T17:10:59Z
+girls-soccer,2026-27,postseason,2026-10-31,Stephen Decatur,Arundel,2,1,Stephen Decatur,completed,,3A East II,East II,Region SF,,1,4,Stephen Decatur High School,,197,2026-10-31T16:48:52Z
+girls-soccer,2026-27,postseason,2026-11-03,Colonel Richardson,Perryville,1,6,Perryville,completed,,1A East I,East I,Region Finals,,1,2,Colonel Richardson HS,,350,2026-11-03T23:46:47Z
+girls-soccer,2026-27,postseason,2026-11-03,Leonardtown,Broadneck,1,0,Leonardtown,completed,,4A East II,East II,Region Finals,,1,2,Leonardtown High School (Stadium Field),,120,2026-11-03T23:38:46Z
+girls-soccer,2026-27,postseason,2026-11-03,Linganore,Oakdale,0,2,Oakdale,completed,,3A West I,West I,Region Finals,,1,2,Linganore,,130,2026-11-04T01:43:25Z
+girls-soccer,2026-27,postseason,2026-11-03,North East-C,Bel Air,1,2,Bel Air,completed,,2A East I,East I,Region Finals,,4,6,North East- Cecil- Stadium,,270,2026-11-04T00:07:31Z
+girls-soccer,2026-27,postseason,2026-11-03,Northern-C,Great Mills,5,0,Northern-C,completed,,3A South II,South II,Region Finals,,2,4,Northern High School,,180,2026-11-04T00:10:09Z
+girls-soccer,2026-27,postseason,2026-11-03,Patterson Mill,Harford Tech,1,0,Patterson Mill,completed,,1A North I,North I,Region Finals,,1,2,Patterson Mill,,310,2026-11-04T00:39:07Z
+girls-soccer,2026-27,postseason,2026-11-03,Queen Anne's,Kent Island,2,1,Queen Anne's,completed,,2A East II,East II,Region Finals,,1,2,Queen Annes,,280,2026-11-04T03:18:16Z
+girls-soccer,2026-27,postseason,2026-11-03,Snow Hill,Mardela,4,3,Snow Hill,completed,OT,1A East II,East II,Region Finals,,1,3,Snow Hill,,360,2026-11-04T01:55:35Z
+girls-soccer,2026-27,postseason,2026-11-03,Towson,Aberdeen,9,0,Towson,completed,N/a,3A North I,North I,Region Finals,,2,4,Towson HS,,150,2026-11-03T21:27:48Z
+girls-soccer,2026-27,postseason,2026-11-04,Allegany,Northern-G,2,1,Allegany,completed,,1A West I,West I,Region Finals,,2,4,Greenway Ave. Stadium,,290,2026-11-04T23:36:47Z
+girls-soccer,2026-27,postseason,2026-11-04,CMIT - North,Carver A&T,0,5,Carver A&T,completed,,1A South I,South I,Region Finals,,1,3,Laurel HS,,330,2026-11-05T00:41:22Z
+girls-soccer,2026-27,postseason,2026-11-04,Calvert,McDonough,1,2,McDonough,completed,OT,2A South II,South II,Region Finals,,1,3,Calvert,,260,2026-12-07T18:38:20Z
+girls-soccer,2026-27,postseason,2026-11-04,Charles H. Flowers,Bladensburg,1,0,Charles H. Flowers,completed,,4A South II,South II,Region Finals,,1,3,C.H. Flowers,,100,2026-11-04T22:18:40Z
+girls-soccer,2026-27,postseason,2026-11-04,Chesapeake-AA,Northeast-AA,0,0,Chesapeake-AA,completed,1,3A East I,East I,Region Finals,,2,5,Chesapeake,,190,2026-11-05T02:08:32Z
+girls-soccer,2026-27,postseason,2026-11-04,Col. Zadok Magruder,Thomas S. Wootton,0,0,Col. Zadok Magruder,completed,4-3 Magruder wins on Penalty kicks.,3A West II,West II,Region Finals,,1,2,Magruder,,140,2026-11-05T02:26:38Z
+girls-soccer,2026-27,postseason,2026-11-04,Fallston,Sparrows Point,6,3,Fallston,completed,,2A North II,North II,Region Finals,,1,2,Fallston High School,,240,2026-11-05T00:53:32Z
+girls-soccer,2026-27,postseason,2026-11-04,Frederick Douglass-PG,Fairmont Heights,1,0,Frederick Douglass-PG,completed,,2A South I,South I,Region Finals,,1,2,Frederick Douglass HS,,250,2026-11-04T22:26:59Z
+girls-soccer,2026-27,postseason,2026-11-04,Glenelg,Poolesville,3,1,Glenelg,completed,,2A West I,West I,Region Finals,,1,3,glenelg,,210,2026-11-04T23:46:13Z
+girls-soccer,2026-27,postseason,2026-11-04,Howard,Catonsville,1,0,Howard,completed,,3A North II,North II,Region Finals,,2,4,Howard High School,,160,2026-11-05T00:53:51Z
+girls-soccer,2026-27,postseason,2026-11-04,International HS at Largo,Henry E. Lackey,0,10,Henry E. Lackey,completed,,1A South II,South II,Region Finals,,1,2,Largo High School,,340,2026-11-04T21:28:18Z
+girls-soccer,2026-27,postseason,2026-11-04,Kenwood,Dulaney,0,3,Dulaney,completed,,4A North I,North I,Region Finals,,1,2,Kenwood High School (Stadium Turf),,70,2026-11-04T22:55:48Z
+girls-soccer,2026-27,postseason,2026-11-04,Liberty,National Academy Foundation (NAF),9,1,Liberty,completed,,1A North II,North II,Region Finals,,1,2,Liberty,,320,2026-11-05T00:32:07Z
+girls-soccer,2026-27,postseason,2026-11-04,Manchester Valley,Winters Mill,2,1,Manchester Valley,completed,,2A North I,North I,Region Finals,,1,3,Manchester Valley High School,,230,2026-11-05T01:17:54Z
+girls-soccer,2026-27,postseason,2026-11-04,Montgomery Blair,Eleanor Roosevelt,2,0,Montgomery Blair,completed,,4A South I,South I,Region Finals,,1,2,Montgomery Blair,,90,2026-11-05T02:59:56Z
+girls-soccer,2026-27,postseason,2026-11-04,Mount Hebron,River Hill,2,0,Mount Hebron,completed,,2A West II,West II,Region Finals,,1,2,Mount Hebron,,220,2026-11-05T00:02:25Z
+girls-soccer,2026-27,postseason,2026-11-04,Northwest,Urbana,1,0,Northwest,completed,,4A West I,West I,Region Finals,,1,3,Northwest,,50,2026-11-05T00:56:25Z
+girls-soccer,2026-27,postseason,2026-11-04,Richard Montgomery,Albert Einstein,2,0,Richard Montgomery,completed,,4A North II,North II,Region Finals,,1,2,Richard Montgomery,,80,2026-11-05T00:54:22Z
+girls-soccer,2026-27,postseason,2026-11-04,Severn Run,North County,0,0,Severn Run,completed,6-5,4A East I,East I,Region Finals,,1,2,Severn Run,,110,2026-11-05T01:00:57Z
+girls-soccer,2026-27,postseason,2026-11-04,Sherwood,Reservoir,0,0,Reservoir,completed,Reservoir won on PKs 3-1,3A South I,South I,Region Finals,,1,2,Sherwood HS,,170,2026-11-05T01:36:12Z
+girls-soccer,2026-27,postseason,2026-11-04,South Carroll,Smithsburg,8,0,South Carroll,completed,,1A West II,West II,Region Finals,,1,2,South Carroll,,300,2026-11-05T01:07:23Z
+girls-soccer,2026-27,postseason,2026-11-04,Stephen Decatur,Severna Park,0,1,Severna Park,completed,,3A East II,East II,Region Finals,,1,2,Stephen Decatur High School,,200,2026-11-04T23:44:22Z
+girls-soccer,2026-27,postseason,2026-11-04,Winston Churchill,Bethesda-CC,2,0,Winston Churchill,completed,,4A West II,West II,Region Finals,,1,2,Winston Churchill HS,,60,2026-11-05T00:18:39Z
+girls-soccer,2026-27,postseason,2026-11-06,Charles H. Flowers,Severn Run,0,3,Severn Run,completed,,4A,,State QF,,4,5,Charles H. Flowers,,4,2026-11-07T00:48:55Z
+girls-soccer,2026-27,postseason,2026-11-06,Col. Zadok Magruder,Howard,0,1,Howard,completed,4-3 Howard in penalty kicks,3A,,State QF,,4,5,Gaithersburg HS,,14,2026-11-07T14:04:30Z
+girls-soccer,2026-27,postseason,2026-11-06,Glenelg,Frederick Douglass-PG,12,0,Glenelg,completed,,2A,,State QF,,3,6,Glenelg HS,,23,2026-11-07T02:29:04Z
+girls-soccer,2026-27,postseason,2026-11-06,Leonardtown,Dulaney,1,0,Leonardtown,completed,,4A,,State QF,,2,7,Leonardtown High School (Stadium Field),,2,2026-11-06T23:10:23Z
+girls-soccer,2026-27,postseason,2026-11-06,Manchester Valley,Fallston,1,2,Fallston,completed,OT,2A,,State QF,,4,5,Manchester Valley High School,,24,2026-11-07T02:29:04Z
+girls-soccer,2026-27,postseason,2026-11-06,Montgomery Blair,Richard Montgomery,4,3,Montgomery Blair,completed,OT,4A,,State QF,,3,6,Montgomery Blair,,3,2026-11-07T00:47:27Z
+girls-soccer,2026-27,postseason,2026-11-06,Mount Hebron,McDonough,2,1,Mount Hebron,completed,1 OT,2A,,State QF,,2,7,Mt Hebron,,22,2026-12-07T18:38:20Z
+girls-soccer,2026-27,postseason,2026-11-06,Oakdale,Reservoir,4,0,Oakdale,completed,,3A,,State QF,,2,7,Oakdale,,12,2026-11-07T02:29:04Z
+girls-soccer,2026-27,postseason,2026-11-06,Patterson Mill,Henry E. Lackey,6,0,Patterson Mill,completed,,1A,,State QF,,2,7,Patterson Mill,,32,2026-11-07T02:29:04Z
+girls-soccer,2026-27,postseason,2026-11-06,Queen Anne's,Bel Air,1,0,Queen Anne's,completed,,2A,,State QF,,1,8,Queen Anne's,,21,2026-11-07T02:29:04Z
+girls-soccer,2026-27,postseason,2026-11-06,Severna Park,Towson,6,1,Severna Park,completed,,3A,,State QF,,1,8,Severna Park,,11,2026-11-07T02:29:04Z
+girls-soccer,2026-27,postseason,2026-11-06,Winston Churchill,Northwest,2,1,Winston Churchill,completed,,4A,,State QF,,1,8,Northwood HS,,1,2026-11-07T02:29:04Z
+girls-soccer,2026-27,postseason,2026-11-07,Allegany,Liberty,0,5,Liberty,completed,,1A,,State QF,,4,5,Greenway Avenue Stadium,,34,2026-11-07T17:52:55Z
+girls-soccer,2026-27,postseason,2026-11-07,Northern-C,Chesapeake-AA,1,2,Chesapeake-AA,completed,OT,3A,,State QF,,3,6,Northern High (C),,13,2026-11-07T21:39:18Z
+girls-soccer,2026-27,postseason,2026-11-07,Snow Hill,Perryville,1,7,Perryville,completed,,1A,,State QF,,1,8,Snow Hill,,31,2026-11-07T19:05:02Z
+girls-soccer,2026-27,postseason,2026-11-07,South Carroll,Carver A&T,4,0,South Carroll,completed,,1A,,State QF,,3,6,South Carroll High School,,33,2026-11-07T22:59:21Z
+girls-soccer,2026-27,postseason,2026-11-13,Leonardtown,Montgomery Blair,2,0,Leonardtown,completed,,4A,,State SF,,2,3,Laurel HS,,7,2026-11-14T03:21:26Z
+girls-soccer,2026-27,postseason,2026-11-13,Queen Anne's,Fallston,1,2,Fallston,completed,,2A,,State SF,,1,5,Glen Burnie,,26,2026-11-14T03:21:48Z
+girls-soccer,2026-27,postseason,2026-11-14,Liberty,Perryville,5,1,Liberty,completed,,1A,,State SF,,5,8,Laurel HS,,36,2026-11-15T02:40:47Z
+girls-soccer,2026-27,postseason,2026-11-14,Mount Hebron,Glenelg,0,1,Glenelg,completed,,2A,,State SF,,2,3,Glen Burnie,,27,2026-11-15T02:54:06Z
+girls-soccer,2026-27,postseason,2026-11-14,Oakdale,Chesapeake-AA,2,1,Oakdale,completed,,3A,,State SF,,2,6,North County HS,,17,2026-11-14T22:01:20Z
+girls-soccer,2026-27,postseason,2026-11-14,Patterson Mill,South Carroll,2,1,Patterson Mill,completed,,1A,,State SF,,2,3,Bel Air HS,,37,2026-11-14T22:01:20Z
+girls-soccer,2026-27,postseason,2026-11-14,Severna Park,Howard,2,1,Severna Park,completed,,3A,,State SF,,1,5,North County HS,,16,2026-11-15T00:59:52Z
+girls-soccer,2026-27,postseason,2026-11-14,Winston Churchill,Severn Run,1,0,Winston Churchill,completed,,4A,,State SF,,1,5,North County HS,,6,2026-11-15T02:54:06Z
+girls-soccer,2026-27,postseason,2026-11-19,Winston Churchill,Leonardtown,0,1,Leonardtown,completed,,4A,,State Finals,,1,2,Loyola Ridley Athletic Complex,,9,2026-11-20T00:06:29Z
+girls-soccer,2026-27,postseason,2026-11-20,Glenelg,Fallston,1,2,Fallston,completed,,2A,,State Finals,,3,5,Loyola Ridley Athletic Complex,,29,2026-11-20T23:59:37Z
+girls-soccer,2026-27,postseason,2026-11-21,Patterson Mill,Liberty,0,1,Liberty,completed,,1A,,State Finals,,2,5,Loyola Ridley Athletic Complex,,39,2026-11-21T19:07:42Z
+girls-soccer,2026-27,postseason,2026-11-21,Severna Park,Oakdale,4,1,Severna Park,completed,,3A,,State Finals,,1,2,Loyola Ridley Athletic Complex,,19,2026-11-22T00:47:37Z
